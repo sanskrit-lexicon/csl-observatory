@@ -10,7 +10,9 @@ rather than a dashboard.
 
 Usage:
     python scripts/org_metrics_dataset.py            # write data/org_metrics_dataset.json
-    python scripts/org_metrics_dataset.py --check    # refuse on drift (CI gate)
+    python scripts/org_metrics_dataset.py --check    # refuse on drift (not wired
+                                                     # into CI as of 28-11-2026 —
+                                                     # see docs/DATASET_ORG_METRICS.md)
     python scripts/org_metrics_dataset.py --selftest # metric/fixture checks
 
 The OBS-T correction corpus is deliberately out of scope: it has its own
