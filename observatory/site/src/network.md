@@ -126,6 +126,59 @@ Plot.plot({
 
 > **Conclusion:** Only the top three rows have meaningful width; rows four to ten are narrow specialists. Reading down almost any column lands on the same one or two names — the matrix confirms that the network's apparent breadth is three people's reach, not a distributed community.
 
-The cross-repo *issue-reference* graph (which issues cite which across repositories) needs issue bodies the committed snapshot does not carry; it is tracked as an API-gated extension under Workstream G4 in the [roadmap](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/OBSERVATORY_ROADMAP.md).
+## Cross-repo reference graph (Part 4.5)
+
+Cross-repository `org/repo#N` and GitHub issue/PR URL mentions extracted from `data/commits.json` messages and `data/issues.json` titles ([`reports/org_reference_graph.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/org_reference_graph.md), dataset `csl-obs/org-reference-graph@1.0.0`). Dictionary-content `<ls>` citations are excluded by construction.
+
+```js
+const refNodes = await FileAttachment("data/org_reference_graph_nodes.csv").csv({typed: true});
+const refEdges = await FileAttachment("data/org_reference_graph_edges.csv").csv({typed: true});
+const refRepos = refNodes
+  .filter(d => d.node_type === "repo")
+  .map(d => ({...d, total: d.in_degree + d.out_degree, bridge: d.in_degree > 0 && d.out_degree > 0}))
+  .sort((a, b) => d3.descending(a.total, b.total) || d3.ascending(a.repo, b.repo));
+const bridgeRepos = refRepos.filter(d => d.bridge);
+```
+
+<div class="grid grid-cols-4">
+  <div class="card"><h2>Connected repos</h2><span class="big">${refRepos.length}</span></div>
+  <div class="card"><h2>Bridge repos</h2><span class="big">${bridgeRepos.length}</span><br>both in &gt; 0 and out &gt; 0</div>
+  <div class="card"><h2>Reference edges</h2><span class="big">${refEdges.length.toLocaleString("en-US")}</span></div>
+  <div class="card"><h2>Graph nodes</h2><span class="big">${refNodes.length.toLocaleString("en-US")}</span><br>repos + issues/PRs + commits</div>
+</div>
+
+```js
+const topRefRepos = refRepos.slice(0, 15).flatMap(d => [
+  {repo: d.repo, direction: "In-degree (cited)", count: d.in_degree, bridge: d.bridge},
+  {repo: d.repo, direction: "Out-degree (citing)", count: d.out_degree, bridge: d.bridge}
+]);
+```
+
+```js
+Plot.plot({
+  width,
+  height: 360,
+  marginLeft: 130,
+  x: {label: "Cross-repo reference edges", grid: true},
+  y: {label: null, domain: refRepos.slice(0, 15).map(d => d.repo)},
+  color: {
+    domain: ["In-degree (cited)", "Out-degree (citing)"],
+    range: ["#0969da", "#bf8700"],
+    legend: true
+  },
+  marks: [
+    Plot.barX(topRefRepos, {
+      x: "count",
+      y: "repo",
+      fill: "direction",
+      tip: true,
+      title: d => `${d.repo} (${d.direction}): ${d.count}${d.bridge ? " [bridge]" : ""}`
+    }),
+    Plot.ruleX([0])
+  ]
+})
+```
+
+> **Bridge repositories** (repos with both incoming and outgoing cross-repo references): ${bridgeRepos.map(d => `${d.repo} (${d.in_degree} in / ${d.out_degree} out)`).join(", ")}. Issue bodies are not in the offline snapshot (`issues.json` carries titles only), so commit messages supply the majority of edges.
 
 _Dr. Mārcis Gasūns_

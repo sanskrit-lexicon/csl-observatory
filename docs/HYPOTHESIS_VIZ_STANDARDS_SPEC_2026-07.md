@@ -407,8 +407,8 @@ Observatory owns the **org** citation/reference surface; the dictionary `<ls>` c
       (H1539, 27-07-2026, Sonnet 5 `claude-sonnet-5`)
 - [x] `docs/ONTOLEX_TEI_ROUTING_CONTRACT.md` committed and handed to csl-standards via issue;
       no RDF/TEI code in this repo. (H1495, 27-07-2026, Sonnet 5 `claude-sonnet-5`)
-- [ ] Org reference-graph node/edge CSVs specified in `data/manifest.json`; extractor reads only
-      GitHub-evidence files; `<ls>`-shaped content explicitly skipped.
+- [x] Org reference-graph node/edge CSVs specified in `data/manifest.json`; extractor reads only
+      GitHub-evidence files; `<ls>`-shaped content explicitly skipped. (`scripts/org_reference_graph.py`, `docs/DATASHEET_ORG_REFERENCE_GRAPH.md`, `csl-obs/org-reference-graph@1.0.0`, `/network` section)
 
 ---
 

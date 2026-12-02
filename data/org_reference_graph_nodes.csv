@@ -1,0 +1,1537 @@
+node_id,node_type,repo,ref_id,title_or_summary,in_degree,out_degree
+repo:ACC,repo,ACC,,,1,0
+repo:AP,repo,AP,,,62,0
+repo:AP90,repo,AP90,,,34,0
+repo:ApteES,repo,ApteES,,,4,0
+repo:ArabicInSanskrit,repo,ArabicInSanskrit,,,2,0
+repo:BEN,repo,BEN,,,63,0
+repo:BHS,repo,BHS,,,5,0
+repo:BOP,repo,BOP,,,8,0
+repo:BUR,repo,BUR,,,10,0
+repo:COLOGNE,repo,COLOGNE,,,37,0
+repo:CORRECTIONS,repo,CORRECTIONS,,,9,1
+repo:FRI,repo,FRI,,,1,0
+repo:GRA,repo,GRA,,,6,0
+repo:GreekInSanskrit,repo,GreekInSanskrit,,,6,0
+repo:IEG,repo,IEG,,,5,0
+repo:INM,repo,INM,,,14,0
+repo:LRV,repo,LRV,,,3,0
+repo:MD,repo,MD,,,15,0
+repo:MW72,repo,MW72,,,1,0
+repo:MWS,repo,MWS,,,109,2
+repo:PD,repo,PD,,,2,0
+repo:PUI,repo,PUI,,,2,0
+repo:PWG,repo,PWG,,,109,1
+repo:PWK,repo,PWK,,,68,1
+repo:SCH,repo,SCH,,,5,0
+repo:SKD,repo,SKD,,,5,0
+repo:VCP,repo,VCP,,,5,1
+repo:WIL,repo,WIL,,,3,0
+repo:alternateheadwords,repo,alternateheadwords,,,3,1
+repo:cologne-stardict,repo,cologne-stardict,,,0,2
+repo:csl-apidev,repo,csl-apidev,,,5,23
+repo:csl-app,repo,csl-app,,,1,1
+repo:csl-atlas,repo,csl-atlas,,,1,0
+repo:csl-corrections,repo,csl-corrections,,,300,19
+repo:csl-devanagari,repo,csl-devanagari,,,48,11
+repo:csl-guides,repo,csl-guides,,,0,1
+repo:csl-inflect,repo,csl-inflect,,,0,1
+repo:csl-json,repo,csl-json,,,2,0
+repo:csl-kale,repo,csl-kale,,,0,1
+repo:csl-ldev,repo,csl-ldev,,,9,0
+repo:csl-observatory,repo,csl-observatory,,,0,1
+repo:csl-orig,repo,csl-orig,,,21,900
+repo:csl-pywork,repo,csl-pywork,,,3,13
+repo:csl-westergaard,repo,csl-westergaard,,,0,1
+repo:csl-whitroot,repo,csl-whitroot,,,0,2
+repo:hwnorm1,repo,hwnorm1,,,2,4
+repo:sanskrit-lexicon.github.io,repo,sanskrit-lexicon.github.io,,,0,2
+commit:CORRECTIONS@3409026,commit,CORRECTIONS,3409026,"ap90 english word corrections, take 2. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/48",0,1
+commit:MWS@2cae180,commit,MWS,2cae180,docs: mark SPEC-4 W4 integration done in ROADMAP.md (csl-atlas#231) (#233),0,1
+commit:MWS@f42644a,commit,MWS,f42644a,init https://github.com/sanskrit-lexicon/CORRECTIONS/issues/362,0,1
+commit:VCP@ec31001,commit,VCP,ec31001,Revision of verbs01. Ref: https://github.com/sanskrit-lexicon/SKD/issues/9#issuecomment-627054909,0,1
+commit:alternateheadwords@af3014a,commit,alternateheadwords,af3014a,PWG regen after closing https://github.com/sanskrit-lexicon/csl-orig/issues/632,0,1
+commit:cologne-stardict@449bc76,commit,cologne-stardict,449bc76,YAT regen after https://github.com/sanskrit-lexicon/csl-orig/issues/1239,0,1
+commit:cologne-stardict@ed5a3ed,commit,cologne-stardict,ed5a3ed,VCP regen after https://github.com/sanskrit-lexicon/csl-orig/issues/1240,0,1
+commit:csl-apidev@025b402,commit,csl-apidev,025b402,fix(servepdf): clarify PDF fallback link wording (COLOGNE#300),0,1
+commit:csl-apidev@0eec8c8,commit,csl-apidev,0eec8c8,abot ab correction. See https://github.com/sanskrit-lexicon/PWG/issues/195,0,1
+commit:csl-apidev@4381b64,commit,csl-apidev,4381b64,"field, size and order in multidict. See https://github.com/sanskrit-lexicon/csl-orig/issues/2881#issuecomment-5117564515",0,1
+commit:csl-apidev@4e75631,commit,csl-apidev,4e75631,fix(ap90): indent parenthetical compound continuations (COLOGNE#254),0,1
+commit:csl-apidev@5ce7593,commit,csl-apidev,5ce7593,fix(basicadjust): never emit rv00.* RV links (COLOGNE#370) (#86),0,1
+commit:csl-apidev@6184525,commit,csl-apidev,6184525,Ref: https://github.com/sanskrit-lexicon/PWG/issues/165,0,1
+commit:csl-apidev@bd5a5da,commit,csl-apidev,bd5a5da,multidict salt api added. See https://github.com/sanskrit-lexicon/csl-orig/issues/2881,0,1
+commit:csl-apidev@cbcd3d1,commit,csl-apidev,cbcd3d1,fix(stc): rejoin split s. + v. abbreviation (csl-orig#2821),0,1
+commit:csl-apidev@e4a685d,commit,csl-apidev,e4a685d,fix(perf): font-display:swap on live webfont CSS (H1523 / COLOGNE#379),0,1
+commit:csl-apidev@e60c6c9,commit,csl-apidev,e60c6c9,"fix(servepdf): always-visible open-PDF link (COLOGNE#153, MWS#61)",0,2
+commit:csl-apidev@f2c6e62,commit,csl-apidev,f2c6e62,api0/hws0 Ref https://github.com/sanskrit-lexicon/COLOGNE/issues/335,0,1
+commit:csl-apidev@f9596b2,commit,csl-apidev,f9596b2,PW: Ref: https://github.com/sanskrit-lexicon/PWK/issues/102,0,1
+commit:csl-apidev@fa80fbe,commit,csl-apidev,fa80fbe,PWG: Ref. https://github.com/sanskrit-lexicon/PWG/issues/74,0,1
+commit:csl-apidev@fe20b66,commit,csl-apidev,fe20b66,"fix(basicadjust): tooltip bare &c. as et cetera (MWS#86, H1523) (#87)",0,1
+commit:csl-app@824ab27,commit,csl-app,824ab27,changed font from siddhanta to siddhanta1. See https://github.com/sanskrit-lexicon/COLOGNE/issues/453#issuecomment-4215…,0,1
+commit:csl-corrections@1a1a56e,commit,csl-corrections,1a1a56e,VCP print change: ref: https://github.com/sanskrit-lexicon/csl-orig/issues/272,0,1
+commit:csl-corrections@1ed49f0,commit,csl-corrections,1ed49f0,ai-wip: L0.9 Patel open conventions + hwnorm1#21 contribution,0,1
+commit:csl-corrections@1f277b7,commit,csl-corrections,1f277b7,printchange update for BUR vide https://github.com/sanskrit-lexicon/csl-orig/issues/2806,0,1
+commit:csl-corrections@26fe3bd,commit,csl-corrections,26fe3bd,Ref: https://github.com/sanskrit-lexicon/PWG/issues/170 (issue84pw),0,1
+commit:csl-corrections@3192ea0,commit,csl-corrections,3192ea0,MW printchange per https://github.com/sanskrit-lexicon/csl-orig/issues/1880,0,1
+commit:csl-corrections@57d262a,commit,csl-corrections,57d262a,BUR: https://github.com/sanskrit-lexicon/csl-orig/issues/799 'Additional corrections',0,1
+commit:csl-corrections@5feee55,commit,csl-corrections,5feee55,noted printchange in INM based on https://github.com/sanskrit-lexicon/csl-orig/issues/612,0,1
+commit:csl-corrections@62e0412,commit,csl-corrections,62e0412,https://github.com/sanskrit-lexicon/SKD/issues/14#issuecomment-1066089770 SOryyaM,0,1
+commit:csl-corrections@68ecdaa,commit,csl-corrections,68ecdaa,Ref: https://github.com/sanskrit-lexicon/csl-orig/issues/2754,0,1
+commit:csl-corrections@75e2031,commit,csl-corrections,75e2031,https://github.com/sanskrit-lexicon/SKD/issues/14#issuecomment-1066089770,0,1
+commit:csl-corrections@904019c,commit,csl-corrections,904019c,ai-wip: record csl-pywork#50 BOM-hardening issue in handoff,0,1
+commit:csl-corrections@a49b1a6,commit,csl-corrections,a49b1a6,"vcp:36708,BU ref: https://github.com/sanskrit-lexicon/csl-orig/issues/97",0,1
+commit:csl-corrections@a91a4ee,commit,csl-corrections,a91a4ee,MW print change. Ref: https://github.com/sanskrit-lexicon/MWS/issues/141,0,1
+commit:csl-corrections@c930613,commit,csl-corrections,c930613,BUR corrections. ref https://github.com/sanskrit-lexicon/csl-orig/issues/207,0,1
+commit:csl-corrections@d44dd18,commit,csl-corrections,d44dd18,print change per https://github.com/sanskrit-lexicon/csl-orig/issues/2813,0,1
+commit:csl-corrections@de89b16,commit,csl-corrections,de89b16,SKD: https://github.com/sanskrit-lexicon/csl-orig/issues/224,0,1
+commit:csl-corrections@e4e6e54,commit,csl-corrections,e4e6e54,"mw:106052,nAradasaMhitA - ref: https://github.com/sanskrit-lexicon/csl-orig/issues/90",0,1
+commit:csl-corrections@eeee9b1,commit,csl-corrections,eeee9b1,Ref: https://github.com/sanskrit-lexicon/PWG/issues/170 (issue84pwg),0,1
+commit:csl-devanagari@158bb3a,commit,csl-devanagari,158bb3a,all mechanical changes made as per https://github.com/sanskrit-lexicon/CORRECTIONS/issues/92,0,1
+commit:csl-devanagari@1ac2574,commit,csl-devanagari,1ac2574,AB version added. See https://github.com/sanskrit-lexicon/BEN/issues/5,0,1
+commit:csl-devanagari@22c5d66,commit,csl-devanagari,22c5d66,Line counts added after page number in AB version. See https://github.com/sanskrit-lexicon/BEN/issues/5,0,1
+commit:csl-devanagari@427d6dc,commit,csl-devanagari,427d6dc,started handling https://github.com/sanskrit-lexicon/CORRECTIONS/issues/362,0,1
+commit:csl-devanagari@547f928,commit,csl-devanagari,547f928,ACC https://github.com/sanskrit-lexicon/CORRECTIONS/issues/92,0,1
+commit:csl-devanagari@649f596,commit,csl-devanagari,649f596,https://github.com/sanskrit-lexicon/CORRECTIONS/issues/92#issuecomment-913174476 started,0,1
+commit:csl-devanagari@a57b821,commit,csl-devanagari,a57b821,Greek tags added from CDSL version. See step4 in https://github.com/sanskrit-lexicon/BEN/issues/5,0,1
+commit:csl-devanagari@bb262ea,commit,csl-devanagari,bb262ea,https://github.com/sanskrit-lexicon/csl-ldev/pull/3,0,1
+commit:csl-devanagari@d1655ad,commit,csl-devanagari,d1655ad,CDSL version modified to suit AB version. See step1 https://github.com/sanskrit-lexicon/BEN/issues/5,0,1
+commit:csl-devanagari@e0543b9,commit,csl-devanagari,e0543b9,CDSL version modified to suit AB version. See step2 https://github.com/sanskrit-lexicon/BEN/issues/5,0,1
+commit:csl-devanagari@fc66ed4,commit,csl-devanagari,fc66ed4,Chages between ben_Main_L2 and BEN_main_L2a incorporated. See https://github.com/sanskrit-lexicon/BEN/issues/5,0,1
+commit:csl-guides@e1e6aaa,commit,csl-guides,e1e6aaa,dictionaries: annexure-provenance page - MW99 supplement provenance measured (PW Nachtraege 7.8x vs Edgerton BHS 2.1x e…,0,1
+commit:csl-observatory@9efd04a,commit,csl-observatory,9efd04a,docs(roadmap): AR1 code-side refactor landed (csl-pywork#68),0,1
+commit:csl-orig@0057893,commit,csl-orig,0057893,MW: 4 <srs/> corrections. Ref: https://github.com/sanskrit-lexicon/MWS/issues/149,0,1
+commit:csl-orig@00cd106,commit,csl-orig,00cd106,bur update related to <ab> markup; Ref: https://github.com/sanskrit-lexicon/BUR/issues/5,0,1
+commit:csl-orig@00e3890,commit,csl-orig,00e3890,"mw: 177186, rADA. Ref https://github.com/sanskrit-lexicon/GreekInSanskrit/issues/35",0,1
+commit:csl-orig@0140e45,commit,csl-orig,0140e45,DC 07 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/292,0,1
+commit:csl-orig@01964ec,commit,csl-orig,01964ec,"Scott backlog of 20251126, mw/part2 Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/102",0,1
+commit:csl-orig@01a2321,commit,csl-orig,01a2321,MW stray errors : Ref: https://github.com/sanskrit-lexicon/MWS/issues/167,0,1
+commit:csl-orig@01a8f08,commit,csl-orig,01a8f08,AP: ap_14.txt (Sun Jun 13 13:25:43 2021) diff_13_14.txt Ref: https://github.com/sanskrit-lexicon/AP/issues/1,0,1
+commit:csl-orig@0206f76,commit,csl-orig,0206f76,https://github.com/sanskrit-lexicon/csl-corrections/issues/76,0,1
+commit:csl-orig@02b2a0e,commit,csl-orig,02b2a0e,MW accent update pages 1100-1199. Ref: https://github.com/sanskrit-lexicon/MWS/issues/142,0,1
+commit:csl-orig@0318468,commit,csl-orig,0318468,DC 22 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/314,0,1
+commit:csl-orig@03c9524,commit,csl-orig,03c9524,close https://github.com/sanskrit-lexicon/csl-corrections/issues/160,0,1
+commit:csl-orig@0444c90,commit,csl-orig,0444c90,DC 19 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/268,0,1
+commit:csl-orig@046725b,commit,csl-orig,046725b,MW: See diff_mw_9_3B_10.txt at Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/91,0,1
+commit:csl-orig@04d0619,commit,csl-orig,04d0619,Append PWKVN to PW. Ref: https://github.com/sanskrit-lexicon/PWK/issues/104,0,1
+commit:csl-orig@056acf4,commit,csl-orig,056acf4,BEN now has PWG style references. See https://github.com/sanskrit-lexicon/BEN/issues/19,0,1
+commit:csl-orig@060f898,commit,csl-orig,060f898,IEG AB version incorporation step1. See https://github.com/sanskrit-lexicon/IEG/issues/1,0,1
+commit:csl-orig@063a688,commit,csl-orig,063a688,"AP90 english corrections, batch 12. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/20#issuecomment-752…",0,1
+commit:csl-orig@0683fb7,commit,csl-orig,0683fb7,DC 15 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/261,0,1
+commit:csl-orig@069055f,commit,csl-orig,069055f,ccs-meta2 changes per https://github.com/sanskrit-lexicon/csl-corrections/issues/75,0,1
+commit:csl-orig@07b58cb,commit,csl-orig,07b58cb,"MW: Cleanup work on <info or/and=/>, broken bar, hom. Ref: https://github.com/sanskrit-lexicon/MWS/issues/132",0,1
+commit:csl-orig@07c15d0,commit,csl-orig,07c15d0,MW: misc changes re mbhbomb. Ref: https://github.com/sanskrit-lexicon/PWK/issues/84,0,1
+commit:csl-orig@088897d,commit,csl-orig,088897d,https://github.com/sanskrit-lexicon/csl-ldev/pull/13 correction,0,1
+commit:csl-orig@08be430,commit,csl-orig,08be430,close https://github.com/sanskrit-lexicon/csl-corrections/issues/70,0,1
+commit:csl-orig@08e23be,commit,csl-orig,08e23be,BEN LS Śiś. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4876254759,0,1
+commit:csl-orig@08e33ee,commit,csl-orig,08e33ee,BEN ab to lex conversion. See https://github.com/sanskrit-lexicon/BEN/issues/29,0,1
+commit:csl-orig@0958c92,commit,csl-orig,0958c92,AP - blank k1 k2 corrected. Close https://github.com/sanskrit-lexicon/csl-corrections/issues/193,0,1
+commit:csl-orig@095ae70,commit,csl-orig,095ae70,AP90 English corrections. Batch 6. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/20#issuecomment-7422…,0,1
+commit:csl-orig@097be4f,commit,csl-orig,097be4f,PUI footnote erratic spacing corrected. Close https://github.com/sanskrit-lexicon/csl-corrections/issues/44,0,1
+commit:csl-orig@09f6d93,commit,csl-orig,09f6d93,"PWG: numeric orphans, 6 Ref: https://github.com/sanskrit-lexicon/PWG/issues/65",0,1
+commit:csl-orig@0a00555,commit,csl-orig,0a00555,MW: corrections from AB.CDSL_cognates.corrections.txta and AB_addl.cognates.txt. Ref: https://github.com/sanskrit-lexic…,0,1
+commit:csl-orig@0a3319c,commit,csl-orig,0a3319c,"GRA: markup of RV links (example: {123,4} Ref: https://github.com/sanskrit-lexicon/GRA/issues/15",0,1
+commit:csl-orig@0b02c36,commit,csl-orig,0b02c36,Update bare semicolons. Close https://github.com/sanskrit-lexicon/BEN/issues/25,0,1
+commit:csl-orig@0b0726e,commit,csl-orig,0b0726e,DC 05 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/288,0,1
+commit:csl-orig@0b125d0,commit,csl-orig,0b125d0,MW: piRqitArTa. Ref: https://github.com/sanskrit-lexicon/PWG/issues/149#issuecomment-2896895702,0,1
+commit:csl-orig@0bcff9d,commit,csl-orig,0bcff9d,PWKVN: hwxetra-Lbody conversion Ref: https://github.com/sanskrit-lexicon/COLOGNE/issues/428,0,1
+commit:csl-orig@0bf76c3,commit,csl-orig,0bf76c3,close https://github.com/sanskrit-lexicon/csl-corrections/issues/171#issuecomment-4319992180,0,1
+commit:csl-orig@0c1eaa3,commit,csl-orig,0c1eaa3,MD: Corrections based on comparison of slp1 devanagari. Ref: https://github.com/sanskrit-lexicon/MD/issues/4,0,1
+commit:csl-orig@0c2ecce,commit,csl-orig,0c2ecce,MW: sup-replacement. Ref: https://github.com/sanskrit-lexicon/MWS/issues/171,0,1
+commit:csl-orig@0c4d0e8,commit,csl-orig,0c4d0e8,Sch: Improve markup for literary source 'Kathās.'. Ref: https://github.com/sanskrit-lexicon/PWG/issues/70,0,1
+commit:csl-orig@0c75b16,commit,csl-orig,0c75b16,PWG:sarj Revise previous correction. Ref: https://github.com/sanskrit-lexicon/PWG/issues/81,0,1
+commit:csl-orig@0cd90b5,commit,csl-orig,0cd90b5,ls n attribute space comma quote corrected. Close https://github.com/sanskrit-lexicon/PWG/issues/198,0,1
+commit:csl-orig@0cdc5c9,commit,csl-orig,0cdc5c9,AP90: Remove extra space at end of Devanagari text and before <lbinfo> tag. Ref: https://github.com/sanskrit-lexicon/AP…,0,1
+commit:csl-orig@0d7ce67,commit,csl-orig,0d7ce67,bop: Corrections preliminary to removing line-break markup. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/iss…,0,1
+commit:csl-orig@0dc6e8e,commit,csl-orig,0dc6e8e,DC 14 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/221,0,1
+commit:csl-orig@0dd4ede,commit,csl-orig,0dd4ede,Added missing bare LS references. See https://github.com/sanskrit-lexicon/BEN/issues/24,0,1
+commit:csl-orig@0e260d0,commit,csl-orig,0e260d0,space before n attribute ending corrected manually. Close https://github.com/sanskrit-lexicon/PWG/issues/197,0,1
+commit:csl-orig@0e27d89,commit,csl-orig,0e27d89,DC 26 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/320,0,1
+commit:csl-orig@0e61c1f,commit,csl-orig,0e61c1f,commit for https://github.com/sanskrit-lexicon/LRV/issues/26,0,1
+commit:csl-orig@0e70620,commit,csl-orig,0e70620,BEN LS Bhartṛ. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4867744401,0,1
+commit:csl-orig@0f80cb0,commit,csl-orig,0f80cb0,AP and PWG typos corrected per https://github.com/sanskrit-lexicon/csl-corrections/issues/204,0,1
+commit:csl-orig@0fd5387,commit,csl-orig,0fd5387,"PWG: numeric orphans, 1 Ref: https://github.com/sanskrit-lexicon/PWG/issues/65",0,1
+commit:csl-orig@10884bb,commit,csl-orig,10884bb,BEN as per AB version L2a. See https://github.com/sanskrit-lexicon/BEN/issues/5 and https://github.com/sanskrit-lexicon…,0,2
+commit:csl-orig@11448c6,commit,csl-orig,11448c6,AP ˚ - manual resolutions till L 200. See https://github.com/sanskrit-lexicon/AP/issues/17,0,1
+commit:csl-orig@115455e,commit,csl-orig,115455e,VCP: Remove <> line break markup. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@12001cd,commit,csl-orig,12001cd,Change accent on Greek word. Ref: https://github.com/sanskrit-lexicon/GreekInSanskrit/issues/34,0,1
+commit:csl-orig@1213d60,commit,csl-orig,1213d60,AP - cArvAkamatam definition borrowed from MW. Close https://github.com/sanskrit-lexicon/csl-corrections/issues/200,0,1
+commit:csl-orig@126c5e8,commit,csl-orig,126c5e8,PWG panchatantra single ls change per https://github.com/sanskrit-lexicon/PWG/issues/184#issuecomment-4757282385,0,1
+commit:csl-orig@12d352f,commit,csl-orig,12d352f,DC 27 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/238,0,1
+commit:csl-orig@1398f91,commit,csl-orig,1398f91,corrections as per https://github.com/sanskrit-lexicon/csl-corrections/issues/132,0,1
+commit:csl-orig@13efd81,commit,csl-orig,13efd81,INM: punctuation at end of bold or italic markup; Ref: https://github.com/sanskrit-lexicon/INM/issues/6,0,1
+commit:csl-orig@145cb12,commit,csl-orig,145cb12,bur. Misc Greek corrections. Ref: https://github.com/sanskrit-lexicon/BUR/issues/4,0,1
+commit:csl-orig@147611b,commit,csl-orig,147611b,PWG: corrections with 2 accents. Ref: https://github.com/sanskrit-lexicon/PWG/issues/5,0,1
+commit:csl-orig@1476904,commit,csl-orig,1476904,Added missing headwords per https://github.com/sanskrit-lexicon/AP/issues/25#issuecomment-4366591713,0,1
+commit:csl-orig@14b02c1,commit,csl-orig,14b02c1,ap90 corrections. Ref: https://github.com/sanskrit-lexicon/AP90/issues/26,0,1
+commit:csl-orig@14f1116,commit,csl-orig,14f1116,close https://github.com/sanskrit-lexicon/csl-devanagari/issues/9,0,1
+commit:csl-orig@157e657,commit,csl-orig,157e657,close https://github.com/sanskrit-lexicon/csl-corrections/issues/40,0,1
+commit:csl-orig@15fa49c,commit,csl-orig,15fa49c,DC 04 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/249,0,1
+commit:csl-orig@1624504,commit,csl-orig,1624504,MD: revise extended ascii counts in md-meta2.txt. Ref: https://github.com/sanskrit-lexicon/MD/issues/11,0,1
+commit:csl-orig@162e060,commit,csl-orig,162e060,DC 20 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/229,0,1
+commit:csl-orig@16c2928,commit,csl-orig,16c2928,PW PWG: Corrections from Thomas. > Ref: https://github.com/sanskrit-lexicon/PWK/issues/100,0,1
+commit:csl-orig@17256ad,commit,csl-orig,17256ad,PW: Revise pw.txt based on temp_pw_5.txt Ref: https://github.com/sanskrit-lexicon/PWK/issues/88,0,1
+commit:csl-orig@1727dda,commit,csl-orig,1727dda,AP: None entry corrected. See https://github.com/sanskrit-lexicon/AP/issues/25#issuecomment-4366816154,0,1
+commit:csl-orig@17ad89c,commit,csl-orig,17ad89c,https://github.com/sanskrit-lexicon/CORRECTIONS/issues/92#issuecomment-913174476 corrections carried to csl-orig,0,1
+commit:csl-orig@1885f73,commit,csl-orig,1885f73,"Scott backlog of 20250114, mw/part5 Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/104",0,1
+commit:csl-orig@18ade16,commit,csl-orig,18ade16,PWG: zuchange Ref: https://github.com/sanskrit-lexicon/PWG/issues/145,0,1
+commit:csl-orig@18ccf66,commit,csl-orig,18ccf66,SCH: ls markup. Ref: https://github.com/sanskrit-lexicon/SCH/issues/8,0,1
+commit:csl-orig@18d3877,commit,csl-orig,18d3877,PWG: standardization of links for 'Bhāg. P.' Ref: https://github.com/sanskrit-lexicon/PWG/issues/81,0,1
+commit:csl-orig@193db3b,commit,csl-orig,193db3b,"MW: ', N' -> ',N' in <lsX</ls> (where N is a digit sequence)' Ref: https://github.com/sanskrit-lexicon/MWS/issues/182",0,1
+commit:csl-orig@199aa0d,commit,csl-orig,199aa0d,PWG: AV markup enhancement. Ref: https://github.com/sanskrit-lexicon/PWG/issues/51,0,1
+commit:csl-orig@19c7ee9,commit,csl-orig,19c7ee9,AP90: Abbreviation markup. Ref: https://github.com/sanskrit-lexicon/AP90/issues/4,0,1
+commit:csl-orig@19da2b4,commit,csl-orig,19da2b4,MW: See corrections_mw_abbrev.txt at Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/91,0,1
+commit:csl-orig@19f9538,commit,csl-orig,19f9538,BUR: Greek text. Ref: https://github.com/sanskrit-lexicon/BUR/issues/2,0,1
+commit:csl-orig@1aeb0b2,commit,csl-orig,1aeb0b2,MW: </s><srs/><s> → <srs/>. Ref: https://github.com/sanskrit-lexicon/MWS/issues/149,0,1
+commit:csl-orig@1b00f4a,commit,csl-orig,1b00f4a,BEN MBh. LS adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16,0,1
+commit:csl-orig@1b4a2ea,commit,csl-orig,1b4a2ea,LRV: hwxetra-Lbody conversion - addendum 6 Ref: https://github.com/sanskrit-lexicon/COLOGNE/issues/426,0,1
+commit:csl-orig@1ba05ae,commit,csl-orig,1ba05ae,DC 26 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/276,0,1
+commit:csl-orig@1be2bd4,commit,csl-orig,1be2bd4,BOP: punctuation after greek text. Ref: https://github.com/sanskrit-lexicon/BOP/issues/1,0,1
+commit:csl-orig@1bea967,commit,csl-orig,1bea967,"ap90: English Corrections, Batch 7. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/20#issuecomment-748…",0,1
+commit:csl-orig@1c07aae,commit,csl-orig,1c07aae,"PWG: numeric orphans, 7 Ref: https://github.com/sanskrit-lexicon/PWG/issues/65",0,1
+commit:csl-orig@1c3bc13,commit,csl-orig,1c3bc13,Changes in LS as per https://github.com/sanskrit-lexicon/PWG/issues/199,0,1
+commit:csl-orig@1c64475,commit,csl-orig,1c64475,BEN minor corrections in LS. Close https://github.com/sanskrit-lexicon/BEN/issues/20,0,1
+commit:csl-orig@1c7fdda,commit,csl-orig,1c7fdda,AP: ap_13.txt (Tue Jun 1 16:27:23 2021) diff_01_02.txt - diff_12_13.txt Ref: https://github.com/sanskrit-lexicon/AP/iss…,0,1
+commit:csl-orig@1c933cc,commit,csl-orig,1c933cc,close https://github.com/sanskrit-lexicon/alternateheadwords/issues/7,0,1
+commit:csl-orig@1cff9f3,commit,csl-orig,1cff9f3,"BUR,BHS,GRA,MD,PWG changes ""ṛi"" -> ""ṛ"". See https://github.com/sanskrit-lexicon/AP/issues/7#issuecomment-3956973128",0,1
+commit:csl-orig@1d017dc,commit,csl-orig,1d017dc,"MW: 2nd batch of corrections, Ref: https://github.com/sanskrit-lexicon/MWS/issues/136",0,1
+commit:csl-orig@1d880ca,commit,csl-orig,1d880ca,mw ls corrections. Ref: https://github.com/sanskrit-lexicon/MWS/issues/135,0,1
+commit:csl-orig@1d9299a,commit,csl-orig,1d9299a,https://github.com/sanskrit-lexicon/SKD/issues/14#issuecomment-1066089770 points 1 to 5 corrected,0,1
+commit:csl-orig@1df01d3,commit,csl-orig,1df01d3,PW Chrestomathy ls. Ref: https://github.com/sanskrit-lexicon/PWK/issues/93,0,1
+commit:csl-orig@1e69bdf,commit,csl-orig,1e69bdf,pwkvn 'dictionary' initial commit. ref https://github.com/sanskrit-lexicon/PWK/issues/86,0,1
+commit:csl-orig@1eaed6b,commit,csl-orig,1eaed6b,"MW: See corrections_extra1_insert.txt, diff_mw_11_12.txt Ref https://github.com/sanskrit-lexicon/csl-corrections/issues…",0,1
+commit:csl-orig@1f19539,commit,csl-orig,1f19539,"PW: standardization of links for 'Bhāg. P.', version 2 Ref: https://github.com/sanskrit-lexicon/PWK/issues/109",0,1
+commit:csl-orig@1f1daf9,commit,csl-orig,1f1daf9,"PWG: numeric orphans, 5 Ref: https://github.com/sanskrit-lexicon/PWG/issues/65",0,1
+commit:csl-orig@1f31203,commit,csl-orig,1f31203,PWG: 'ed. Bomb.' and 'ed. Calc.' ls markup. Ref: https://github.com/sanskrit-lexicon/PWG/issues/57,0,1
+commit:csl-orig@1f592a5,commit,csl-orig,1f592a5,LRV corrections per DC 07 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/210,0,1
+commit:csl-orig@1f6ca88,commit,csl-orig,1f6ca88,vow abbreviation correction in MW. Close https://github.com/sanskrit-lexicon/csl-corrections/issues/185,0,1
+commit:csl-orig@1fdb593,commit,csl-orig,1fdb593,YAT english word corrections. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/73,0,1
+commit:csl-orig@1fddd79,commit,csl-orig,1fddd79,"Scott backlog of 20250114, lrv Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/104",0,1
+commit:csl-orig@2102691,commit,csl-orig,2102691,AP: ap_19.txt (Thu Jul 8 12:31:58 2021) diff_ap_18_19.txt Ref: https://github.com/sanskrit-lexicon/AP/issues/1,0,1
+commit:csl-orig@211c0da,commit,csl-orig,211c0da,PW Ref: https://github.com/sanskrit-lexicon/PWK/issues/92,0,1
+commit:csl-orig@2151963,commit,csl-orig,2151963,DC 24 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/235,0,1
+commit:csl-orig@217dca9,commit,csl-orig,217dca9,vei correction. Ref the 'help requested' item in https://github.com/sanskrit-lexicon/csl-corrections/issues/67,0,1
+commit:csl-orig@21a719c,commit,csl-orig,21a719c,sch: corrections noticed during comparison with pwk-nachtrage vol.3 Ref: https://github.com/sanskrit-lexicon/PWK/issues…,0,1
+commit:csl-orig@21e1b3f,commit,csl-orig,21e1b3f,Sch: markup for Westergaard's dhatupatha. Ref: https://github.com/sanskrit-lexicon/MWS/issues/126,0,1
+commit:csl-orig@22529fc,commit,csl-orig,22529fc,mw: further ls cleanup. Ref: https://github.com/sanskrit-lexicon/MWS/issues/136,0,1
+commit:csl-orig@229f74b,commit,csl-orig,229f74b,corrected https://github.com/sanskrit-lexicon/CORRECTIONS/issues/362,0,1
+commit:csl-orig@232c920,commit,csl-orig,232c920,close https://github.com/sanskrit-lexicon/csl-corrections/issues/71,0,1
+commit:csl-orig@245797c,commit,csl-orig,245797c,MW: revisions re supplement. Ref: https://github.com/sanskrit-lexicon/MWS/issues/171 (legacy1),0,1
+commit:csl-orig@248b0e9,commit,csl-orig,248b0e9,AP90: number markup {cNc} and {N} for classes and subsections. Ref: https://github.com/sanskrit-lexicon/AP90/issues/16,0,1
+commit:csl-orig@24d0028,commit,csl-orig,24d0028,AP kArtasvara - removed silver. See https://github.com/sanskrit-lexicon/csl-corrections/issues/204,0,1
+commit:csl-orig@24df11a,commit,csl-orig,24df11a,"PWG. 6 changes to <ls>H. an. N,N</ls> Ref: https://github.com/sanskrit-lexicon/PWG/issues/104",0,1
+commit:csl-orig@25032ef,commit,csl-orig,25032ef,"MW: See corrections_extra3.txt, diff_mw_13_14.txt a few additional revisions. Ref https://github.com/sanskrit-lexicon/c…",0,1
+commit:csl-orig@25e340c,commit,csl-orig,25e340c,close https://github.com/sanskrit-lexicon/csl-corrections/issues/33,0,1
+commit:csl-orig@25fb6b3,commit,csl-orig,25fb6b3,PWG: <ls> markup for AK. (Amarakosha). Ref: https://github.com/sanskrit-lexicon/PWG/issues/62,0,1
+commit:csl-orig@276916b,commit,csl-orig,276916b,BOR changes per https://github.com/sanskrit-lexicon/csl-corrections/issues/75,0,1
+commit:csl-orig@278fea6,commit,csl-orig,278fea6,BOP: greek text in frontmatter and ADDENDA. Ref: https://github.com/sanskrit-lexicon/BOP/issues/1,0,1
+commit:csl-orig@27a1ec8,commit,csl-orig,27a1ec8,AP90. Move some parens out of Devanagari. e.g. {#(X)#} -> ({#X#}). Ref: https://github.com/sanskrit-lexicon/AP90/issues…,0,1
+commit:csl-orig@27b9562,commit,csl-orig,27b9562,"Scott backlog of 20250114, ap90 Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/104",0,1
+commit:csl-orig@27f8137,commit,csl-orig,27f8137,DC 22 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/233,0,1
+commit:csl-orig@29055d3,commit,csl-orig,29055d3,PW: DUmaka correction. Ref: https://github.com/sanskrit-lexicon/PWK/issues/93,0,1
+commit:csl-orig@293922d,commit,csl-orig,293922d,BEN: Greek text in addenda. Ref: https://github.com/sanskrit-lexicon/BEN/issues/6,0,1
+commit:csl-orig@297dfaa,commit,csl-orig,297dfaa,https://github.com/sanskrit-lexicon/csl-ldev/pull/15 correction,0,1
+commit:csl-orig@29b2d2c,commit,csl-orig,29b2d2c,"Revert ""https://github.com/sanskrit-lexicon/csl-devanagari/issues/16""",0,1
+commit:csl-orig@29e18e6,commit,csl-orig,29e18e6,AP90. Markup to resolve hyphenated Devanagari text at end of lines. Ref: https://github.com/sanskrit-lexicon/AP90/issue…,0,1
+commit:csl-orig@2a06afb,commit,csl-orig,2a06afb,PE corrections. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/36,0,1
+commit:csl-orig@2a20b5e,commit,csl-orig,2a20b5e,DC 01 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/245,0,1
+commit:csl-orig@2a33239,commit,csl-orig,2a33239,PWG: Ref: https://github.com/sanskrit-lexicon/PWG/issues/74.,0,1
+commit:csl-orig@2a5a881,commit,csl-orig,2a5a881,MW: See change_search_insert_2.txt Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/91,0,1
+commit:csl-orig@2b8340c,commit,csl-orig,2b8340c,AP ˚ headwords till L id 250. See https://github.com/sanskrit-lexicon/AP/issues/17,0,1
+commit:csl-orig@2b9ff39,commit,csl-orig,2b9ff39,DC 29 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/242,0,1
+commit:csl-orig@2bdd715,commit,csl-orig,2bdd715,"BHS: abbreviation markup, some misc. changes. Ref: https://github.com/sanskrit-lexicon/BHS/issues/3",0,1
+commit:csl-orig@2c19578,commit,csl-orig,2c19578,Close https://github.com/sanskrit-lexicon/csl-corrections/issues/158,0,1
+commit:csl-orig@2c3da9c,commit,csl-orig,2c3da9c,inmheader.xml: ø -> ö. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/34#issuecomment-985742729,0,1
+commit:csl-orig@2c8783b,commit,csl-orig,2c8783b,Upgrade a few or headwords to full headwords. Close #https://github.com/sanskrit-lexicon/AP/issues/28,0,1
+commit:csl-orig@2c897fe,commit,csl-orig,2c897fe,MW72 changes per https://github.com/sanskrit-lexicon/csl-corrections/issues/75,0,1
+commit:csl-orig@2ca8c82,commit,csl-orig,2ca8c82,PWG ls fgg step 3. See https://github.com/sanskrit-lexicon/PWG/issues/190,0,1
+commit:csl-orig@2cdcc5e,commit,csl-orig,2cdcc5e,BEN corrections. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/33,0,1
+commit:csl-orig@2cf2608,commit,csl-orig,2cf2608,pw: [Pagexxxx-y] misc. errors. Ref https://github.com/sanskrit-lexicon/PWK/issues/89,0,1
+commit:csl-orig@2cff680,commit,csl-orig,2cff680,DC 22 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/272,0,1
+commit:csl-orig@2d8382a,commit,csl-orig,2d8382a,MW: delete a few entries. Ref: https://github.com/sanskrit-lexicon/MWS/issues/122,0,1
+commit:csl-orig@2dffafb,commit,csl-orig,2dffafb,MD: major revision. Ref: https://github.com/sanskrit-lexicon/MD/issues/11,0,1
+commit:csl-orig@2e04143,commit,csl-orig,2e04143,BEN changes per https://github.com/sanskrit-lexicon/csl-corrections/issues/75,0,1
+commit:csl-orig@2e5bd40,commit,csl-orig,2e5bd40,PW: misc changes re mbhbomb 'pagerec not found' Ref: https://github.com/sanskrit-lexicon/PWK/issues/84,0,1
+commit:csl-orig@2e7e8a4,commit,csl-orig,2e7e8a4,MW accent update pages 0800-0899. Ref: https://github.com/sanskrit-lexicon/MWS/issues/142,0,1
+commit:csl-orig@2ea711c,commit,csl-orig,2ea711c,PW ls corrections. Ref: https://github.com/sanskrit-lexicon/PWK/issues/79 (change_05.txt),0,1
+commit:csl-orig@2eb1170,commit,csl-orig,2eb1170,YAT changes per https://github.com/sanskrit-lexicon/csl-corrections/issues/75,0,1
+commit:csl-orig@2eb9c43,commit,csl-orig,2eb9c43,VEI Greek text. Ref: https://github.com/sanskrit-lexicon/GreekInSanskrit/issues/40,0,1
+commit:csl-orig@2eee32f,commit,csl-orig,2eee32f,mw: ls cleanup continues. Ref: https://github.com/sanskrit-lexicon/MWS/issues/135 change_4,0,1
+commit:csl-orig@2ef2b91,commit,csl-orig,2ef2b91,DC 25 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/275,0,1
+commit:csl-orig@2efc5b8,commit,csl-orig,2efc5b8,UrdDa->UrdDva. Close https://github.com/sanskrit-lexicon/csl-corrections/issues/228,0,1
+commit:csl-orig@2f064e6,commit,csl-orig,2f064e6,AP ˚ headwords till L id 2000. See https://github.com/sanskrit-lexicon/AP/issues/17,0,1
+commit:csl-orig@2f966c3,commit,csl-orig,2f966c3,"Scott backlog of 20250418, ap/part2 Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/101",0,1
+commit:csl-orig@2f98062,commit,csl-orig,2f98062,SCH: standardization of links for 'Bhāg. P.' Ref: https://github.com/sanskrit-lexicon/SCH/issues/10,0,1
+commit:csl-orig@2fd6540,commit,csl-orig,2fd6540,"GRA: major revision, including the VN material. Ref: https://github.com/sanskrit-lexicon/GRA/issues/32",0,1
+commit:csl-orig@2ffe840,commit,csl-orig,2ffe840,PGN changes per https://github.com/sanskrit-lexicon/csl-corrections/issues/75,0,1
+commit:csl-orig@301a6bd,commit,csl-orig,301a6bd,"Scott backlog of 20250114, shs Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/104",0,1
+commit:csl-orig@3025ccd,commit,csl-orig,3025ccd,IEG English word corrections. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/51,0,1
+commit:csl-orig@303bcae,commit,csl-orig,303bcae,DC 14 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/303,0,1
+commit:csl-orig@30ac90e,commit,csl-orig,30ac90e,krm: remove <div n='lb'> markup. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@3159842,commit,csl-orig,3159842,PWG ls fgg step 8. See https://github.com/sanskrit-lexicon/PWG/issues/190,0,1
+commit:csl-orig@318feb5,commit,csl-orig,318feb5,MD: remove <> markup for line breaks. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@325d163,commit,csl-orig,325d163,INM. Ref: https://github.com/sanskrit-lexicon/COLOGNE/issues/407,0,1
+commit:csl-orig@32601aa,commit,csl-orig,32601aa,BEN: remove <div n='lb'> markup. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@32e0d45,commit,csl-orig,32e0d45,PW ls corrections. Ref: https://github.com/sanskrit-lexicon/PWK/issues/79,0,1
+commit:csl-orig@32f6c06,commit,csl-orig,32f6c06,MW dot.corrections : Ref: https://github.com/sanskrit-lexicon/csl-orig/issues/1645#issuecomment-2198054242 Ref: https:/…,0,1
+commit:csl-orig@3336b72,commit,csl-orig,3336b72,MW. ls cleanup work. Ref: https://github.com/sanskrit-lexicon/MWS/issues/134,0,1
+commit:csl-orig@335db70,commit,csl-orig,335db70,DC 27 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/278,0,1
+commit:csl-orig@33a7b7d,commit,csl-orig,33a7b7d,BEN LS Lass. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4874018352,0,1
+commit:csl-orig@33fc1b6,commit,csl-orig,33fc1b6,pwkvn: althws corrections. Ref: https://github.com/sanskrit-lexicon/PWK/issues/87,0,1
+commit:csl-orig@349e84c,commit,csl-orig,349e84c,PW: misc changes re mbhbomb. Ref: https://github.com/sanskrit-lexicon/PWK/issues/84,0,1
+commit:csl-orig@34cdf28,commit,csl-orig,34cdf28,AE English word corrections. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/42,0,1
+commit:csl-orig@35083bc,commit,csl-orig,35083bc,PWG: KATHĀS. links. Ref: https://github.com/sanskrit-lexicon/PWG/issues/71,0,1
+commit:csl-orig@3512762,commit,csl-orig,3512762,BEN added sub-headwords. See https://github.com/sanskrit-lexicon/BEN/issues/28,0,1
+commit:csl-orig@3529746,commit,csl-orig,3529746,CAE: hwxetra-Lbody conversion. Ref: https://github.com/sanskrit-lexicon/COLOGNE/issues/425,0,1
+commit:csl-orig@354eff4,commit,csl-orig,354eff4,SHS changes per https://github.com/sanskrit-lexicon/csl-corrections/issues/75,0,1
+commit:csl-orig@360db2b,commit,csl-orig,360db2b,MW correction noticed during IAST conversion. Ref: https://github.com/sanskrit-lexicon/MWS/issues/142,0,1
+commit:csl-orig@361a80a,commit,csl-orig,361a80a,"PWG: numeric orphans, 2 Ref: https://github.com/sanskrit-lexicon/PWG/issues/65",0,1
+commit:csl-orig@3630a00,commit,csl-orig,3630a00,MW accent update pages 0001-0059. Ref: https://github.com/sanskrit-lexicon/MWS/issues/141,0,1
+commit:csl-orig@365041b,commit,csl-orig,365041b,ieg: Remove <div n='lb'> markup. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@365c73b,commit,csl-orig,365c73b,CAE English Corrections. Additional changes. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/25#issueco…,0,1
+commit:csl-orig@367457a,commit,csl-orig,367457a,PWG: Spr. (II) markup. Ref: https://github.com/sanskrit-lexicon/PWG/issues/45,0,1
+commit:csl-orig@36b90cf,commit,csl-orig,36b90cf,PWG VEDĀNTAS. reference minor correction. See https://github.com/sanskrit-lexicon/PWG/issues/193#issuecomment-4769350547,0,1
+commit:csl-orig@36ca643,commit,csl-orig,36ca643,INM: Remove <div n='lb'>. Ref https://github.com/sanskrit-lexicon/INM/issues/7,0,1
+commit:csl-orig@3739d8d,commit,csl-orig,3739d8d,DC 18 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/226,0,1
+commit:csl-orig@37b4e03,commit,csl-orig,37b4e03,LRV: hwxetra-Lbody conversion. Ref: https://github.com/sanskrit-lexicon/COLOGNE/issues/426,0,1
+commit:csl-orig@37f98f8,commit,csl-orig,37f98f8,AP90 literary source abbreviations. Ref: https://github.com/sanskrit-lexicon/AP90/issues/11,0,1
+commit:csl-orig@37ff01c,commit,csl-orig,37ff01c,"Scott backlog of 20250418, ap/part2 Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/101",0,1
+commit:csl-orig@3885821,commit,csl-orig,3885821,AP90 English Corrections Batch 9. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/20#issuecomment-74840…,0,1
+commit:csl-orig@38a24cf,commit,csl-orig,38a24cf,"ap90: English corrections, Batch 8. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/20#issuecomment-748…",0,1
+commit:csl-orig@38caf39,commit,csl-orig,38caf39,GST english_word corrections. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/50,0,1
+commit:csl-orig@38d762a,commit,csl-orig,38d762a,MW: Capital letter word study. Ref: https://github.com/sanskrit-lexicon/MWS/issues/121,0,1
+commit:csl-orig@390e322,commit,csl-orig,390e322,AP: changes based on comparisons with AP57_AB_v4a.txt Ref: https://github.com/sanskrit-lexicon/AP/issues/8,0,1
+commit:csl-orig@3940553,commit,csl-orig,3940553,semicolon-digit-period pattern. Close https://github.com/sanskrit-lexicon/BEN/issues/25,0,1
+commit:csl-orig@39621ee,commit,csl-orig,39621ee,"Scott backlog of 20251126, lrv Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/102",0,1
+commit:csl-orig@39e8b33,commit,csl-orig,39e8b33,MW: normalize Panini ls references. Ref: https://github.com/sanskrit-lexicon/MWS/issues/120,0,1
+commit:csl-orig@3a356c3,commit,csl-orig,3a356c3,ap90 corrections (althw_1) Ref: https://github.com/sanskrit-lexicon/AP90/issues/26,0,1
+commit:csl-orig@3a54321,commit,csl-orig,3a54321,BHS Greek text. Ref: https://github.com/sanskrit-lexicon/GreekInSanskrit/issues/37,0,1
+commit:csl-orig@3ad86aa,commit,csl-orig,3ad86aa,close https://github.com/sanskrit-lexicon/PWG/issues/113,0,1
+commit:csl-orig@3b47525,commit,csl-orig,3b47525,mwe: remove <div n='lb'/> markup. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@3b48cb1,commit,csl-orig,3b48cb1,preserve period in https://github.com/sanskrit-lexicon/csl-devanagari/issues/16 part 1,0,1
+commit:csl-orig@3bb2826,commit,csl-orig,3bb2826,Terminal semicolon adjustments per https://github.com/sanskrit-lexicon/csl-corrections/issues/75,0,1
+commit:csl-orig@3bc94d5,commit,csl-orig,3bc94d5,"Scott backlog of 20250418, pui Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/101",0,1
+commit:csl-orig@3bd9309,commit,csl-orig,3bd9309,pgn english word corrections. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/62,0,1
+commit:csl-orig@3c2dd64,commit,csl-orig,3c2dd64,"Benfey English Corrections, Batch 9. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/17#issuecomment-72…",0,1
+commit:csl-orig@3c93a75,commit,csl-orig,3c93a75,"MW: 2615, 2615.1, 2617, 2617.1 atiCatra, etc. Ref: https://github.com/sanskrit-lexicon/MWS/issues/190#issuecomment-3535…",0,1
+commit:csl-orig@3cdfad0,commit,csl-orig,3cdfad0,MW72: remove <div n='lb'/> markup. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@3d01a26,commit,csl-orig,3d01a26,MW ls RV markup enhancement. Ref: https://github.com/sanskrit-lexicon/MWS/issues/130,0,1
+commit:csl-orig@3d3d805,commit,csl-orig,3d3d805,PWG - few corrections. Ref: https://github.com/sanskrit-lexicon/PWG/issues/171,0,1
+commit:csl-orig@3d4d505,commit,csl-orig,3d4d505,"MW: non-headword shortlong expansion, the rest of them #1639 Ref: https://github.com/sanskrit-lexicon/MWS/issues/164",0,1
+commit:csl-orig@3da2254,commit,csl-orig,3da2254,AP ˚ headwords till L id 250. See https://github.com/sanskrit-lexicon/AP/issues/17,0,1
+commit:csl-orig@3da2623,commit,csl-orig,3da2623,"fix(shs): correct k1 in 10 metalines with bracket-infix k2 patterns (COLOGNE#430, COLOGNE#181)",0,2
+commit:csl-orig@3dc4328,commit,csl-orig,3dc4328,AP: change csl-orig .gitignore to track ap. Ref: https://github.com/sanskrit-lexicon/AP/issues/1,0,1
+commit:csl-orig@3de6d61,commit,csl-orig,3de6d61,"PW: Revise pw.txt based on temp_pw_13.txt (paren text, lex, div) Ref: https://github.com/sanskrit-lexicon/PWK/issues/88",0,1
+commit:csl-orig@3e83c16,commit,csl-orig,3e83c16,DC 16 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/305,0,1
+commit:csl-orig@3ebc767,commit,csl-orig,3ebc767,MW. misc. accent corrections. Ref: https://github.com/sanskrit-lexicon/COLOGNE/issues/407,0,1
+commit:csl-orig@3f50f97,commit,csl-orig,3f50f97,inm. '.g%}.' -> '.g.%}' in inm_ac and inm_concord. Ref: https://github.com/sanskrit-lexicon/INM/issues/9,0,1
+commit:csl-orig@3f75502,commit,csl-orig,3f75502,SHS corrections per https://github.com/sanskrit-lexicon/csl-corrections/issues/125,0,1
+commit:csl-orig@3f85552,commit,csl-orig,3f85552,DC 10 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/298,0,1
+commit:csl-orig@400db1a,commit,csl-orig,400db1a,"VCP,PWG: gT-gD changes and incidentals thereto. See https://github.com/sanskrit-lexicon/AP/issues/7#issuecomment-414771…",0,1
+commit:csl-orig@4025ddb,commit,csl-orig,4025ddb,AP: compounds and alternate headwords Ref: https://github.com/sanskrit-lexicon/AP/issues/12,0,1
+commit:csl-orig@403f170,commit,csl-orig,403f170,"miscellaneous cases, close https://github.com/sanskrit-lexicon/PWG/issues/127",0,1
+commit:csl-orig@40b4854,commit,csl-orig,40b4854,AP: minor ls adjustments. Ref: https://github.com/sanskrit-lexicon/AP/issues/14,0,1
+commit:csl-orig@40d3269,commit,csl-orig,40d3269,PWG: Ref: https://github.com/sanskrit-lexicon/PWG/issues/34#issuecomment-2364472837 Ref: https://github.com/sanskrit-le…,0,2
+commit:csl-orig@40eb85c,commit,csl-orig,40eb85c,ACC: hwxetra-Lbody conversion. Ref: https://github.com/sanskrit-lexicon/COLOGNE/issues/422,0,1
+commit:csl-orig@41b120c,commit,csl-orig,41b120c,AP residual improbable forms. Close https://github.com/sanskrit-lexicon/csl-corrections/issues/176,0,1
+commit:csl-orig@4222d80,commit,csl-orig,4222d80,pw: ls corrections. Ref: https://github.com/sanskrit-lexicon/PWK/issues/79,0,1
+commit:csl-orig@42855fa,commit,csl-orig,42855fa,MW: nas. '<etym>nose-hole</etym>' -> nose-hole. Ref: https://github.com/sanskrit-lexicon/MWS/issues/153#issuecomment-14…,0,1
+commit:csl-orig@42e9c27,commit,csl-orig,42e9c27,gst: remove <div n='lb'> markup. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@43257a2,commit,csl-orig,43257a2,BOP Greek proofreading. Ref: https://github.com/sanskrit-lexicon/BOP/issues/4,0,1
+commit:csl-orig@436434c,commit,csl-orig,436434c,ben. Batch 3 of English corrections. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/17#issuecomment-72…,0,1
+commit:csl-orig@43654cf,commit,csl-orig,43654cf,ap90 corrections (LBdash) Ref: https://github.com/sanskrit-lexicon/AP90/issues/26,0,1
+commit:csl-orig@440f333,commit,csl-orig,440f333,close https://github.com/sanskrit-lexicon/PWG/issues/117,0,1
+commit:csl-orig@441e84b,commit,csl-orig,441e84b,Greek tags reintroduced from CDSL version. See https://github.com/sanskrit-lexicon/BEN/issues/5,0,1
+commit:csl-orig@44608c9,commit,csl-orig,44608c9,DC 05 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/250,0,1
+commit:csl-orig@4473599,commit,csl-orig,4473599,csl-orig corrections from the diverging commit carried back into AB which is now on CDSL. See https://github.com/sanskr…,0,1
+commit:csl-orig@4494759,commit,csl-orig,4494759,close https://github.com/sanskrit-lexicon/csl-ldev/pull/21,0,1
+commit:csl-orig@44aba84,commit,csl-orig,44aba84,AP: link corrections. Ref: https://github.com/sanskrit-lexicon/AP/issues/19,0,1
+commit:csl-orig@44c3c56,commit,csl-orig,44c3c56,correction of non-adjective a marked as adjectives. See https://github.com/sanskrit-lexicon/csl-corrections/issues/140#…,0,1
+commit:csl-orig@4508c3e,commit,csl-orig,4508c3e,"CAE English corrections, Batch 5. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/25#issuecomment-75321…",0,1
+commit:csl-orig@45796e5,commit,csl-orig,45796e5,MW accent update pages0131-0220. Ref: https://github.com/sanskrit-lexicon/MWS/issues/142,0,1
+commit:csl-orig@45829ef,commit,csl-orig,45829ef,IEG AB version incorporation step2. See https://github.com/sanskrit-lexicon/IEG/issues/1,0,1
+commit:csl-orig@45d6907,commit,csl-orig,45d6907,BEN incorporate corrections per AB version https://github.com/sanskrit-lexicon/BEN/issues/27#issuecomment-4915271427,0,1
+commit:csl-orig@4600839,commit,csl-orig,4600839,PW: 19 misc corrections. Ref: https://github.com/sanskrit-lexicon/PWK/issues/95,0,1
+commit:csl-orig@468ea70,commit,csl-orig,468ea70,ap90: atiGa correction corrected! Ref: https://github.com/sanskrit-lexicon/AP90/issues/26,0,1
+commit:csl-orig@46c4c84,commit,csl-orig,46c4c84,BEN LS Rājat. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4867501175,0,1
+commit:csl-orig@46ee280,commit,csl-orig,46ee280,pgn: remove <> and <div n='lb'/> markup. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@4756040,commit,csl-orig,4756040,"AP90 English Corrections, Batch 11. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/20#issuecomment-750…",0,1
+commit:csl-orig@47adb27,commit,csl-orig,47adb27,skd: Add column number to <pc>. Ref: https://github.com/sanskrit-lexicon/SKD/issues/15#issuecomment-1146847037,0,1
+commit:csl-orig@47c9b8f,commit,csl-orig,47c9b8f,pwg changes related to Westergaard dhatupatha. Ref: https://github.com/sanskrit-lexicon/MWS/issues/126,0,1
+commit:csl-orig@47e32b0,commit,csl-orig,47e32b0,DC 28 Apr 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/190,0,1
+commit:csl-orig@47e4ba0,commit,csl-orig,47e4ba0,Added missing corrections in WIL per https://github.com/sanskrit-lexicon/WIL/issues/15#issuecomment-4479487804,0,1
+commit:csl-orig@47e52bb,commit,csl-orig,47e52bb,AE: new version. Ref: https://github.com/sanskrit-lexicon/ApteES/issues/11,0,1
+commit:csl-orig@483f010,commit,csl-orig,483f010,"MW: See corrections_extra2.txt, diff_mw_12_13.txt a few additional revisions. Ref https://github.com/sanskrit-lexicon/c…",0,1
+commit:csl-orig@48a2b4b,commit,csl-orig,48a2b4b,ap - minor changes related to tooltips_6.txt Ref: https://github.com/sanskrit-lexicon/AP/issues/14,0,1
+commit:csl-orig@497fc7e,commit,csl-orig,497fc7e,pwg: pancar. Ref: https://github.com/sanskrit-lexicon/PWG/issues/137,0,1
+commit:csl-orig@49acfe4,commit,csl-orig,49acfe4,INM: correct the single Greek word. Ref: https://github.com/sanskrit-lexicon/INM/issues/4,0,1
+commit:csl-orig@49f3a0c,commit,csl-orig,49f3a0c,DC 19 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/227,0,1
+commit:csl-orig@4a2dbf7,commit,csl-orig,4a2dbf7,BEN: Greek text added. Ref: https://github.com/sanskrit-lexicon/BEN/issues/6,0,1
+commit:csl-orig@4b0fdec,commit,csl-orig,4b0fdec,DC 01 July 20256. See https://github.com/sanskrit-lexicon/csl-corrections/issues/282,0,1
+commit:csl-orig@4b37944,commit,csl-orig,4b37944,"case 4, SĀH. D., 1 change, https://github.com/sanskrit-lexicon/PWG/issues/127#issuecomment-2735791502",0,1
+commit:csl-orig@4bad6eb,commit,csl-orig,4bad6eb,shṭh to ṣṭh Global change. See https://github.com/sanskrit-lexicon/csl-corrections/issues/187,0,1
+commit:csl-orig@4be279b,commit,csl-orig,4be279b,"skd: insert missing <> in 3 lines, in preparation for removing all <> from skd. Ref: https://github.com/sanskrit-lexico…",0,1
+commit:csl-orig@4c11650,commit,csl-orig,4c11650,md: Italicized page errors corrected. Ref: https://github.com/sanskrit-lexicon/MD/issues/9,0,1
+commit:csl-orig@4c74ae2,commit,csl-orig,4c74ae2,ae: correct markup to expose a few headwords. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@4cea68d,commit,csl-orig,4cea68d,PW remove Sanskrit italics. Ref: https://github.com/sanskrit-lexicon/PWK/issues/91,0,1
+commit:csl-orig@4d7cb57,commit,csl-orig,4d7cb57,"pw: R. markup, multiple links. Ref: https://github.com/sanskrit-lexicon/PWK/issues/90",0,1
+commit:csl-orig@4e5af07,commit,csl-orig,4e5af07,bor: remove <div n='lb'/> markup. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@4f4bf0b,commit,csl-orig,4f4bf0b,Adjusted the erroneous L number orderings. Closed https://github.com/sanskrit-lexicon/AP/issues/24,0,1
+commit:csl-orig@4f8e679,commit,csl-orig,4f8e679,DC 28 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/240,0,1
+commit:csl-orig@4fb8aef,commit,csl-orig,4fb8aef,CAE: English word corrections. Batch 4. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/25#issuecomment…,0,1
+commit:csl-orig@4fed00c,commit,csl-orig,4fed00c,PWG: Greek text refinement. Ref: https://github.com/sanskrit-lexicon/PWG/issues/55,0,1
+commit:csl-orig@5020bdb,commit,csl-orig,5020bdb,AP: changes based on comparisons with AP57_AB_v4a.txt. version ap_0i_3.txt Ref: https://github.com/sanskrit-lexicon/AP/…,0,1
+commit:csl-orig@50212fa,commit,csl-orig,50212fa,md.txt 'check:' items. Ref: https://github.com/sanskrit-lexicon/MD/issues/5,0,1
+commit:csl-orig@5064fda,commit,csl-orig,5064fda,AP90 move ending square bracket out of Devanagari. ']#}' -> '#}]'. Ref: https://github.com/sanskrit-lexicon/AP90/issues…,0,1
+commit:csl-orig@50789bc,commit,csl-orig,50789bc,MW Revisions. Ref: https://github.com/sanskrit-lexicon/MWS/issues/121,0,1
+commit:csl-orig@512bfc4,commit,csl-orig,512bfc4,CAE changes per https://github.com/sanskrit-lexicon/csl-corrections/issues/75,0,1
+commit:csl-orig@5225ee2,commit,csl-orig,5225ee2,PWG: <ls>? -> <ls>. Ref: https://github.com/sanskrit-lexicon/PWG/issues/47,0,1
+commit:csl-orig@5285044,commit,csl-orig,5285044,"MW: accent correction, phase 2. Ref: https://github.com/sanskrit-lexicon/MWS/issues/141",0,1
+commit:csl-orig@532c6c6,commit,csl-orig,532c6c6,INM: Remove bold markup from Greek text after adhyAya number. Ref: https://github.com/sanskrit-lexicon/INM/issues/4,0,1
+commit:csl-orig@537f374,commit,csl-orig,537f374,INM: <is>X</is> markup for widely spaced text -- restoration. Ref: https://github.com/sanskrit-lexicon/INM/issues/5,0,1
+commit:csl-orig@53a4b9d,commit,csl-orig,53a4b9d,MCI: English errors. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/57,0,1
+commit:csl-orig@53ec626,commit,csl-orig,53ec626,IEG AB version incorporation step4. See https://github.com/sanskrit-lexicon/IEG/issues/1,0,1
+commit:csl-orig@53f2bb7,commit,csl-orig,53f2bb7,PWG: period + space + digit in <ls>. Ref: https://github.com/sanskrit-lexicon/PWG/issues/57,0,1
+commit:csl-orig@53f3433,commit,csl-orig,53f3433,SHS printchanges per https://github.com/sanskrit-lexicon/csl-corrections/issues/208,0,1
+commit:csl-orig@543ef5d,commit,csl-orig,543ef5d,Benfey English word corrections. Batch 2. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/17#issuecomme…,0,1
+commit:csl-orig@54abf4c,commit,csl-orig,54abf4c,PWG regen after resolving 509 cases by lsparse2.py. See https://github.com/sanskrit-lexicon/PWG/issues/102,0,1
+commit:csl-orig@54e0638,commit,csl-orig,54e0638,DC 03 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/285,0,1
+commit:csl-orig@551aae6,commit,csl-orig,551aae6,DC 26 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/237,0,1
+commit:csl-orig@5539207,commit,csl-orig,5539207,BEN trailing_digits.txt corrections per AB. Part 2. See https://github.com/sanskrit-lexicon/BEN/issues/18#issuecomment-…,0,1
+commit:csl-orig@5599c2a,commit,csl-orig,5599c2a,DC 17 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/306,0,1
+commit:csl-orig@55c3911,commit,csl-orig,55c3911,SCH greek text. Ref: https://github.com/sanskrit-lexicon/SCH/issues/7,0,1
+commit:csl-orig@55e8add,commit,csl-orig,55e8add,DC 28 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/322,0,1
+commit:csl-orig@55fd865,commit,csl-orig,55fd865,DC 10 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/255,0,1
+commit:csl-orig@576e9ca,commit,csl-orig,576e9ca,PW: Revise pw.txt based on temp_pw_9e.txt Ref: https://github.com/sanskrit-lexicon/PWK/issues/88,0,1
+commit:csl-orig@579fca1,commit,csl-orig,579fca1,close https://github.com/sanskrit-lexicon/csl-corrections/issues/161,0,1
+commit:csl-orig@5814636,commit,csl-orig,5814636,fix(inm): restore truncated headword at line 30302 [closes COLOGNE#179],0,1
+commit:csl-orig@592843b,commit,csl-orig,592843b,"AP: ap-meta2.txt, ap_hwextra.txt, apheader.xml Ref: https://github.com/sanskrit-lexicon/AP/issues/1",0,1
+commit:csl-orig@5949ba1,commit,csl-orig,5949ba1,DC 03 August 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/334,0,1
+commit:csl-orig@599fba0,commit,csl-orig,599fba0,PWG: ls markup enhancement. Ref: https://github.com/sanskrit-lexicon/PWG/issues/57,0,1
+commit:csl-orig@5a66cc3,commit,csl-orig,5a66cc3,MW accent update pages 0900-0999. Ref: https://github.com/sanskrit-lexicon/MWS/issues/142,0,1
+commit:csl-orig@5a7a84a,commit,csl-orig,5a7a84a,AP: ap_01.txt (Fri Jan 24 16:13:52 2020) initial commit Ref: https://github.com/sanskrit-lexicon/AP/issues/1,0,1
+commit:csl-orig@5ab66cf,commit,csl-orig,5ab66cf,SHS: English word corrections. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/64,0,1
+commit:csl-orig@5b149d1,commit,csl-orig,5b149d1,BEN corrections per ben_v2.txt at https://github.com/sanskrit-lexicon/BEN/issues/27#issuecomment-4905250454,0,1
+commit:csl-orig@5b3f451,commit,csl-orig,5b3f451,MW accent update pages 0500-0599. Ref: https://github.com/sanskrit-lexicon/MWS/issues/142,0,1
+commit:csl-orig@5bdfb72,commit,csl-orig,5bdfb72,"PWG pending blank n="""" LS added. Close https://github.com/sanskrit-lexicon/PWG/issues/189",0,1
+commit:csl-orig@5c2f743,commit,csl-orig,5c2f743,CCS accent corrections. Ref: https://github.com/sanskrit-lexicon/COLOGNE/issues/407,0,1
+commit:csl-orig@5d2cabb,commit,csl-orig,5d2cabb,"BUR. Greek language corrections, change_2.txt. Ref: https://github.com/sanskrit-lexicon/BUR/issues/4",0,1
+commit:csl-orig@5d3c3ce,commit,csl-orig,5d3c3ce,MW72: remove <> markup. Occurs only in front matter. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@5d49b28,commit,csl-orig,5d49b28,"Benfey English Corrections, Batch 6. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/17#issuecomment-72…",0,1
+commit:csl-orig@5d5560f,commit,csl-orig,5d5560f,gst: Greek text. Ref: https://github.com/sanskrit-lexicon/GreekInSanskrit/issues/38,0,1
+commit:csl-orig@5e00bae,commit,csl-orig,5e00bae,close https://github.com/sanskrit-lexicon/csl-corrections/issues/39,0,1
+commit:csl-orig@5e0d0bc,commit,csl-orig,5e0d0bc,"MW: AcIrRa, Adisarga. print change. Ref: https://github.com/sanskrit-lexicon/PWG/issues/83#issuecomment-2592597118",0,1
+commit:csl-orig@5e0d99a,commit,csl-orig,5e0d99a,MW: avadraNga. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/113,0,1
+commit:csl-orig@5ee7c14,commit,csl-orig,5ee7c14,DC 24 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/318,0,1
+commit:csl-orig@5f24259,commit,csl-orig,5f24259,started handling https://github.com/sanskrit-lexicon/MWS/issues/119,0,1
+commit:csl-orig@5f3b1b2,commit,csl-orig,5f3b1b2,ae: remove <div n='lb'/> markup. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@5fa0960,commit,csl-orig,5fa0960,"MW: See corrections_extra3.AB.comments.txt, diff_mw_15_16.txt, Study.revsuphom.summary.txt. Revisions based on comments…",0,1
+commit:csl-orig@5fb2195,commit,csl-orig,5fb2195,"AP:3041, apeta Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/109",0,1
+commit:csl-orig@5fd4222,commit,csl-orig,5fd4222,PW: Revise pw.txt based on temp_pw_15.txt (right angle bracket) Ref: https://github.com/sanskrit-lexicon/PWK/issues/88,0,1
+commit:csl-orig@6078592,commit,csl-orig,6078592,ACC Devanagari comma issues. See #https://github.com/sanskrit-lexicon/csl-corrections/issues/77,0,1
+commit:csl-orig@61187c8,commit,csl-orig,61187c8,SHS: hwxetra-Lbody conversion. Ref: https://github.com/sanskrit-lexicon/COLOGNE/issues/429,0,1
+commit:csl-orig@613bad8,commit,csl-orig,613bad8,SHS - Rāgiṇī. See https://github.com/sanskrit-lexicon/csl-corrections/issues/204,0,1
+commit:csl-orig@619915b,commit,csl-orig,619915b,"PWG: numeric orphans, 8 Ref: https://github.com/sanskrit-lexicon/PWG/issues/65",0,1
+commit:csl-orig@6282dc7,commit,csl-orig,6282dc7,koYc->kroYc only at appropriate places. There are other valid places of koYc. See https://github.com/sanskrit-lexicon/c…,0,1
+commit:csl-orig@62991ae,commit,csl-orig,62991ae,PW: Merge 17194 (imAn) into 17193 (ima). Ref: https://github.com/sanskrit-lexicon/PWK/issues/72,0,1
+commit:csl-orig@62fde74,commit,csl-orig,62fde74,sch: link markup. Ref: https://github.com/sanskrit-lexicon/SCH/issues/8,0,1
+commit:csl-orig@633e8f7,commit,csl-orig,633e8f7,"AP90. paren out of Devanagari. {#(X#} -> ({#X#} PROVIDED X does not contain '(', ')' or '#' {#X)#} -> {#X#}) PROVIDED a…",0,1
+commit:csl-orig@637ac85,commit,csl-orig,637ac85,MW long abbreviation corrected. Close https://github.com/sanskrit-lexicon/csl-corrections/issues/185,0,1
+commit:csl-orig@63cd6e1,commit,csl-orig,63cd6e1,https://github.com/sanskrit-lexicon/VCP/issues/28 119 items pending,0,1
+commit:csl-orig@640c6e4,commit,csl-orig,640c6e4,MW cleanup. Ref: https://github.com/sanskrit-lexicon/MWS/issues/66,0,1
+commit:csl-orig@641a38c,commit,csl-orig,641a38c,"Remove shadow rev1, sup1 Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/111",0,1
+commit:csl-orig@6461417,commit,csl-orig,6461417,"AP90: parens, brackets, italics, etc. Ref: https://github.com/sanskrit-lexicon/AP90/issues/16",0,1
+commit:csl-orig@64b7459,commit,csl-orig,64b7459,AP ˚ headwords till L id 400. See https://github.com/sanskrit-lexicon/AP/issues/17,0,1
+commit:csl-orig@64bff7c,commit,csl-orig,64bff7c,Correct IAST in PUI. See https://github.com/sanskrit-lexicon/PUI/issues/1 and https://github.com/sanskrit-lexicon/PUI/i…,0,2
+commit:csl-orig@6576021,commit,csl-orig,6576021,DC dated 17 Apr 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/155#issue-4286283687,0,1
+commit:csl-orig@65aa357,commit,csl-orig,65aa357,PWG rvps link corrections. Now only 2 remain. See https://github.com/sanskrit-lexicon/PWG/issues/199#issuecomment-47868…,0,1
+commit:csl-orig@665e360,commit,csl-orig,665e360,AP: AP57_AB_v3b.txt Ref: https://github.com/sanskrit-lexicon/AP/issues/3,0,1
+commit:csl-orig@6678da9,commit,csl-orig,6678da9,PW: German word corrections Ref: https://github.com/sanskrit-lexicon/PWK/issues/101 (german1),0,1
+commit:csl-orig@6679ae1,commit,csl-orig,6679ae1,PWG RV ls markup improvements. Ref: https://github.com/sanskrit-lexicon/PWG/issues/51,0,1
+commit:csl-orig@668dc64,commit,csl-orig,668dc64,BEN LS Rām. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4852869211,0,1
+commit:csl-orig@668e082,commit,csl-orig,668e082,"Scott backlog of 20251126, mw Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/102",0,1
+commit:csl-orig@66ab72d,commit,csl-orig,66ab72d,preserve period in https://github.com/sanskrit-lexicon/csl-devanagari/issues/16 part 2,0,1
+commit:csl-orig@66e262e,commit,csl-orig,66e262e,MD: accented long vowels correction. Ref: https://github.com/sanskrit-lexicon/MD/issues/6,0,1
+commit:csl-orig@66edae4,commit,csl-orig,66edae4,PWG link standardization for M. (Manava dharmashastra) Ref: https://github.com/sanskrit-lexicon/PWG/issues/74,0,1
+commit:csl-orig@66fa46b,commit,csl-orig,66fa46b,PW: misc. corrections. Ref: https://github.com/sanskrit-lexicon/PWK/issues/72,0,1
+commit:csl-orig@67707d4,commit,csl-orig,67707d4,Close https://github.com/sanskrit-lexicon/csl-corrections/issues/151,0,1
+commit:csl-orig@677a24c,commit,csl-orig,677a24c,"Revert ""UrdDa->UrdDva. Close https://github.com/sanskrit-lexicon/csl-corrections/issues/228""",0,1
+commit:csl-orig@678d84b,commit,csl-orig,678d84b,Vaidehi global change. Close https://github.com/sanskrit-lexicon/csl-corrections/issues/194,0,1
+commit:csl-orig@67bfbda,commit,csl-orig,67bfbda,Greek additions https://github.com/sanskrit-lexicon/MWS/issues/89#issuecomment-753634001,0,1
+commit:csl-orig@67c4915,commit,csl-orig,67c4915,PW: Ref: https://github.com/sanskrit-lexicon/PWK/issues/102,0,1
+commit:csl-orig@682edf2,commit,csl-orig,682edf2,change_1 Ref: https://github.com/sanskrit-lexicon/MWS/issues/165,0,1
+commit:csl-orig@686d52f,commit,csl-orig,686d52f,AP ˚ headwords till L id 2600. See https://github.com/sanskrit-lexicon/AP/issues/17,0,1
+commit:csl-orig@68e5b6f,commit,csl-orig,68e5b6f,"MW: See corrections_extra2.txt, diff_mw_12_13.txt Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/91",0,1
+commit:csl-orig@6a2d166,commit,csl-orig,6a2d166,MW: missed 'or'/'and' entries. Ref: https://github.com/sanskrit-lexicon/MWS/issues/105,0,1
+commit:csl-orig@6a525f7,commit,csl-orig,6a525f7,BEN: AB and LS markup. Ref: https://github.com/sanskrit-lexicon/BEN/issues/2,0,1
+commit:csl-orig@6af7b3c,commit,csl-orig,6af7b3c,INM: correct superscript. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/34,0,1
+commit:csl-orig@6b17a5a,commit,csl-orig,6b17a5a,AP: compound headwords preparation Ref: https://github.com/sanskrit-lexicon/AP/issues/10,0,1
+commit:csl-orig@6b31944,commit,csl-orig,6b31944,bur: visarga changes. Ref: https://github.com/sanskrit-lexicon/BUR/issues/3,0,1
+commit:csl-orig@6b5c6bc,commit,csl-orig,6b5c6bc,sch revisions. Ref: https://github.com/sanskrit-lexicon/PWK/issues/74,0,1
+commit:csl-orig@6b5cd78,commit,csl-orig,6b5cd78,A followed by Adjective in AP. Closed https://github.com/sanskrit-lexicon/csl-corrections/issues/196,0,1
+commit:csl-orig@6b7003e,commit,csl-orig,6b7003e,PW: Revise pw.txt based on temp_pw_8.txt Ref: https://github.com/sanskrit-lexicon/PWK/issues/88,0,1
+commit:csl-orig@6b9abfa,commit,csl-orig,6b9abfa,close https://github.com/sanskrit-lexicon/csl-corrections/issues/58,0,1
+commit:csl-orig@6bdee7d,commit,csl-orig,6bdee7d,"IEG,INM,PE,PGN,VEI: ""ṛi->ṛ"" changes : https://github.com/sanskrit-lexicon/AP/issues/7#issuecomment-3956973128",0,1
+commit:csl-orig@6bfca7f,commit,csl-orig,6bfca7f,DC 15 Apr 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/153,0,1
+commit:csl-orig@6c08d2b,commit,csl-orig,6c08d2b,ACC: Remove '<>' line-break marker. Ref. https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@6d55ce0,commit,csl-orig,6d55ce0,DC 10 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/216,0,1
+commit:csl-orig@6dbcc5f,commit,csl-orig,6dbcc5f,BHS: insert <div n='lb'> where missing. In preparation for removing all such line break markup. Ref: https://github.com…,0,1
+commit:csl-orig@6de3b0f,commit,csl-orig,6de3b0f,close https://github.com/sanskrit-lexicon/csl-devanagari/issues/10,0,1
+commit:csl-orig@6de7a40,commit,csl-orig,6de7a40,close https://github.com/sanskrit-lexicon/csl-corrections/issues/107,0,1
+commit:csl-orig@6e78d00,commit,csl-orig,6e78d00,AP: vimAtrA->vimAtra. Close https://github.com/sanskrit-lexicon/csl-corrections/issues/207,0,1
+commit:csl-orig@6ed2851,commit,csl-orig,6ed2851,mw: </bot> <bot> -> ' '; Ref: https://github.com/sanskrit-lexicon/MWS/issues/51#issuecomment-834776862,0,1
+commit:csl-orig@6f06ba4,commit,csl-orig,6f06ba4,corrections as per https://github.com/sanskrit-lexicon/csl-ldev/pull/1,0,1
+commit:csl-orig@6f9ace0,commit,csl-orig,6f9ace0,DC 24 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/274,0,1
+commit:csl-orig@6fcd27c,commit,csl-orig,6fcd27c,Addition of headwords as per https://github.com/sanskrit-lexicon/AP/issues/23 and https://github.com/sanskrit-lexicon/A…,0,1
+commit:csl-orig@6fff4c5,commit,csl-orig,6fff4c5,"ap - iast spelling changes, tooltips_7.txt Ref: https://github.com/sanskrit-lexicon/AP/issues/14",0,1
+commit:csl-orig@702ad26,commit,csl-orig,702ad26,Close https://github.com/sanskrit-lexicon/csl-corrections/issues/265#issuecomment-4742856865,0,1
+commit:csl-orig@704bc62,commit,csl-orig,704bc62,SCH: recode <ls>Verz. d. Oxf. H. ...</ls> for link. Ref: https://github.com/sanskrit-lexicon/PWG/issues/69,0,1
+commit:csl-orig@70798f7,commit,csl-orig,70798f7,DC 07 May 2026 for AP. See https://github.com/sanskrit-lexicon/csl-corrections/issues/210,0,1
+commit:csl-orig@70a9ad9,commit,csl-orig,70a9ad9,vei: remove <div n='lb'/> line break markup. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@70b7392,commit,csl-orig,70b7392,MW 2 additional corrections to previous commit. Ref: https://github.com/sanskrit-lexicon/MWS/issues/141,0,1
+commit:csl-orig@70ba9b9,commit,csl-orig,70ba9b9,MW ls cleanup. Ref: https://github.com/sanskrit-lexicon/MWS/issues/135 (change_2),0,1
+commit:csl-orig@70c7dff,commit,csl-orig,70c7dff,AP90 English corrections. Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/20#issuecomment-742199076,0,1
+commit:csl-orig@7115e85,commit,csl-orig,7115e85,"sch: aviskanttar: Bhaṭṭ. 9,64. -> Bhaṭṭ. 9,74. Ref: https://github.com/sanskrit-lexicon/PWG/issues/143#issuecomment-283…",0,1
+commit:csl-orig@7140e09,commit,csl-orig,7140e09,AP: changes based on comparisons with AP57_AB_v4a.txt. version ap_0j_5.txt Ref: https://github.com/sanskrit-lexicon/AP/…,0,1
+commit:csl-orig@728bbda,commit,csl-orig,728bbda,MW additional corrections to version 10 mw at Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/91,0,1
+commit:csl-orig@72bf459,commit,csl-orig,72bf459,close https://github.com/sanskrit-lexicon/csl-corrections/issues/163,0,1
+commit:csl-orig@73290f8,commit,csl-orig,73290f8,md. Misc corrections. Ref: https://github.com/sanskrit-lexicon/MD/issues/10,0,1
+commit:csl-orig@73377d3,commit,csl-orig,73377d3,"MW: 161632, mahalla. Ref: https://github.com/sanskrit-lexicon/ArabicInSanskrit/issues/15",0,1
+commit:csl-orig@734c585,commit,csl-orig,734c585,MW: BU Remove duplicate Westergaard reference. Ref: https://github.com/sanskrit-lexicon/MWS/issues/158,0,1
+commit:csl-orig@73e073a,commit,csl-orig,73e073a,AP: changes based on comparisons with AP57_AB_v4a.txt. version ap_0h_6.txt Ref: https://github.com/sanskrit-lexicon/AP/…,0,1
+commit:csl-orig@73eb19d,commit,csl-orig,73eb19d,AP - a stray printchange. Close https://github.com/sanskrit-lexicon/csl-corrections/issues/145,0,1
+commit:csl-orig@73fff00,commit,csl-orig,73fff00,MW: See corrections_mw_alpha.txt at Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/91,0,1
+commit:csl-orig@7405477,commit,csl-orig,7405477,SCH: change ^X to <sup>X</sup>. For consistency with markup in other dictionaries. Ref: https://github.com/sanskrit-lex…,0,1
+commit:csl-orig@741c9f0,commit,csl-orig,741c9f0,DC 08 August 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/350,0,1
+commit:csl-orig@747623d,commit,csl-orig,747623d,PW: additional abbreviation markup. Ref: https://github.com/sanskrit-lexicon/PWK/issues/88,0,1
+commit:csl-orig@7510c6b,commit,csl-orig,7510c6b,"inm punctuation changes in ac, concord, preface. Ref: https://github.com/sanskrit-lexicon/INM/issues/9",0,1
+commit:csl-orig@755de30,commit,csl-orig,755de30,Update data entry acknowledgments. Ref https://github.com/sanskrit-lexicon/GreekInSanskrit/issues/32,0,1
+commit:csl-orig@755f0f2,commit,csl-orig,755f0f2,close https://github.com/sanskrit-lexicon/csl-corrections/issues/162,0,1
+commit:csl-orig@75970a5,commit,csl-orig,75970a5,"Ben English corrections, Batch 5. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/17#issuecomment-72022…",0,1
+commit:csl-orig@75b229a,commit,csl-orig,75b229a,BEN LS bare references added. See https://github.com/sanskrit-lexicon/BEN/issues/22,0,1
+commit:csl-orig@771d75b,commit,csl-orig,771d75b,inm: Remove a few <> markup -- does not affect current displays. Ref: https://github.com/sanskrit-lexicon/csl-devanagar…,0,1
+commit:csl-orig@7740ff8,commit,csl-orig,7740ff8,PWG. Further corrections re Spr. (II) ls markup. Ref: https://github.com/sanskrit-lexicon/PWG/issues/45,0,1
+commit:csl-orig@7746d86,commit,csl-orig,7746d86,MW accent update pages 0700-0799. Ref: https://github.com/sanskrit-lexicon/MWS/issues/142,0,1
+commit:csl-orig@7760c8d,commit,csl-orig,7760c8d,close https://github.com/sanskrit-lexicon/csl-corrections/issues/133,0,1
+commit:csl-orig@77784fc,commit,csl-orig,77784fc,PWG ls fgg step 7. See https://github.com/sanskrit-lexicon/PWG/issues/190,0,1
+commit:csl-orig@777c87c,commit,csl-orig,777c87c,PW: Revise pw.txt based on temp_pw_12.txt (ls tag) Ref: https://github.com/sanskrit-lexicon/PWK/issues/88,0,1
+commit:csl-orig@77a6146,commit,csl-orig,77a6146,AP90: {v..v} verb section markup. Ref: https://github.com/sanskrit-lexicon/AP90/issues/16#issuecomment-851588534,0,1
+commit:csl-orig@7861489,commit,csl-orig,7861489,BEN LS Man. corrections. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4852405421,0,1
+commit:csl-orig@7889096,commit,csl-orig,7889096,MWE: English word corrections. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/61,0,1
+commit:csl-orig@78d46d4,commit,csl-orig,78d46d4,DC 08 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/211,0,1
+commit:csl-orig@78fc3eb,commit,csl-orig,78fc3eb,AP: ap_15.txt (Sun Jun 13 17:10:22 2021) diff_14_15.txt Ref: https://github.com/sanskrit-lexicon/AP/issues/1,0,1
+commit:csl-orig@796ffcf,commit,csl-orig,796ffcf,small misc rewrite Ref: https://github.com/sanskrit-lexicon/MWS/issues/165,0,1
+commit:csl-orig@7988839,commit,csl-orig,7988839,AP: alternate headword preparation Ref: https://github.com/sanskrit-lexicon/AP/issues/9,0,1
+commit:csl-orig@79b16b2,commit,csl-orig,79b16b2,BEN LS Kām. Nītis. and Daśak. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4876806077,0,1
+commit:csl-orig@7a43005,commit,csl-orig,7a43005,DC 29 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/324,0,1
+commit:csl-orig@7a46fd2,commit,csl-orig,7a46fd2,IMr->Ir changes. See https://github.com/sanskrit-lexicon/AP/issues/7#issuecomment-4148333308,0,1
+commit:csl-orig@7a627f2,commit,csl-orig,7a627f2,BEN. L=6526 'du' Ref: https://github.com/sanskrit-lexicon/BEN/issues/8,0,1
+commit:csl-orig@7ab4fc3,commit,csl-orig,7ab4fc3,BEN LS Draup. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4876719733,0,1
+commit:csl-orig@7b00d7e,commit,csl-orig,7b00d7e,"case 5, H. ś., 6 changes, https://github.com/sanskrit-lexicon/PWG/issues/127#issuecomment-2735823916",0,1
+commit:csl-orig@7b1c164,commit,csl-orig,7b1c164,BEN - minor errors caught by unusal headwords in log4.tsv in https://github.com/sanskrit-lexicon/BEN/issues/28,0,1
+commit:csl-orig@7b22938,commit,csl-orig,7b22938,SHS: see shs_corrections.txt in Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/91,0,1
+commit:csl-orig@7b243a1,commit,csl-orig,7b243a1,WIL: english word corrections. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/66,0,1
+commit:csl-orig@7b3c351,commit,csl-orig,7b3c351,Blank ls tags removed. Closed https://github.com/sanskrit-lexicon/PWG/issues/196,0,1
+commit:csl-orig@7c018c5,commit,csl-orig,7c018c5,"PWG: numeric orphans, 3 Ref: https://github.com/sanskrit-lexicon/PWG/issues/65",0,1
+commit:csl-orig@7c2b913,commit,csl-orig,7c2b913,MW: See corrections_mw_abbrev.txt at Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/91,0,1
+commit:csl-orig@7c2fdca,commit,csl-orig,7c2fdca,BEN LS page number references corrected. Close https://github.com/sanskrit-lexicon/BEN/issues/23,0,1
+commit:csl-orig@7c69dbe,commit,csl-orig,7c69dbe,samn->saṃn changes. See https://github.com/sanskrit-lexicon/AP/issues/7#issuecomment-4149741151,0,1
+commit:csl-orig@7c848d6,commit,csl-orig,7c848d6,bhs: Add abbreviation markup. Ref: https://github.com/sanskrit-lexicon/BHS/issues/1,0,1
+commit:csl-orig@7d5e249,commit,csl-orig,7d5e249,BEN LS Kumāras. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4876698314,0,1
+commit:csl-orig@7ddc438,commit,csl-orig,7ddc438,MW: See changes_abbrev.txt at Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/91,0,1
+commit:csl-orig@7e4071f,commit,csl-orig,7e4071f,MW: shortlong headwords. #1639 Ref: https://github.com/sanskrit-lexicon/MWS/issues/164,0,1
+commit:csl-orig@7e7a5ef,commit,csl-orig,7e7a5ef,MW: L=203569 deleted. Ref: https://github.com/sanskrit-lexicon/MWS/issues/166,0,1
+commit:csl-orig@7ea7b1e,commit,csl-orig,7ea7b1e,PWG ls fgg step 2. See https://github.com/sanskrit-lexicon/PWG/issues/190,0,1
+commit:csl-orig@7eb0a4e,commit,csl-orig,7eb0a4e,AP90: more abbreviation markup. Ref: https://github.com/sanskrit-lexicon/AP90/issues/11,0,1
+commit:csl-orig@7ef6462,commit,csl-orig,7ef6462,MW accent update pages 0300-0399. Ref: https://github.com/sanskrit-lexicon/MWS/issues/142,0,1
+commit:csl-orig@7f0ed42,commit,csl-orig,7f0ed42,MW: Mālav. changes. Ref: https://github.com/sanskrit-lexicon/PWG/issues/149,0,1
+commit:csl-orig@802c86d,commit,csl-orig,802c86d,MW accent update pages 0060-0130. Ref: https://github.com/sanskrit-lexicon/MWS/issues/142,0,1
+commit:csl-orig@807ab7b,commit,csl-orig,807ab7b,inm: Remove <lang n='greek'>X</lang> for greek labels. Ref: https://github.com/sanskrit-lexicon/INM/issues/9,0,1
+commit:csl-orig@8089dd2,commit,csl-orig,8089dd2,AP printchange H followed by adjective. See https://github.com/sanskrit-lexicon/csl-corrections/issues/176,0,1
+commit:csl-orig@81c2619,commit,csl-orig,81c2619,"PWG: numeric orphans, 8. minor rev. Ref: https://github.com/sanskrit-lexicon/PWG/issues/65",0,1
+commit:csl-orig@81c3efe,commit,csl-orig,81c3efe,DC 27 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/321,0,1
+commit:csl-orig@81e6bd1,commit,csl-orig,81e6bd1,MD: Use Unicode Roman numerals for 'cl' tag Ref: https://github.com/sanskrit-lexicon/MD/issues/11#issuecomment-18685377…,0,1
+commit:csl-orig@81ee546,commit,csl-orig,81ee546,PWKVN: misc changes re mbhbomb. Ref: https://github.com/sanskrit-lexicon/PWK/issues/84,0,1
+commit:csl-orig@821353e,commit,csl-orig,821353e,PWG resolve lsunknown markup. Ref: https://github.com/sanskrit-lexicon/PWG/issues/64,0,1
+commit:csl-orig@827720e,commit,csl-orig,827720e,PW: kUdI accent correction. Ref: https://github.com/sanskrit-lexicon/COLOGNE/issues/407,0,1
+commit:csl-orig@8280af1,commit,csl-orig,8280af1,"PW, PWKVN corrections to Caurap. (A.) references. Ref: https://github.com/sanskrit-lexicon/PWG/issues/148#issuecomment-…",0,1
+commit:csl-orig@82a78cc,commit,csl-orig,82a78cc,MW: See diff_mw_9_1C_9_1B.txt at Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/91,0,1
+commit:csl-orig@82d8815,commit,csl-orig,82d8815,MW: See diff_mw_9_2B_9_3B.txt at Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/91,0,1
+commit:csl-orig@830e473,commit,csl-orig,830e473,Correction per https://github.com/sanskrit-lexicon/csl-corrections/issues/185#issuecomment-4365508724,0,1
+commit:csl-orig@836811e,commit,csl-orig,836811e,Print changes per https://github.com/sanskrit-lexicon/csl-corrections/issues/204,0,1
+commit:csl-orig@839d061,commit,csl-orig,839d061,"gra: 1,a Prǎpositionen -> Präpositionen ; 1017, hU vǎm -> vā́m Ref: https://github.com/sanskrit-lexicon/GRA/issues/6",0,1
+commit:csl-orig@83c4bb7,commit,csl-orig,83c4bb7,BEN LS Kir. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4876549590,0,1
+commit:csl-orig@83d32f1,commit,csl-orig,83d32f1,MW: See change_search_insert_1.txt Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/91,0,1
+commit:csl-orig@8467b2b,commit,csl-orig,8467b2b,AP added hidden headwords. See https://github.com/sanskrit-lexicon/AP/issues/16 and https://github.com/sanskrit-lexicon…,0,1
+commit:csl-orig@846e7f0,commit,csl-orig,846e7f0,mw ls corrections. Ref: https://github.com/sanskrit-lexicon/MWS/issues/135,0,1
+commit:csl-orig@8490473,commit,csl-orig,8490473,gst: remove '<>' markup in advertisement txt. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@84bde73,commit,csl-orig,84bde73,MW letter in <ls>Gram. N a/c</ls>. Ref: https://github.com/sanskrit-lexicon/MWS/issues/159,0,1
+commit:csl-orig@84cf688,commit,csl-orig,84cf688,MD: circumflex corrections. Ref: https://github.com/sanskrit-lexicon/MD/issues/6#issuecomment-1057272828,0,1
+commit:csl-orig@8543a48,commit,csl-orig,8543a48,"case 5, H. ś., 6 changes, https://github.com/sanskrit-lexicon/PWG/issues/127#issuecomment-2735823916",0,1
+commit:csl-orig@858f639,commit,csl-orig,858f639,"gra, md and 'per' tag; Ref: https://github.com/sanskrit-lexicon/csl-pywork/issues/32",0,1
+commit:csl-orig@85b222f,commit,csl-orig,85b222f,MW: non-english word corrections. Ref: https://github.com/sanskrit-lexicon/MWS/issues/127,0,1
+commit:csl-orig@85f1277,commit,csl-orig,85f1277,snp english word corrections. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/63,0,1
+commit:csl-orig@8673a1f,commit,csl-orig,8673a1f,"Scott backlog of 20251126, shs Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/102",0,1
+commit:csl-orig@86f1ed8,commit,csl-orig,86f1ed8,"PWG: standardization of links for 'Bhāg. P.', version 3 Ref: https://github.com/sanskrit-lexicon/PWG/issues/81",0,1
+commit:csl-orig@8756609,commit,csl-orig,8756609,ACC english error corrections. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/49,0,1
+commit:csl-orig@88355b7,commit,csl-orig,88355b7,"Scott backlog of 20250418, shs Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/101",0,1
+commit:csl-orig@88e5a56,commit,csl-orig,88e5a56,PWG: enhance ls markup for 'P.' (Panini grammar); Ref: https://github.com/sanskrit-lexicon/PWG/issues/51,0,1
+commit:csl-orig@8924abe,commit,csl-orig,8924abe,PW: Revise pw.txt based on temp_pw_7.txt Ref: https://github.com/sanskrit-lexicon/PWK/issues/88,0,1
+commit:csl-orig@897497f,commit,csl-orig,897497f,DC 23 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/273,0,1
+commit:csl-orig@89c06d5,commit,csl-orig,89c06d5,"MW: shortlong headwords, AB revisions #1639 Ref: https://github.com/sanskrit-lexicon/MWS/issues/164 change_4",0,1
+commit:csl-orig@8a35c84,commit,csl-orig,8a35c84,MW: supplement placement. Ref: https://github.com/sanskrit-lexicon/MWS/issues/171,0,1
+commit:csl-orig@8a81a33,commit,csl-orig,8a81a33,AITAREYABRĀHMAṆA (Aufrecht) link target correction Ref: https://github.com/sanskrit-lexicon/PWG/issues/159,0,1
+commit:csl-orig@8aa9393,commit,csl-orig,8aa9393,AP ˚ headwords till L id 1000. See https://github.com/sanskrit-lexicon/AP/issues/17,0,1
+commit:csl-orig@8ae01e4,commit,csl-orig,8ae01e4,PUI. remove <> and <div n='lb'/> markup. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@8b00da1,commit,csl-orig,8b00da1,Added missing ls references in PWG. See https://github.com/sanskrit-lexicon/PWG/issues/114,0,1
+commit:csl-orig@8bc176c,commit,csl-orig,8bc176c,AP ˚ headwords till L id 1400. See https://github.com/sanskrit-lexicon/AP/issues/17,0,1
+commit:csl-orig@8c03ec7,commit,csl-orig,8c03ec7,MW: misc. corrections continued. Ref: https://github.com/sanskrit-lexicon/MWS/issues/137,0,1
+commit:csl-orig@8c0e6e9,commit,csl-orig,8c0e6e9,pwg Sch markup enhancement. Ref: https://github.com/sanskrit-lexicon/PWG/issues/35,0,1
+commit:csl-orig@8c6fa8e,commit,csl-orig,8c6fa8e,"Scott backlog of 20250418, lrv homonyms Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/101",0,1
+commit:csl-orig@8cf4d3b,commit,csl-orig,8cf4d3b,DC 08 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/253,0,1
+commit:csl-orig@8d8b907,commit,csl-orig,8d8b907,Revise pw ls markup. Ref: https://github.com/sanskrit-lexicon/PWK/issues/79,0,1
+commit:csl-orig@8d8da8a,commit,csl-orig,8d8da8a,PWG: German word corrections Ref: https://github.com/sanskrit-lexicon/PWG/issues/67,0,1
+commit:csl-orig@8d90e46,commit,csl-orig,8d90e46,more bur update related to <ab> markup; Ref: https://github.com/sanskrit-lexicon/BUR/issues/5,0,1
+commit:csl-orig@8da03e5,commit,csl-orig,8da03e5,"Scott backlog of 20251126, ap, L=9525, uW Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/102#issuecomm…",0,1
+commit:csl-orig@8da9691,commit,csl-orig,8da9691,"PW: apravizwa 7,12,15 Ref: https://github.com/sanskrit-lexicon/PWK/issues/109",0,1
+commit:csl-orig@8db8883,commit,csl-orig,8db8883,DC 30 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/325,0,1
+commit:csl-orig@8ddb1f0,commit,csl-orig,8ddb1f0,SCH: standardization of links for 'Bhāg. P.' Ref: https://github.com/sanskrit-lexicon/SCH/issues/110,0,1
+commit:csl-orig@8e504e7,commit,csl-orig,8e504e7,DC 06 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/209,0,1
+commit:csl-orig@8e8b272,commit,csl-orig,8e8b272,AP: ap_18.txt (Sat Jul 3 20:51:45 2021) diff_ap_17_18.txt Ref: https://github.com/sanskrit-lexicon/AP/issues/1,0,1
+commit:csl-orig@8efee44,commit,csl-orig,8efee44,PUI: Corrections involving '^'. Ref: https://github.com/sanskrit-lexicon/COLOGNE/issues/407,0,1
+commit:csl-orig@8f15691,commit,csl-orig,8f15691,IEG AB version incorporation step3. See https://github.com/sanskrit-lexicon/IEG/issues/1,0,1
+commit:csl-orig@8f8a0cb,commit,csl-orig,8f8a0cb,BOP: https://github.com/sanskrit-lexicon/BOP/issues/6,0,1
+commit:csl-orig@8f94c9b,commit,csl-orig,8f94c9b,AP90 literary source additions. Ref: https://github.com/sanskrit-lexicon/AP90/issues/24,0,1
+commit:csl-orig@903923b,commit,csl-orig,903923b,"GRA: markup for Atharva Veda links {AV. m,h,v}. Ref: https://github.com/sanskrit-lexicon/GRA/issues/3",0,1
+commit:csl-orig@904738d,commit,csl-orig,904738d,DC 07 August 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/342,0,1
+commit:csl-orig@905bff7,commit,csl-orig,905bff7,close https://github.com/sanskrit-lexicon/csl-corrections/issues/29,0,1
+commit:csl-orig@917e16c,commit,csl-orig,917e16c,MW accent update pages 1200-1308. Ref: https://github.com/sanskrit-lexicon/MWS/issues/142,0,1
+commit:csl-orig@91aecd9,commit,csl-orig,91aecd9,"AP90 English Corrections, Batch 17 -- last batch. Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/20#iss…",0,1
+commit:csl-orig@91b6780,commit,csl-orig,91b6780,SKD: remove <> markup. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@921c1c7,commit,csl-orig,921c1c7,DC 18 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/309,0,1
+commit:csl-orig@921c916,commit,csl-orig,921c916,DC 04 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/286,0,1
+commit:csl-orig@9256711,commit,csl-orig,9256711,AP90: two <ls>N.</ls> at end of line. Ref: https://github.com/sanskrit-lexicon/AP90/issues/15#issuecomment-844453004,0,1
+commit:csl-orig@92cd769,commit,csl-orig,92cd769,BEN LS Bhāg. P. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4867372373,0,1
+commit:csl-orig@9337737,commit,csl-orig,9337737,AP90 english word corrections. Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/48,0,1
+commit:csl-orig@938bcd5,commit,csl-orig,938bcd5,DC 13 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/258,0,1
+commit:csl-orig@9395aaa,commit,csl-orig,9395aaa,pwg ls cleanup. Ref: https://github.com/sanskrit-lexicon/PWG/issues/51,0,1
+commit:csl-orig@93ae579,commit,csl-orig,93ae579,AP: <lex> markup: Ref: https://github.com/sanskrit-lexicon/AP/issues/6,0,1
+commit:csl-orig@93b5ece,commit,csl-orig,93b5ece,DC 16 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/263,0,1
+commit:csl-orig@93e2718,commit,csl-orig,93e2718,AP: AP57_AB_v3b.txt correction Ref: https://github.com/sanskrit-lexicon/AP/issues/3,0,1
+commit:csl-orig@9410450,commit,csl-orig,9410450,AP: hard-code devanagari in ls elements Ref: https://github.com/sanskrit-lexicon/AP/issues/5,0,1
+commit:csl-orig@941d799,commit,csl-orig,941d799,DC 12 May 2026 - MW changes. See https://github.com/sanskrit-lexicon/csl-corrections/issues/218,0,1
+commit:csl-orig@946f799,commit,csl-orig,946f799,AP90: gOqaH. Correct ls M.P. to K.P. Ref: https://github.com/sanskrit-lexicon/AP90/issues/24,0,1
+commit:csl-orig@94c3f1b,commit,csl-orig,94c3f1b,"Scott backlog of 20250114, mw/part4 Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/104",0,1
+commit:csl-orig@9545191,commit,csl-orig,9545191,"Benfey English corrections, Batch 7. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/17#issuecomment-72…",0,1
+commit:csl-orig@957267e,commit,csl-orig,957267e,DC 23 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/315,0,1
+commit:csl-orig@95e92ab,commit,csl-orig,95e92ab,AP ˚ headwords till L id 900. See https://github.com/sanskrit-lexicon/AP/issues/17,0,1
+commit:csl-orig@965321f,commit,csl-orig,965321f,BOR english word corrections. Refer: https://github.com/sanskrit-lexicon/csl-corrections/issues/53,0,1
+commit:csl-orig@966d79f,commit,csl-orig,966d79f,AP: ap_28.txt (Tue Jul 16 14:08:09 2024) diff_ap_19_20.txt - diff_27_28.txt Ref: https://github.com/sanskrit-lexicon/AP…,0,1
+commit:csl-orig@96bd368,commit,csl-orig,96bd368,"MW: 141699, 141699.1 move arabic text inside lang tag. Ref: https://github.com/sanskrit-lexicon/MWS/issues/116",0,1
+commit:csl-orig@97ca509,commit,csl-orig,97ca509,AE missing print change incorporated. Close https://github.com/sanskrit-lexicon/csl-corrections/issues/189,0,1
+commit:csl-orig@985e819,commit,csl-orig,985e819,PWG: missing VN Ref: https://github.com/sanskrit-lexicon/PWG/issues/76,0,1
+commit:csl-orig@98762ef,commit,csl-orig,98762ef,CAE. Batch 1 of English Corrections. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/25#issuecomment-74…,0,1
+commit:csl-orig@989d6af,commit,csl-orig,989d6af,MW: druh. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/74,0,1
+commit:csl-orig@989e371,commit,csl-orig,989e371,VCP: hwxetra-Lbody conversion. Ref: https://github.com/sanskrit-lexicon/COLOGNE/issues/432,0,1
+commit:csl-orig@98bf4cb,commit,csl-orig,98bf4cb,MW accent update pages 0600-0699. Ref: https://github.com/sanskrit-lexicon/MWS/issues/142,0,1
+commit:csl-orig@98e0ad5,commit,csl-orig,98e0ad5,Ref: https://github.com/sanskrit-lexicon/PWG/issues/77,0,1
+commit:csl-orig@98e872c,commit,csl-orig,98e872c,fri: Latin to Cyrillic strings. Ref: https://github.com/sanskrit-lexicon/FRI/issues/8,0,1
+commit:csl-orig@991ac7b,commit,csl-orig,991ac7b,AP90. Remove a few more paired parens in Devanagari. Ref: https://github.com/sanskrit-lexicon/AP90/issues/14,0,1
+commit:csl-orig@994b15b,commit,csl-orig,994b15b,md. Misc corrections. change_3 Ref: https://github.com/sanskrit-lexicon/MD/issues/8,0,1
+commit:csl-orig@998cb53,commit,csl-orig,998cb53,MW - handle dissociated siblings. Close https://github.com/sanskrit-lexicon/csl-corrections/issues/134,0,1
+commit:csl-orig@99f9a78,commit,csl-orig,99f9a78,pwkvn. Ref: https://github.com/sanskrit-lexicon/PWK/issues/87#issuecomment-1121352471,0,1
+commit:csl-orig@9a606a7,commit,csl-orig,9a606a7,"MW, PWG revise ls children in a few cases. Ref https://github.com/sanskrit-lexicon/MWS/issues/128",0,1
+commit:csl-orig@9a6bcd2,commit,csl-orig,9a6bcd2,DC date 16 Apr 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/154,0,1
+commit:csl-orig@9aa8d6c,commit,csl-orig,9aa8d6c,PW: Revise pw.txt based on revised temp_pw_9f.txt Ref: https://github.com/sanskrit-lexicon/PWK/issues/88,0,1
+commit:csl-orig@9af638d,commit,csl-orig,9af638d,BOP changes https://github.com/sanskrit-lexicon/csl-devanagari/issues/39,0,1
+commit:csl-orig@9b48d93,commit,csl-orig,9b48d93,MW English word corrections. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/30#issuecomment-756520765,0,1
+commit:csl-orig@9b567d5,commit,csl-orig,9b567d5,MW: a few more corrections to 'or' groups. Ref: https://github.com/sanskrit-lexicon/MWS/issues/137,0,1
+commit:csl-orig@9b576cf,commit,csl-orig,9b576cf,"Scott backlog of 20250114, mw Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/104",0,1
+commit:csl-orig@9b9499b,commit,csl-orig,9b9499b,STC - two pending stray cases of s. v. abbreviations corrected. Close https://github.com/sanskrit-lexicon/csl-correctio…,0,1
+commit:csl-orig@9cc52c9,commit,csl-orig,9cc52c9,BEN: punctuation after greek text fragments. Ref: https://github.com/sanskrit-lexicon/BEN/issues/6,0,1
+commit:csl-orig@9d0cef2,commit,csl-orig,9d0cef2,BHS: English word corrections. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/80,0,1
+commit:csl-orig@9d0f234,commit,csl-orig,9d0f234,close https://github.com/sanskrit-lexicon/csl-corrections/issues/36,0,1
+commit:csl-orig@9d1d397,commit,csl-orig,9d1d397,ap 2 changes. Refer readme_althw_2.txt 'print change' Ref: https://github.com/sanskrit-lexicon/AP90/issues/26,0,1
+commit:csl-orig@9d4c60a,commit,csl-orig,9d4c60a,DC 29 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/280,0,1
+commit:csl-orig@9d65b2a,commit,csl-orig,9d65b2a,DC 21 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/313,0,1
+commit:csl-orig@9d6c17c,commit,csl-orig,9d6c17c,ap90: change non-devanagari hyphenated words at end of line. Ref: https://github.com/sanskrit-lexicon/AP90/issues/7,0,1
+commit:csl-orig@9da0685,commit,csl-orig,9da0685,PWG: Ref1: https://github.com/sanskrit-lexicon/PWG/issues/77#issuecomment-2362846857 Ref2: https://github.com/sanskrit-…,0,1
+commit:csl-orig@9db55ee,commit,csl-orig,9db55ee,BEN LS Hit. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4876406980,0,1
+commit:csl-orig@9dfc9a3,commit,csl-orig,9dfc9a3,IEG AB version incorporation step2a. See https://github.com/sanskrit-lexicon/IEG/issues/1,0,1
+commit:csl-orig@9eacdb1,commit,csl-orig,9eacdb1,DC 18 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/265,0,1
+commit:csl-orig@9f255c0,commit,csl-orig,9f255c0,PW: change_2. Ref: https://github.com/sanskrit-lexicon/PWK/issues/93,0,1
+commit:csl-orig@9fc6ed8,commit,csl-orig,9fc6ed8,INM greek text. Ref: https://github.com/sanskrit-lexicon/INM/issues/4,0,1
+commit:csl-orig@a0a2dd4,commit,csl-orig,a0a2dd4,DC 19 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/310,0,1
+commit:csl-orig@a0b406e,commit,csl-orig,a0b406e,AE changes per https://github.com/sanskrit-lexicon/csl-corrections/issues/75,0,1
+commit:csl-orig@a18a887,commit,csl-orig,a18a887,PW changes per https://github.com/sanskrit-lexicon/PWG/issues/199,0,1
+commit:csl-orig@a339eb3,commit,csl-orig,a339eb3,AP: ap_17.txt (Wed Jun 23 15:39:27 2021) diff_ap_16_17.txt Ref: https://github.com/sanskrit-lexicon/AP/issues/1,0,1
+commit:csl-orig@a340ea4,commit,csl-orig,a340ea4,PW: Revise pw.txt based on temp_pw_6a.txt Ref: https://github.com/sanskrit-lexicon/PWK/issues/88,0,1
+commit:csl-orig@a34eeca,commit,csl-orig,a34eeca,BEN trailing_digits.txt corrections per AB. See https://github.com/sanskrit-lexicon/BEN/issues/18#issuecomment-48931292…,0,1
+commit:csl-orig@a365b8f,commit,csl-orig,a365b8f,md. Misc corrections. Ref: https://github.com/sanskrit-lexicon/MD/issues/8,0,1
+commit:csl-orig@a498fd5,commit,csl-orig,a498fd5,MW typo per https://github.com/sanskrit-lexicon/csl-corrections/issues/208,0,1
+commit:csl-orig@a4a70dc,commit,csl-orig,a4a70dc,DC 14 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/259,0,1
+commit:csl-orig@a4b2854,commit,csl-orig,a4b2854,Homonym cleanup. Ref: https://github.com/sanskrit-lexicon/MWS/issues/131,0,1
+commit:csl-orig@a4d7657,commit,csl-orig,a4d7657,AP corrections per https://github.com/sanskrit-lexicon/csl-corrections/issues/125#issuecomment-4183819710,0,1
+commit:csl-orig@a4dbbe3,commit,csl-orig,a4dbbe3,10 dictionaries change MASCULINE ORDINAL INDICATOR character to DEGREE SIGN. ref: https://github.com/sanskrit-lexicon/C…,0,1
+commit:csl-orig@a53ffd7,commit,csl-orig,a53ffd7,BEN LS Bhag. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4876597282,0,1
+commit:csl-orig@a57627e,commit,csl-orig,a57627e,AP90: {#(X);#} -> ({#X#}); Ref https://github.com/sanskrit-lexicon/AP90/issues/14,0,1
+commit:csl-orig@a62b8b3,commit,csl-orig,a62b8b3,MW: See diff_mw_8b_9_1C.txt at Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/91,0,1
+commit:csl-orig@a63f704,commit,csl-orig,a63f704,PW: remove <e>N codes from metaline. Ref: https://github.com/sanskrit-lexicon/PWK/issues/105,0,1
+commit:csl-orig@a6acbd5,commit,csl-orig,a6acbd5,BOP: final adjustments https://github.com/sanskrit-lexicon/BOP/issues/6,0,1
+commit:csl-orig@a6bb8c5,commit,csl-orig,a6bb8c5,"Major improvements to markup of mw.txt, preparatory to improving the integration of the mw supplement. Ref: https://git…",0,1
+commit:csl-orig@a72db9e,commit,csl-orig,a72db9e,Provided missing periods in n attributes per https://github.com/sanskrit-lexicon/PWG/issues/193,0,1
+commit:csl-orig@a741782,commit,csl-orig,a741782,MW. Further ls cleanup. Ref: https://github.com/sanskrit-lexicon/MWS/issues/136,0,1
+commit:csl-orig@a7657a1,commit,csl-orig,a7657a1,wil: Changes related to scientific name tagging. See #316. Also refer: https://github.com/sanskrit-lexicon/WIL/issues/11,0,1
+commit:csl-orig@a7e3461,commit,csl-orig,a7e3461,"BEN, PWG drohin. Ref: https://github.com/sanskrit-lexicon/PWG/issues/135#issuecomment-2857066545",0,1
+commit:csl-orig@a814205,commit,csl-orig,a814205,till line 30 in https://github.com/sanskrit-lexicon/AP/issues/15 diffs,0,1
+commit:csl-orig@a86e01a,commit,csl-orig,a86e01a,SNP: remove <> and <div n='lb'/> markup. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@a8879c3,commit,csl-orig,a8879c3,Merged <bot> and <s1> like Pinus Devadaru. close https://github.com/sanskrit-lexicon/MWS/issues/193,0,1
+commit:csl-orig@a890c2d,commit,csl-orig,a890c2d,MW: See at corrections_mw_extra1_insert.txt Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/91,0,1
+commit:csl-orig@a8e133f,commit,csl-orig,a8e133f,"Benfey English Corrections, Batch 10. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/17#issuecomment-7…",0,1
+commit:csl-orig@a928b0f,commit,csl-orig,a928b0f,https://github.com/sanskrit-lexicon/csl-devanagari/issues/17,0,1
+commit:csl-orig@a99d54e,commit,csl-orig,a99d54e,MW: more miscellaneous corrections. Ref: https://github.com/sanskrit-lexicon/MWS/issues/137,0,1
+commit:csl-orig@a9a5e76,commit,csl-orig,a9a5e76,BEN LS Utt. Rāmac. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4867825408,0,1
+commit:csl-orig@aaa6ea9,commit,csl-orig,aaa6ea9,DC 06 August 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/340,0,1
+commit:csl-orig@aaebd7f,commit,csl-orig,aaebd7f,MW: Greek and other changes from mw-dev. Ref: https://github.com/sanskrit-lexicon/MWS/issues/153,0,1
+commit:csl-orig@ab27f76,commit,csl-orig,ab27f76,PWG: Ref. https://github.com/sanskrit-lexicon/PWG/issues/74 local version 10,0,1
+commit:csl-orig@ab4ab08,commit,csl-orig,ab4ab08,mci: remove <> and <div n='lb'> line break markup. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@ab4e97f,commit,csl-orig,ab4e97f,MW: abbreviation cleanup. Ref: https://github.com/sanskrit-lexicon/MWS/issues/123,0,1
+commit:csl-orig@ac8dc22,commit,csl-orig,ac8dc22,PWKVN minor typo corrected - Close https://github.com/sanskrit-lexicon/csl-corrections/issues/230,0,1
+commit:csl-orig@ac99bcc,commit,csl-orig,ac99bcc,BEN LS Ragh. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4867563264,0,1
+commit:csl-orig@ad01e8b,commit,csl-orig,ad01e8b,"STC changes ""ṛi"" -> ""ṛ"". See https://github.com/sanskrit-lexicon/AP/issues/7#issuecomment-3956973128",0,1
+commit:csl-orig@ad211d6,commit,csl-orig,ad211d6,close https://github.com/sanskrit-lexicon/VCP/issues/28,0,1
+commit:csl-orig@ad4b858,commit,csl-orig,ad4b858,"MW: corrections (84423, 27372). Ref: https://github.com/sanskrit-lexicon/MWS/issues/121#issuecomment-1167567985",0,1
+commit:csl-orig@ad72c40,commit,csl-orig,ad72c40,https://github.com/sanskrit-lexicon/csl-devanagari/issues/16,0,1
+commit:csl-orig@ad75e96,commit,csl-orig,ad75e96,mw.txt. Normalize or/and entries. Ref: https://github.com/sanskrit-lexicon/MWS/issues/105#issuecomment-812916999,0,1
+commit:csl-orig@adadaf4,commit,csl-orig,adadaf4,AP ˚ headwords till L id 700. See https://github.com/sanskrit-lexicon/AP/issues/17,0,1
+commit:csl-orig@addefb3,commit,csl-orig,addefb3,pwg: candra-bindu + accent => accent + candra-bindu. Ref: https://github.com/sanskrit-lexicon/PWG/issues/43,0,1
+commit:csl-orig@aec92ed,commit,csl-orig,aec92ed,period before comma removed in LS. Close https://github.com/sanskrit-lexicon/PWG/issues/200,0,1
+commit:csl-orig@aed870d,commit,csl-orig,aed870d,AP90: Bold markup added to '1' via: \(¦.*%}\) 1 -> \1 {@1@}. Ref: https://github.com/sanskrit-lexicon/AP90/issues/15,0,1
+commit:csl-orig@af38846,commit,csl-orig,af38846,MW: VIKRAMORVAŚĪ link target Ref: https://github.com/sanskrit-lexicon/MWS/issues/188,0,1
+commit:csl-orig@af48546,commit,csl-orig,af48546,KRM changes of '^' and punctuation changes. Ref: https://github.com/sanskrit-lexicon/COLOGNE/issues/407,0,1
+commit:csl-orig@afabed1,commit,csl-orig,afabed1,sch: link target standardization for 'M.' (manu-smfti). Ref: https://github.com/sanskrit-lexicon/PWG/issues/73,0,1
+commit:csl-orig@afdb4e3,commit,csl-orig,afdb4e3,close https://github.com/sanskrit-lexicon/alternateheadwords/issues/1,0,1
+commit:csl-orig@b054cdf,commit,csl-orig,b054cdf,PW: improve <ab> markup in italic text. Ref: https://github.com/sanskrit-lexicon/PWK/issues/88,0,1
+commit:csl-orig@b056b8f,commit,csl-orig,b056b8f,"CAE English corrections, Batch 3. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/25#issuecomment-74989…",0,1
+commit:csl-orig@b094413,commit,csl-orig,b094413,BUR corrections. Ref https://github.com/sanskrit-lexicon/BUR/issues/3,0,1
+commit:csl-orig@b11e4a9,commit,csl-orig,b11e4a9,MW: See corrections_mw_not_abbrev.txt at Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/91,0,1
+commit:csl-orig@b12d9f2,commit,csl-orig,b12d9f2,PW. Corrections from user. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/18,0,1
+commit:csl-orig@b1cfade,commit,csl-orig,b1cfade,DC 11 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/217,0,1
+commit:csl-orig@b1f02a7,commit,csl-orig,b1f02a7,BEN LS Suśr. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4867682236,0,1
+commit:csl-orig@b207ebf,commit,csl-orig,b207ebf,BEN: Corrections to English. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/17#issuecomment-712383530,0,1
+commit:csl-orig@b219da3,commit,csl-orig,b219da3,MW: 51192. Ref: https://github.com/sanskrit-lexicon/PWG/issues/70#issuecomment-2254862625,0,1
+commit:csl-orig@b2448d4,commit,csl-orig,b2448d4,AP circular references resolved. See https://github.com/sanskrit-lexicon/csl-corrections/issues/186,0,1
+commit:csl-orig@b27f7a6,commit,csl-orig,b27f7a6,"INM: typo change in L=164, Adideva; Ref: https://github.com/sanskrit-lexicon/INM/issues/4",0,1
+commit:csl-orig@b2b99f2,commit,csl-orig,b2b99f2,minor typo corrections for https://github.com/sanskrit-lexicon/AP/issues/28,0,1
+commit:csl-orig@b31e3c7,commit,csl-orig,b31e3c7,INM: split inm.txt into parts. Main part still inm.txt Ref: https://github.com/sanskrit-lexicon/INM/issues/2,0,1
+commit:csl-orig@b37bcd3,commit,csl-orig,b37bcd3,"Benfey English corrections, Batch 8. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/17#issuecomment-72…",0,1
+commit:csl-orig@b3846c4,commit,csl-orig,b3846c4,bhs. Ref: https://github.com/sanskrit-lexicon/BHS/issues/4 - bhs version 1,0,1
+commit:csl-orig@b3be701,commit,csl-orig,b3be701,AE: add printchange to (new) ae.txt Ref: https://github.com/sanskrit-lexicon/ApteES/issues/13,0,1
+commit:csl-orig@b3dc0ce,commit,csl-orig,b3dc0ce,MW: bot markup cleanup. Apply 'suggest_changest.txt'. Ref: https://github.com/sanskrit-lexicon/MWS/issues/110.,0,1
+commit:csl-orig@b42685b,commit,csl-orig,b42685b,MW accent update . see readme_extra.txt. Ref: https://github.com/sanskrit-lexicon/MWS/issues/142,0,1
+commit:csl-orig@b44b29b,commit,csl-orig,b44b29b,cleanup of pwg MBH instances. REF: https://github.com/sanskrit-lexicon/PWG/issues/48#issuecomment-1030412193,0,1
+commit:csl-orig@b454100,commit,csl-orig,b454100,PWG ls fgg step 5. See https://github.com/sanskrit-lexicon/PWG/issues/190,0,1
+commit:csl-orig@b48ee6a,commit,csl-orig,b48ee6a,md: page column corrections. Ref: https://github.com/sanskrit-lexicon/MD/issues/7,0,1
+commit:csl-orig@b4f5ddd,commit,csl-orig,b4f5ddd,close https://github.com/sanskrit-lexicon/csl-devanagari/issues/8,0,1
+commit:csl-orig@b57349e,commit,csl-orig,b57349e,PWG changes per IMr->Ir. See https://github.com/sanskrit-lexicon/AP/issues/7#issuecomment-4148333308,0,1
+commit:csl-orig@b5cdb4d,commit,csl-orig,b5cdb4d,DC 26 Apr 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/184,0,1
+commit:csl-orig@b5f1be1,commit,csl-orig,b5f1be1,MW72 English word corrections. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/60,0,1
+commit:csl-orig@b651036,commit,csl-orig,b651036,MW:110300 Revert cerebralization to cerebralisation. Ref: https://github.com/sanskrit-lexicon/MWS/issues/127,0,1
+commit:csl-orig@b6be40c,commit,csl-orig,b6be40c,https://github.com/sanskrit-lexicon/csl-ldev/pull/14 correction,0,1
+commit:csl-orig@b6c270d,commit,csl-orig,b6c270d,AP: change one 'Ṛv.' to 'Rv.' Ref: https://github.com/sanskrit-lexicon/AP/issues/14,0,1
+commit:csl-orig@b70ec6e,commit,csl-orig,b70ec6e,"Scott backlog of 20251126, vcp Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/102",0,1
+commit:csl-orig@b728184,commit,csl-orig,b728184,AP: changes based on comparisons with AP57_AB_v4a.txt. version ap_0g_10.txt Ref: https://github.com/sanskrit-lexicon/AP…,0,1
+commit:csl-orig@b7297b9,commit,csl-orig,b7297b9,DC 20 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/312,0,1
+commit:csl-orig@b758402,commit,csl-orig,b758402,"PWG. '<ls n=""H. an."">an. ' => '<ls>an. ' Ref: https://github.com/sanskrit-lexicon/PWG/issues/104",0,1
+commit:csl-orig@b7994c2,commit,csl-orig,b7994c2,"Scott backlog of 20251126, ap Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/102",0,1
+commit:csl-orig@b7d7e0c,commit,csl-orig,b7d7e0c,bop. russian and slavonic corrections from Modified.strings.. Ref: https://github.com/sanskrit-lexicon/BOP/issues/5,0,1
+commit:csl-orig@b87422a,commit,csl-orig,b87422a,Sch. markup of raghuvamsa (calcutte). Ref: https://github.com/sanskrit-lexicon/PWG/issues/109,0,1
+commit:csl-orig@b877f84,commit,csl-orig,b877f84,Added compound details for all Lbody. Close https://github.com/sanskrit-lexicon/LRV/issues/28,0,1
+commit:csl-orig@b8959ba,commit,csl-orig,b8959ba,MW: mark rAkshases and Ushases with <ns>' tag. Ref: https://github.com/sanskrit-lexicon/MWS/issues/127,0,1
+commit:csl-orig@b8e8e98,commit,csl-orig,b8e8e98,ap90: English corrections Batch 10. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/20#issuecomment-748…,0,1
+commit:csl-orig@b91472c,commit,csl-orig,b91472c,AP: ap_16.txt (Sat Jun 19 15:44:14 2021) diff_ap_15_16.txt Ref: https://github.com/sanskrit-lexicon/AP/issues/1,0,1
+commit:csl-orig@b91b8f5,commit,csl-orig,b91b8f5,PWG ls fgg step 1. See https://github.com/sanskrit-lexicon/PWG/issues/190,0,1
+commit:csl-orig@b947e0c,commit,csl-orig,b947e0c,"Scott backlog of 20250418, ap90 Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/101",0,1
+commit:csl-orig@b983fc5,commit,csl-orig,b983fc5,close https://github.com/sanskrit-lexicon/csl-corrections/issues/37,0,1
+commit:csl-orig@b9cfb84,commit,csl-orig,b9cfb84,AP - NN improbable cases. See https://github.com/sanskrit-lexicon/csl-corrections/issues/216#issuecomment-4440405053,0,1
+commit:csl-orig@b9dff83,commit,csl-orig,b9dff83,DC 25 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/319,0,1
+commit:csl-orig@ba10fd4,commit,csl-orig,ba10fd4,AP90 replace missing text ({??}). Ref: https://github.com/sanskrit-lexicon/AP90/issues/13,0,1
+commit:csl-orig@baad5ae,commit,csl-orig,baad5ae,Srezw->SrezW. Close https://github.com/sanskrit-lexicon/csl-corrections/issues/247,0,1
+commit:csl-orig@baf5206,commit,csl-orig,baf5206,BUR: abbreviation markup enhanced. Ref: https://github.com/sanskrit-lexicon/BUR/issues/3,0,1
+commit:csl-orig@baf9ede,commit,csl-orig,baf9ede,change_unique_ab Ref: https://github.com/sanskrit-lexicon/MWS/issues/165,0,1
+commit:csl-orig@bb40b10,commit,csl-orig,bb40b10,fix(sch): remove double spaces in content lines [closes csl-devanagari#27],0,1
+commit:csl-orig@bb89bef,commit,csl-orig,bb89bef,BEN: english word corrections. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/79,0,1
+commit:csl-orig@bbaa232,commit,csl-orig,bbaa232,"MCI,MW72: fFxX changes. See https://github.com/sanskrit-lexicon/AP/issues/7#issuecomment-3956973128",0,1
+commit:csl-orig@bbcc3c5,commit,csl-orig,bbcc3c5,BEN LS Ṛt. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4876655037,0,1
+commit:csl-orig@bc01533,commit,csl-orig,bc01533,"MW: 41336, ka. Ref: https://github.com/sanskrit-lexicon/MWS/issues/159#issuecomment-1646847379",0,1
+commit:csl-orig@bc42a08,commit,csl-orig,bc42a08,SCH: apratisaMkrama. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/18,0,1
+commit:csl-orig@bca895c,commit,csl-orig,bca895c,MW: ls abbreviation corrections. Ref: https://github.com/sanskrit-lexicon/MWS/issues/136,0,1
+commit:csl-orig@bd21b33,commit,csl-orig,bd21b33,PWG RAGH ls corrections. See https://github.com/sanskrit-lexicon/PWG/issues/102#issuecomment-2684172174,0,1
+commit:csl-orig@bd7d17f,commit,csl-orig,bd7d17f,close https://github.com/sanskrit-lexicon/PWG/issues/114,0,1
+commit:csl-orig@bda57a7,commit,csl-orig,bda57a7,PWK: CDSL and AB version unified at last! Ref: https://github.com/sanskrit-lexicon/PWK/issues/88,0,1
+commit:csl-orig@bdc5d04,commit,csl-orig,bdc5d04,"edits in AP per https://github.com/sanskrit-lexicon/AP/issues/13""",0,1
+commit:csl-orig@bdc81be,commit,csl-orig,bdc81be,"MD: English word corrections, 2nd round. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/59",0,1
+commit:csl-orig@be2edf5,commit,csl-orig,be2edf5,"BEN LS adhy, d, n, sarg abbreviations brought within LS tags. See https://github.com/sanskrit-lexicon/BEN/issues/22#iss…",0,1
+commit:csl-orig@bea0710,commit,csl-orig,bea0710,"Scott backlog of 20250114, mw/part3 and revised mw/part2 Ref: https://github.com/sanskrit-lexicon/csl-corrections/issue…",0,1
+commit:csl-orig@bf5bfd1,commit,csl-orig,bf5bfd1,PW: bot tags Ref: https://github.com/sanskrit-lexicon/PWK/issues/111,0,1
+commit:csl-orig@bfd9efd,commit,csl-orig,bfd9efd,WIL - incorporating the changes per https://github.com/sanskrit-lexicon/csl-corrections/issues/10#issuecomment-44709483…,0,1
+commit:csl-orig@c0215cb,commit,csl-orig,c0215cb,"MW: See corrections_extra1_not_insert.txt, diff_mw_10_11.txt Ref https://github.com/sanskrit-lexicon/csl-corrections/is…",0,1
+commit:csl-orig@c0411e0,commit,csl-orig,c0411e0,https://github.com/sanskrit-lexicon/csl-corrections/issues/34,0,1
+commit:csl-orig@c138ec0,commit,csl-orig,c138ec0,add Arabic text under 'vidAya'. Ref: https://github.com/sanskrit-lexicon/ArabicInSanskrit/issues/14,0,1
+commit:csl-orig@c182b8a,commit,csl-orig,c182b8a,PW: Revise pw.txt based on temp_pw_14.txt (dhatu) Ref: https://github.com/sanskrit-lexicon/PWK/issues/88,0,1
+commit:csl-orig@c1d04f0,commit,csl-orig,c1d04f0,SCH mbhbomb link target. Ref: https://github.com/sanskrit-lexicon/PWK/issues/84,0,1
+commit:csl-orig@c26faad,commit,csl-orig,c26faad,DC 25 May 2026. Close https://github.com/sanskrit-lexicon/csl-corrections/issues/236,0,1
+commit:csl-orig@c2b8f7e,commit,csl-orig,c2b8f7e,MW: See diff_mw_9_1B_9_2B.txt at Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/91,0,1
+commit:csl-orig@c2cd436,commit,csl-orig,c2cd436,DC 04 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/206,0,1
+commit:csl-orig@c2f5d39,commit,csl-orig,c2f5d39,MW. Two Lithuanian etymology corrections. Ref: https://github.com/sanskrit-lexicon/MWS/issues/79#issuecomment-760601272,0,1
+commit:csl-orig@c2f9424,commit,csl-orig,c2f9424,ap90 corrections (althw_2fix) Ref: https://github.com/sanskrit-lexicon/AP90/issues/26,0,1
+commit:csl-orig@c33a3f3,commit,csl-orig,c33a3f3,DC 28 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/279,0,1
+commit:csl-orig@c3a72a3,commit,csl-orig,c3a72a3,VCP. Ref: https://github.com/sanskrit-lexicon/csl-json/issues/6,0,1
+commit:csl-orig@c3cbf0b,commit,csl-orig,c3cbf0b,PW: local abbreviation 'Nomen Nescio' for 'N. N.' (4) Ref: https://github.com/sanskrit-lexicon/PWK/issues/88#issuecomme…,0,1
+commit:csl-orig@c3d6b30,commit,csl-orig,c3d6b30,"Scott backlog of 20250114, mw/part2 Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/104",0,1
+commit:csl-orig@c3eec18,commit,csl-orig,c3eec18,MW:250321 suzupsa -> suzupsu. Ref: https://github.com/sanskrit-lexicon/MWS/issues/161,0,1
+commit:csl-orig@c464962,commit,csl-orig,c464962,DC 13 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/220,0,1
+commit:csl-orig@c47604b,commit,csl-orig,c47604b,Corrections done. Close https://github.com/sanskrit-lexicon/csl-corrections/issues/141,0,1
+commit:csl-orig@c49a461,commit,csl-orig,c49a461,mw: phase 3 of accent corrections. Ref: https://github.com/sanskrit-lexicon/MWS/issues/141,0,1
+commit:csl-orig@c49ea17,commit,csl-orig,c49ea17,PWG ls fgg step 10. See https://github.com/sanskrit-lexicon/PWG/issues/190,0,1
+commit:csl-orig@c5952e4,commit,csl-orig,c5952e4,Removed Corr. from BEN. See https://github.com/sanskrit-lexicon/BEN/issues/14#issuecomment-4843662167,0,1
+commit:csl-orig@c61a456,commit,csl-orig,c61a456,PWG: improve links to HARIV (Calcutta). Ref: https://github.com/sanskrit-lexicon/PWG/issues/49,0,1
+commit:csl-orig@c64df11,commit,csl-orig,c64df11,DC 17 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/264,0,1
+commit:csl-orig@c6f0ee8,commit,csl-orig,c6f0ee8,MW: See changes_mw_3.txt at Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/91,0,1
+commit:csl-orig@c726170,commit,csl-orig,c726170,BEN LS Page numbers pushed to the end of LS references to avoid breaking their parsing. See https://github.com/sanskrit…,0,1
+commit:csl-orig@c74d4cc,commit,csl-orig,c74d4cc,AP: kANkzitA - See https://github.com/sanskrit-lexicon/csl-corrections/issues/157,0,1
+commit:csl-orig@c7f6fd6,commit,csl-orig,c7f6fd6,MW accent update pages 0400-0499. Ref: https://github.com/sanskrit-lexicon/MWS/issues/142,0,1
+commit:csl-orig@c82dbb5,commit,csl-orig,c82dbb5,INM: Parentheses and italic markup. Ref: https://github.com/sanskrit-lexicon/INM/issues/6,0,1
+commit:csl-orig@c85945d,commit,csl-orig,c85945d,MW: Correct errors in prior commit. Ref: https://github.com/sanskrit-lexicon/MWS/issues/137,0,1
+commit:csl-orig@c85fa1a,commit,csl-orig,c85fa1a,AP90 English Corrections. Batch 13. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/20#issuecomment-752…,0,1
+commit:csl-orig@c88fde2,commit,csl-orig,c88fde2,AP ˚ headwords till L id 500. See https://github.com/sanskrit-lexicon/AP/issues/17,0,1
+commit:csl-orig@c8f2ae1,commit,csl-orig,c8f2ae1,Set up a weekly cronjob for csl-sqlite releases. Close https://github.com/sanskrit-lexicon/csl-app/issues/35,0,1
+commit:csl-orig@c92451c,commit,csl-orig,c92451c,two corrections per https://github.com/sanskrit-lexicon/PWG/issues/102,0,1
+commit:csl-orig@c941bfc,commit,csl-orig,c941bfc,Daily corrections 2026-04-05 installed. close https://github.com/sanskrit-lexicon/csl-corrections/issues/135,0,1
+commit:csl-orig@c9ac6d0,commit,csl-orig,c9ac6d0,Added two missing Sch. <ab> markup. Close https://github.com/sanskrit-lexicon/PWG/issues/35,0,1
+commit:csl-orig@c9f94c2,commit,csl-orig,c9f94c2,"MW: 93176 : Mālav. iv, 1, 2. -> Mālav. iv, 1/2. Ref: https://github.com/sanskrit-lexicon/PWG/issues/149#issuecomment-29…",0,1
+commit:csl-orig@caa3864,commit,csl-orig,caa3864,MW accent update pages 1000-1099. Ref: https://github.com/sanskrit-lexicon/MWS/issues/142,0,1
+commit:csl-orig@cb04aa9,commit,csl-orig,cb04aa9,GST changes per https://github.com/sanskrit-lexicon/csl-corrections/issues/75,0,1
+commit:csl-orig@cb253d8,commit,csl-orig,cb253d8,MCI space around '/' or '//' -- representing a danda. Ref: https://github.com/sanskrit-lexicon/COLOGNE/issues/407,0,1
+commit:csl-orig@cb4ae79,commit,csl-orig,cb4ae79,"PW: misc changes re mbhbomb 'pagerec not found', continue Ref: https://github.com/sanskrit-lexicon/PWK/issues/84",0,1
+commit:csl-orig@cb71528,commit,csl-orig,cb71528,MW: Dhātup. corrections. Ref: https://github.com/sanskrit-lexicon/MWS/issues/126,0,1
+commit:csl-orig@cbd5af3,commit,csl-orig,cbd5af3,bop: Remove <div n='lb'> markup. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@cbf7b3d,commit,csl-orig,cbf7b3d,BEN LS Mālav. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4876737727,0,1
+commit:csl-orig@cc2d199,commit,csl-orig,cc2d199,BEN - add homonym markup as per https://github.com/sanskrit-lexicon/BEN/issues/29#issuecomment-4994618384,0,1
+commit:csl-orig@cc31d64,commit,csl-orig,cc31d64,LAN: Greek text added by @jmigliori. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/22,0,1
+commit:csl-orig@cc9d5d3,commit,csl-orig,cc9d5d3,https://github.com/sanskrit-lexicon/alternateheadwords/issues/7 started,0,1
+commit:csl-orig@cc9e6c4,commit,csl-orig,cc9e6c4,PWG ls changes Paninian references with vArttikas corrected per https://github.com/sanskrit-lexicon/PWG/issues/184#issu…,0,1
+commit:csl-orig@cca1fc4,commit,csl-orig,cca1fc4,AP90: remove <> line-break indicator. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@ccd4740,commit,csl-orig,ccd4740,AP90 English word corrections. Misc additional changes. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues…,0,1
+commit:csl-orig@cce0c80,commit,csl-orig,cce0c80,AP90: move single ending comma of Devanagari text outside of the Devanagari. Ref: https://github.com/sanskrit-lexicon/A…,0,1
+commit:csl-orig@cd05e3b,commit,csl-orig,cd05e3b,BUR: visarga correction. Ref: https://github.com/sanskrit-lexicon/BUR/issues/3#issuecomment-1122711774,0,1
+commit:csl-orig@cd2a72a,commit,csl-orig,cd2a72a,MW minor correction - Close https://github.com/sanskrit-lexicon/csl-corrections/issues/232,0,1
+commit:csl-orig@cd470fc,commit,csl-orig,cd470fc,MW: Correct 'small phi' to 'phi symbol'. Ref: https://github.com/sanskrit-lexicon/MWS/issues/153,0,1
+commit:csl-orig@cd56599,commit,csl-orig,cd56599,change_unique_cdsl Ref: https://github.com/sanskrit-lexicon/MWS/issues/165,0,1
+commit:csl-orig@ce22c34,commit,csl-orig,ce22c34,CAE. English corrections. Batch 2. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/25#issuecomment-7483…,0,1
+commit:csl-orig@cecd350,commit,csl-orig,cecd350,"MW: shortlong headwords, AB revisions, 2 #1639 Ref: https://github.com/sanskrit-lexicon/MWS/issues/164 change_ 5",0,1
+commit:csl-orig@cf341b9,commit,csl-orig,cf341b9,ap90 corrections (althw_2) Ref: https://github.com/sanskrit-lexicon/AP90/issues/26,0,1
+commit:csl-orig@cfc5d37,commit,csl-orig,cfc5d37,MW: misc changes re mbhbomb. Ref: https://github.com/sanskrit-lexicon/PWK/issues/84,0,1
+commit:csl-orig@d0becf0,commit,csl-orig,d0becf0,AP90: nyAya maxim 'headowrds' moved into nyAya entry. Ref: https://github.com/sanskrit-lexicon/AP90/issues/20,0,1
+commit:csl-orig@d12c2be,commit,csl-orig,d12c2be,correction corrections .. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/89,0,1
+commit:csl-orig@d16f6fa,commit,csl-orig,d16f6fa,MW kAruRika supplemental entry amended. Close https://github.com/sanskrit-lexicon/csl-corrections/issues/203,0,1
+commit:csl-orig@d18d2c4,commit,csl-orig,d18d2c4,loGra to loDra. Close https://github.com/sanskrit-lexicon/csl-corrections/issues/146,0,1
+commit:csl-orig@d1bc39a,commit,csl-orig,d1bc39a,BEN LS Indr. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4876751571,0,1
+commit:csl-orig@d1d0a18,commit,csl-orig,d1d0a18,BEN LS Gorr. handled. See https://github.com/sanskrit-lexicon/BEN/issues/21,0,1
+commit:csl-orig@d237351,commit,csl-orig,d237351,mw svarita accent corrections. Ref: https://github.com/sanskrit-lexicon/MWS/issues/141,0,1
+commit:csl-orig@d28a8af,commit,csl-orig,d28a8af,BEN: insert <div n='lb'> at lines starting with '<lang'. This in preparation for removing all <div n='lb'>. Ref https:/…,0,1
+commit:csl-orig@d2e2496,commit,csl-orig,d2e2496,PW: Revise pw.txt based on temp_pw_6.txt Ref: https://github.com/sanskrit-lexicon/PWK/issues/88,0,1
+commit:csl-orig@d360d6e,commit,csl-orig,d360d6e,yat: remove <> markup for line-breaks. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@d3afd64,commit,csl-orig,d3afd64,"Scott backlog of 20251126, shs Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/102",0,1
+commit:csl-orig@d3b8429,commit,csl-orig,d3b8429,fix(skd): correct Sāyaṇa attribution sAyanaH→sAyaRaH at L>22342 (csl-ldev#12),0,1
+commit:csl-orig@d3e3d4b,commit,csl-orig,d3e3d4b,DC 21 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/270,0,1
+commit:csl-orig@d3fd27a,commit,csl-orig,d3fd27a,"AP90 English word corrections, Batches 1-4. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/20#issuecom…",0,1
+commit:csl-orig@d463410,commit,csl-orig,d463410,bhs: update meta2 file. Ref: https://github.com/sanskrit-lexicon/BHS/issues/5,0,1
+commit:csl-orig@d47bac4,commit,csl-orig,d47bac4,"Scott backlog of 20250418, ap Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/101",0,1
+commit:csl-orig@d5243e3,commit,csl-orig,d5243e3,PW: Revise pw.txt based on temp_pw_11.txt Ref: https://github.com/sanskrit-lexicon/PWK/issues/88,0,1
+commit:csl-orig@d524dae,commit,csl-orig,d524dae,AP90: See corrections_ap90.txt at Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/91,0,1
+commit:csl-orig@d534f20,commit,csl-orig,d534f20,"Scott backlog of 20251126, ap/part2 Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/102",0,1
+commit:csl-orig@d56b24d,commit,csl-orig,d56b24d,ACC Devanagari comma issues. See https://github.com/sanskrit-lexicon/csl-corrections/issues/77,0,1
+commit:csl-orig@d59f829,commit,csl-orig,d59f829,"BUR: number-letter, ae. Ref: https://github.com/sanskrit-lexicon/BUR/issues/3",0,1
+commit:csl-orig@d5af53b,commit,csl-orig,d5af53b,pwkvn: (a) Andhrabharati revision. (b) alternate headwords handled similarly to gra dictionary. Ref: https://github.com…,0,1
+commit:csl-orig@d618058,commit,csl-orig,d618058,PWG ls fgg step 9. See https://github.com/sanskrit-lexicon/PWG/issues/190,0,1
+commit:csl-orig@d649aee,commit,csl-orig,d649aee,DC 08 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/294,0,1
+commit:csl-orig@d6f66fa,commit,csl-orig,d6f66fa,DC 17 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/225,0,1
+commit:csl-orig@d71b19c,commit,csl-orig,d71b19c,PWG ls fgg step 6. See https://github.com/sanskrit-lexicon/PWG/issues/190,0,1
+commit:csl-orig@d7a8ede,commit,csl-orig,d7a8ede,BEN LS Vikr. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4876346341,0,1
+commit:csl-orig@d7ae549,commit,csl-orig,d7ae549,PWG ls fgg step 4. See https://github.com/sanskrit-lexicon/PWG/issues/190,0,1
+commit:csl-orig@d81beef,commit,csl-orig,d81beef,MW: See corrections_mw_alpha.AB.comments.txt at Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/91,0,1
+commit:csl-orig@d8269eb,commit,csl-orig,d8269eb,GRA: Add abbreviation markup. Ref: https://github.com/sanskrit-lexicon/GRA/issues/8,0,1
+commit:csl-orig@d847fe3,commit,csl-orig,d847fe3,PWK: 'das.' corrections; a few misc. changes Ref: https://github.com/sanskrit-lexicon/PWK/issues/88,0,1
+commit:csl-orig@d92c3f7,commit,csl-orig,d92c3f7,PW: hwxetra-Lbody conversion Ref: https://github.com/sanskrit-lexicon/COLOGNE/issues/427,0,1
+commit:csl-orig@d96e214,commit,csl-orig,d96e214,PWG RV literary source markup. Ref: https://github.com/sanskrit-lexicon/PWG/issues/38,0,1
+commit:csl-orig@d9a3807,commit,csl-orig,d9a3807,https://github.com/sanskrit-lexicon/VCP/issues/20,0,1
+commit:csl-orig@d9a8fbc,commit,csl-orig,d9a8fbc,PWG: Corrections from Thomas. Ref: https://github.com/sanskrit-lexicon/PWK/issues/100,0,1
+commit:csl-orig@d9d0aa4,commit,csl-orig,d9d0aa4,"Scott backlog of 20250418, mw/part2 Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/101",0,1
+commit:csl-orig@da03460,commit,csl-orig,da03460,DC 31 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/244,0,1
+commit:csl-orig@dab0b02,commit,csl-orig,dab0b02,BEN LS Śāk. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4876509854,0,1
+commit:csl-orig@dae841c,commit,csl-orig,dae841c,"Scott backlog of 20250418, lrv Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/101",0,1
+commit:csl-orig@dbf83b5,commit,csl-orig,dbf83b5,MW: DivyÂv -> Divyâv. Ref: https://github.com/sanskrit-lexicon/MWS/issues/113,0,1
+commit:csl-orig@dc015d5,commit,csl-orig,dc015d5,AP ˚ headwords till L id 1300. See https://github.com/sanskrit-lexicon/AP/issues/17,0,1
+commit:csl-orig@dc533ea,commit,csl-orig,dc533ea,MW: various cleanup changes. Ref: https://github.com/sanskrit-lexicon/MWS/issues/137,0,1
+commit:csl-orig@dcad583,commit,csl-orig,dcad583,MW minor correction. Ref: https://github.com/sanskrit-lexicon/MWS/issues/181,0,1
+commit:csl-orig@dd53614,commit,csl-orig,dd53614,Close https://github.com/sanskrit-lexicon/csl-corrections/issues/266,0,1
+commit:csl-orig@de1e736,commit,csl-orig,de1e736,DC 16 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/224,0,1
+commit:csl-orig@de2701e,commit,csl-orig,de2701e,DC 07 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/252,0,1
+commit:csl-orig@de40d4d,commit,csl-orig,de40d4d,BEN. greek Proofreading Ref: https://github.com/sanskrit-lexicon/BEN/issues/8,0,1
+commit:csl-orig@de5774a,commit,csl-orig,de5774a,AP - print changes for words ending with a and having neuter gender. See https://github.com/sanskrit-lexicon/csl-correc…,0,1
+commit:csl-orig@de8c186,commit,csl-orig,de8c186,DC 09 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/295,0,1
+commit:csl-orig@df2740f,commit,csl-orig,df2740f,DC 02 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/283,0,1
+commit:csl-orig@df7c3b8,commit,csl-orig,df7c3b8,PUI: See corrections_pui.txt at Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/91,0,1
+commit:csl-orig@dfca4c5,commit,csl-orig,dfca4c5,MW: Correct nested ls problem. nikAya Ref: https://github.com/sanskrit-lexicon/MWS/issues/128#issuecomment-1046607668,0,1
+commit:csl-orig@dfe22d3,commit,csl-orig,dfe22d3,DC 15 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/304,0,1
+commit:csl-orig@e02da1b,commit,csl-orig,e02da1b,Add missing Greek to MW72. close https://github.com/sanskrit-lexicon/MW72/issues/5,0,1
+commit:csl-orig@e02f0fe,commit,csl-orig,e02f0fe,PWG: changes re amara_dlc link target. Ref: https://github.com/sanskrit-lexicon/PWG/issues/62#issuecomment-3001259201,0,1
+commit:csl-orig@e058cea,commit,csl-orig,e058cea,DC 15 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/222,0,1
+commit:csl-orig@e0783b2,commit,csl-orig,e0783b2,ap90 corrections (althw_2fix) Ref: https://github.com/sanskrit-lexicon/AP90/issues/26,0,1
+commit:csl-orig@e0c8fec,commit,csl-orig,e0c8fec,BEN LS Kathās. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4867825408,0,1
+commit:csl-orig@e1827d8,commit,csl-orig,e1827d8,AP90: more literary source additions. Ref: https://github.com/sanskrit-lexicon/AP90/issues/24,0,1
+commit:csl-orig@e19ebfd,commit,csl-orig,e19ebfd,3 Scott changes. See https://github.com/sanskrit-lexicon/csl-corrections/issues/92,0,1
+commit:csl-orig@e1f91b5,commit,csl-orig,e1f91b5,AITAREYABRĀHMAṆA (Haug) link target correction Ref: https://github.com/sanskrit-lexicon/PWG/issues/159,0,1
+commit:csl-orig@e23a0f2,commit,csl-orig,e23a0f2,corrected https://github.com/sanskrit-lexicon/PWK/issues/106#issuecomment-1962453212 in MW,0,1
+commit:csl-orig@e24289a,commit,csl-orig,e24289a,"case 3, SUŚR., 1 change, https://github.com/sanskrit-lexicon/PWG/issues/127#issuecomment-2735786007",0,1
+commit:csl-orig@e2a9d2d,commit,csl-orig,e2a9d2d,LRV: edit of lrvheader.xml. Ref: https://github.com/sanskrit-lexicon/LRV/issues/25#issuecomment-2167412951,0,1
+commit:csl-orig@e2fa906,commit,csl-orig,e2fa906,PW: Alternate headwords and other work. Ref: https://github.com/sanskrit-lexicon/PWK/issues/106 Installed temp_pw_9c.txt,0,1
+commit:csl-orig@e32a1f3,commit,csl-orig,e32a1f3,AP90. ';#}' -> '#};'. Ref: https://github.com/sanskrit-lexicon/AP90/issues/14,0,1
+commit:csl-orig@e33dadf,commit,csl-orig,e33dadf,"AP,GRA,GST,IEG,LAN,MW adjustments for printchange consistency. See https://github.com/sanskrit-lexicon/csl-corrections/…",0,1
+commit:csl-orig@e376219,commit,csl-orig,e376219,AP typos per https://github.com/sanskrit-lexicon/csl-corrections/issues/208,0,1
+commit:csl-orig@e3dce40,commit,csl-orig,e3dce40,"Scott backlog of 20251126, pw Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/102",0,1
+commit:csl-orig@e4217c8,commit,csl-orig,e4217c8,close https://github.com/sanskrit-lexicon/csl-ldev/pull/20,0,1
+commit:csl-orig@e42591d,commit,csl-orig,e42591d,DC 29 Apr 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/191,0,1
+commit:csl-orig@e43ed7b,commit,csl-orig,e43ed7b,VCP: Correct missing text. Ref: https://github.com/sanskrit-lexicon/VCP/issues/16,0,1
+commit:csl-orig@e4742e1,commit,csl-orig,e4742e1,DC 10 August 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/353,0,1
+commit:csl-orig@e4824a4,commit,csl-orig,e4824a4,PWG: f2 -> F in slp1. Ref: https://github.com/sanskrit-lexicon/PWG/issues/43#issuecomment-894417696,0,1
+commit:csl-orig@e4ebfb1,commit,csl-orig,e4ebfb1,MW: Bhojpattra -> Bhojpatra. Ref: https://github.com/sanskrit-lexicon/MWS/issues/110#issuecomment-874484360,0,1
+commit:csl-orig@e50892b,commit,csl-orig,e50892b,md:upa correction. Ref: https://github.com/sanskrit-lexicon/MD/issues/11,0,1
+commit:csl-orig@e5817b8,commit,csl-orig,e5817b8,BUR: hwxetra-Lbody conversion. Ref: https://github.com/sanskrit-lexicon/COLOGNE/issues/424,0,1
+commit:csl-orig@e5ec6f6,commit,csl-orig,e5ec6f6,MW: Ref: https://github.com/sanskrit-lexicon/MWS/issues/165#issuecomment-2179293508,0,1
+commit:csl-orig@e610ddd,commit,csl-orig,e610ddd,INM: remove <> and <div n='lb'/> line break markup. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@e66d896,commit,csl-orig,e66d896,PW: markup of Spr. literary sources. Ref: https://github.com/sanskrit-lexicon/PWK/issues/81,0,1
+commit:csl-orig@e68596e,commit,csl-orig,e68596e,"VCP 32768,puzwi. Remove space at 'annAdi nopacayakaraRe'. Ref: https://github.com/sanskrit-lexicon/csl-json/issues/6",0,1
+commit:csl-orig@e7199de,commit,csl-orig,e7199de,PW: Revise pw.txt based on temp_pw_10.txt Ref: https://github.com/sanskrit-lexicon/PWK/issues/88,0,1
+commit:csl-orig@e78673b,commit,csl-orig,e78673b,"Scott backlog of 20250418, mw/part3 Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/101",0,1
+commit:csl-orig@e7a84c0,commit,csl-orig,e7a84c0,Addition of some missing headwords. Close https://github.com/sanskrit-lexicon/AP/issues/20,0,1
+commit:csl-orig@e7b301b,commit,csl-orig,e7b301b,https://github.com/sanskrit-lexicon/csl-ldev/pull/3,0,1
+commit:csl-orig@e833504,commit,csl-orig,e833504,mw: minor ls update. Ref: https://github.com/sanskrit-lexicon/MWS/issues/135,0,1
+commit:csl-orig@e8b3513,commit,csl-orig,e8b3513,ACC ^0 to ˚ - Close https://github.com/sanskrit-lexicon/csl-corrections/issues/177,0,1
+commit:csl-orig@e8c6c58,commit,csl-orig,e8c6c58,https://github.com/sanskrit-lexicon/VCP/issues/28 completed - total 66 valid rbb remain,0,1
+commit:csl-orig@e8cb1b6,commit,csl-orig,e8cb1b6,SKD: hwxetra-Lbody conversion. Ref: https://github.com/sanskrit-lexicon/COLOGNE/issues/431,0,1
+commit:csl-orig@e8f692d,commit,csl-orig,e8f692d,AP90: mostly markup changes. Ref: https://github.com/sanskrit-lexicon/AP90/issues/16#issuecomment-851032361,0,1
+commit:csl-orig@e994234,commit,csl-orig,e994234,DC 30 June 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/281,0,1
+commit:csl-orig@e9c2a8d,commit,csl-orig,e9c2a8d,DC 02 August 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/330,0,1
+commit:csl-orig@ea2f6a0,commit,csl-orig,ea2f6a0,MWE changes per https://github.com/sanskrit-lexicon/csl-corrections/issues/75,0,1
+commit:csl-orig@eb16fd3,commit,csl-orig,eb16fd3,"GRA: 6502, maNgala. enthalten. Ref: https://github.com/sanskrit-lexicon/GRA/issues/16",0,1
+commit:csl-orig@eb43341,commit,csl-orig,eb43341,close https://github.com/sanskrit-lexicon/csl-corrections/issues/68,0,1
+commit:csl-orig@eb70551,commit,csl-orig,eb70551,ae: update ae-meta2.txt; also 1 chg to ae.txt Ref: https://github.com/sanskrit-lexicon/ApteES/issues/14,0,1
+commit:csl-orig@eb93fb7,commit,csl-orig,eb93fb7,BEN LS Johns. Sel. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4876673515,0,1
+commit:csl-orig@ebbd63e,commit,csl-orig,ebbd63e,"inm: Greek in additions/corrections, concord, and preface. Ref: https://github.com/sanskrit-lexicon/INM/issues/9",0,1
+commit:csl-orig@ecada02,commit,csl-orig,ecada02,MW: <ls>Gr.</ls> -> <ab>Gr.</ab> (2). Ref: https://github.com/sanskrit-lexicon/MWS/issues/152,0,1
+commit:csl-orig@ed0dc99,commit,csl-orig,ed0dc99,BEN LS Rām. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4852869211,0,1
+commit:csl-orig@ed1ba5c,commit,csl-orig,ed1ba5c,AP90 English word corrections. Batch 15. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/20#issuecommen…,0,1
+commit:csl-orig@eddc670,commit,csl-orig,eddc670,PWG: M2 = candrabindu. Ref: https://github.com/sanskrit-lexicon/PWG/issues/43,0,1
+commit:csl-orig@ee0cc44,commit,csl-orig,ee0cc44,VCP:6800 AdirAja print change. ref: https://github.com/sanskrit-lexicon/PWG/issues/83#issuecomment-2600731501,0,1
+commit:csl-orig@ee1a012,commit,csl-orig,ee1a012,"apravizwa 7,12,15 Ref: https://github.com/sanskrit-lexicon/PWK/issues/110",0,1
+commit:csl-orig@ee4f019,commit,csl-orig,ee4f019,"Scott backlog of 20250418, mw Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/101",0,1
+commit:csl-orig@ee71c6d,commit,csl-orig,ee71c6d,Ben English Corrections. Batch 4. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/17#issuecomment-72021…,0,1
+commit:csl-orig@eefd86e,commit,csl-orig,eefd86e,DC 12 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/301,0,1
+commit:csl-orig@ef0424a,commit,csl-orig,ef0424a,AE: changes to markup notation. Ref: https://github.com/sanskrit-lexicon/ApteES/issues/12,0,1
+commit:csl-orig@ef0fa38,commit,csl-orig,ef0fa38,close https://github.com/sanskrit-lexicon/csl-devanagari/issues/6,0,1
+commit:csl-orig@ef2732f,commit,csl-orig,ef2732f,AP90 English corrections. Batch 14. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/20,0,1
+commit:csl-orig@ef76ead,commit,csl-orig,ef76ead,PW: Revise pw.txt based on revised temp_pw_9e.txt Ref: https://github.com/sanskrit-lexicon/PWK/issues/88,0,1
+commit:csl-orig@efd0fac,commit,csl-orig,efd0fac,VEI english word corrections. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/67,0,1
+commit:csl-orig@f12c29e,commit,csl-orig,f12c29e,PWG MBH number ls markup enhancement. > Ref: https://github.com/sanskrit-lexicon/PWG/issues/51,0,1
+commit:csl-orig@f1aaded,commit,csl-orig,f1aaded,MW: See corrections_mw_insert.txt at Ref https://github.com/sanskrit-lexicon/csl-corrections/issues/91,0,1
+commit:csl-orig@f1c49fd,commit,csl-orig,f1c49fd,BOP: Greek text (and other languages). Ref: https://github.com/sanskrit-lexicon/BOP/issues/1,0,1
+commit:csl-orig@f1ddcce,commit,csl-orig,f1ddcce,LAN: hw=sic. Ref: https://github.com/sanskrit-lexicon/COLOGNE/issues/407,0,1
+commit:csl-orig@f1f08ba,commit,csl-orig,f1f08ba,LRV and MW corrections per https://github.com/sanskrit-lexicon/csl-corrections/issues/125,0,1
+commit:csl-orig@f21aa3e,commit,csl-orig,f21aa3e,ACC typo correction. See https://github.com/sanskrit-lexicon/ACC/issues/4,0,1
+commit:csl-orig@f26ad87,commit,csl-orig,f26ad87,PW: German word corrections Ref: https://github.com/sanskrit-lexicon/PWK/issues/101,0,1
+commit:csl-orig@f275046,commit,csl-orig,f275046,"Scott backlog of 20251126, mw/part3 Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/111",0,1
+commit:csl-orig@f341425,commit,csl-orig,f341425,INM: italicize the 'only greek word'. Ref: https://github.com/sanskrit-lexicon/INM/issues/4,0,1
+commit:csl-orig@f348398,commit,csl-orig,f348398,"MW: See corrections_response_20241105.txt, diff_mw_14_15.txt Revisions based on comments from @aumsanskrit and @Andhrab…",0,1
+commit:csl-orig@f387a72,commit,csl-orig,f387a72,PE:5949. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/36,0,1
+commit:csl-orig@f3b6f46,commit,csl-orig,f3b6f46,DC 01 October 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/329,0,1
+commit:csl-orig@f3f99c6,commit,csl-orig,f3f99c6,MW accent update pages 0221-0299. Ref: https://github.com/sanskrit-lexicon/MWS/issues/142,0,1
+commit:csl-orig@f440269,commit,csl-orig,f440269,shṭ->ṣṭ global change. See https://github.com/sanskrit-lexicon/csl-corrections/issues/187,0,1
+commit:csl-orig@f4d419f,commit,csl-orig,f4d419f,shs: remove <> line break markup. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@f544ccd,commit,csl-orig,f544ccd,BHS: abbreviation markup revisions. Ref: https://github.com/sanskrit-lexicon/BHS/issues/3,0,1
+commit:csl-orig@f5f3ed2,commit,csl-orig,f5f3ed2,AE English word corrections. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/19#issuecomment-734530676,0,1
+commit:csl-orig@f677a65,commit,csl-orig,f677a65,MW: and/or group standardization. Ref: https://github.com/sanskrit-lexicon/MWS/issues/175,0,1
+commit:csl-orig@f6803b3,commit,csl-orig,f6803b3,close https://github.com/sanskrit-lexicon/csl-corrections/issues/112,0,1
+commit:csl-orig@f6854ae,commit,csl-orig,f6854ae,MW: non-headword shortlong expansion #1639 Ref: https://github.com/sanskrit-lexicon/MWS/issues/164,0,1
+commit:csl-orig@f6c510d,commit,csl-orig,f6c510d,AP90. Regularize Bold text. Ref: https://github.com/sanskrit-lexicon/AP90/issues/16 (Bold text section),0,1
+commit:csl-orig@f6c648f,commit,csl-orig,f6c648f,PWG: PRĀTIŚĀKHYA ls reference improvements. Ref: https://github.com/sanskrit-lexicon/PWG/issues/41,0,1
+commit:csl-orig@f6e1d08,commit,csl-orig,f6e1d08,LAN English word corrections. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/52,0,1
+commit:csl-orig@f6e6b13,commit,csl-orig,f6e6b13,DC 30 May 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/243,0,1
+commit:csl-orig@f7c3302,commit,csl-orig,f7c3302,AP: None entry corrected. See https://github.com/sanskrit-lexicon/AP/issues/25#issuecomment-4366816154,0,1
+commit:csl-orig@f82bddd,commit,csl-orig,f82bddd,AP: changes based on comparisons with AP57_AB_v4a.txt. version 0f Ref: https://github.com/sanskrit-lexicon/AP/issues/8,0,1
+commit:csl-orig@f862235,commit,csl-orig,f862235,DC 11 July 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/300,0,1
+commit:csl-orig@f87f373,commit,csl-orig,f87f373,PWKVN: standardization of links for 'Bhāg. P.' Ref: https://github.com/sanskrit-lexicon/PWK/issues/110,0,1
+commit:csl-orig@f8bee1f,commit,csl-orig,f8bee1f,md. Misc corrections. Ref: https://github.com/sanskrit-lexicon/MD/issues/8,0,1
+commit:csl-orig@f8c6bf7,commit,csl-orig,f8c6bf7,AP90: hwxetra-Lbody conversion. Ref: https://github.com/sanskrit-lexicon/COLOGNE/issues/423,0,1
+commit:csl-orig@f8cae63,commit,csl-orig,f8cae63,BHS: Remove <div n='lb'> line break markup. Ref: https://github.com/sanskrit-lexicon/csl-devanagari/issues/26,0,1
+commit:csl-orig@f8dd2a5,commit,csl-orig,f8dd2a5,MW: roman numerals in Panini references; Ref: https://github.com/sanskrit-lexicon/MWS/issues/120,0,1
+commit:csl-orig@f9769b8,commit,csl-orig,f9769b8,"MW,17436,avadraNga. change hui to b Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/113",0,1
+commit:csl-orig@fa35ab9,commit,csl-orig,fa35ab9,INM English word corrections. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/56,0,1
+commit:csl-orig@fa3d066,commit,csl-orig,fa3d066,BEN LS Nal. adjustments. See https://github.com/sanskrit-lexicon/BEN/issues/16#issuecomment-4876375910,0,1
+commit:csl-orig@fa9663d,commit,csl-orig,fa9663d,MW: corrections from AB.vs.CDSL.greek.text.differences.txt. Ref: https://github.com/sanskrit-lexicon/MWS/issues/153,0,1
+commit:csl-orig@fa98834,commit,csl-orig,fa98834,DC 25 Apr 2026. See https://github.com/sanskrit-lexicon/csl-corrections/issues/179,0,1
+commit:csl-orig@fac2bf7,commit,csl-orig,fac2bf7,AP90 English Corrections. Batch 16. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/20#issuecomment-754…,0,1
+commit:csl-orig@fb7270b,commit,csl-orig,fb7270b,AP ˚ headwords till L id 1500. See https://github.com/sanskrit-lexicon/AP/issues/17,0,1
+commit:csl-orig@fc1320a,commit,csl-orig,fc1320a,"PWG: numeric orphans, 4 Ref: https://github.com/sanskrit-lexicon/PWG/issues/65",0,1
+commit:csl-orig@fc236c3,commit,csl-orig,fc236c3,https://github.com/sanskrit-lexicon/csl-corrections/issues/35,0,1
+commit:csl-orig@fdd965c,commit,csl-orig,fdd965c,sch. + to dagger. Ref: https://github.com/sanskrit-lexicon/PWK/issues/74#issuecomment-925961439,0,1
+commit:csl-orig@fde5483,commit,csl-orig,fde5483,PWG: Minor ls markup revisions. Ref: https://github.com/sanskrit-lexicon/PWG/issues/57,0,1
+commit:csl-orig@fdf4bc4,commit,csl-orig,fdf4bc4,Lan: headword L=3702 (vayas) correction. Ref: https://github.com/sanskrit-lexicon/hwnorm1/issues/18,0,1
+commit:csl-orig@fe4ccea,commit,csl-orig,fe4ccea,MW: Divyāv to Divyâv. Ref: https://github.com/sanskrit-lexicon/MWS/issues/113,0,1
+commit:csl-orig@ff1180e,commit,csl-orig,ff1180e,"MW: vekz, hillolaya. Ref: https://github.com/sanskrit-lexicon/MWS/issues/126#issuecomment-1916078204",0,1
+commit:csl-orig@ff45d63,commit,csl-orig,ff45d63,"MD: abbreviation markup added. Ref: https://github.com/sanskrit-lexicon/MD/issues/11 abbrev1, temp_md_1",0,1
+commit:csl-orig@ff78764,commit,csl-orig,ff78764,Added inline headwords as new headwords. Close https://github.com/sanskrit-lexicon/AP/issues/25,0,1
+commit:csl-orig@ffe4440,commit,csl-orig,ffe4440,"case 2, ŚAT. BR., 4 changes, https://github.com/sanskrit-lexicon/PWG/issues/127#issuecomment-2735779775",0,1
+commit:csl-pywork@046d012,commit,csl-pywork,046d012,See https://github.com/sanskrit-lexicon/csl-orig/issues/2819,0,1
+commit:csl-pywork@0527792,commit,csl-pywork,0527792,make_xml to have change attributes as per https://github.com/sanskrit-lexicon/csl-corrections/issues/87,0,1
+commit:csl-pywork@1fdaf87,commit,csl-pywork,1fdaf87,make_xml.py updated to avoid WARNINGs as noted in https://github.com/sanskrit-lexicon/WIL/issues/15#issuecomment-447794…,0,1
+commit:csl-pywork@2578c29,commit,csl-pywork,2578c29,close https://github.com/sanskrit-lexicon/csl-orig/issues/2814,0,1
+commit:csl-pywork@3636ef3,commit,csl-pywork,3636ef3,BEN abbreviations added. See https://github.com/sanskrit-lexicon/BEN/issues/14,0,1
+commit:csl-pywork@459fd9a,commit,csl-pywork,459fd9a,BEN ab adjustments per https://github.com/sanskrit-lexicon/BEN/issues/14#issuecomment-4843662167,0,1
+commit:csl-pywork@6b76d33,commit,csl-pywork,6b76d33,BOP: https://github.com/sanskrit-lexicon/BOP/issues/6,0,1
+commit:csl-pywork@8353169,commit,csl-pywork,8353169,pwgbib_input edit. Ref: https://github.com/sanskrit-lexicon/PWG/issues/37#issuecomment-845851016,0,1
+commit:csl-pywork@8eb9d64,commit,csl-pywork,8eb9d64,mwauth edit. Ref: https://github.com/sanskrit-lexicon/MWS/issues/136,0,1
+commit:csl-pywork@cc0a501,commit,csl-pywork,cc0a501,fix(cae): add v. abbreviation expansion to caeab_input [closes COLOGNE#331],0,1
+commit:csl-pywork@e082647,commit,csl-pywork,e082647,BEN LS tags list updated. See https://github.com/sanskrit-lexicon/BEN/issues/15,0,1
+commit:csl-pywork@e7aecc4,commit,csl-pywork,e7aecc4,BUR ab update. See https://github.com/sanskrit-lexicon/csl-orig/issues/2803,0,1
+commit:csl-pywork@eb77b78,commit,csl-pywork,eb77b78,PW: Ref: https://github.com/sanskrit-lexicon/PWK/issues/102,0,1
+commit:csl-whitroot@8cc498b,commit,csl-whitroot,8cc498b,list of roots with upasargas. ref: https://github.com/sanskrit-lexicon/PWK/issues/68,0,1
+commit:hwnorm1@00164cc,commit,hwnorm1,00164cc,Revise normalized headwords after many new 'alternate' headwords for pw. Ref: https://github.com/sanskrit-lexicon/PWK/i…,0,1
+commit:hwnorm1@77b7249,commit,hwnorm1,77b7249,change mw headwor suzupsa to suzupsu. Ref: https://github.com/sanskrit-lexicon/MWS/issues/161,0,1
+commit:hwnorm1@806a1ac,commit,hwnorm1,806a1ac,Include FRI dictionary to hwnorm1c Ref: https://github.com/sanskrit-lexicon/csl-apidev/issues/42,0,1
+commit:hwnorm1@e084e88,commit,hwnorm1,e084e88,Append pwkvn to pk. Ref: https://github.com/sanskrit-lexicon/PWK/issues/104,0,1
+commit:sanskrit-lexicon.github.io@90aa476,commit,sanskrit-lexicon.github.io,90aa476,PW IAST corrections. ref: https://github.com/sanskrit-lexicon/CORRECTIONS/issues/419,0,1
+commit:sanskrit-lexicon.github.io@e27e5ef,commit,sanskrit-lexicon.github.io,e27e5ef,verbs1_merge1_1vmw.html. Refer https://github.com/sanskrit-lexicon/MWS/issues/75,0,1
+issue:ACC#4,issue,ACC,4,Exploring significance of <HI> tag,1,0
+issue:AP#1,issue,AP,1,Making AP public,11,0
+issue:AP#10,issue,AP,10,Compound headwords preparation,1,0
+issue:AP#12,issue,AP,12,"AP with compounds, alternate headwords",1,0
+issue:AP#13,issue,AP,13,€ in data - Useful info about class number,1,0
+issue:AP#14,issue,AP,14,Activate link targets - tooltips,4,0
+issue:AP#15,issue,AP,15,Apte compound headwords - scope for diff resolution,1,0
+issue:AP#16,issue,AP,16,Upgrade some more hidden headwords.,1,0
+issue:AP#17,issue,AP,17,One more pattern missing for headword identification,13,0
+issue:AP#19,issue,AP,19,Activate link targets -- identify targets,1,0
+issue:AP#20,issue,AP,20,27 cases where automatic resolution failed,1,0
+issue:AP#23,issue,AP,23,"Pattern ""^.({@{#""",1,0
+issue:AP#24,issue,AP,24,L id ordering issues,1,0
+issue:AP#25,issue,AP,25,AP: inline ({@{#-XXXX#}@}),4,0
+issue:AP#28,issue,AP,28,[markup] ¦ or,2,0
+issue:AP#3,issue,AP,3,AP: 'b'->'v' sanskrit global changes,2,0
+issue:AP#5,issue,AP,5,<s> element inside <ls> element,1,0
+issue:AP#6,issue,AP,6,Tooltips for gender.,1,0
+issue:AP#7,issue,AP,7,"AP global changes, continue.",8,0
+issue:AP#8,issue,AP,8,Study of ap57_AB_v4a,6,0
+issue:AP#9,issue,AP,9,Alternate headwords of main entries.,1,0
+issue:AP90#11,issue,AP90,11,"Markup of literary source references, continued",2,0
+issue:AP90#13,issue,AP90,13,?? missing characters,1,0
+issue:AP90#14,issue,AP90,14,Devanagari markup changes,9,0
+issue:AP90#15,issue,AP90,15,Misc. markup corrections,2,0
+issue:AP90#16,issue,AP90,16,"Misc markup changes, Part 2",5,0
+issue:AP90#20,issue,AP90,20,"nyAya maxims, appendix writers/places",1,0
+issue:AP90#24,issue,AP90,24,Additional literary sources from ap90ab_v2,3,0
+issue:AP90#26,issue,AP90,26,Scott's corrections to ap90,8,0
+issue:AP90#4,issue,AP90,4,Abbreviation Markup,1,0
+issue:AP90#7,issue,AP90,7,Hyphenated non-Devanagari,1,0
+issue:AP90#8,issue,AP90,8,Hyphenated Devanagari at line end,1,0
+issue:ApteES#11,issue,ApteES,11,"Display improvement, continue",1,0
+issue:ApteES#12,issue,ApteES,12,Change of notation,1,0
+issue:ApteES#13,issue,ApteES,13,Transfer printchanges to new ae,1,0
+issue:ApteES#14,issue,ApteES,14,Revise ae-meta2,1,0
+issue:ArabicInSanskrit#14,issue,ArabicInSanskrit,14,additional case arabic in mw72,1,0
+issue:ArabicInSanskrit#15,issue,ArabicInSanskrit,15,Arabic for 'mahall' in MW,1,0
+issue:BEN#14,issue,BEN,14,BEN AB tags study,3,0
+issue:BEN#15,issue,BEN,15,BEN LS study,1,0
+issue:BEN#16,issue,BEN,16,Adjust malformed LS if any,27,0
+issue:BEN#18,issue,BEN,18,[bug] LS questionable literary sources,2,0
+issue:BEN#19,issue,BEN,19,[markup] Make LS consistent with PWG methods,1,0
+issue:BEN#2,issue,BEN,2,Abbreviation markup,1,0
+issue:BEN#20,issue,BEN,20,[bug] non space items after LS,1,0
+issue:BEN#21,issue,BEN,21,[bug] LS Gorr.,1,0
+issue:BEN#22,issue,BEN,22,[bug] Bare digits which may be LS,2,0
+issue:BEN#23,issue,BEN,23,[bug] Fix page number references.,1,0
+issue:BEN#24,issue,BEN,24,[bug] Missing LS references outside ls tag,1,0
+issue:BEN#25,issue,BEN,25,[bug] digits preceded and followed by semicolon,2,0
+issue:BEN#27,issue,BEN,27,Web Display - Tracker for the BEN links,2,0
+issue:BEN#28,issue,BEN,28,[markup] Upgrade sub-headwords to headwords,2,0
+issue:BEN#29,issue,BEN,29,[markup] AB to LEX,2,0
+issue:BEN#5,issue,BEN,5,Mine Andhrabharati's version,9,0
+issue:BEN#6,issue,BEN,6,Greek text,3,0
+issue:BEN#8,issue,BEN,8,Greek text proofreading,2,0
+issue:BHS#1,issue,BHS,1,BHS issues- Andhrabharati,1,0
+issue:BHS#3,issue,BHS,3,words in different languages,2,0
+issue:BHS#4,issue,BHS,4,Tooltip revision,1,0
+issue:BHS#5,issue,BHS,5,meta2 update,1,0
+issue:BOP#1,issue,BOP,1,Greek text,3,0
+issue:BOP#4,issue,BOP,4,Proofread Greek text,1,0
+issue:BOP#5,issue,BOP,5,Proofread Slavonic text,1,0
+issue:BOP#6,issue,BOP,6,Incorporate changes from BOP-Main-L2 file,3,0
+issue:BUR#2,issue,BUR,2,greek text,1,0
+issue:BUR#3,issue,BUR,3,Misc. corrections,5,0
+issue:BUR#4,issue,BUR,4,Proofread Greek text,2,0
+issue:BUR#5,issue,BUR,5,Misc. corrections,2,0
+issue:COLOGNE#153,issue,COLOGNE,153,pdf not rendered on firefox on android,2,0
+issue:COLOGNE#179,issue,COLOGNE,179,multiword headword ends abruptly in some cases,2,0
+issue:COLOGNE#181,issue,COLOGNE,181,SHS - Wrong closure of headword at bracket,1,0
+issue:COLOGNE#254,issue,COLOGNE,254,AP90 - Indentation of subheadwords in compounds,2,0
+issue:COLOGNE#300,issue,COLOGNE,300,Click to load pdf (INM),2,0
+issue:COLOGNE#331,issue,COLOGNE,331,CAE abbreviation error,1,0
+issue:COLOGNE#335,issue,COLOGNE,335,Headword to entry API,1,0
+issue:COLOGNE#369,issue,COLOGNE,369,Change MASCULINE ORDINAL INDICATOR to DEGREE SIGN),1,0
+issue:COLOGNE#370,issue,COLOGNE,370,"File not found: RV. (i, 147, 4);",2,0
+issue:COLOGNE#379,issue,COLOGNE,379,Slow loading of webpages,2,0
+issue:COLOGNE#407,issue,COLOGNE,407,A very peculiar error associated with 'accent' marking preceding a vowel,8,0
+issue:COLOGNE#422,issue,COLOGNE,422,Replacing acc_hwextra with Lbody,1,0
+issue:COLOGNE#423,issue,COLOGNE,423,Replacing ap90_hwextra with Lbody,1,0
+issue:COLOGNE#424,issue,COLOGNE,424,Replacing bur_hwextra with Lbody,1,0
+issue:COLOGNE#425,issue,COLOGNE,425,Replacing cae_hwextra with Lbody,1,0
+issue:COLOGNE#426,issue,COLOGNE,426,Replacing lrv_hwextra with Lbody,2,0
+issue:COLOGNE#427,issue,COLOGNE,427,Replacing pw_hwextra with Lbody,1,0
+issue:COLOGNE#428,issue,COLOGNE,428,Replacing pwkvn_hwextra with Lbody,1,0
+issue:COLOGNE#429,issue,COLOGNE,429,Replacing shs_hwextra with Lbody,1,0
+issue:COLOGNE#430,issue,COLOGNE,430,SHS metaline cleanup,1,0
+issue:COLOGNE#431,issue,COLOGNE,431,Replacing skd_hwextra with Lbody,1,0
+issue:COLOGNE#432,issue,COLOGNE,432,Replacing vcp_hwextra with Lbody,1,0
+issue:COLOGNE#453,issue,COLOGNE,453,Web App for CDSL,1,0
+issue:CORRECTIONS#362,issue,CORRECTIONS,362,Etymology coding in MW,3,0
+issue:CORRECTIONS#419,issue,CORRECTIONS,419,PW IAST corrections,1,0
+issue:CORRECTIONS#434,issue,CORRECTIONS,434,AP90 - Compounds stated twice,1,0
+issue:CORRECTIONS#92,issue,CORRECTIONS,92,Missing data in INM,4,0
+issue:FRI#8,issue,FRI,8,Latin to Cyrillic strings.,1,0
+issue:GRA#15,issue,GRA,15,"pate 570,1—3",1,0
+issue:GRA#16,issue,GRA,16,enthālten -> enthälten,1,0
+issue:GRA#3,issue,GRA,3,AV. links to RV.,1,0
+issue:GRA#32,issue,GRA,32,"CDSL display of AB version, part 3",1,0
+issue:GRA#6,issue,GRA,6,Prǎpositionen -> Präpositionen,1,0
+issue:GRA#8,issue,GRA,8,Grassman Abbreviations Without Tooltips,1,0
+issue:GreekInSanskrit#32,issue,GreekInSanskrit,32,Acknowledgments,1,0
+issue:GreekInSanskrit#34,issue,GreekInSanskrit,34,Greek in SNP,1,0
+issue:GreekInSanskrit#35,issue,GreekInSanskrit,35,"a, t, v, Librae, and γ",1,0
+issue:GreekInSanskrit#37,issue,GreekInSanskrit,37,Greek in BHS dictionary,1,0
+issue:GreekInSanskrit#38,issue,GreekInSanskrit,38,Greek text in GST dictionary,1,0
+issue:GreekInSanskrit#40,issue,GreekInSanskrit,40,Greek text in VEI dictionary,1,0
+issue:IEG#1,issue,IEG,1,Incorporate AB version,5,0
+issue:INM#2,issue,INM,2,Separate inm.txt into parts,1,0
+issue:INM#4,issue,INM,4,Greek text added.,5,0
+issue:INM#5,issue,INM,5,INM widely spaced text,1,0
+issue:INM#6,issue,INM,6,"Punctuation at end of bold, italic",2,0
+issue:INM#7,issue,INM,7,"Remove `<div n=""lb"">`",1,0
+issue:INM#9,issue,INM,9,Greek text remove lang tag,4,0
+issue:LRV#25,issue,LRV,25,LRV headwords not marked as per CDSL style,1,0
+issue:LRV#26,issue,LRV,26,Lbody for LRV,1,0
+issue:LRV#28,issue,LRV,28,LRV Lbody seems to have missed some data,1,0
+issue:MD#10,issue,MD,10,homonym correction,1,0
+issue:MD#11,issue,MD,11,Abbreviation tooltips,5,0
+issue:MD#4,issue,MD,4,Python deva_iast_comp step1,1,0
+issue:MD#5,issue,MD,5,"slp1-iast for L, |, ~ and hiatus (ळ, ळ्ह, ँ)",1,0
+issue:MD#6,issue,MD,6,Python deva_iast_comp step2,2,0
+issue:MD#7,issue,MD,7,pc (page-column) errors in md.txt,1,0
+issue:MD#8,issue,MD,8,More corrections-- iast related etc.,3,0
+issue:MD#9,issue,MD,9,Italicized page errors in md.txt,1,0
+issue:MW72#5,issue_or_pr,MW72,5,,1,0
+issue:MWS#105,issue,MWS,105,"MW supplement fresh look, part 7: missed 'or'/'and' entries",2,0
+issue:MWS#110,issue,MWS,110,bot markup cleanup (1),2,0
+issue:MWS#113,issue,MWS,113,'kâ' -> 'kÂ' : Some systematic conversion error?,2,0
+issue:MWS#116,issue,MWS,116,Arabic coding issue,1,0
+issue:MWS#119,issue,MWS,119,Entries requiring discussion for Etymology tags,1,0
+issue:MWS#120,issue,MWS,120,panini links in mw,2,0
+issue:MWS#121,issue,MWS,121,Capital letter words,3,0
+issue:MWS#122,issue,MWS,122,Delete 'unneeded' entries,1,0
+issue:MWS#123,issue,MWS,123,MW ab tag cleanup,1,0
+issue:MWS#126,issue,MWS,126,"Links to Dhātup. xix, 74",4,0
+issue:MWS#127,issue,MWS,127,non-english mw words,3,0
+issue:MWS#128,issue,MWS,128,nikāya lost,2,0
+issue:MWS#130,issue,MWS,130,Links wrongly rendered due to space between the digits,1,0
+issue:MWS#131,issue,MWS,131,Consistency in <hom> tagging,1,0
+issue:MWS#132,issue,MWS,132,About 6800 missing ¦ (Broken Vertical bar) in the L-entries,1,0
+issue:MWS#134,issue,MWS,134,RV references without the RV -- AND general<ls> cleanup,1,0
+issue:MWS#135,issue,MWS,135,Corrections in lsextract_mw.txt,5,0
+issue:MWS#136,issue,MWS,136,Further <ls> cleanup,5,0
+issue:MWS#137,issue,MWS,137,Miscellaneous corrections,5,0
+issue:MWS#141,issue,MWS,141,MW accent correction,6,0
+issue:MWS#142,issue,MWS,142,"MWS accent correction, continue phase 3",15,0
+issue:MWS#149,issue_or_pr,MWS,149,,2,0
+issue:MWS#152,issue,MWS,152,"Should the <ls>Gr.</ls> link to Monier Williams's own Grammar book, instead of Whitney's Grammar?",1,0
+issue:MWS#153,issue,MWS,153,Greek text review,5,0
+issue:MWS#158,issue,MWS,158,Whitney Roots twice? 34.37 case,1,0
+issue:MWS#159,issue,MWS,159,Gram. 54 Link to Whitney Sanskrit Grammar,2,0
+issue:MWS#161,issue,MWS,161,सुषुप्स question,2,0
+issue:MWS#164,issue,MWS,164,recoding shortlong,5,0
+issue:MWS#165,issue,MWS,165,k1-k2 discrepancies,5,0
+issue:MWS#166,issue,MWS,166,dot corrections,2,0
+issue:MWS#167,issue,MWS,167,Some stray errors in mw data,1,0
+issue:MWS#171,issue,MWS,171,Hierarchy placement of supplement entries,3,0
+issue:MWS#175,issue,MWS,175,Standardize group entries,1,0
+issue:MWS#181,issue,MWS,181,"Grassmanizing and/or groups, continued",1,0
+issue:MWS#182,issue,MWS,182,Standardizing ls markup in MW (BhP),1,0
+issue:MWS#188,issue,MWS,188,"VIKRAMORVAŚĪ link target, MW",1,0
+issue:MWS#190,issue,MWS,190,"missing mw Headwords: ""mīḍhu"" and ""mīḻhú""",1,0
+issue:MWS#193,issue,MWS,193,Pinus Devadāru,1,0
+issue:MWS#51,issue,MWS,51,2008 vs. 2018 <bot> markup cleanup,1,0
+issue:MWS#61,issue,MWS,61,printed book page does not display PDF page in Firefox,2,0
+issue:MWS#66,issue,MWS,66,No space after dot (inf.with),1,0
+issue:MWS#75,issue,MWS,75,verbs01,1,0
+issue:MWS#79,issue,MWS,79,Lithuanian words IAST,1,0
+issue:MWS#86,issue,MWS,86,&c. Abbreviation,2,0
+issue:MWS#89,issue,MWS,89,Full set of Greek words in MW99,1,0
+issue:MWS#96,issue,MWS,96,"MW supplement fresh look, part 3",1,0
+issue:PD#31,pr,PD,31,"chore: root restructure — front_matter/, docs/, scripts/ (grill-ruled, 31-10-2026)",2,0
+issue:PUI#1,issue,PUI,1,Modern IAST for PUI >= 6 occurrences,1,0
+issue:PUI#3,issue,PUI,3,Improbable ngrams,1,0
+issue:PWG#102,issue,PWG,102,RAGHUVAṂŚA trial to identify missing ls entries,3,0
+issue:PWG#104,issue,PWG,104,16148 : H. [HEMACANDRA'S ABHIDHĀNACINTĀMAṆI] Bohtlingk: pp. 18-305 (pdf pages),2,0
+issue:PWG#109,issue,PWG,109,RAGH (Calcutta edition),1,0
+issue:PWG#113,issue,PWG,113,Medini missing literary sources,1,0
+issue:PWG#114,issue,PWG,114,Trikandashesha missing references,2,0
+issue:PWG#117,issue,PWG,117,Abhidhānacintāmaṇipariśiṣṭa (śeṣa) of Hemacandra missing references,1,0
+issue:PWG#127,issue,PWG,127,LS tags having irregular resolution in existing pwg.txt,6,0
+issue:PWG#135,issue,PWG,135,RĀJATARAṄGIṆĪ link target,1,0
+issue:PWG#137,issue,PWG,137,NĀRADA PAÑCARĀTRA,1,0
+issue:PWG#143,issue,PWG,143,BHAṬṬIKĀVYA (Calcutta edition) link target,1,0
+issue:PWG#145,issue,PWG,145,"KĀTYĀYANA'S ŚRAUTASŪTRĀṆI, 2 parameter references",1,0
+issue:PWG#148,issue,PWG,148,BHARTṚHARI link target,1,0
+issue:PWG#149,issue,PWG,149,MĀLAVIKĀGNIMITRA link target,3,0
+issue:PWG#159,issue,PWG,159,AITAREYABRĀHMAṆA,2,0
+issue:PWG#165,issue,PWG,165,Could not find headword sTA in dictionary PWG,1,0
+issue:PWG#170,issue,PWG,170,References inconsistent with link target: 'ŚAT. BR.',2,0
+issue:PWG#171,issue,PWG,171,Few corrections in pwg text,1,0
+issue:PWG#184,issue,PWG,184,overlapping parentheses and tags,2,0
+issue:PWG#189,issue,PWG,189,[markup] Pending to fill LS n attributes,1,0
+issue:PWG#190,issue,PWG,190,[markup] fg and fgg,10,0
+issue:PWG#193,issue,PWG,193,[markup] ls n not having period at the end,2,0
+issue:PWG#195,issue,PWG,195,display problem with abot tag,1,0
+issue:PWG#196,issue,PWG,196,[bug] blank ls tags,1,0
+issue:PWG#197,issue,PWG,197,[bug] space before n attribute ending,1,0
+issue:PWG#198,issue,PWG,198,"[bug] ' ,"">' in ls tags",1,0
+issue:PWG#199,issue,PWG,199,[bug] ṚV. PRĀT. unusual links,3,0
+issue:PWG#200,issue,PWG,200,[bug] ls tags having comma after a period,1,0
+issue:PWG#251,pr,PWG,251,"docs: repoint PD comparison-report deep link (PD root restructure, PR sanskrit-lexicon/PD#31)",0,1
+issue:PWG#34,issue,PWG,34,Hyphens vs. em dashes vs. en dashes,1,0
+issue:PWG#35,issue,PWG,35,Sch. missing markup,2,0
+issue:PWG#37,issue,PWG,37,Cologne Additions to PWG,1,0
+issue:PWG#38,issue,PWG,38,LS markup for ṚV.,1,0
+issue:PWG#41,issue,PWG,41,Prātiśākhya ls references,1,0
+issue:PWG#43,issue,PWG,43,M2 and f2 in SLP1 encoding of Devanagari,3,0
+issue:PWG#45,issue,PWG,45,ls corrections for Spr. (II),2,0
+issue:PWG#47,issue,PWG,47,<ls>? -> <ls>,1,0
+issue:PWG#48,issue,PWG,48,Links to MBH Calcutta edition,1,0
+issue:PWG#49,issue,PWG,49,HarivaMSa links via MBH Calcutta,1,0
+issue:PWG#5,issue,PWG,5,Rare Accent Coding Issues (ढ्य१ः॒᳠),1,0
+issue:PWG#51,issue,PWG,51,PWG ls markup,5,0
+issue:PWG#55,issue,PWG,55,greek text refinements,1,0
+issue:PWG#57,issue,PWG,57,Ramayana link markup in pwg,4,0
+issue:PWG#62,issue,PWG,62,Amarakosha markup,2,0
+issue:PWG#64,issue,PWG,64,PWG ls markup: handle 'unknown',1,0
+issue:PWG#65,issue,PWG,65,PWG ls markup: numeric orphans,9,0
+issue:PWG#67,issue,PWG,67,German word corrections,1,0
+issue:PWG#69,issue,PWG,69,Verz. D. Oxf. H. links,1,0
+issue:PWG#70,issue,PWG,70,katha-sarit-sagara link target,2,0
+issue:PWG#71,issue,PWG,71,Standardization of pwg links for KATHĀS.,1,0
+issue:PWG#73,issue,PWG,73,Manu-smfti link target,1,0
+issue:PWG#74,issue,PWG,74,Standardization of pwg links for 'M.' (Manu),4,0
+issue:PWG#76,issue,PWG,76,"VN missing pages, continued",1,0
+issue:PWG#77,issue,PWG,77,Remove gratuitous spaces in ls,3,0
+issue:PWG#81,issue,PWG,81,BHĀGAVATAPURĀṆA link target,3,0
+issue:PWG#83,issue,PWG,83,BHĀGAVATAPURĀṆA link target problems,2,0
+issue:PWK#100,issue,PWK,100,Thomas random corrections,2,0
+issue:PWK#101,issue,PWK,101,Malten corrections (German words/bot tags),2,0
+issue:PWK#102,issue,PWK,102,"pw revisions based on AB version(s), continued",3,0
+issue:PWK#103,issue,PWK,103,"pwkvn revisions, based on AB version(s)",1,0
+issue:PWK#104,issue,PWK,104,appending pwkvn to pwk,2,0
+issue:PWK#105,issue,PWK,105,Malten headword classifications,1,0
+issue:PWK#106,issue,PWK,106,Alternate headwords for pw,3,0
+issue:PWK#109,issue,PWK,109,BHĀGAVATAPURĀṆA PW literary source markup,2,0
+issue:PWK#110,issue,PWK,110,BHĀGAVATAPURĀṆA PWKVN literary source markup,2,0
+issue:PWK#111,issue,PWK,111,Bot tags,1,0
+issue:PWK#155,pr,PWK,155,"docs: repoint PD comparison-report deep link (PD root restructure, PR sanskrit-lexicon/PD#31)",0,1
+issue:PWK#68,issue,PWK,68,verbs01a,1,0
+issue:PWK#72,issue,PWK,72,PW(K) corrections-1: Andhrabharati,2,0
+issue:PWK#74,issue,PWK,74,PWK-VN Schmidt preparation,3,0
+issue:PWK#77,issue,PWK,77,PWKVN3 vs Schmidt,1,0
+issue:PWK#79,issue,PWK,79,PWK ls corrections,4,0
+issue:PWK#81,issue,PWK,81,links to BOESP,1,0
+issue:PWK#84,issue,PWK,84,MBH Bombay edition links,7,0
+issue:PWK#86,issue,PWK,86,PWKVN,1,0
+issue:PWK#87,issue,PWK,87,PWKVN althws editing,2,0
+issue:PWK#88,issue,PWK,88,unmarked abbreviations,19,0
+issue:PWK#89,issue,PWK,89,"Small error in ""[Page...]"" marking",1,0
+issue:PWK#90,issue,PWK,90,Gorresio Ramayana links,1,0
+issue:PWK#91,issue,PWK,91,remove sanskrit italics,1,0
+issue:PWK#92,issue,PWK,92,parenthetical headwords,1,0
+issue:PWK#93,issue,PWK,93,Chrestomathy ls markup,3,0
+issue:PWK#95,issue,PWK,95,"Fresh Look, starting with `<is>` tag",1,0
+issue:SCH#10,issue,SCH,10,BHĀGAVATAPURĀṆA SCH literary source markup,1,0
+issue:SCH#110,issue_or_pr,SCH,110,,1,0
+issue:SCH#7,issue,SCH,7,greek text,1,0
+issue:SCH#8,issue,SCH,8,ls markup,2,0
+issue:SKD#14,issue,SKD,14,High-resolution scans used by Thomas Malten for digitization,3,0
+issue:SKD#15,issue,SKD,15,Metaline <pc> not containing the column data,1,0
+issue:SKD#9,issue,SKD,9,vcp-skd comparison,1,0
+issue:VCP#16,issue,VCP,16,Correction of {??} missing text in vcp.txt,1,0
+issue:VCP#20,issue,VCP,20,pUrbb vs. pUrvv,1,0
+issue:VCP#28,issue,VCP,28,pending 'rbb' in vcp.txt,3,0
+issue:WIL#11,issue,WIL,11,Botanical names,1,0
+issue:WIL#15,issue,WIL,15,WIL improvement with AB data,2,0
+issue:alternateheadwords#1,issue,alternateheadwords,1,Sole entry in BEN,1,0
+issue:alternateheadwords#7,issue,alternateheadwords,7,AP90 alternate headwords,2,0
+issue:csl-apidev#106,pr,csl-apidev,106,fix(perf): font-display:swap on live webfont CSS (H1523 / COLOGNE#379),0,1
+issue:csl-apidev#171,pr,csl-apidev,171,fix(H5543): harden app.js response-to-innerHTML sinks (textContent render policy + sanitizer at the entry sink),4,0
+issue:csl-apidev#42,issue,csl-apidev,42,FRI lacking in simple,1,0
+issue:csl-apidev#86,pr,csl-apidev,86,fix(basicadjust): never emit rv00.* RV links (COLOGNE#370 twin),0,1
+issue:csl-apidev#87,pr,csl-apidev,87,"fix(basicadjust): tooltip bare &c. as et cetera (MWS#86, H1523)",0,1
+issue:csl-apidev#88,pr,csl-apidev,88,fix(servepdf): clarify PDF fallback link wording (COLOGNE#300),0,1
+issue:csl-apidev#90,pr,csl-apidev,90,fix(ap90): indent parenthetical compound continuations (COLOGNE#254),0,1
+issue:csl-apidev#91,pr,csl-apidev,91,fix(stc): rejoin split s. + v. abbreviation (csl-orig#2821),0,1
+issue:csl-apidev#93,pr,csl-apidev,93,"fix(servepdf): always-visible open-PDF link (COLOGNE#153, MWS#61)",0,2
+issue:csl-app#35,issue,csl-app,35,Data update architecture,1,0
+issue:csl-atlas#231,pr,csl-atlas,231,SPEC-4: siglum fold-rule fix + curated-table integration,1,0
+issue:csl-corrections#10,issue,csl-corrections,10,WIL separating genders,1,0
+issue:csl-corrections#101,issue,csl-corrections,101,"Scott backlog of 20250418, continue",11,0
+issue:csl-corrections#102,issue,csl-corrections,102,Scott backlog of 20251126,10,0
+issue:csl-corrections#104,issue,csl-corrections,104,Scott backlog of 20250114,8,0
+issue:csl-corrections#107,issue,csl-corrections,107,"Scott backlog of 20250418, AP, Case 302, 2374,antya",1,0
+issue:csl-corrections#109,issue,csl-corrections,109,"Scott backlog of 20250418, AP, Case 571, L=3041, hw=apeta",1,0
+issue:csl-corrections#111,issue,csl-corrections,111,"Scott backlog of 20251126, MW, for Dhaval",2,0
+issue:csl-corrections#112,issue,csl-corrections,112,"Scott backlog of 20250418, AP Case 331,2396, annam",1,0
+issue:csl-corrections#113,issue,csl-corrections,113,avadraNga -- group and sup example,2,0
+issue:csl-corrections#119,issue,csl-corrections,119,Sanskrit Questions for Andhrabharati (Part-7),1,0
+issue:csl-corrections#125,issue,csl-corrections,125,20260402 batch updates,3,0
+issue:csl-corrections#132,issue,csl-corrections,132,Corrections for the day 20260403,1,0
+issue:csl-corrections#133,issue,csl-corrections,133,AP : 11717 - How to handle intermixed definitions for dictionaries which have parsed compound words,1,0
+issue:csl-corrections#134,issue,csl-corrections,134,MW : 41381 - How to handle dissociated siblings?,1,0
+issue:csl-corrections#135,issue,csl-corrections,135,Daily Corrections - 2026-04-05,1,0
+issue:csl-corrections#140,issue,csl-corrections,140,Daily Corrections - 2026-04-06,1,0
+issue:csl-corrections#141,issue,csl-corrections,141,Daily Corrections - 2026-04-07,1,0
+issue:csl-corrections#145,issue,csl-corrections,145,AP:11816.004 - Correction pending as feminine is not separate,1,0
+issue:csl-corrections#146,issue,csl-corrections,146,loGra - loDra,1,0
+issue:csl-corrections#151,issue,csl-corrections,151,AP: 11860 - kAkatindukA / kAkatinduka?,1,0
+issue:csl-corrections#153,issue,csl-corrections,153,Daily Corrections - 2026-04-15,1,0
+issue:csl-corrections#154,issue,csl-corrections,154,Daily Corrections - 2026-04-16,1,0
+issue:csl-corrections#155,issue,csl-corrections,155,Daily Corrections - 2026-04-17,1,0
+issue:csl-corrections#157,issue,csl-corrections,157,AP:11885 kANkzitA,1,0
+issue:csl-corrections#158,issue,csl-corrections,158,SHS:9163,1,0
+issue:csl-corrections#160,issue,csl-corrections,160,AP: 7028 AntarAgArika,1,0
+issue:csl-corrections#161,issue,csl-corrections,161,AP: 8687 uttaraNga -raH,1,0
+issue:csl-corrections#162,issue,csl-corrections,162,AP:31757 SalAwu - duH,1,0
+issue:csl-corrections#163,issue,csl-corrections,163,AP:33435 sanAtana-taH,1,0
+issue:csl-corrections#17,issue,csl-corrections,17,BEN English Errors,10,0
+issue:csl-corrections#171,issue,csl-corrections,171,MW:47715 kAnIyasa,1,0
+issue:csl-corrections#174,issue,csl-corrections,174,AP: a n. -> a m.,1,0
+issue:csl-corrections#176,issue,csl-corrections,176,AP: Manual examination of improbable patterns of gender,2,0
+issue:csl-corrections#177,issue,csl-corrections,177,ACC : Degree sign instead of ^0,1,0
+issue:csl-corrections#179,issue,csl-corrections,179,Daily Corrections - 2026-04-25,1,0
+issue:csl-corrections#18,issue,csl-corrections,18,PW and other corrections,2,0
+issue:csl-corrections#181,issue,csl-corrections,181,STC: s. v. abbreviation not handled,1,0
+issue:csl-corrections#184,issue,csl-corrections,184,Daily Corrections - 2026-04-26,1,0
+issue:csl-corrections#185,issue,csl-corrections,185,MW: vow abbreviation applied wrongly,3,0
+issue:csl-corrections#186,issue,csl-corrections,186,AP: circular references,1,0
+issue:csl-corrections#187,issue,csl-corrections,187,Daily Corrections - 2026-04-27,2,0
+issue:csl-corrections#189,issue,csl-corrections,189,AE: Unable to locate one print change,1,0
+issue:csl-corrections#19,issue,csl-corrections,19,AE English word errors,1,0
+issue:csl-corrections#190,issue,csl-corrections,190,Daily Corrections - 2026-04-28,1,0
+issue:csl-corrections#191,issue,csl-corrections,191,Daily Corrections - 2026-04-29,1,0
+issue:csl-corrections#193,issue,csl-corrections,193,AP: Blank space alert,1,0
+issue:csl-corrections#194,issue,csl-corrections,194,AP: vaidehi,1,0
+issue:csl-corrections#196,issue,csl-corrections,196,AP: A followed by adjective,1,0
+issue:csl-corrections#20,issue,csl-corrections,20,AP90 English word errors,15,0
+issue:csl-corrections#200,issue,csl-corrections,200,AP: cArvAkamatam missing definition,1,0
+issue:csl-corrections#203,issue,csl-corrections,203,MW - Supplemental entries - how to amend,1,0
+issue:csl-corrections#204,issue,csl-corrections,204,Daily Corrections - 2026-05-02,4,0
+issue:csl-corrections#205,issue,csl-corrections,205,Daily Corrections - 2026-05-03,1,0
+issue:csl-corrections#206,issue,csl-corrections,206,Daily Corrections - 2026-05-04,1,0
+issue:csl-corrections#207,issue,csl-corrections,207,AP: vimAtrA,1,0
+issue:csl-corrections#208,issue,csl-corrections,208,Daily Corrections - 2026-05-05,3,0
+issue:csl-corrections#209,issue,csl-corrections,209,Daily Corrections - 2026-05-06,1,0
+issue:csl-corrections#210,issue,csl-corrections,210,Daily Corrections - 2026-05-07,2,0
+issue:csl-corrections#211,issue,csl-corrections,211,Daily Corrections - 2026-05-08,1,0
+issue:csl-corrections#216,issue,csl-corrections,216,Daily Corrections - 2026-05-10,2,0
+issue:csl-corrections#217,issue_or_pr,csl-corrections,217,,1,0
+issue:csl-corrections#218,issue_or_pr,csl-corrections,218,,1,0
+issue:csl-corrections#22,issue,csl-corrections,22,Greek in Lanman,1,0
+issue:csl-corrections#220,issue_or_pr,csl-corrections,220,,1,0
+issue:csl-corrections#221,issue_or_pr,csl-corrections,221,,1,0
+issue:csl-corrections#222,issue_or_pr,csl-corrections,222,,1,0
+issue:csl-corrections#224,issue,csl-corrections,224,Daily Corrections - 2026-05-16,1,0
+issue:csl-corrections#225,issue,csl-corrections,225,Daily Corrections - 2026-05-17,1,0
+issue:csl-corrections#226,issue,csl-corrections,226,Daily Corrections - 2026-05-18,1,0
+issue:csl-corrections#227,issue,csl-corrections,227,Daily Corrections - 2026-05-19,1,0
+issue:csl-corrections#228,issue,csl-corrections,228,VCP: UrdDa -> UrdDva?,2,0
+issue:csl-corrections#229,issue,csl-corrections,229,Daily Corrections - 2026-05-20,1,0
+issue:csl-corrections#230,issue,csl-corrections,230,PWKVN some minor error,1,0
+issue:csl-corrections#232,issue,csl-corrections,232,MW:50032 kAzWaBakzaRa,1,0
+issue:csl-corrections#233,issue,csl-corrections,233,Daily Corrections - 2026-05-22,1,0
+issue:csl-corrections#235,issue,csl-corrections,235,Daily Corrections - 2026-05-24,1,0
+issue:csl-corrections#236,issue,csl-corrections,236,Daily Corrections - 2026-05-25,1,0
+issue:csl-corrections#237,issue,csl-corrections,237,Daily Corrections - 2026-05-26,1,0
+issue:csl-corrections#238,issue,csl-corrections,238,Daily Corrections - 2026-05-27,1,0
+issue:csl-corrections#240,issue,csl-corrections,240,Daily Corrections - 2026-05-28,1,0
+issue:csl-corrections#242,issue,csl-corrections,242,Daily Corrections - 2026-05-29,1,0
+issue:csl-corrections#243,issue,csl-corrections,243,Daily Corrections - 2026-05-30,1,0
+issue:csl-corrections#244,issue,csl-corrections,244,Daily Corrections - 2026-05-31,1,0
+issue:csl-corrections#245,issue,csl-corrections,245,Daily Corrections - 2026-06-01,1,0
+issue:csl-corrections#247,issue,csl-corrections,247,[bug] Srezw -> SrezW globally,1,0
+issue:csl-corrections#249,issue,csl-corrections,249,Daily Corrections - 2026-06-04,1,0
+issue:csl-corrections#25,issue,csl-corrections,25,"CAE, English Corrections",6,0
+issue:csl-corrections#250,issue,csl-corrections,250,Daily Corrections - 2026-06-05,1,0
+issue:csl-corrections#252,issue,csl-corrections,252,Daily Corrections - 2026-06-07,1,0
+issue:csl-corrections#253,issue,csl-corrections,253,Daily Corrections - 2026-06-08,1,0
+issue:csl-corrections#255,issue,csl-corrections,255,Daily Corrections - 2026-06-10,1,0
+issue:csl-corrections#258,issue,csl-corrections,258,Daily Corrections - 2026-06-13,1,0
+issue:csl-corrections#259,issue,csl-corrections,259,Daily Corrections - 2026-06-14,1,0
+issue:csl-corrections#261,issue,csl-corrections,261,Daily Corrections - 2026-06-15,1,0
+issue:csl-corrections#263,issue,csl-corrections,263,Daily Corrections - 2026-06-16,1,0
+issue:csl-corrections#264,issue,csl-corrections,264,Daily Corrections - 2026-06-17,1,0
+issue:csl-corrections#265,issue,csl-corrections,265,[question] SHS:9800,2,0
+issue:csl-corrections#266,issue,csl-corrections,266,[question] AP:12357.03,1,0
+issue:csl-corrections#268,issue,csl-corrections,268,Daily Corrections - 2026-06-19,1,0
+issue:csl-corrections#270,issue,csl-corrections,270,Daily Corrections - 2026-06-21,1,0
+issue:csl-corrections#272,issue,csl-corrections,272,Daily Corrections - 2026-06-22,1,0
+issue:csl-corrections#273,issue,csl-corrections,273,Daily Corrections - 2026-06-23,1,0
+issue:csl-corrections#274,issue,csl-corrections,274,Daily Corrections - 2026-06-24,1,0
+issue:csl-corrections#275,issue,csl-corrections,275,Daily Corrections - 2026-06-25,1,0
+issue:csl-corrections#276,issue,csl-corrections,276,Daily Corrections - 2026-06-26,1,0
+issue:csl-corrections#278,issue,csl-corrections,278,Daily Corrections - 2026-06-27,1,0
+issue:csl-corrections#279,issue,csl-corrections,279,Daily Corrections - 2026-06-28,1,0
+issue:csl-corrections#280,issue,csl-corrections,280,Daily Corrections - 2026-06-29,1,0
+issue:csl-corrections#281,issue,csl-corrections,281,Daily Corrections - 2026-06-30,1,0
+issue:csl-corrections#282,issue,csl-corrections,282,Daily Corrections - 2026-07-01,1,0
+issue:csl-corrections#283,issue,csl-corrections,283,Daily Corrections - 2026-07-02,1,0
+issue:csl-corrections#285,issue,csl-corrections,285,Daily Corrections - 2026-07-03,1,0
+issue:csl-corrections#286,issue,csl-corrections,286,Daily Corrections - 2026-07-04,1,0
+issue:csl-corrections#288,issue,csl-corrections,288,Daily Corrections - 2026-07-05,1,0
+issue:csl-corrections#29,issue,csl-corrections,29,Accidental conversion of tch -> kS in BOR,1,0
+issue:csl-corrections#292,issue,csl-corrections,292,Daily Corrections - 2026-07-07,1,0
+issue:csl-corrections#294,issue,csl-corrections,294,Daily Corrections - 2026-07-08,1,0
+issue:csl-corrections#295,issue,csl-corrections,295,Daily Corrections - 2026-07-09,1,0
+issue:csl-corrections#298,issue,csl-corrections,298,Daily Corrections - 2026-07-10,1,0
+issue:csl-corrections#30,issue,csl-corrections,30,MW english errors,1,0
+issue:csl-corrections#300,issue,csl-corrections,300,Daily Corrections - 2026-07-11,1,0
+issue:csl-corrections#301,issue,csl-corrections,301,Daily Corrections - 2026-07-12,1,0
+issue:csl-corrections#303,issue,csl-corrections,303,Daily Corrections - 2026-07-14,1,0
+issue:csl-corrections#304,issue,csl-corrections,304,Daily Corrections - 2026-07-15,1,0
+issue:csl-corrections#305,issue,csl-corrections,305,Daily Corrections - 2026-07-16,1,0
+issue:csl-corrections#306,issue,csl-corrections,306,Daily Corrections - 2026-07-17,1,0
+issue:csl-corrections#309,issue,csl-corrections,309,Daily Corrections - 2026-07-18,1,0
+issue:csl-corrections#310,issue,csl-corrections,310,Daily Corrections - 2026-07-19,1,0
+issue:csl-corrections#312,issue,csl-corrections,312,Daily Corrections - 2026-07-20,1,0
+issue:csl-corrections#313,issue,csl-corrections,313,Daily Corrections - 2026-07-21,1,0
+issue:csl-corrections#314,issue,csl-corrections,314,Daily Corrections - 2026-07-22,1,0
+issue:csl-corrections#315,issue,csl-corrections,315,Daily Corrections - 2026-07-23,1,0
+issue:csl-corrections#318,issue,csl-corrections,318,Daily Corrections - 2026-07-24,1,0
+issue:csl-corrections#319,issue,csl-corrections,319,Daily Corrections - 2026-07-25,1,0
+issue:csl-corrections#320,issue,csl-corrections,320,Daily Corrections - 2026-07-26,1,0
+issue:csl-corrections#321,issue,csl-corrections,321,Daily Corrections - 2026-07-27,1,0
+issue:csl-corrections#322,issue,csl-corrections,322,Daily Corrections - 2026-07-28,1,0
+issue:csl-corrections#324,issue,csl-corrections,324,Daily Corrections - 2026-07-29,1,0
+issue:csl-corrections#325,issue,csl-corrections,325,Daily Corrections - 2026-07-30,1,0
+issue:csl-corrections#329,issue,csl-corrections,329,Daily Corrections - 2026-08-01,1,0
+issue:csl-corrections#33,issue,csl-corrections,33,abnormending 1 letter errors,1,0
+issue:csl-corrections#330,issue,csl-corrections,330,Daily Corrections - 2026-08-02,1,0
+issue:csl-corrections#334,issue,csl-corrections,334,Daily Corrections - 2026-08-03,1,0
+issue:csl-corrections#34,issue,csl-corrections,34,abnormending 2 letter ending errors,1,0
+issue:csl-corrections#340,issue,csl-corrections,340,Daily Corrections - 2026-08-06,1,0
+issue:csl-corrections#342,issue,csl-corrections,342,Daily Corrections - 2026-08-07,1,0
+issue:csl-corrections#347,issue,csl-corrections,347,H756 · 11-07-2026 — G13: AP90 sarpis duplicate --Comp. correction queued (CORRECTIONS#434),0,1
+issue:csl-corrections#35,issue,csl-corrections,35,PE - a rare error,2,0
+issue:csl-corrections#350,issue,csl-corrections,350,Daily Corrections - 2026-08-08,1,0
+issue:csl-corrections#353,issue,csl-corrections,353,Daily Corrections - 2026-08-10,1,0
+issue:csl-corrections#36,issue,csl-corrections,36,abnormending 2_3 errors,1,0
+issue:csl-corrections#37,issue,csl-corrections,37,abnormending 2_4 errors,1,0
+issue:csl-corrections#39,issue,csl-corrections,39,abnormending 2_6 errors,1,0
+issue:csl-corrections#40,issue,csl-corrections,40,abnormending 2_7 errors,1,0
+issue:csl-corrections#42,issue,csl-corrections,42,AE English Corrections,1,0
+issue:csl-corrections#44,issue,csl-corrections,44,PUI space in footnote,1,0
+issue:csl-corrections#48,issue,csl-corrections,48,"ap90 english word corrections, take 2",2,0
+issue:csl-corrections#49,issue,csl-corrections,49,acc english errors,1,0
+issue:csl-corrections#50,issue,csl-corrections,50,gst english corrections,1,0
+issue:csl-corrections#51,issue,csl-corrections,51,"IEG, English word corrections",1,0
+issue:csl-corrections#52,issue,csl-corrections,52,LAN English word corrections,1,0
+issue:csl-corrections#53,issue,csl-corrections,53,BOR English word corrections,1,0
+issue:csl-corrections#56,issue,csl-corrections,56,INM English word corrections.,1,0
+issue:csl-corrections#57,issue,csl-corrections,57,MCI English word errors,1,0
+issue:csl-corrections#58,issue,csl-corrections,58,cátuḥcṛṅga -> cátuḥçṛṅga GRA,1,0
+issue:csl-corrections#59,issue,csl-corrections,59,"MD English error, 2nd pass",1,0
+issue:csl-corrections#60,issue,csl-corrections,60,mw72 english word error,1,0
+issue:csl-corrections#61,issue,csl-corrections,61,mwe english word error,1,0
+issue:csl-corrections#62,issue,csl-corrections,62,PGN English word corrections,1,0
+issue:csl-corrections#63,issue,csl-corrections,63,SNP English word corrections,1,0
+issue:csl-corrections#64,issue,csl-corrections,64,SHS English word errors,1,0
+issue:csl-corrections#66,issue,csl-corrections,66,WIL English word corrections,1,0
+issue:csl-corrections#67,issue,csl-corrections,67,VEI english word corrections,2,0
+issue:csl-corrections#68,issue,csl-corrections,68,GiMR:YAT,1,0
+issue:csl-corrections#70,issue,csl-corrections,70,budDism v/s buddhism,1,0
+issue:csl-corrections#71,issue,csl-corrections,71,औ in Lanman - question,1,0
+issue:csl-corrections#73,issue,csl-corrections,73,YAT English word corrections,1,0
+issue:csl-corrections#74,issue,csl-corrections,74,metr. abbreviation in MW,1,0
+issue:csl-corrections#75,issue,csl-corrections,75,"comma, period etc outside Devanagari scope",12,0
+issue:csl-corrections#76,issue,csl-corrections,76,YAT ?? case,1,0
+issue:csl-corrections#77,issue,csl-corrections,77,ACC Devanagari scoping issues,2,0
+issue:csl-corrections#79,issue,csl-corrections,79,BEN English word corrections,1,0
+issue:csl-corrections#80,issue,csl-corrections,80,BHS English word corrections,1,0
+issue:csl-corrections#87,issue,csl-corrections,87,How can we use the printchange files?,2,0
+issue:csl-corrections#89,issue,csl-corrections,89,Some user corrections skipped entering the cdsl texts,1,0
+issue:csl-corrections#91,issue,csl-corrections,91,Another backlog of user corrections.,27,0
+issue:csl-corrections#92,issue,csl-corrections,92,Scott backlog of 2025-01-14,1,0
+issue:csl-devanagari#10,issue,csl-devanagari,10,BOR diff,1,0
+issue:csl-devanagari#16,issue,csl-devanagari,16,PW diff,4,0
+issue:csl-devanagari#17,issue,csl-devanagari,17,PWG diff,1,0
+issue:csl-devanagari#26,issue,csl-devanagari,26,"Line markers for ""body portion""",31,0
+issue:csl-devanagari#27,issue,csl-devanagari,27,SCH issues,1,0
+issue:csl-devanagari#32,issue,csl-devanagari,32,BEN Study,1,0
+issue:csl-devanagari#33,issue,csl-devanagari,33,Correction work based on #32,1,0
+issue:csl-devanagari#34,issue,csl-devanagari,34,INM Study,2,0
+issue:csl-devanagari#36,issue,csl-devanagari,36,PE non-Skt entries,2,0
+issue:csl-devanagari#39,issue,csl-devanagari,39,BOP study-1,1,0
+issue:csl-devanagari#6,issue,csl-devanagari,6,AP90 diff,1,0
+issue:csl-devanagari#8,issue,csl-devanagari,8,BEN diff 2,1,0
+issue:csl-devanagari#9,issue,csl-devanagari,9,BHS diff,1,0
+issue:csl-inflect#35,issue,csl-inflect,35,XSS: web/main.js renders raw XHR responses into innerHTML (pattern fix: csl-apidev#171),0,1
+issue:csl-json#6,issue,csl-json,6,Fixes in Vachaspatyam,2,0
+issue:csl-kale#11,issue,csl-kale,11,XSS: disp/main.js renders raw XHR response into innerHTML (pattern fix: csl-apidev#171),0,1
+issue:csl-ldev#1,pr,csl-ldev,1,Update 16386.txt,1,0
+issue:csl-ldev#12,issue,csl-ldev,12,कल्पद्रुमे सायनः सायणीक्रियताम्।,1,0
+issue:csl-ldev#13,pr,csl-ldev,13,Update 20899.txt,1,0
+issue:csl-ldev#14,pr,csl-ldev,14,Update 21405.txt,1,0
+issue:csl-ldev#15,pr,csl-ldev,15,Update 28196.txt,1,0
+issue:csl-ldev#20,pr,csl-ldev,20,Update 42399.txt,1,0
+issue:csl-ldev#21,pr,csl-ldev,21,Update 10174.txt,1,0
+issue:csl-ldev#3,pr,csl-ldev,3,Update 12531.txt,2,0
+issue:csl-orig#1239,issue,csl-orig,1239,YAT - corrections regarding 'oM',1,0
+issue:csl-orig#1240,issue,csl-orig,1240,VCP - corrections regarding 'oM',1,0
+issue:csl-orig#1880,issue,csl-orig,1880,mw:193155,1,0
+issue:csl-orig#207,issue,csl-orig,207,BUR: misc changes,1,0
+issue:csl-orig#224,issue,csl-orig,224,"skd:8663, etc. (kamma -> karmma)",1,0
+issue:csl-orig#272,issue,csl-orig,272,VCP: bamUva -> baBUva,1,0
+issue:csl-orig#2754,issue,csl-orig,2754,PW: praC 210562,1,0
+issue:csl-orig#2803,issue,csl-orig,2803,BUR - primitivt abbreviation,1,0
+issue:csl-orig#2806,issue,csl-orig,2806,BUR - poëme or poème,1,0
+issue:csl-orig#2813,issue,csl-orig,2813,GRA: 8516,1,0
+issue:csl-orig#2814,issue,csl-orig,2814,BUR - Identify five places where abbreviation is not correctly expanded,1,0
+issue:csl-orig#2819,issue,csl-orig,2819,STC - opt. abbreviation,1,0
+issue:csl-orig#2821,issue,csl-orig,2821,STC - s.v. not properly linked,2,0
+issue:csl-orig#2863,pr,csl-orig,2863,"ap90: move parens outside SLP1 markup (AP90#14, 14 residual instances)",0,1
+issue:csl-orig#2866,pr,csl-orig,2866,fix(inm): restore truncated headword (COLOGNE#179),0,1
+issue:csl-orig#2881,issue,csl-orig,2881,[feature] single interface for online requests,2,0
+issue:csl-orig#435,pr,csl-orig,435,https://github.com/sanskrit-lexicon/csl-corrections/issues/35 closed,0,1
+issue:csl-orig#612,issue,csl-orig,612,INM a print error?,1,0
+issue:csl-orig#632,issue,csl-orig,632,PWG prefix data issues,1,0
+issue:csl-orig#799,issue,csl-orig,799,bur:12994,1,0
+issue:csl-orig#90,issue,csl-orig,90,mw:106052,1,0
+issue:csl-orig#97,issue,csl-orig,97,vcp:36708,1,0
+issue:csl-pywork#32,issue,csl-pywork,32,one.dtd: pe tag in pe dictionary,1,0
+issue:csl-pywork#50,issue,csl-pywork,50,hw.py: tolerate a leading UTF-8 BOM in source files (init_entries Error 2),1,0
+issue:csl-pywork#68,pr,csl-pywork,68,"feat: Python 3 driver for redo_xampp_selective.sh (csl-pywork#53, AR1)",1,0
+issue:csl-westergaard#10,issue,csl-westergaard,10,XSS: disp/main.js renders raw XHR response into innerHTML (pattern fix: csl-apidev#171),0,1
+issue:csl-whitroot#9,issue,csl-whitroot,9,XSS: disp/main.js renders raw XHR response into innerHTML (pattern fix: csl-apidev#171),0,1
+issue:hwnorm1#18,issue,hwnorm1,18,a blank headword in LAN in sanhw1.txt,1,0
+issue:hwnorm1#21,issue,hwnorm1,21,"Completing the paper's §TODO conventions — takārānta (validated vs your महत् split), sakārānta, rephānta: computed per-…",1,0
