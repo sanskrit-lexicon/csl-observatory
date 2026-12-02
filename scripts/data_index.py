@@ -11,7 +11,6 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 
-
 ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "observatory" / "site" / "src" / "data"
 OUT = DATA_DIR / "data_index.csv"
@@ -293,6 +292,22 @@ CATALOG: dict[str, Entry] = {
         "head branch, agent body-marker boolean — the input to scripts/agent_lane.py.",
         "Live-fetched at build time, so it may run ahead of issues.csv (weekly snapshot); "
         "row-count differences vs issues.csv PR rows are new PRs, not schema drift.",
+    ),
+    "org_reference_graph_nodes.csv": Entry(
+        "github snapshot",
+        "scripts/org_reference_graph.py",
+        "Part 4.5 cross-repo reference graph nodes (repos, issues/PRs, commits) with in/out-degree "
+        "(dataset csl-obs/org-reference-graph@1.0.0).",
+        "Extracted from commit messages and issue/PR titles only; issue bodies are absent from "
+        "the offline snapshot and <ls> dictionary citations are explicitly excluded.",
+    ),
+    "org_reference_graph_edges.csv": Entry(
+        "github snapshot",
+        "scripts/org_reference_graph.py",
+        "Part 4.5 directed cross-repo issue/PR reference edges (org/repo#N and GitHub URL mentions) "
+        "between distinct sanskrit-lexicon repositories.",
+        "Commit messages supply the majority of edges (971/989); <ls> tags are stripped before "
+        "matching so lexical citations never appear as GitHub references.",
     ),
     "obs_q_annual.csv": Entry(
         "correction sustainability",
