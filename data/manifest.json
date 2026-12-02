@@ -1,9 +1,9 @@
 {
   "snapshot_date": "2026-11",
-  "transformed_at": "2026-11-16T10:39:19.028524",
+  "transformed_at": "2026-11-30T12:56:08.296145",
   "files": {
-    "issues.csv": 7585,
-    "commits.csv": 13942,
+    "issues.csv": 7634,
+    "commits.csv": 14003,
     "repos.csv": 77,
     "contributors.csv": 286,
     "timeseries_monthly.csv": 1717,
