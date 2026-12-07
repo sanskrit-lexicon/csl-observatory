@@ -35,6 +35,7 @@ ACC,33,build(deps): bump actions/checkout from 5.1.0 to 7.0.1,closed,2026-10-26T
 ACC,34,build(deps): bump actions/setup-python from 6.3.0 to 7.1.0,closed,2026-10-26T05:24:20Z,2026-10-26T05:35:48Z,dependabot[bot],dependencies|github_actions,,0,PR
 ACC,35,"add SECURITY.md (security policy, org contact)",closed,2026-10-26T17:01:55Z,2026-10-26T22:50:42Z,gasyoun,,,0,PR
 ACC,36,"docs(README): truth-pass 05-11-2026 — contributor counts, Created-date fix, as-of bump",closed,2026-11-04T21:09:31Z,2026-11-04T21:15:03Z,gasyoun,,,0,PR
+ACC,37,docs(ai-state): add canonical .ai_state.md session journal,closed,2026-12-01T13:07:56Z,2026-12-01T13:52:49Z,gasyoun,,,0,PR
 AMAR,1,Gender information for meanings in nAnArthavarga,open,2024-01-30T04:54:08Z,,drdhaval2785,markup|medium,Structured Data,9,issue
 AMAR,2,build(deps): bump dependabot/fetch-metadata from 2 to 3,closed,2026-06-14T04:52:07Z,2026-06-14T04:52:29Z,dependabot[bot],dependencies|github_actions,,0,PR
 AMAR,3,Add SEO/UX landing page for GitHub Pages,closed,2026-07-01T05:30:11Z,2026-07-01T05:33:41Z,gasyoun,,,0,PR
@@ -277,6 +278,7 @@ BEN,40,add changelog duplicate-entry guard (CI),closed,2026-10-24T16:04:28Z,2026
 BEN,41,Bump actions/checkout from 5.1.0 to 7.0.1,closed,2026-10-26T05:20:56Z,2026-10-26T05:34:48Z,dependabot[bot],dependencies|github_actions,,0,PR
 BEN,42,Bump actions/setup-python from 6.3.0 to 7.1.0,closed,2026-10-26T05:21:10Z,2026-10-26T05:27:08Z,dependabot[bot],dependencies|github_actions,,0,PR
 BEN,43,"add SECURITY.md (security policy, org contact)",closed,2026-10-26T17:02:01Z,2026-10-26T23:39:35Z,gasyoun,,,0,PR
+BEN,44,docs(ai-state): add canonical .ai_state.md session journal,closed,2026-12-01T13:08:04Z,2026-12-01T13:53:02Z,gasyoun,,,0,PR
 BHS,1,BHS issues- Andhrabharati,closed,2021-10-12T13:05:12Z,2023-08-09T17:57:35Z,Andhrabharati,minor|text-correction,Digitization Quality,43,issue
 BHS,2,Semantic line breaks ,open,2023-08-08T02:02:22Z,,funderburkjim,enhancement|markup|minor,Structured Data,5,issue
 BHS,3,words in different languages,closed,2023-08-09T18:21:37Z,2023-08-22T17:23:11Z,funderburkjim,enhancement|markup|minor,Structured Data,39,issue
@@ -887,17 +889,17 @@ COLOGNE,473,fix(ci): CodeQL triggers on main (H1522 / H1245),closed,2026-07-23T0
 COLOGNE,474,add changelog duplicate-entry guard (CI),closed,2026-07-29T18:13:49Z,2026-07-29T21:05:42Z,gasyoun,,,0,PR
 COLOGNE,475,H260 · 06-07-2026 — Roll out `/cologne-pages-landing` to all dictionary repos missing the SEO landing page,closed,2026-08-08T12:42:07Z,2026-08-08T12:42:10Z,gasyoun,handoff,,1,issue
 COLOGNE,476,H506 · 10-07-2026 — Author a detailed operator manual for COLOGNE,closed,2026-08-08T13:24:45Z,2026-08-08T13:24:47Z,gasyoun,handoff,,1,issue
-COLOGNE,477,H3484 — Execute ratified COLOGNE tooling-cleanup dispositions (464 rows × 6 buckets),open,2026-08-25T08:25:38Z,,gasyoun,handoff,,0,issue
+COLOGNE,477,H3484 — Execute ratified COLOGNE tooling-cleanup dispositions (464 rows × 6 buckets),closed,2026-08-25T08:25:38Z,2026-12-02T06:34:29Z,gasyoun,handoff,,1,issue
 COLOGNE,478,H3484 — Execute ratified COLOGNE tooling-cleanup dispositions (464 rows × 6 buckets),closed,2026-08-25T08:29:09Z,2026-08-25T09:50:10Z,gasyoun,handoff,,1,issue
 COLOGNE,479,cleanup: Approve cleanup taxonomy schema and inventory workflow,closed,2026-08-25T09:18:10Z,2026-08-25T09:18:40Z,gasyoun,cleanup|governance|approval,,1,issue
-COLOGNE,480,cleanup: Mark generated reports and document regeneration commands,open,2026-08-25T09:18:13Z,,gasyoun,Documentation|cleanup|generated,,0,issue
-COLOGNE,481,cleanup: Preserve issue workspaces as archival by default,open,2026-08-25T09:18:16Z,,gasyoun,cleanup|archival|issues,,0,issue
-COLOGNE,482,cleanup: Package and test active core scripts,open,2026-08-25T09:18:19Z,,gasyoun,cleanup|testing|active-core,,0,issue
-COLOGNE,483,cleanup: Consolidate transliteration into one maintained source,open,2026-08-25T09:18:22Z,,gasyoun,cleanup|transliteration|architecture,,0,issue
-COLOGNE,484,cleanup: Decide port-or-retire policy for Python 2 and legacy scripts,open,2026-08-25T09:18:26Z,,gasyoun,cleanup|python2|legacy,,0,issue
-COLOGNE,485,cleanup: Promote or sunset prototypes,open,2026-08-25T09:18:29Z,,gasyoun,cleanup|prototype|decision,,0,issue
-COLOGNE,486,cleanup: Harden operational setup and download workflows,open,2026-08-25T09:18:32Z,,gasyoun,cleanup|ops|security,,0,issue
-COLOGNE,487,cleanup: Assign owners for reference and governance material,open,2026-08-25T09:18:36Z,,gasyoun,cleanup|docs|ownership,,0,issue
+COLOGNE,480,cleanup: Mark generated reports and document regeneration commands,closed,2026-08-25T09:18:13Z,2026-11-30T14:58:11Z,gasyoun,Documentation|cleanup|generated,,0,issue
+COLOGNE,481,cleanup: Preserve issue workspaces as archival by default,closed,2026-08-25T09:18:16Z,2026-11-30T20:25:58Z,gasyoun,cleanup|archival|issues,,0,issue
+COLOGNE,482,cleanup: Package and test active core scripts,closed,2026-08-25T09:18:19Z,2026-11-30T14:28:14Z,gasyoun,cleanup|testing|active-core,,0,issue
+COLOGNE,483,cleanup: Consolidate transliteration into one maintained source,closed,2026-08-25T09:18:22Z,2026-11-30T14:48:43Z,gasyoun,cleanup|transliteration|architecture,,0,issue
+COLOGNE,484,cleanup: Decide port-or-retire policy for Python 2 and legacy scripts,closed,2026-08-25T09:18:26Z,2026-11-30T15:03:06Z,gasyoun,cleanup|python2|legacy,,0,issue
+COLOGNE,485,cleanup: Promote or sunset prototypes,closed,2026-08-25T09:18:29Z,2026-12-02T06:28:45Z,gasyoun,cleanup|prototype|decision,,0,issue
+COLOGNE,486,cleanup: Harden operational setup and download workflows,closed,2026-08-25T09:18:32Z,2026-11-30T16:44:43Z,gasyoun,cleanup|ops|security,,0,issue
+COLOGNE,487,cleanup: Assign owners for reference and governance material,closed,2026-08-25T09:18:36Z,2026-12-01T18:46:00Z,gasyoun,cleanup|docs|ownership,,0,issue
 COLOGNE,488,cleanup: fill ratified human_decision for all 464 taxonomy rows (H3484),closed,2026-08-25T09:26:30Z,2026-08-25T09:50:09Z,gasyoun,,,0,PR
 COLOGNE,489,enhancements/code/dictionary_init.sh: quoting and cd guard,closed,2026-09-15T05:48:53Z,2026-09-15T06:17:56Z,gasyoun,,,0,PR
 COLOGNE,490,H5991: TOOLING_MANUAL monthly verification refresh (04-10-2026),closed,2026-10-04T17:22:00Z,2026-10-04T17:22:10Z,gasyoun,,,0,PR
@@ -908,6 +910,20 @@ COLOGNE,494,"add SECURITY.md (security policy, org contact)",closed,2026-10-26T1
 COLOGNE,495,"docs(README): truth-pass 05-11-2026 — live issue counts, refreshed taxonomy exhibit (485 proposals)",closed,2026-11-04T21:07:15Z,2026-11-04T21:15:09Z,gasyoun,,,0,PR
 COLOGNE,496,Guard cd against failure at 3 sites (shellcheck SC2164),closed,2026-11-07T05:15:23Z,2026-11-07T05:15:26Z,gasyoun,,,0,PR
 COLOGNE,497,Pending Cologne-host asks — prioritized (one place to comment),open,2026-11-13T08:21:46Z,,gasyoun,coordination,,1,issue
+COLOGNE,498,test(#482): golden + CLI coverage for active-core scripts,closed,2026-11-30T14:26:41Z,2026-11-30T14:28:12Z,gasyoun,,,0,PR
+COLOGNE,499,docs: refresh .ai_state.md after cleanup slice #482,closed,2026-11-30T14:37:18Z,2026-11-30T14:39:10Z,gasyoun,,,0,PR
+COLOGNE,500,fix(#483): consolidate transliteration; fail loudly on missing FSM XML,closed,2026-11-30T14:45:50Z,2026-11-30T14:48:41Z,gasyoun,,,0,PR
+COLOGNE,501,docs(#480): mark generated reports and document regeneration commands,closed,2026-11-30T14:50:47Z,2026-11-30T14:58:09Z,gasyoun,,,0,PR
+COLOGNE,502,fix(#484): port StarDict exporter to Python 3; retire unneeded py2 scripts,closed,2026-11-30T14:56:45Z,2026-11-30T15:03:05Z,gasyoun,,,0,PR
+COLOGNE,503,"fix(#486): harden ops setup, download verification, and batch wrappers",closed,2026-11-30T16:36:11Z,2026-11-30T16:44:40Z,gasyoun,,,0,PR
+COLOGNE,504,docs(#481): preserve archival issue workspaces and add provenance guard,closed,2026-11-30T20:24:06Z,2026-11-30T20:25:54Z,gasyoun,,,0,PR
+COLOGNE,505,docs(#481): add archival workspaces inventory and 270-row parity test,closed,2026-11-30T20:41:18Z,2026-12-01T17:20:54Z,gasyoun,,,0,PR
+COLOGNE,506,"docs(#487): assign reference, inventory, and governance ownership",closed,2026-12-01T18:20:04Z,2026-12-01T18:45:58Z,gasyoun,,,0,PR
+COLOGNE,507,fix(updateByLine): reject line 0 + nightly bug hunt report 02.12.2026,closed,2026-12-02T00:04:41Z,2026-12-02T00:06:02Z,gasyoun,,,0,PR
+COLOGNE,508,docs(#485): sunset prototypes and add disposition guard,closed,2026-12-02T06:14:38Z,2026-12-02T06:28:43Z,gasyoun,,,0,PR
+COLOGNE,509,feat: extract cologne_tools package and add script inventory,closed,2026-12-02T07:08:02Z,2026-12-02T07:21:07Z,gasyoun,,,0,PR
+COLOGNE,510,fix: resolve bug-hunt MEDIUM/LOW tail and narrow ruff exclusions,open,2026-12-02T14:34:36Z,,gasyoun,,,0,PR
+COLOGNE,511,docs(bughunt): pass 2 findings for cologne_tools and xmlvalidate,closed,2026-12-02T14:35:46Z,2026-12-02T14:35:50Z,gasyoun,,,0,PR
 CORRECTIONS,1,Announcement of correctionform.txt,closed,2014-10-03T01:22:12Z,2015-12-02T11:58:08Z,funderburkjim,Documentation,,14,issue
 CORRECTIONS,2,Wrong entries detected in MW vs PWG,closed,2014-10-05T10:03:16Z,2014-10-16T00:46:53Z,drdhaval2785,,,133,issue
 CORRECTIONS,3,Extra space in Devanagari rendering,closed,2014-10-05T11:47:15Z,2014-11-22T05:39:10Z,drdhaval2785,Bug,,3,issue
@@ -1366,6 +1382,7 @@ CORRECTIONS,455,Bump actions/setup-python from 6.3.0 to 7.1.0,closed,2026-10-26T
 CORRECTIONS,456,Bump actions/checkout from 5.1.0 to 7.0.1,closed,2026-10-26T05:22:58Z,2026-10-26T05:35:13Z,dependabot[bot],dependencies|github_actions,,0,PR
 CORRECTIONS,457,"add SECURITY.md (security policy, org contact)",open,2026-10-26T17:02:14Z,,gasyoun,,,0,PR
 CORRECTIONS,458,Guard cd against failure at 1 sites (shellcheck SC2164),closed,2026-11-07T05:16:23Z,2026-11-07T05:16:26Z,gasyoun,,,0,PR
+CORRECTIONS,459,docs(ai-state): add canonical .ai_state.md session journal,open,2026-12-01T13:08:14Z,,gasyoun,,,0,PR
 DCS,1,Duplicate Words (with Multiple Grammar Tags),open,2014-01-17T07:58:31Z,,gasyoun,bug|minor,Digitization Quality,1,issue
 DCS,2,Alien Word Grammar Tags (djan vs. djma),open,2014-01-17T08:16:34Z,,gasyoun,question|minor,Structured Data,0,issue
 DCS,3,Abbreviations of text-names,open,2014-07-20T07:36:48Z,,Shalu411,markup|medium,Structured Data,1,issue
@@ -1381,6 +1398,7 @@ DCS,12,build(deps): bump actions/setup-python from 6 to 7,closed,2026-07-20T05:1
 DCS,13,add/upgrade .pre-commit-config.yaml (mixed-line-ending lf),closed,2026-07-31T11:09:53Z,2026-07-31T12:32:25Z,gasyoun,,,0,PR
 DCS,14,"add SECURITY.md (security policy, org contact)",closed,2026-10-26T17:02:16Z,2026-10-27T00:04:28Z,gasyoun,,,0,PR
 DCS,15,README truth-pass (05-11-2026),closed,2026-11-04T21:58:54Z,2026-11-04T22:13:28Z,gasyoun,,,0,PR
+DCS,16,docs(ai-state): add canonical .ai_state.md session journal,closed,2026-12-01T13:08:22Z,2026-12-01T13:53:40Z,gasyoun,,,0,PR
 FRI,1,Sanskrtská čítanka 1956,open,2024-01-26T12:36:32Z,,gasyoun,help wanted|content-enhancement|minor,Major Enhancements,11,issue
 FRI,2,fri_01,closed,2024-01-28T18:58:48Z,2026-02-21T08:28:22Z,funderburkjim,help wanted|content-enhancement|medium,Major Enhancements,4,issue
 FRI,3,Initial displays of Frish,closed,2025-01-24T15:37:49Z,2026-03-03T16:40:22Z,artanat,good first issue|content-enhancement|medium,Major Enhancements,16,issue
@@ -1687,6 +1705,7 @@ MCI,13,add changelog duplicate-entry guard (CI),closed,2026-10-24T16:07:10Z,2026
 MCI,14,build(deps): bump actions/checkout from 5.1.0 to 7.0.1,closed,2026-10-26T05:21:30Z,2026-10-26T05:34:30Z,dependabot[bot],dependencies|github_actions,,0,PR
 MCI,15,build(deps): bump actions/setup-python from 6.3.0 to 7.1.0,closed,2026-10-26T05:21:47Z,2026-10-26T05:27:33Z,dependabot[bot],dependencies|github_actions,,0,PR
 MCI,16,"add SECURITY.md (security policy, org contact)",closed,2026-10-26T17:02:33Z,2026-10-26T23:16:15Z,gasyoun,,,0,PR
+MCI,17,docs(ai-state): add canonical .ai_state.md session journal,closed,2026-12-01T13:08:30Z,2026-12-01T13:53:56Z,gasyoun,,,0,PR
 MD,1,verbs01,open,2020-04-17T22:09:02Z,,funderburkjim,documentation|content-enhancement|medium,Major Enhancements,6,issue
 MD,2,Python: install,closed,2021-12-29T17:15:04Z,2021-12-30T18:44:49Z,funderburkjim,content-enhancement|minor,Major Enhancements,9,issue
 MD,3,Python deva_iast_comp step0,open,2022-01-03T03:11:47Z,,funderburkjim,documentation|content-enhancement|minor,Major Enhancements,42,issue
@@ -1831,7 +1850,7 @@ MWS,86,&c. Abbreviation,closed,2021-01-01T09:51:28Z,2026-07-23T16:11:45Z,gasyoun
 MWS,87,How is <bot> tag applied?,closed,2021-01-01T15:54:38Z,2024-04-05T01:19:02Z,drdhaval2785,question|minor,Structured Data,2,issue
 MWS,88,A query on MW search & display,closed,2021-01-01T16:27:57Z,2022-01-29T17:24:01Z,Andhrabharati,question|minor,Structured Data,14,issue
 MWS,89,Full set of Greek words in MW99,closed,2021-01-02T14:00:04Z,2021-01-03T16:09:31Z,Andhrabharati,cleanup|encoding|minor,Digitization Quality,52,issue
-MWS,90,mw transcoding versions,open,2021-01-03T02:28:03Z,,funderburkjim,Documentation|encoding|minor,Digitization Quality,22,issue
+MWS,90,mw transcoding versions,closed,2021-01-03T02:28:03Z,2026-11-24T23:02:22Z,funderburkjim,Documentation|encoding|minor,Digitization Quality,23,issue
 MWS,91,IdfSIdfktA to be converted to IdfktA,closed,2021-01-03T08:25:30Z,2023-01-18T16:51:46Z,drdhaval2785,text-correction|minor,Digitization Quality,15,issue
 MWS,92,MW alternate headwords markup explanation,closed,2021-01-03T08:29:00Z,2021-01-04T02:37:06Z,drdhaval2785,Documentation|markup|minor,Structured Data,12,issue
 MWS,93,Ka or KA,closed,2021-01-03T08:35:04Z,2021-01-03T09:20:32Z,drdhaval2785,question|minor,Structured Data,6,issue
@@ -1905,7 +1924,7 @@ MWS,164,recoding shortlong,closed,2024-06-15T16:40:58Z,2024-06-17T19:01:45Z,fund
 MWS,165,k1-k2 discrepancies,closed,2024-06-16T20:21:50Z,2024-06-19T17:22:32Z,funderburkjim,markup|minor,Structured Data,3,issue
 MWS,166,dot corrections,closed,2024-06-29T17:29:27Z,2024-07-01T19:10:29Z,funderburkjim,text-correction|minor,Digitization Quality,2,issue
 MWS,167,Some stray errors in mw data,closed,2024-06-30T08:12:23Z,2024-07-01T17:28:30Z,Andhrabharati,text-correction|minor,Digitization Quality,7,issue
-MWS,168,tag inventory,open,2024-07-01T19:25:28Z,,funderburkjim,markup|minor,Structured Data,0,issue
+MWS,168,tag inventory,closed,2024-07-01T19:25:28Z,2026-11-24T23:02:19Z,funderburkjim,markup|minor,Structured Data,1,issue
 MWS,169,The accent saga continues,closed,2024-07-02T17:33:06Z,2024-07-04T16:41:59Z,funderburkjim,text-correction|medium,Digitization Quality,16,issue
 MWS,170,web font for iast?,open,2024-07-03T17:03:51Z,,funderburkjim,enhancement|content-enhancement|medium,Major Enhancements,2,issue
 MWS,171,Hierarchy placement of supplement entries,closed,2024-07-04T20:08:59Z,2024-08-03T20:32:01Z,funderburkjim,Documentation|markup|minor,Structured Data,23,issue
@@ -2067,6 +2086,10 @@ MWS,326,docs: 'Join the proofreading' enthusiast on-ramp + three README visuals 
 MWS,327,H5314 - P1 Monier-Williams block economy - refresh the IJL submission pack after the submit freeze,open,2026-11-06T17:29:49Z,,gasyoun,handoff|backfill|ready-for-agent,,0,issue
 MWS,328,Guard cd against failure at 9 sites (shellcheck SC2164),closed,2026-11-07T05:15:43Z,2026-11-07T05:15:46Z,gasyoun,,,0,PR
 MWS,329,"docs(CLAUDE.md): Y6Y freshness truth-pass — v1.0.10 re-verified, CI additions (H7871)",closed,2026-11-08T12:45:52Z,2026-11-08T12:48:50Z,gasyoun,,,0,PR
+MWS,330,"docs(ai_state): H061 SPEC-5 §§2–4 done, §1 still gated",closed,2026-11-24T23:03:31Z,2026-11-24T23:04:00Z,gasyoun,,,0,PR
+MWS,331,"docs(ai_state): H061 SPEC-5 §§2–4 done, §1 still gated",closed,2026-11-24T23:03:57Z,2026-11-24T23:04:41Z,gasyoun,,,0,PR
+MWS,332,"docs(ai_state): H061 SPEC-5 §§2–4 done, §1 still gated",closed,2026-11-24T23:04:38Z,2026-11-24T23:24:52Z,gasyoun,,,0,PR
+MWS,333,"docs(CLAUDE.md): SLA refresh — R1 all-holds, H061/#332 state; AGENTS.md 152-FZ parity (H8663)",closed,2026-11-29T19:25:33Z,2026-11-29T19:47:25Z,gasyoun,,,0,PR
 MWinflect,1,Directory structure of repository,open,2018-10-16T20:32:12Z,,funderburkjim,enhancement|minor|domain:morphology,User Experience,6,issue
 MWinflect,2,nominals/lexnorm-all2.txt,open,2018-10-16T21:33:09Z,,funderburkjim,enhancement|minor|domain:morphology,User Experience,4,issue
 MWinflect,3,stem_model intro: indeclineables,open,2018-10-17T21:41:59Z,,funderburkjim,enhancement|minor|domain:morphology,User Experience,6,issue
@@ -2400,6 +2423,7 @@ PWG,252,docs: H7274 CLAUDE.md freshness verification (verified-no-change),closed
 PWG,253,bughunt: nightly code hunt 05-11-2026 — report only (no HIGH),closed,2026-11-05T00:07:28Z,2026-11-05T00:08:44Z,gasyoun,,,0,PR
 PWG,254,Guard cd against failure at 19 sites (shellcheck SC2164),closed,2026-11-07T05:16:44Z,2026-11-07T05:16:47Z,gasyoun,,,0,PR
 PWG,255,docs(CLAUDE.md): Y6Y freshness truth-pass — state to live main #254 (H7871),closed,2026-11-08T12:45:52Z,2026-11-08T12:48:45Z,gasyoun,,,0,PR
+PWG,256,"docs(CLAUDE.md): H8662 freshness truth-pass — tests/lint commands, readme.md case fix, v1.0.3 state",closed,2026-12-01T15:19:00Z,2026-12-01T15:32:13Z,gasyoun,,,0,PR
 PWK,1,Implement Fuzzy-Found Errors,open,2014-09-02T05:45:17Z,,gasyoun,content-enhancement|medium,Major Enhancements,3,issue
 PWK,2,Sigla,open,2014-09-16T00:26:22Z,,gasyoun,markup|minor,Structured Data,1,issue
 PWK,3,Sanskrit-Wörterbuch,closed,2014-09-16T00:27:38Z,2014-09-16T17:02:54Z,gasyoun,content-enhancement|medium,Major Enhancements,1,issue
@@ -2586,6 +2610,7 @@ SCH,28,build(deps): bump actions/checkout from 5.1.0 to 7.0.1,closed,2026-10-26T
 SCH,29,build(deps): bump actions/setup-python from 6.3.0 to 7.1.0,closed,2026-10-26T05:19:18Z,2026-10-26T05:32:25Z,dependabot[bot],dependencies|github_actions,,0,PR
 SCH,30,"add SECURITY.md (security policy, org contact)",closed,2026-10-26T17:02:49Z,2026-10-27T00:05:50Z,gasyoun,,,0,PR
 SCH,31,Guard cd against failure at 2 sites (shellcheck SC2164),closed,2026-11-07T05:15:34Z,2026-11-07T05:15:37Z,gasyoun,,,0,PR
+SCH,32,docs(ai-state): add canonical .ai_state.md session journal,closed,2026-12-01T13:08:38Z,2026-12-01T13:52:26Z,gasyoun,,,0,PR
 SHS,1,EOL hyphen,open,2025-12-22T02:48:50Z,,funderburkjim,minor|encoding,Digitization Quality,6,issue
 SHS,2,[markup] Minor shs.txt Markup Oddities,closed,2026-05-22T07:39:22Z,2026-05-29T06:58:02Z,gasyoun,markup|minor,Structured Data,1,issue
 SHS,3,Questions for Andhrabharati,open,2026-05-25T15:48:23Z,,drdhaval2785,question|minor,Structured Data,6,issue
@@ -2635,6 +2660,7 @@ SKD,29,add changelog duplicate-entry guard (CI),closed,2026-10-24T16:09:42Z,2026
 SKD,30,build(deps): bump actions/setup-python from 6.3.0 to 7.1.0,closed,2026-10-26T05:19:51Z,2026-10-26T05:23:35Z,dependabot[bot],dependencies|github_actions,,0,PR
 SKD,31,build(deps): bump actions/checkout from 5.1.0 to 7.0.1,closed,2026-10-26T05:19:59Z,2026-10-26T05:34:10Z,dependabot[bot],dependencies|github_actions,,0,PR
 SKD,32,"add SECURITY.md (security policy, org contact)",closed,2026-10-26T17:02:52Z,2026-10-27T00:06:02Z,gasyoun,,,0,PR
+SKD,33,docs(ai-state): add canonical .ai_state.md session journal,closed,2026-12-01T13:09:02Z,2026-12-01T13:52:32Z,gasyoun,,,0,PR
 STC,1,verbs01,open,2020-04-19T21:30:24Z,,funderburkjim,documentation|content-enhancement|medium,Major Enhancements,5,issue
 STC,2,Abbreviations from 'ADDITIONS ET CORRECTIONS',open,2023-03-08T17:22:02Z,,funderburkjim,enhancement|help wanted|markup|minor,Structured Data,2,issue
 STC,3,[markup] Minor stc.txt Markup Oddities,closed,2026-05-22T07:40:32Z,2026-05-29T07:19:50Z,gasyoun,markup|minor,Structured Data,1,issue
@@ -2651,6 +2677,7 @@ STC,13,add changelog duplicate-entry guard (CI),closed,2026-10-24T16:09:40Z,2026
 STC,14,build(deps): bump actions/checkout from 5.1.0 to 7.0.1,closed,2026-10-26T05:21:39Z,2026-10-26T05:26:54Z,dependabot[bot],dependencies|github_actions,,0,PR
 STC,15,build(deps): bump actions/setup-python from 6.3.0 to 7.1.0,closed,2026-10-26T05:21:53Z,2026-10-26T05:35:09Z,dependabot[bot],dependencies|github_actions,,0,PR
 STC,16,"add SECURITY.md (security policy, org contact)",closed,2026-10-26T17:02:54Z,2026-10-27T00:06:09Z,gasyoun,,,0,PR
+STC,17,docs(ai-state): add canonical .ai_state.md session journal,closed,2026-12-01T13:09:10Z,2026-12-01T13:52:39Z,gasyoun,,,0,PR
 VCP,1,Tirupati vs. Cologne Edition Text Comparison,closed,2014-01-22T04:39:06Z,2021-08-07T13:12:23Z,gasyoun,enhancement|content-enhancement|medium,Major Enhancements,2,issue
 VCP,2,Renaming VCP to VCPTE,closed,2014-01-25T20:54:49Z,2021-09-19T02:57:23Z,funderburkjim,question|minor,Structured Data,3,issue
 VCP,3,Link to Preface,open,2014-09-02T05:01:53Z,,gasyoun,enhancement|content-enhancement|medium,Major Enhancements,17,issue
@@ -2721,6 +2748,7 @@ VEI,14,add changelog duplicate-entry guard (CI),closed,2026-10-24T16:10:03Z,2026
 VEI,15,build(deps): bump actions/setup-python from 6.3.0 to 7.1.0,closed,2026-10-26T05:22:34Z,2026-10-26T05:28:19Z,dependabot[bot],dependencies|github_actions,,0,PR
 VEI,16,build(deps): bump actions/checkout from 5.1.0 to 7.0.1,closed,2026-10-26T05:22:40Z,2026-10-26T05:36:10Z,dependabot[bot],dependencies|github_actions,,0,PR
 VEI,17,"add SECURITY.md (security policy, org contact)",closed,2026-10-26T17:03:09Z,2026-10-27T00:27:26Z,gasyoun,,,0,PR
+VEI,18,docs(ai-state): add canonical .ai_state.md session journal,closed,2026-12-01T13:09:28Z,2026-12-01T13:52:44Z,gasyoun,,,0,PR
 WIL,1,Correspondence between roots in MW and Wilson,open,2015-02-10T21:19:39Z,,funderburkjim,content-enhancement|medium,Major Enhancements,2,issue
 WIL,2,Wilson roots correspondence to MW roots,open,2015-02-15T20:44:09Z,,funderburkjim,content-enhancement|medium,Major Enhancements,25,issue
 WIL,3,"Wilson roots correspondence to MW roots, step2",open,2015-02-24T22:47:24Z,,funderburkjim,content-enhancement|medium,Major Enhancements,0,issue
@@ -2814,6 +2842,7 @@ avlinks,9,twitter:card large-image hint for TG large previews,closed,2026-10-11T
 avlinks,10,Full 731-card social preview set (H6479),closed,2026-10-11T11:36:43Z,2026-10-11T11:36:59Z,gasyoun,,,0,PR
 avlinks,11,Regenerate hymn pages: og:image + twitter:card on all 731,closed,2026-10-11T12:01:01Z,2026-10-11T12:01:05Z,gasyoun,,,0,PR
 avlinks,12,"add SECURITY.md (security policy, org contact)",closed,2026-10-26T17:03:22Z,2026-10-26T23:39:29Z,gasyoun,,,0,PR
+avlinks,13,docs(ai-state): add canonical .ai_state.md session journal,closed,2026-12-01T13:09:38Z,2026-12-01T13:52:55Z,gasyoun,,,0,PR
 cologne-hugo,1,build(deps): bump dependabot/fetch-metadata from 2 to 3,closed,2026-06-14T04:49:36Z,2026-06-14T04:50:42Z,dependabot[bot],major|dependencies|github_actions,,0,PR
 cologne-hugo,2,docs(README): refresh to currently-true scaffold state (H549),closed,2026-07-11T00:15:09Z,2026-07-11T06:14:01Z,gasyoun,,,0,PR
 cologne-hugo,3,docs(README): refresh to current facts + org MD conventions,closed,2026-07-12T12:24:40Z,2026-07-12T12:24:42Z,gasyoun,,,0,PR
@@ -2878,6 +2907,7 @@ cologne-stardict,54,"dictdata.py: register NYBJ (Nyāyakośa, sa-sa) — fixes K
 cologne-stardict,55,"add SECURITY.md (security policy, org contact)",closed,2026-10-26T17:03:28Z,2026-10-26T23:39:42Z,gasyoun,,,0,PR
 cologne-stardict,56,"dictdata.py: register PWKVN (Böhtlingk Nachträge, sa-de) + applyaccent pw/pwg notation — fixes KeyError on missing 'pwkvn'",closed,2026-11-11T05:24:10Z,2026-11-11T05:24:33Z,gasyoun,,,0,PR
 cologne-stardict,57,add weekly OSSF Scorecard workflow (badge publish),closed,2026-11-11T19:08:01Z,2026-11-11T19:08:58Z,gasyoun,,,0,PR
+cologne-stardict,58,docs(license): state that dictionary data follows the csl-orig header files,closed,2026-12-04T08:39:12Z,2026-12-04T08:51:06Z,drdhaval2785,,,0,PR
 csl-apidev,1,cologne symlink to apidev,closed,2019-08-02T00:22:13Z,2020-12-12T19:45:45Z,funderburkjim,enhancement|minor,User Experience,4,issue
 csl-apidev,2,cleanup old files,closed,2019-08-02T23:12:11Z,2019-08-03T00:22:33Z,funderburkjim,minor|tech-debt,Developer Experience,11,issue
 csl-apidev,3,remove dalwhich and related,closed,2019-08-06T00:03:28Z,2019-08-06T00:13:48Z,funderburkjim,enhancement|minor,User Experience,5,issue
@@ -3072,6 +3102,8 @@ csl-apidev,191,sync: ṚV. PRĀT. roman-rule delimiter fix in basicadjust.php fr
 csl-apidev,192,add weekly OSSF Scorecard workflow (badge publish),closed,2026-11-11T19:06:09Z,2026-11-11T19:09:01Z,gasyoun,,,0,PR
 csl-apidev,193,#178: before/after evidence screenshots of the deployed og: state,closed,2026-11-13T07:52:29Z,2026-11-13T07:54:45Z,gasyoun,,,0,PR
 csl-apidev,194,#178: fix og:image URL (query-string strip never matched),closed,2026-11-13T08:06:13Z,2026-11-13T08:10:09Z,gasyoun,,,0,PR
+csl-apidev,195,security: scorecard hardening (fleet lane),closed,2026-11-25T21:12:59Z,2026-11-25T21:17:16Z,gasyoun,,,0,PR
+csl-apidev,196,docs(ai-state): normalize duplicate canonical sections,closed,2026-12-01T13:21:47Z,2026-12-01T13:53:07Z,gasyoun,,,0,PR
 csl-app,1,An App for Sanskrit-Lexicon,closed,2026-03-18T18:22:37Z,2026-04-15T12:56:54Z,drdhaval2785,enhancement|good first issue|minor,,6,issue
 csl-app,2,Cologne Theme and Customisable Themes,closed,2026-03-24T07:03:36Z,2026-03-24T07:03:47Z,drdhaval2785,enhancement|minor,,1,issue
 csl-app,3,Add badic_adjust,closed,2026-03-24T09:22:31Z,2026-03-24T16:45:00Z,drdhaval2785,feature|major,,0,issue
@@ -3557,7 +3589,7 @@ csl-corrections,413,Daily Corrections - 2026-09-28,open,2026-09-29T03:32:47Z,,gi
 csl-corrections,414,Daily Corrections - 2026-09-30,open,2026-10-01T03:24:21Z,,github-actions,daily-corrections,,0,issue
 csl-corrections,415,fix(hooks): exec bit on .githooks (644 hooks abort spawn),closed,2026-10-01T08:11:53Z,2026-10-01T08:12:07Z,gasyoun,,,0,PR
 csl-corrections,416,Daily Corrections - 2026-10-01,open,2026-10-02T03:25:06Z,,github-actions,daily-corrections,,0,issue
-csl-corrections,417,Sanskrit Questions for Andhrabharati (Part-8),open,2026-10-02T17:08:38Z,,aumsanskrit,question,,22,issue
+csl-corrections,417,Sanskrit Questions for Andhrabharati (Part-8),open,2026-10-02T17:08:38Z,,aumsanskrit,question,,31,issue
 csl-corrections,418,Daily Corrections - 2026-10-02,open,2026-10-03T03:09:27Z,,github-actions,daily-corrections,,0,issue
 csl-corrections,419,guards: wire the post-checkout branch-switch guard (GTD 0MS),closed,2026-10-03T13:01:51Z,2026-10-12T20:17:17Z,gasyoun,,,0,PR
 csl-corrections,420,Daily Corrections - 2026-10-03,open,2026-10-04T03:37:40Z,,github-actions,daily-corrections,,0,issue
@@ -3605,6 +3637,21 @@ csl-corrections,461,Revert H3885 e-mail masking; restore addresses in cfr_ab + d
 csl-corrections,462,Nightly bug hunt 13.11.2026 — findings report + CHANGELOG,closed,2026-11-13T00:21:56Z,2026-11-13T00:22:14Z,gasyoun,,,0,PR
 csl-corrections,463,fix(guard): shared-main-tree pre-commit now blocks on macOS/Linux (bughunt HIGH-1),closed,2026-11-13T00:25:43Z,2026-11-13T00:25:48Z,gasyoun,,,0,PR
 csl-corrections,464,Daily Corrections - 2026-11-13,open,2026-11-14T04:21:04Z,,github-actions,daily-corrections,,0,issue
+csl-corrections,465,fix(pre-push): URL-target normalization port (H8360),closed,2026-11-16T16:36:31Z,2026-11-16T18:48:29Z,gasyoun,,,0,PR
+csl-corrections,466,Daily Corrections - 2026-11-17,open,2026-11-18T05:23:07Z,,github-actions,daily-corrections,,0,issue
+csl-corrections,467,docs(agent-docs): H8418 verified-no-change CLAUDE.md refresh (18-11-2026),closed,2026-11-18T05:33:25Z,2026-11-18T05:33:49Z,gasyoun,,,0,PR
+csl-corrections,468,Daily Corrections - 2026-11-23,open,2026-11-24T07:48:06Z,,github-actions,daily-corrections,,0,issue
+csl-corrections,469,Daily Corrections - 2026-11-24,open,2026-11-25T06:20:34Z,,github-actions,daily-corrections,,0,issue
+csl-corrections,470,Daily Corrections - 2026-11-25,open,2026-11-26T06:12:27Z,,github-actions,daily-corrections,,0,issue
+csl-corrections,471,Daily Corrections - 2026-11-26,open,2026-11-27T06:01:26Z,,github-actions,daily-corrections,,0,issue
+csl-corrections,472,Daily Corrections - 2026-11-27,open,2026-11-28T05:43:53Z,,github-actions,daily-corrections,,0,issue
+csl-corrections,473,Daily Corrections - 2026-11-28,open,2026-11-29T04:52:24Z,,github-actions,daily-corrections,,0,issue
+csl-corrections,474,Daily Corrections - 2026-11-29,open,2026-11-30T05:28:54Z,,github-actions,daily-corrections,,0,issue
+csl-corrections,475,data(derived): refresh correction_loci.tsv (+141 pending pw rows),closed,2026-12-01T04:52:56Z,2026-12-01T05:00:34Z,gasyoun,,,0,PR
+csl-corrections,476,"fix: resolve remaining 13-11-2026 bughunt defects (MEDIUM-2..7, LOW-8..11)",closed,2026-12-01T05:44:48Z,2026-12-01T05:48:13Z,gasyoun,,,0,PR
+csl-corrections,477,Daily Corrections - 2026-11-30,open,2026-12-01T11:04:08Z,,github-actions,daily-corrections,,0,issue
+csl-corrections,478,chore(batch_pending): archive landed csl-pyutil_decided_at and 22 merged changelog PRs,closed,2026-12-01T13:05:35Z,2026-12-01T13:09:00Z,gasyoun,,,0,PR
+csl-corrections,479,docs(ai-state): deduplicate Completed section and refresh recent entries,closed,2026-12-01T13:21:57Z,2026-12-01T13:53:13Z,gasyoun,,,0,PR
 csl-devanagari,1,MW72 questions,closed,2021-09-02T18:53:28Z,2021-09-03T04:57:55Z,drdhaval2785,enhancement|minor,,27,issue
 csl-devanagari,2,LAN issues,open,2021-09-02T19:14:06Z,,drdhaval2785,question|trivial|domain:transcoding,Community,5,issue
 csl-devanagari,3,CAE issues,open,2021-09-02T19:16:32Z,,drdhaval2785,enhancement|minor|domain:transcoding,User Experience,5,issue
@@ -3688,6 +3735,7 @@ csl-devanagari,80,docs(bughunt): pin GTD residual ids Y0A–Y0D into the hunt re
 csl-devanagari,81,"fix(bughunt): close findings 1, 4, 5, 6 — live main-tree guard, in-place metaline conversion, escaped marks, CI tests",closed,2026-10-26T19:07:18Z,2026-10-26T19:09:41Z,gasyoun,,,0,PR
 csl-devanagari,82,"fix(bughunt): re-vendor the stale-base checker, gate the csl-orig carry script (findings 2, 3)",closed,2026-10-26T20:27:47Z,2026-10-26T20:29:33Z,gasyoun,,,0,PR
 csl-devanagari,83,docs(claude): YE4 agent-docs SLA refresh (STALE_15d → fresh),closed,2026-11-14T04:51:36Z,2026-11-14T04:51:46Z,gasyoun,,,0,PR
+csl-devanagari,84,docs(license): state that dictionary data follows the csl-orig header…,closed,2026-12-04T08:57:04Z,2026-12-04T09:01:07Z,drdhaval2785,,,0,PR
 csl-doc,1,Intro,open,2018-11-24T01:49:16Z,,funderburkjim,trivial|documentation|domain:rendering,Developer Experience,2,issue
 csl-doc,2,SCH-Nachtraege regenerated on each commit,closed,2019-06-27T05:41:40Z,2021-08-07T07:08:40Z,drdhaval2785,bug,,16,issue
 csl-doc,3,Recover 'contributor' link,closed,2019-11-08T01:14:55Z,2019-11-08T01:15:04Z,funderburkjim,bug|minor,,0,issue
@@ -3748,6 +3796,7 @@ csl-homepage,34,H8170: fail-closed draft check + real calendar date validation (
 csl-homepage,35,Deploy: Latest-news widget + DOI cite block (one checkout pull + regenerate),open,2026-11-12T19:23:27Z,,gasyoun,minor|infrastructure,,1,issue
 csl-homepage,36,H8170: before-state live screenshots for deploy issue #35,closed,2026-11-12T19:41:34Z,2026-11-12T19:43:11Z,gasyoun,,,0,PR
 csl-homepage,37,H8215: hybrid Latest news — editorial block + dictionary-update rows,closed,2026-11-13T17:03:54Z,2026-11-13T17:35:40Z,gasyoun,,,0,PR
+csl-homepage,38,docs(license): state that dictionary data follows the csl-orig header files,closed,2026-12-04T08:39:35Z,2026-12-04T08:52:44Z,drdhaval2785,,,0,PR
 csl-inflect,1,csl-inflect status,open,2019-11-28T01:43:55Z,,funderburkjim,documentation|trivial|domain:morphology,Developer Experience,4,issue
 csl-inflect,2,declension of mahat,closed,2019-11-29T21:15:56Z,2020-12-13T20:46:28Z,funderburkjim,enhancement|minor,,3,issue
 csl-inflect,3,csl-inflect status #2,open,2019-12-13T20:51:37Z,,funderburkjim,documentation|trivial|domain:morphology,Developer Experience,12,issue
@@ -3823,6 +3872,7 @@ csl-kale,11,XSS: disp/main.js renders raw XHR response into innerHTML (pattern f
 csl-kale,12,"add SECURITY.md (security policy, org contact)",closed,2026-10-26T17:03:43Z,2026-10-26T23:40:47Z,gasyoun,,,0,PR
 csl-kale,13,H7901: og:/twitter: meta on the disp landing (vendored og_meta.php),closed,2026-11-09T09:12:52Z,2026-11-09T09:18:11Z,gasyoun,,,0,PR
 csl-kale,14,add weekly OSSF Scorecard workflow (badge publish),closed,2026-11-11T19:06:21Z,2026-11-11T19:09:26Z,gasyoun,,,0,PR
+csl-kale,15,docs(ai-state): add canonical .ai_state.md session journal,closed,2026-12-01T13:09:57Z,2026-12-01T13:53:18Z,gasyoun,,,0,PR
 csl-ldev,1,Update 16386.txt,closed,2021-10-07T15:29:39Z,2021-10-07T16:09:00Z,vvasuki,enhancement|minor,,0,PR
 csl-ldev,2,Update 34929.txt,closed,2021-11-10T13:11:51Z,2022-01-31T04:00:42Z,vvasuki,enhancement|minor,,0,PR
 csl-ldev,3,Update 12531.txt,closed,2022-02-13T17:38:22Z,2022-02-17T11:09:43Z,vvasuki,enhancement|minor,,0,PR
@@ -3872,6 +3922,7 @@ csl-lslink,5,docs(README): refresh to current facts + org MD conventions,closed,
 csl-lslink,6,add/upgrade .pre-commit-config.yaml (mixed-line-ending lf),closed,2026-07-31T11:08:05Z,2026-07-31T12:41:05Z,gasyoun,,,0,PR
 csl-lslink,7,ci: add Semgrep SAST (CodeQL has no PHP analyzer) (H3488),closed,2026-09-04T09:08:33Z,2026-09-04T09:32:03Z,gasyoun,,,0,PR
 csl-lslink,8,"add SECURITY.md (security policy, org contact)",closed,2026-10-26T17:03:49Z,2026-10-26T23:41:07Z,gasyoun,,,0,PR
+csl-lslink,9,docs(ai-state): add canonical .ai_state.md session journal,closed,2026-12-01T13:10:04Z,2026-12-01T13:53:24Z,gasyoun,,,0,PR
 csl-newsletter,1,How to modify the newsletter,open,2023-07-12T02:14:37Z,,funderburkjim,documentation|minor|domain:publishing,Developer Experience,4,issue
 csl-newsletter,2,"Changelog (September, 2021 - July, 2023)",open,2025-01-22T14:48:29Z,,gasyoun,question|trivial|domain:publishing,Community,1,issue
 csl-newsletter,3,Bump dependabot/fetch-metadata from 2 to 3,closed,2026-06-14T04:51:44Z,2026-06-14T04:52:36Z,dependabot[bot],major|dependencies|github_actions,,0,PR
@@ -4208,8 +4259,42 @@ csl-observatory,316,H7963: pyfloor sync + deployed-copy drift gate CI,closed,202
 csl-observatory,317,H7963: fix deployed-copy-drift CI auth (cross-org checkout),closed,2026-11-10T08:29:24Z,2026-11-10T08:31:14Z,gasyoun,,,0,PR
 csl-observatory,318,add weekly OSSF Scorecard workflow (badge publish),closed,2026-11-11T19:06:21Z,2026-11-11T19:09:30Z,gasyoun,,,0,PR
 csl-observatory,319,docs(claude): YCP agent-docs SLA refresh (13-11-2026),closed,2026-11-13T07:15:56Z,2026-11-13T07:16:42Z,gasyoun,,,0,PR
-csl-observatory,320,chore(deps): bump actions/checkout from 4 to 7,open,2026-11-16T05:15:49Z,,dependabot[bot],major|dependencies|github_actions,,0,PR
+csl-observatory,320,chore(deps): bump actions/checkout from 4 to 7,closed,2026-11-16T05:15:49Z,2026-11-18T11:06:28Z,dependabot[bot],major|dependencies|github_actions,,0,PR
 csl-observatory,321,fix(changelog_queue): fold 3 malformed fragments into the H4466 bullet shape (H8367),closed,2026-11-16T06:05:00Z,2026-11-16T06:05:21Z,gasyoun,,,0,PR
+csl-observatory,322,data: monthly refresh (2026-11-16),closed,2026-11-16T10:40:36Z,2026-11-18T11:04:46Z,github-actions[bot],,,0,PR
+csl-observatory,323,fix(pre-push): URL-target normalization port (H8360),closed,2026-11-16T16:36:48Z,2026-11-18T11:05:55Z,gasyoun,,,0,PR
+csl-observatory,324,"fix(dict-audit): exempt generator-noise issues (#313, #327)",closed,2026-11-18T05:35:58Z,2026-11-18T05:37:45Z,gasyoun,,,0,PR
+csl-observatory,325,CLLG vs open-Sanskrit estate — dated strategy scorecard + derived public page (H8426),closed,2026-11-18T08:33:03Z,2026-11-18T08:36:39Z,gasyoun,,,0,PR
+csl-observatory,326,fix(scripts): import article_figures.py without matplotlib (H5800 smoke),closed,2026-11-18T10:52:19Z,2026-11-18T11:03:59Z,gasyoun,,,0,PR
+csl-observatory,327,ci(cllg): page parity gate + dated re-snapshot cadence (H8430),closed,2026-11-18T11:05:00Z,2026-11-18T11:06:12Z,gasyoun,,,0,PR
+csl-observatory,328,docs(H8426): stop claiming internal-only paths never reach the public surface,closed,2026-11-18T11:47:02Z,2026-11-18T11:49:34Z,gasyoun,,,0,PR
+csl-observatory,329,fix(headline-claims): re-sync 13 stale offline numbers to 2026-11-16 snapshot,closed,2026-11-18T12:01:53Z,2026-11-18T12:02:45Z,gasyoun,,,0,PR
+csl-observatory,330,H8442: A73 AED spine companion (acl-uplift shape 4),closed,2026-11-18T13:22:44Z,2026-11-18T13:40:12Z,gasyoun,,,0,PR
+csl-observatory,331,H8443: citable org-metrics dataset companion for A15 (acl-uplift move 5),closed,2026-11-18T13:26:01Z,2026-11-18T13:40:21Z,gasyoun,,,0,PR
+csl-observatory,332,H8444: A12 external-validity instrument (acl-uplift shape 3),closed,2026-11-18T13:51:16Z,2026-11-18T14:00:16Z,gasyoun,,,0,PR
+csl-observatory,333,"fix(refresh): H7879 — repair the legacy live-snapshot lane (call shapes, org-project PAT, protected-main PR flow)",closed,2026-11-18T14:19:02Z,2026-11-18T14:25:37Z,gasyoun,,,0,PR
+csl-observatory,334,fix(headline-claims): H7879 round 2 — write half covers every registered live claim,closed,2026-11-18T15:08:31Z,2026-11-18T15:10:09Z,gasyoun,,,0,PR
+csl-observatory,335,data: weekly snapshot 2026-11-18,closed,2026-11-18T15:31:05Z,2026-11-18T15:38:31Z,github-actions[bot],,,0,PR
+csl-observatory,336,fix(refresh): H7879 round 3 — commit the requoted surface + refresh-proof the test anchors,closed,2026-11-18T15:53:29Z,2026-11-18T16:01:10Z,gasyoun,,,0,PR
+csl-observatory,337,docs(ai-state): H7879 completed row,closed,2026-11-18T16:14:09Z,2026-11-18T16:15:54Z,gasyoun,,,0,PR
+csl-observatory,338,fix(refresh): drop the force-merge fallback from both data lanes (YJG),closed,2026-11-21T05:24:33Z,2026-11-21T05:26:28Z,gasyoun,,,0,PR
+csl-observatory,339,fix(headline-claims): per-identity repo count can't collide with live headline token,closed,2026-11-21T18:29:47Z,2026-11-21T18:30:57Z,gasyoun,,,0,PR
+csl-observatory,340,data: weekly snapshot 2026-11-21,closed,2026-11-21T18:52:34Z,2026-11-21T18:59:48Z,github-actions[bot],,,0,PR
+csl-observatory,341,fix(refresh): fail loud on partial commit-history coverage,closed,2026-11-21T19:23:50Z,2026-11-21T19:25:03Z,gasyoun,,,0,PR
+csl-observatory,342,"data: recover csl-orig's 2,328 commits into the 21-11 live snapshot",closed,2026-11-21T20:25:46Z,2026-11-21T20:27:18Z,gasyoun,,,0,PR
+csl-observatory,343,data(identity): fold 10 recovery email identities into canonical aliases (YPI),closed,2026-11-22T03:35:41Z,2026-11-22T03:36:50Z,gasyoun,,,0,PR
+csl-observatory,344,A12: frozen external-validity instrument with honest channel labels (H8444),closed,2026-11-22T15:51:07Z,2026-11-22T15:56:20Z,gasyoun,,,0,PR
+csl-observatory,345,data: monthly refresh (2026-11-23),open,2026-11-23T11:47:33Z,,github-actions[bot],,,0,PR
+csl-observatory,346,data: weekly snapshot 2026-11-23,open,2026-11-23T17:45:01Z,,github-actions[bot],,,0,PR
+csl-observatory,347,feat(chandas): meter detector + DCS corpus meter profile (H6257),closed,2026-11-25T00:55:42Z,2026-11-25T01:15:13Z,gasyoun,,,0,PR
+csl-observatory,348,security: scorecard hardening (fleet lane),closed,2026-11-25T21:11:59Z,2026-11-25T21:17:27Z,gasyoun,,,0,PR
+csl-observatory,349,fix(chandas): deterministic LF line terminator in distribution TSV (H6257 follow-up),closed,2026-11-25T22:41:52Z,2026-11-25T22:53:49Z,gasyoun,,,0,PR
+csl-observatory,350,H8443 follow-up: the org-metrics --check is not wired into CI (datasheet truth-fix + changelog_queue entry),closed,2026-11-28T19:36:26Z,2026-11-28T19:38:22Z,gasyoun,,,0,PR
+csl-observatory,351,H8444 follow-up: changelog_queue entry for the A12 external-validity instrument (#332 landed without one),closed,2026-11-28T21:27:00Z,2026-11-28T21:28:04Z,gasyoun,,,0,PR
+csl-observatory,352,feat(network): add cross-repo reference graph (Part 4.5),closed,2026-12-02T14:43:22Z,2026-12-02T14:45:09Z,gasyoun,,,0,PR
+csl-observatory,353,docs(index): register Part 4.5 graph CSVs and add scripts/README.md,closed,2026-12-02T19:53:05Z,2026-12-02T19:54:43Z,gasyoun,,,0,PR
+csl-observatory,354,docs(license): state that dictionary data follows the csl-orig header files,closed,2026-12-04T08:39:38Z,2026-12-04T08:41:18Z,drdhaval2785,,,0,PR
+csl-observatory,355,chore(deps): bump actions/setup-node from 7.1.0 to 7.2.0,closed,2026-12-07T05:14:30Z,2026-12-07T05:17:18Z,dependabot[bot],minor|dependencies|github_actions,,0,PR
 csl-orig,1,AP and PD data,closed,2019-07-23T13:37:39Z,2020-12-29T02:35:30Z,drdhaval2785,doc|question|minor,Structured Data,14,issue
 csl-orig,2,why hwextra here,closed,2019-09-10T00:20:23Z,2019-12-23T09:34:49Z,funderburkjim,text-correction|minor,Digitization Quality,7,issue
 csl-orig,3,digitization update workflow,closed,2019-09-10T00:42:05Z,2023-12-15T15:21:52Z,funderburkjim,doc|question|minor,Structured Data,6,issue
@@ -7089,7 +7174,7 @@ csl-orig,2877,docs(README): refresh to accurate project overview (H548),closed,2
 csl-orig,2878,docs: self-contained correction operator manual + metadoc (H515),closed,2026-07-11T08:16:20Z,2026-07-11T08:16:38Z,gasyoun,,,0,PR
 csl-orig,2879,"corrections: 2026-07 batch (ap90, 15 changes, 2 issues) + repo docs",closed,2026-07-12T19:45:18Z,2026-11-15T15:03:42Z,gasyoun,,,0,PR
 csl-orig,2880,Bump actions/setup-python from 6 to 7,closed,2026-07-20T05:12:50Z,2026-07-20T05:13:50Z,dependabot[bot],major|dependencies|github_actions,,0,PR
-csl-orig,2881,[feature] single interface for online requests,closed,2026-07-28T14:00:53Z,2026-07-30T03:17:05Z,dhammagift,feature,,6,issue
+csl-orig,2881,[feature] single interface for online requests,closed,2026-07-28T14:00:53Z,2026-07-30T03:17:05Z,dhammagift,feature,,9,issue
 csl-orig,2882,MW accent in non-Vedic texts and gender error,open,2026-07-29T11:49:51Z,,drdhaval2785,,,0,issue
 csl-orig,2883,add changelog duplicate-entry guard (CI),closed,2026-07-29T18:17:12Z,2026-11-07T10:16:00Z,gasyoun,,,0,PR
 csl-orig,2884,"corrections: 2026-08 batch (57 changes across ap90, mw72, pwg)",open,2026-08-04T06:39:52Z,,gasyoun,,,0,PR
@@ -7231,6 +7316,8 @@ csl-pywork,106,Nightly bug hunt report 02-11-2026 (0 HIGH / 2 MEDIUM / 3 LOW),cl
 csl-pywork,107,"docs(readme): truth pass 05-11-2026 — live issue snapshot, vendored-scripts pointer fix",closed,2026-11-04T21:15:24Z,2026-11-04T21:34:52Z,gasyoun,,,0,PR
 csl-pywork,108,Guard cd against failure at 10 sites (shellcheck SC2164),closed,2026-11-07T05:16:11Z,2026-11-07T05:16:14Z,gasyoun,,,0,PR
 csl-pywork,109,"Fix generation of armh, fri and pe under fail-closed checks",closed,2026-11-12T14:43:30Z,2026-11-12T14:45:03Z,drdhaval2785,,,0,PR
+csl-pywork,110,docs(agent-docs): H8418 verified-no-change CLAUDE.md refresh (18-11-2026),closed,2026-11-18T05:33:38Z,2026-11-18T05:34:04Z,gasyoun,,,0,PR
+csl-pywork,111,docs(license): state that dictionary data follows the csl-orig header files,closed,2026-12-04T08:39:45Z,2026-12-04T08:54:21Z,drdhaval2785,,,0,PR
 csl-sqlite,1,[docs-pass] Add documentation files (infrastructure),open,2026-05-22T13:55:43Z,,gasyoun,documentation|minor,Developer Experience,1,issue
 csl-sqlite,2,build(deps): bump dependabot/fetch-metadata from 2 to 3,closed,2026-06-14T04:51:17Z,2026-06-14T04:52:02Z,dependabot[bot],major|dependencies|github_actions,,0,PR
 csl-sqlite,3,docs(README): describe actual dual-channel SQLite distribution (H549),closed,2026-07-10T23:47:05Z,2026-07-11T06:14:20Z,gasyoun,,,0,PR
@@ -7240,6 +7327,7 @@ csl-sqlite,6,add/upgrade .pre-commit-config.yaml (mixed-line-ending lf),closed,2
 csl-sqlite,7,Add umbrella DOI: README badge + CITATION.cff + .zenodo.json,closed,2026-10-05T07:34:38Z,2026-10-05T07:46:42Z,gasyoun,,,0,PR
 csl-sqlite,8,"add SECURITY.md (security policy, org contact)",closed,2026-10-26T17:03:57Z,2026-10-27T00:04:01Z,gasyoun,,,0,PR
 csl-sqlite,9,Add manifest generator,closed,2026-11-12T14:58:21Z,2026-11-12T14:58:45Z,drdhaval2785,,,0,PR
+csl-sqlite,10,docs(license): state that dictionary data follows the csl-orig header files,closed,2026-12-04T08:39:41Z,2026-12-04T08:53:35Z,drdhaval2785,,,0,PR
 csl-websanlexicon,1,check_inventory,open,2019-07-29T18:23:00Z,,funderburkjim,documentation,,6,issue
 csl-websanlexicon,2,fonts directory,closed,2019-07-29T23:56:00Z,2020-12-12T16:11:08Z,funderburkjim,enhancement|minor,,12,issue
 csl-websanlexicon,3,Delete unneeded  files in sqlite subdirectory of dictionary web directories,closed,2019-07-30T23:08:12Z,2019-08-01T00:48:33Z,funderburkjim,documentation|trivial,,8,issue
@@ -7420,6 +7508,9 @@ csl-websanlexicon,177,"H7960: crash-safe removedup.py — atomic write, explicit
 csl-websanlexicon,178,docs: fix fuzz factor count in golden README (H7962 review nit),closed,2026-11-10T09:03:19Z,2026-11-10T09:49:02Z,gasyoun,,,0,PR
 csl-websanlexicon,179,fix(ci): quote step name containing ': ' — workflow was invalid YAML since H7958,closed,2026-11-10T09:50:13Z,2026-11-10T09:53:42Z,gasyoun,,,0,PR
 csl-websanlexicon,180,add weekly OSSF Scorecard workflow (badge publish),closed,2026-11-11T19:06:23Z,2026-11-11T19:09:38Z,gasyoun,,,0,PR
+csl-websanlexicon,181,security: scorecard hardening (fleet lane),closed,2026-11-25T21:13:38Z,2026-11-25T21:38:38Z,gasyoun,,,0,PR
+csl-websanlexicon,182,docs(claude): H8661 agent-docs SLA truth refresh (CLAUDE.md + AGENTS.md twin),closed,2026-11-30T05:23:27Z,2026-11-30T07:52:50Z,gasyoun,,,0,PR
+csl-websanlexicon,183,docs(license): state that dictionary data follows the csl-orig header files,closed,2026-12-04T08:39:49Z,2026-12-04T08:54:46Z,drdhaval2785,,,0,PR
 csl-westergaard,1,व्रथादयः -> क्र्यादयः,open,2025-08-18T17:30:34Z,,shenyileirob,enhancement|minor|domain:metadata,User Experience,0,issue
 csl-westergaard,2,build(deps): bump dependabot/fetch-metadata from 2 to 3,closed,2026-06-14T04:49:46Z,2026-06-14T04:51:08Z,dependabot[bot],major|dependencies|github_actions,,0,PR
 csl-westergaard,3,security: prevent reflected XSS via page parameter (disp/index.php),closed,2026-06-14T08:52:23Z,2026-06-14T09:02:55Z,gasyoun,,,0,PR
@@ -7433,6 +7524,7 @@ csl-westergaard,10,XSS: disp/main.js renders raw XHR response into innerHTML (pa
 csl-westergaard,11,"add SECURITY.md (security policy, org contact)",closed,2026-10-26T17:04:00Z,2026-10-27T00:04:15Z,gasyoun,,,0,PR
 csl-westergaard,12,H7901: og:/twitter: meta on the disp landing (vendored og_meta.php),closed,2026-11-09T09:12:46Z,2026-11-09T09:18:21Z,gasyoun,,,0,PR
 csl-westergaard,13,add weekly OSSF Scorecard workflow (badge publish),closed,2026-11-11T19:06:27Z,2026-11-11T19:09:41Z,gasyoun,,,0,PR
+csl-westergaard,14,docs(ai-state): add canonical .ai_state.md session journal,closed,2026-12-01T13:10:13Z,2026-12-01T13:53:29Z,gasyoun,,,0,PR
 csl-whitroot,1,build(deps): bump dependabot/fetch-metadata from 2 to 3,closed,2026-06-14T04:48:54Z,2026-06-14T04:50:04Z,dependabot[bot],major|dependencies|github_actions,,0,PR
 csl-whitroot,2,security: prevent reflected XSS via page parameter (disp/index.php),closed,2026-06-14T08:52:40Z,2026-06-14T09:03:10Z,gasyoun,,,0,PR
 csl-whitroot,3,docs: refresh README to reflect actual repo state (H549),closed,2026-07-11T00:15:00Z,2026-07-11T06:14:09Z,gasyoun,,,0,PR
@@ -7445,33 +7537,39 @@ csl-whitroot,9,XSS: disp/main.js renders raw XHR response into innerHTML (patter
 csl-whitroot,10,"add SECURITY.md (security policy, org contact)",closed,2026-10-26T17:04:00Z,2026-10-27T00:04:22Z,gasyoun,,,0,PR
 csl-whitroot,11,H7901: og:/twitter: meta on the disp landing (vendored og_meta.php),closed,2026-11-09T09:12:49Z,2026-11-09T09:18:26Z,gasyoun,,,0,PR
 csl-whitroot,12,add weekly OSSF Scorecard workflow (badge publish),closed,2026-11-11T19:06:28Z,2026-11-11T19:09:45Z,gasyoun,,,0,PR
+csl-whitroot,13,docs(ai-state): add canonical .ai_state.md session journal,closed,2026-12-01T13:10:20Z,2026-12-01T13:53:34Z,gasyoun,,,0,PR
 hwnorm1,1,'rXX' notes,open,2015-11-22T04:50:42Z,,drdhaval2785,bug|minor|domain:normalization,Data Quality,9,issue
 hwnorm1,2,Statistics,open,2015-11-22T17:14:28Z,,drdhaval2785,enhancement|minor|domain:normalization,User Experience,3,issue
 hwnorm1,3,Normalization steps,open,2015-11-24T10:41:21Z,,drdhaval2785,enhancement|minor|domain:normalization,User Experience,7,issue
 hwnorm1,4,ejf/hwnorm1c,open,2016-02-25T21:38:39Z,,funderburkjim,enhancement|minor|domain:normalization,User Experience,2,issue
 hwnorm1,5,whitelist,open,2016-09-11T22:38:45Z,,funderburkjim,enhancement|minor|domain:normalization,User Experience,13,issue
 hwnorm1,6,How to find root 'nI' in WIL,open,2016-12-19T03:44:29Z,,funderburkjim,question|trivial|domain:normalization,Community,2,issue
-hwnorm1,7,ऋकारान्त words,open,2017-02-02T04:43:48Z,,drdhaval2785,enhancement|minor|domain:normalization,User Experience,5,issue
+hwnorm1,7,ऋकारान्त words,open,2017-02-02T04:43:48Z,,drdhaval2785,enhancement|minor|domain:normalization,User Experience,6,issue
 hwnorm1,8,Verb normalization,open,2017-02-02T05:14:13Z,,drdhaval2785,question|trivial|domain:normalization,Community,3,issue
 hwnorm1,9,fem. singular/plurals should be joined,open,2017-03-17T02:56:06Z,,funderburkjim,enhancement|minor|domain:normalization,User Experience,2,issue
-hwnorm1,10,Add headwords for alternate renderings resulting from यरो द्वे ,open,2017-05-20T15:20:16Z,,vvasuki,feature|major|domain:normalization,User Experience,0,issue
+hwnorm1,10,Add headwords for alternate renderings resulting from यरो द्वे ,open,2017-05-20T15:20:16Z,,vvasuki,feature|major|domain:normalization,User Experience,1,issue
 hwnorm1,11,ngrams for normalized spellings,open,2017-08-18T21:34:09Z,,funderburkjim,enhancement|minor|domain:normalization,User Experience,1,issue
-hwnorm1,12,A viable 'ending am -> a' normalization rule,open,2017-10-19T21:49:57Z,,funderburkjim,enhancement|minor|domain:normalization,User Experience,12,issue
-hwnorm1,13,4 years after,open,2019-09-17T09:32:05Z,,gasyoun,enhancement|minor|domain:normalization,User Experience,0,issue
-hwnorm1,14,sanhw1 moved,open,2020-01-21T21:17:04Z,,funderburkjim,trivial|documentation|domain:normalization,Developer Experience,1,issue
+hwnorm1,12,A viable 'ending am -> a' normalization rule,open,2017-10-19T21:49:57Z,,funderburkjim,enhancement|minor|domain:normalization,User Experience,13,issue
+hwnorm1,13,4 years after,closed,2019-09-17T09:32:05Z,2026-12-02T14:36:04Z,gasyoun,enhancement|minor|domain:normalization,User Experience,1,issue
+hwnorm1,14,sanhw1 moved,closed,2020-01-21T21:17:04Z,2026-12-02T14:35:51Z,funderburkjim,trivial|documentation|domain:normalization,Developer Experience,2,issue
 hwnorm1,15,hwnorm1c and simple-search,closed,2020-01-21T21:22:02Z,2026-06-27T11:42:24Z,funderburkjim,bug|minor|domain:normalization,User Experience,2,issue
 hwnorm1,16,anusvara errors,closed,2020-01-21T21:38:00Z,2020-01-22T19:02:49Z,funderburkjim,bug|minor,,5,issue
 hwnorm1,17,Add Lanman (to 7 places),closed,2020-11-29T21:18:20Z,2021-01-03T17:01:38Z,funderburkjim,feature|major,,4,issue
 hwnorm1,18,a blank headword in LAN in sanhw1.txt,closed,2021-01-06T17:06:58Z,2021-01-10T08:30:58Z,drdhaval2785,bug,,2,issue
-hwnorm1,19,Update of hwnorm1,open,2021-07-06T16:53:08Z,,funderburkjim,enhancement|minor|domain:normalization,User Experience,6,issue
-hwnorm1,20,[docs-pass] Add documentation files (dataset/processing-tool),open,2026-05-22T19:27:40Z,,gasyoun,minor|documentation|domain:normalization,Developer Experience,1,issue
-hwnorm1,21,"Completing the paper's §TODO conventions — takārānta (validated vs your महत् split), sakārānta, rephānta: computed per-dict assignments",open,2026-06-03T07:51:07Z,,gasyoun,trivial|proposal|domain:normalization,Community,0,issue
+hwnorm1,19,Update of hwnorm1,closed,2021-07-06T16:53:08Z,2026-12-02T14:35:56Z,funderburkjim,enhancement|minor|domain:normalization,User Experience,7,issue
+hwnorm1,20,[docs-pass] Add documentation files (dataset/processing-tool),closed,2026-05-22T19:27:40Z,2026-12-02T14:36:00Z,gasyoun,minor|documentation|domain:normalization,Developer Experience,2,issue
+hwnorm1,21,"Completing the paper's §TODO conventions — takārānta (validated vs your महत् split), sakārānta, rephānta: computed per-dict assignments",open,2026-06-03T07:51:07Z,,gasyoun,question|trivial|domain:normalization,Community,0,issue
 hwnorm1,22,Bump dependabot/fetch-metadata from 2 to 3,closed,2026-06-14T04:48:19Z,2026-06-14T04:48:46Z,dependabot[bot],major|dependencies|github_actions,,0,PR
 hwnorm1,23,docs(README): rewrite to reflect actual tool + live issue counts (H548),closed,2026-07-10T22:00:53Z,2026-07-10T22:29:41Z,gasyoun,,,0,PR
 hwnorm1,24,docs(README): refresh to current facts + org MD conventions,closed,2026-07-12T12:25:51Z,2026-07-12T12:25:54Z,gasyoun,,,0,PR
 hwnorm1,25,ci: add Semgrep SAST (CodeQL has no PHP analyzer) (H3488),closed,2026-09-04T09:08:17Z,2026-09-04T09:12:11Z,gasyoun,,,0,PR
 hwnorm1,26,"add SECURITY.md (security policy, org contact)",closed,2026-10-26T17:04:06Z,2026-10-27T00:04:40Z,gasyoun,,,0,PR
 hwnorm1,27,Guard cd against failure at 3 sites (shellcheck SC2164),closed,2026-11-07T05:14:34Z,2026-11-07T05:14:36Z,gasyoun,,,0,PR
+hwnorm1,28,docs(ai-state): add canonical .ai_state.md session journal,closed,2026-12-01T13:10:30Z,2026-12-01T13:53:47Z,gasyoun,,,0,PR
+hwnorm1,29,docs(license): state that dictionary data follows the csl-orig header files,closed,2026-12-04T08:39:52Z,2026-12-04T08:55:25Z,drdhaval2785,,,0,PR
+hwnorm1,30,fix(hwnorm1c): post-r duplication ate vowels/punctuation + nightly bughunt 05.12.2026,closed,2026-12-05T00:05:49Z,2026-12-05T00:06:46Z,gasyoun,,,0,PR
+hwnorm1,31,Bump actions/checkout from 4 to 7,closed,2026-12-07T05:15:49Z,2026-12-07T05:16:04Z,dependabot[bot],major|dependencies|github_actions,,0,PR
+hwnorm1,32,Bump actions/setup-python from 5 to 7,closed,2026-12-07T05:15:53Z,2026-12-07T05:18:02Z,dependabot[bot],major|dependencies|github_actions,,0,PR
 hwnorm2,1, 'keydoc'  (dev),open,2020-02-07T02:18:45Z,,funderburkjim,documentation|trivial|domain:normalization,Developer Experience,7,issue
 hwnorm2,2,retrieval of '<alt>' records when using keydoc,open,2020-02-09T17:11:20Z,,funderburkjim,enhancement|minor|domain:normalization,User Experience,2,issue
 hwnorm2,3,pw prefixed verbs,open,2020-02-17T01:30:26Z,,funderburkjim,enhancement|minor|domain:normalization,User Experience,10,issue
@@ -7481,6 +7579,7 @@ hwnorm2,6,Bump dependabot/fetch-metadata from 2 to 3,closed,2026-06-14T04:49:09Z
 hwnorm2,7,docs(README): refresh to current state (H548),closed,2026-07-10T22:00:52Z,2026-07-10T22:29:58Z,gasyoun,,,0,PR
 hwnorm2,8,add/upgrade .pre-commit-config.yaml (mixed-line-ending lf),closed,2026-07-31T11:12:51Z,2026-07-31T12:31:58Z,gasyoun,,,0,PR
 hwnorm2,9,"add SECURITY.md (security policy, org contact)",closed,2026-10-26T17:04:06Z,2026-10-27T00:04:47Z,gasyoun,,,0,PR
+hwnorm2,10,docs(license): state that dictionary data follows the csl-orig header files,closed,2026-12-04T08:39:55Z,2026-12-04T08:56:11Z,drdhaval2785,,,0,PR
 literarysource,1,MW72 literary sources listing,open,2022-02-17T15:02:21Z,,drdhaval2785,enhancement|help wanted|minor|domain:source-mapping,User Experience,18,issue
 literarysource,2,BEN literary sources extracted,open,2022-02-17T20:36:44Z,,Andhrabharati,enhancement|minor|domain:source-mapping,User Experience,1,issue
 literarysource,3,AP90 ls entries,open,2022-02-18T08:11:12Z,,Andhrabharati,enhancement|minor|domain:source-mapping,User Experience,0,issue
@@ -7490,6 +7589,7 @@ literarysource,6,add .gitattributes (eol=lf line-ending policy),closed,2026-07-2
 literarysource,7,add/upgrade .pre-commit-config.yaml (mixed-line-ending lf),closed,2026-07-31T11:14:08Z,2026-07-31T12:31:30Z,gasyoun,,,0,PR
 literarysource,8,chore(eol): renormalize to LF per org policy (H2004),closed,2026-10-01T08:09:39Z,2026-10-01T08:25:57Z,gasyoun,,,0,PR
 literarysource,9,"add SECURITY.md (security policy, org contact)",closed,2026-10-26T17:04:12Z,2026-10-26T23:15:58Z,gasyoun,,,0,PR
+literarysource,10,docs(ai-state): add canonical .ai_state.md session journal,closed,2026-12-01T13:10:38Z,2026-12-01T13:53:51Z,gasyoun,,,0,PR
 mw-dev,1,Welcome Andhrabharati,open,2023-01-19T13:23:01Z,,drdhaval2785,enhancement|minor,User Experience,17,issue
 mw-dev,2,MW full-review-001: Issues wrt the body marker (¦),open,2022-12-26T14:36:44Z,,Andhrabharati,documentation|trivial,Developer Experience,15,issue
 mw-dev,3,MW full-review-002: Issues wrt vowel-sandhi marker (<srs/>),closed,2023-01-13T11:17:36Z,2023-01-16T18:07:27Z,Andhrabharati,enhancement|minor,,12,issue
@@ -7527,6 +7627,7 @@ mw-dev,34,chore(eol): renormalize to LF per org policy (H2004),closed,2026-10-01
 mw-dev,35,chore(gitignore): ignore *.sqlite3 probe residue (H5605),closed,2026-10-02T21:41:42Z,2026-10-12T20:18:00Z,gasyoun,,,0,PR
 mw-dev,36,"add SECURITY.md (security policy, org contact)",closed,2026-10-26T17:04:12Z,2026-10-27T00:04:53Z,gasyoun,,,0,PR
 mw-dev,37,Guard cd against failure at 17 sites (shellcheck SC2164),closed,2026-11-07T05:14:45Z,2026-11-07T05:14:48Z,gasyoun,,,0,PR
+mw-dev,38,docs(ai-state): add canonical .ai_state.md session journal,closed,2026-12-01T13:10:49Z,2026-12-01T13:54:01Z,gasyoun,,,0,PR
 rvlinks,1,Corrections Translations,closed,2020-09-30T08:38:58Z,2020-10-20T18:48:19Z,Haqob,enhancement|minor,,0,PR
 rvlinks,2,A pull request,closed,2020-10-19T19:33:15Z,2020-10-20T22:12:56Z,funderburkjim,enhancement|minor,,16,issue
 rvlinks,3,Missing translations,open,2020-10-20T18:54:24Z,,funderburkjim,bug|help wanted|minor,Data Quality,2,issue
@@ -7537,6 +7638,7 @@ rvlinks,7,add/upgrade .pre-commit-config.yaml (mixed-line-ending lf),closed,2026
 rvlinks,8,docs(H6062): Vedic layer estate inventory + RV-vs-classical frequency profile (ruling A7),closed,2026-10-07T12:31:15Z,2026-10-12T20:17:17Z,gasyoun,,,0,PR
 rvlinks,9,Open Graph meta on sūkta pages + pilot social cards (10 sūktas) (H6477),closed,2026-10-11T19:34:52Z,2026-10-11T19:39:07Z,gasyoun,,,0,PR
 rvlinks,10,"add SECURITY.md (security policy, org contact)",closed,2026-10-26T17:04:30Z,2026-10-27T00:05:25Z,gasyoun,,,0,PR
+rvlinks,11,docs(ai-state): add canonical .ai_state.md session journal,closed,2026-12-01T13:10:56Z,2026-12-01T13:54:05Z,gasyoun,,,0,PR
 sanskrit-fonts,1,build(deps): bump dependabot/fetch-metadata from 2 to 3,closed,2026-06-14T04:48:51Z,2026-06-14T04:50:14Z,dependabot[bot],major|dependencies|github_actions,,0,PR
 sanskrit-fonts,2,docs(README): rewrite to currently-true facts (H549),closed,2026-07-11T00:16:55Z,2026-07-11T06:17:24Z,gasyoun,,,0,PR
 sanskrit-fonts,3,add .gitattributes (eol=lf line-ending policy),closed,2026-07-27T17:51:58Z,2026-07-27T18:01:10Z,gasyoun,,,0,PR
@@ -7562,6 +7664,7 @@ sanskrit-lexicon.github.io,16,"add SECURITY.md (security policy, org contact)",c
 sanskrit-lexicon.github.io,17,H7786: llms.txt + JSON-LD (Organization/WebSite) for LLM/GEO extractability,closed,2026-11-07T05:11:20Z,2026-11-07T05:11:51Z,gasyoun,,,0,PR
 sanskrit-lexicon.github.io,18,H7786 follow-up: add 3 card-less Zenodo dictionaries to llms.txt,closed,2026-11-07T06:58:49Z,2026-11-07T06:59:06Z,gasyoun,,,0,PR
 sanskrit-lexicon.github.io,19,Standalone Cite & DOI page (cite.html) + generator + drift check (H7887),closed,2026-11-08T15:06:40Z,2026-11-08T15:07:18Z,gasyoun,,,0,PR
+sanskrit-lexicon.github.io,20,Cite & DOI surfaces dictionaries-only: drop ArabicInSanskrit/GreekInSanskrit workspace rows,closed,2026-11-21T03:48:07Z,2026-11-21T03:49:14Z,gasyoun,,,0,PR
 santamlegacy,1,build(deps): Bump dependabot/fetch-metadata from 2 to 3,closed,2026-06-14T04:49:58Z,2026-06-14T04:52:25Z,dependabot[bot],dependencies|github_actions,,0,PR
 temp_corrections_acc,1,Bump dependabot/fetch-metadata from 2 to 3,closed,2026-06-14T04:50:54Z,2026-06-14T04:52:38Z,dependabot[bot],dependencies|github_actions,,0,PR
 temp_corrections_ae,1,Bump dependabot/fetch-metadata from 2 to 3,closed,2026-06-14T04:50:51Z,2026-06-14T04:51:21Z,dependabot[bot],dependencies|github_actions,,0,PR

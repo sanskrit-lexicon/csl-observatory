@@ -1,12 +1,12 @@
 {
-  "snapshot_date": "2026-11",
-  "transformed_at": "2026-11-16T10:39:19.028524",
+  "snapshot_date": "2026-12",
+  "transformed_at": "2026-12-07T12:39:34.255122",
   "files": {
-    "issues.csv": 7585,
-    "commits.csv": 13942,
+    "issues.csv": 7688,
+    "commits.csv": 14083,
     "repos.csv": 77,
-    "contributors.csv": 286,
-    "timeseries_monthly.csv": 1717,
+    "contributors.csv": 287,
+    "timeseries_monthly.csv": 1749,
     "timeseries_annual.csv": 384,
     "issue_typology_annual.csv": 143
   },
