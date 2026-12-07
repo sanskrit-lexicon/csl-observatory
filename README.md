@@ -1,8 +1,9 @@
 # csl-observatory
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24055368.svg)](https://doi.org/10.5281/zenodo.24055368)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/16942/badge)](https://www.bestpractices.dev/projects/16942)
 
-_Created: 07-05-2026 · Last updated: 18-11-2026_
+_Created: 07-05-2026 · Last updated: 07-12-2026_
 
 > **Live observatory for 13 years of Cologne Digital Sanskrit Lexicon (CDSL).**
 > Tracking 89 repos, 11,811 issues+PRs, 15,156 commits, and 66 contributors since 2014 — snapshot csl-obs/org-live@1.0.0, as of 2026-11-21.
@@ -18,6 +19,12 @@ A meta-repository that **measures the entire sanskrit-lexicon GitHub organisatio
 5. **Agent findings digest** — research output from agent sweeps collected in structured `.md` files (see [`docs/question-research-findings.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/question-research-findings.md)) instead of being scattered as GitHub comments; only concrete, actionable findings are posted to issues.
 
 The 2026-06-04 boundary cleanup is merged: dictionary-structure research belongs in [`csl-atlas`](https://github.com/sanskrit-lexicon/csl-atlas), standards/export work belongs in [`csl-standards`](https://github.com/sanskrit-lexicon/csl-standards), and DCS/corpus work belongs in [`VisualDCS`](https://github.com/gasyoun/VisualDCS).
+
+## Install, feedback, contribute
+
+Stdlib-only: a clone runs as-is; commands, flags and outputs in [`docs/CLI_INTERFACE.md`](docs/CLI_INTERFACE.md).
+**Feedback:** [issues](https://github.com/sanskrit-lexicon/csl-observatory/issues); security problems go to the private advisory, never a public issue ([SECURITY.md](SECURITY.md)).
+**Contribute:** [CONTRIBUTING.md](CONTRIBUTING.md) — PRs to main with required checks; setup in [`docs/CONTRIBUTOR_ENTRY_PATH.md`](docs/CONTRIBUTOR_ENTRY_PATH.md).
 
 ## Quick links
 

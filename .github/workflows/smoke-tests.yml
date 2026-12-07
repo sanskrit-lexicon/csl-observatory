@@ -43,3 +43,10 @@ jobs:
 
       - name: Pytest smoke tests
         run: python -m pytest tests/ -v
+        env:
+          # CPython development mode: turns on the interpreter's runtime checks
+          # (assertions, faulthandler, resource/warning diagnostics) on every
+          # push and PR — the dynamic analysis the OpenSSF Best Practices
+          # criteria (dynamic_analysis, dynamic_analysis_unsafe,
+          # dynamic_analysis_enable_assertions) ask for. H8840.
+          PYTHONDEVMODE: "1"

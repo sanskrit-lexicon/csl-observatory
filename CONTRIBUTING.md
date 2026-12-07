@@ -78,6 +78,42 @@ issue for changes to shared pipeline code.
 2. Or open an issue tagged `report-coauthor-interest`
 3. We'll discuss scope, timing, division of labor
 
+## Coding standard and checks
+
+The pipeline is stdlib-only Python 3.12; the dashboard is Observable Framework
+(Node ≥ 20). Run these before opening a pull request — they are exactly what CI
+runs:
+
+```sh
+pip install -r requirements-dev.txt
+pre-commit run --all-files            # yaml, eof, trailing whitespace, merge conflicts, line endings, ruff E9,F63,F7,F8
+python scripts/ruff_baseline_gate.py  # fails when the live ruff count exceeds .ruff-baseline
+python -m pytest tests/ -v            # smoke, fixture, gate-regression and headline-claim modules
+```
+
+- **Style.** ruff is the authority. The pre-commit hook selects `E9,F63,F7,F8`;
+  the full-repository count is pinned in `.ruff-baseline` and documented in
+  [`docs/RUFF_BASELINE.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/RUFF_BASELINE.md).
+  A fix that lowers the count re-pins the baseline in the **same commit**
+  (`ruff_baseline_gate.py --refresh`), and a bump of the pinned ruff version
+  moves the baseline in that commit too — never one without the other.
+- **Undefined names.** `.github/workflows/f821-gate.yml` runs
+  `ruff --select F821` on every pull request and push, on its own pinned ruff
+  version, independent of this repository's lint scope.
+- **Tests come with the change.** Any fix that closes a defect class, and any
+  change that publishes a number, ships a test that re-derives it. See
+  `tests/test_bughunt_19_10_fix_lane.py` and `tests/test_headline_claims.py`
+  for the shape; one module per defect class in `tests/`.
+- **Published numbers re-derive offline.** A chart's source CSV is committed and
+  a chart may not read the network at build time.
+- **Interface changes update the interface page.** If you add, rename or retire a
+  command-line flag, update
+  [`docs/CLI_INTERFACE.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/CLI_INTERFACE.md)
+  in the same pull request.
+
+Commit messages use `<type>(<scope>): <summary>` and reference the issue or
+handoff ID.
+
 ## What we DON'T accept
 
 - Contributions that misrepresent the state of CDSL or any individual dictionary
