@@ -6,6 +6,11 @@ Report vulnerabilities privately to **gasyoun@gmail.com** — the same
 contact address this repository's code of conduct carries. Please do not open
 a public issue for a security problem.
 
+- Preferred channel: **GitHub private vulnerability reporting** on this
+  repository — *Security* → *Report a vulnerability*. The advisory stays
+  private until a fix is ready, and email above remains the fallback for
+  anyone without a GitHub account.
+
 - Include reproduction steps and, where possible, the commit or release affected.
 - This is an individually maintained academic estate: replies are best-effort,
   there is no dedicated security team and no SLA.
@@ -20,7 +25,7 @@ report their vulnerabilities upstream.
 
 ## Licence
 
-This repository is licensed under GNU General Public License v3.0 (see the LICENSE file).
+See the LICENSE file in this repository.
 ## Attribution
 
 Deployed by `cologne_batch_deploy.py` (security-md, H7156); edit the row, not
