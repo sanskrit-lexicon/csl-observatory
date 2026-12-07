@@ -2,6 +2,20 @@
   "PWG": [
     {
       "assignees": [],
+      "closed_at": "2026-12-01T15:32:13Z",
+      "comments": 0,
+      "created_at": "2026-12-01T15:19:00Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 256,
+      "state": "closed",
+      "title": "docs(CLAUDE.md): H8662 freshness truth-pass — tests/lint commands, readme.md case fix, v1.0.3 state",
+      "updated_at": "2026-12-01T15:32:15Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
       "closed_at": "2026-11-08T12:48:45Z",
       "comments": 0,
       "created_at": "2026-11-08T12:45:52Z",
@@ -7135,6 +7149,202 @@
   ],
   "COLOGNE": [
     {
+      "assignees": [],
+      "closed_at": "2026-12-02T14:35:50Z",
+      "comments": 0,
+      "created_at": "2026-12-02T14:35:46Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 511,
+      "state": "closed",
+      "title": "docs(bughunt): pass 2 findings for cologne_tools and xmlvalidate",
+      "updated_at": "2026-12-02T14:35:54Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 0,
+      "created_at": "2026-12-02T14:34:36Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 510,
+      "state": "open",
+      "title": "fix: resolve bug-hunt MEDIUM/LOW tail and narrow ruff exclusions",
+      "updated_at": "2026-12-02T14:34:36Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-02T07:21:07Z",
+      "comments": 0,
+      "created_at": "2026-12-02T07:08:02Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 509,
+      "state": "closed",
+      "title": "feat: extract cologne_tools package and add script inventory",
+      "updated_at": "2026-12-02T07:21:10Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-02T06:28:43Z",
+      "comments": 0,
+      "created_at": "2026-12-02T06:14:38Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 508,
+      "state": "closed",
+      "title": "docs(#485): sunset prototypes and add disposition guard",
+      "updated_at": "2026-12-02T06:28:46Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-02T00:06:02Z",
+      "comments": 0,
+      "created_at": "2026-12-02T00:04:41Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 507,
+      "state": "closed",
+      "title": "fix(updateByLine): reject line 0 + nightly bug hunt report 02.12.2026",
+      "updated_at": "2026-12-02T00:06:04Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-01T18:45:58Z",
+      "comments": 0,
+      "created_at": "2026-12-01T18:20:04Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 506,
+      "state": "closed",
+      "title": "docs(#487): assign reference, inventory, and governance ownership",
+      "updated_at": "2026-12-01T18:46:01Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-01T17:20:54Z",
+      "comments": 0,
+      "created_at": "2026-11-30T20:41:18Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 505,
+      "state": "closed",
+      "title": "docs(#481): add archival workspaces inventory and 270-row parity test",
+      "updated_at": "2026-12-01T17:20:57Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-30T20:25:54Z",
+      "comments": 0,
+      "created_at": "2026-11-30T20:24:06Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 504,
+      "state": "closed",
+      "title": "docs(#481): preserve archival issue workspaces and add provenance guard",
+      "updated_at": "2026-11-30T20:25:59Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-30T16:44:40Z",
+      "comments": 0,
+      "created_at": "2026-11-30T16:36:11Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 503,
+      "state": "closed",
+      "title": "fix(#486): harden ops setup, download verification, and batch wrappers",
+      "updated_at": "2026-11-30T16:44:42Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-30T15:03:05Z",
+      "comments": 0,
+      "created_at": "2026-11-30T14:56:45Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 502,
+      "state": "closed",
+      "title": "fix(#484): port StarDict exporter to Python 3; retire unneeded py2 scripts",
+      "updated_at": "2026-11-30T15:03:07Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-30T14:58:09Z",
+      "comments": 0,
+      "created_at": "2026-11-30T14:50:47Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 501,
+      "state": "closed",
+      "title": "docs(#480): mark generated reports and document regeneration commands",
+      "updated_at": "2026-11-30T14:58:12Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-30T14:48:41Z",
+      "comments": 0,
+      "created_at": "2026-11-30T14:45:50Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 500,
+      "state": "closed",
+      "title": "fix(#483): consolidate transliteration; fail loudly on missing FSM XML",
+      "updated_at": "2026-11-30T14:48:44Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-30T14:39:10Z",
+      "comments": 0,
+      "created_at": "2026-11-30T14:37:18Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 499,
+      "state": "closed",
+      "title": "docs: refresh .ai_state.md after cleanup slice #482",
+      "updated_at": "2026-11-30T14:39:13Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-30T14:28:12Z",
+      "comments": 0,
+      "created_at": "2026-11-30T14:26:41Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 498,
+      "state": "closed",
+      "title": "test(#482): golden + CLI coverage for active-core scripts",
+      "updated_at": "2026-11-30T14:28:14Z",
+      "user": "gasyoun"
+    },
+    {
       "assignees": [
         "funderburkjim"
       ],
@@ -7286,7 +7496,7 @@
     },
     {
       "assignees": [],
-      "closed_at": null,
+      "closed_at": "2026-12-01T18:46:00Z",
       "comments": 0,
       "created_at": "2026-08-25T09:18:36Z",
       "is_pull_request": false,
@@ -7297,14 +7507,14 @@
       ],
       "milestone": null,
       "number": 487,
-      "state": "open",
+      "state": "closed",
       "title": "cleanup: Assign owners for reference and governance material",
-      "updated_at": "2026-08-25T09:18:36Z",
+      "updated_at": "2026-12-01T18:46:00Z",
       "user": "gasyoun"
     },
     {
       "assignees": [],
-      "closed_at": null,
+      "closed_at": "2026-11-30T16:44:43Z",
       "comments": 0,
       "created_at": "2026-08-25T09:18:32Z",
       "is_pull_request": false,
@@ -7315,14 +7525,14 @@
       ],
       "milestone": null,
       "number": 486,
-      "state": "open",
+      "state": "closed",
       "title": "cleanup: Harden operational setup and download workflows",
-      "updated_at": "2026-08-25T09:18:32Z",
+      "updated_at": "2026-11-30T16:44:43Z",
       "user": "gasyoun"
     },
     {
       "assignees": [],
-      "closed_at": null,
+      "closed_at": "2026-12-02T06:28:45Z",
       "comments": 0,
       "created_at": "2026-08-25T09:18:29Z",
       "is_pull_request": false,
@@ -7333,14 +7543,14 @@
       ],
       "milestone": null,
       "number": 485,
-      "state": "open",
+      "state": "closed",
       "title": "cleanup: Promote or sunset prototypes",
-      "updated_at": "2026-08-25T09:18:29Z",
+      "updated_at": "2026-12-02T06:28:45Z",
       "user": "gasyoun"
     },
     {
       "assignees": [],
-      "closed_at": null,
+      "closed_at": "2026-11-30T15:03:06Z",
       "comments": 0,
       "created_at": "2026-08-25T09:18:26Z",
       "is_pull_request": false,
@@ -7351,14 +7561,14 @@
       ],
       "milestone": null,
       "number": 484,
-      "state": "open",
+      "state": "closed",
       "title": "cleanup: Decide port-or-retire policy for Python 2 and legacy scripts",
-      "updated_at": "2026-08-25T09:18:26Z",
+      "updated_at": "2026-11-30T15:03:06Z",
       "user": "gasyoun"
     },
     {
       "assignees": [],
-      "closed_at": null,
+      "closed_at": "2026-11-30T14:48:43Z",
       "comments": 0,
       "created_at": "2026-08-25T09:18:22Z",
       "is_pull_request": false,
@@ -7369,14 +7579,14 @@
       ],
       "milestone": null,
       "number": 483,
-      "state": "open",
+      "state": "closed",
       "title": "cleanup: Consolidate transliteration into one maintained source",
-      "updated_at": "2026-08-25T09:18:22Z",
+      "updated_at": "2026-11-30T14:48:43Z",
       "user": "gasyoun"
     },
     {
       "assignees": [],
-      "closed_at": null,
+      "closed_at": "2026-11-30T14:28:14Z",
       "comments": 0,
       "created_at": "2026-08-25T09:18:19Z",
       "is_pull_request": false,
@@ -7387,14 +7597,14 @@
       ],
       "milestone": null,
       "number": 482,
-      "state": "open",
+      "state": "closed",
       "title": "cleanup: Package and test active core scripts",
-      "updated_at": "2026-08-25T09:18:19Z",
+      "updated_at": "2026-11-30T14:28:14Z",
       "user": "gasyoun"
     },
     {
       "assignees": [],
-      "closed_at": null,
+      "closed_at": "2026-11-30T20:25:58Z",
       "comments": 0,
       "created_at": "2026-08-25T09:18:16Z",
       "is_pull_request": false,
@@ -7405,14 +7615,14 @@
       ],
       "milestone": null,
       "number": 481,
-      "state": "open",
+      "state": "closed",
       "title": "cleanup: Preserve issue workspaces as archival by default",
-      "updated_at": "2026-08-25T09:18:16Z",
+      "updated_at": "2026-11-30T20:25:58Z",
       "user": "gasyoun"
     },
     {
       "assignees": [],
-      "closed_at": null,
+      "closed_at": "2026-11-30T14:58:11Z",
       "comments": 0,
       "created_at": "2026-08-25T09:18:13Z",
       "is_pull_request": false,
@@ -7423,9 +7633,9 @@
       ],
       "milestone": null,
       "number": 480,
-      "state": "open",
+      "state": "closed",
       "title": "cleanup: Mark generated reports and document regeneration commands",
-      "updated_at": "2026-08-25T09:18:13Z",
+      "updated_at": "2026-11-30T14:58:11Z",
       "user": "gasyoun"
     },
     {
@@ -7464,8 +7674,8 @@
     },
     {
       "assignees": [],
-      "closed_at": null,
-      "comments": 0,
+      "closed_at": "2026-12-02T06:34:29Z",
+      "comments": 1,
       "created_at": "2026-08-25T08:25:38Z",
       "is_pull_request": false,
       "labels": [
@@ -7473,9 +7683,9 @@
       ],
       "milestone": null,
       "number": 477,
-      "state": "open",
+      "state": "closed",
       "title": "H3484 — Execute ratified COLOGNE tooling-cleanup dispositions (464 rows × 6 buckets)",
-      "updated_at": "2026-08-25T08:25:38Z",
+      "updated_at": "2026-12-02T06:34:29Z",
       "user": "gasyoun"
     },
     {
@@ -15387,6 +15597,20 @@
   "SCH": [
     {
       "assignees": [],
+      "closed_at": "2026-12-01T13:52:26Z",
+      "comments": 0,
+      "created_at": "2026-12-01T13:08:38Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 32,
+      "state": "closed",
+      "title": "docs(ai-state): add canonical .ai_state.md session journal",
+      "updated_at": "2026-12-01T13:52:29Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
       "closed_at": "2026-11-07T05:15:37Z",
       "comments": 0,
       "created_at": "2026-11-07T05:15:34Z",
@@ -15901,6 +16125,62 @@
     }
   ],
   "MWS": [
+    {
+      "assignees": [],
+      "closed_at": "2026-11-29T19:47:25Z",
+      "comments": 0,
+      "created_at": "2026-11-29T19:25:33Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 333,
+      "state": "closed",
+      "title": "docs(CLAUDE.md): SLA refresh — R1 all-holds, H061/#332 state; AGENTS.md 152-FZ parity (H8663)",
+      "updated_at": "2026-12-03T01:50:27Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-24T23:24:52Z",
+      "comments": 0,
+      "created_at": "2026-11-24T23:04:38Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 332,
+      "state": "closed",
+      "title": "docs(ai_state): H061 SPEC-5 §§2–4 done, §1 still gated",
+      "updated_at": "2026-11-24T23:24:54Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-24T23:04:41Z",
+      "comments": 1,
+      "created_at": "2026-11-24T23:03:57Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 331,
+      "state": "closed",
+      "title": "docs(ai_state): H061 SPEC-5 §§2–4 done, §1 still gated",
+      "updated_at": "2026-11-24T23:04:41Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-24T23:04:00Z",
+      "comments": 1,
+      "created_at": "2026-11-24T23:03:31Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 330,
+      "state": "closed",
+      "title": "docs(ai_state): H061 SPEC-5 §§2–4 done, §1 still gated",
+      "updated_at": "2026-11-24T23:04:00Z",
+      "user": "gasyoun"
+    },
     {
       "assignees": [],
       "closed_at": "2026-11-08T12:48:50Z",
@@ -18444,8 +18724,8 @@
     },
     {
       "assignees": [],
-      "closed_at": null,
-      "comments": 0,
+      "closed_at": "2026-11-24T23:02:19Z",
+      "comments": 1,
       "created_at": "2024-07-01T19:25:28Z",
       "is_pull_request": false,
       "labels": [
@@ -18454,13 +18734,13 @@
       ],
       "milestone": "Structured Data",
       "number": 168,
-      "state": "open",
+      "state": "closed",
       "title": "tag inventory",
-      "updated_at": "2026-05-06T20:22:00Z",
+      "updated_at": "2026-11-24T23:02:19Z",
       "user": "funderburkjim",
       "project_fields": {
         "Title": "tag inventory",
-        "Status": "Todo"
+        "Status": "Done"
       }
     },
     {
@@ -19772,8 +20052,8 @@
     },
     {
       "assignees": [],
-      "closed_at": null,
-      "comments": 22,
+      "closed_at": "2026-11-24T23:02:22Z",
+      "comments": 23,
       "created_at": "2021-01-03T02:28:03Z",
       "is_pull_request": false,
       "labels": [
@@ -19783,13 +20063,13 @@
       ],
       "milestone": "Digitization Quality",
       "number": 90,
-      "state": "open",
+      "state": "closed",
       "title": "mw transcoding versions",
-      "updated_at": "2026-05-06T20:25:53Z",
+      "updated_at": "2026-11-24T23:02:22Z",
       "user": "funderburkjim",
       "project_fields": {
         "Title": "mw transcoding versions",
-        "Status": "Todo"
+        "Status": "Done"
       }
     },
     {
@@ -21450,6 +21730,20 @@
     }
   ],
   "DCS": [
+    {
+      "assignees": [],
+      "closed_at": "2026-12-01T13:53:40Z",
+      "comments": 0,
+      "created_at": "2026-12-01T13:08:22Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 16,
+      "state": "closed",
+      "title": "docs(ai-state): add canonical .ai_state.md session journal",
+      "updated_at": "2026-12-01T13:53:42Z",
+      "user": "gasyoun"
+    },
     {
       "assignees": [],
       "closed_at": "2026-11-04T22:13:28Z",
@@ -23282,6 +23576,20 @@
   "SKD": [
     {
       "assignees": [],
+      "closed_at": "2026-12-01T13:52:32Z",
+      "comments": 0,
+      "created_at": "2026-12-01T13:09:02Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 33,
+      "state": "closed",
+      "title": "docs(ai-state): add canonical .ai_state.md session journal",
+      "updated_at": "2026-12-01T13:52:35Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
       "closed_at": "2026-10-27T00:06:02Z",
       "comments": 0,
       "created_at": "2026-10-26T17:02:52Z",
@@ -24149,6 +24457,20 @@
     }
   ],
   "MCI": [
+    {
+      "assignees": [],
+      "closed_at": "2026-12-01T13:53:56Z",
+      "comments": 0,
+      "created_at": "2026-12-01T13:08:30Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 17,
+      "state": "closed",
+      "title": "docs(ai-state): add canonical .ai_state.md session journal",
+      "updated_at": "2026-12-01T13:53:59Z",
+      "user": "gasyoun"
+    },
     {
       "assignees": [],
       "closed_at": "2026-10-26T23:16:15Z",
@@ -25651,6 +25973,20 @@
     }
   ],
   "CORRECTIONS": [
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 0,
+      "created_at": "2026-12-01T13:08:14Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 459,
+      "state": "open",
+      "title": "docs(ai-state): add canonical .ai_state.md session journal",
+      "updated_at": "2026-12-01T13:08:14Z",
+      "user": "gasyoun"
+    },
     {
       "assignees": [],
       "closed_at": "2026-11-07T05:16:26Z",
@@ -35479,6 +35815,84 @@
   "hwnorm1": [
     {
       "assignees": [],
+      "closed_at": "2026-12-07T05:18:02Z",
+      "comments": 0,
+      "created_at": "2026-12-07T05:15:53Z",
+      "is_pull_request": true,
+      "labels": [
+        "major",
+        "dependencies",
+        "github_actions"
+      ],
+      "milestone": null,
+      "number": 32,
+      "state": "closed",
+      "title": "Bump actions/setup-python from 5 to 7",
+      "updated_at": "2026-12-07T05:18:11Z",
+      "user": "dependabot[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-07T05:16:04Z",
+      "comments": 0,
+      "created_at": "2026-12-07T05:15:49Z",
+      "is_pull_request": true,
+      "labels": [
+        "major",
+        "dependencies",
+        "github_actions"
+      ],
+      "milestone": null,
+      "number": 31,
+      "state": "closed",
+      "title": "Bump actions/checkout from 4 to 7",
+      "updated_at": "2026-12-07T05:16:05Z",
+      "user": "dependabot[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-05T00:06:46Z",
+      "comments": 0,
+      "created_at": "2026-12-05T00:05:50Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 30,
+      "state": "closed",
+      "title": "fix(hwnorm1c): post-r duplication ate vowels/punctuation + nightly bughunt 05.12.2026",
+      "updated_at": "2026-12-05T00:06:49Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-04T08:55:25Z",
+      "comments": 0,
+      "created_at": "2026-12-04T08:39:52Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 29,
+      "state": "closed",
+      "title": "docs(license): state that dictionary data follows the csl-orig header files",
+      "updated_at": "2026-12-04T08:55:28Z",
+      "user": "drdhaval2785"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-01T13:53:47Z",
+      "comments": 0,
+      "created_at": "2026-12-01T13:10:30Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 28,
+      "state": "closed",
+      "title": "docs(ai-state): add canonical .ai_state.md session journal",
+      "updated_at": "2026-12-01T13:53:50Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
       "closed_at": "2026-11-07T05:14:36Z",
       "comments": 0,
       "created_at": "2026-11-07T05:14:34Z",
@@ -35572,15 +35986,15 @@
       "created_at": "2026-06-03T07:51:07Z",
       "is_pull_request": false,
       "labels": [
+        "question",
         "trivial",
-        "proposal",
         "domain:normalization"
       ],
       "milestone": "Community",
       "number": 21,
       "state": "open",
       "title": "Completing the paper's §TODO conventions — takārānta (validated vs your महत् split), sakārānta, rephānta: computed per-dict assignments",
-      "updated_at": "2026-06-26T15:58:23Z",
+      "updated_at": "2026-12-02T14:26:50Z",
       "user": "gasyoun",
       "project_fields": {
         "Title": "Completing the paper's §TODO conventions — takārānta (validated vs your महत् split), sakārānta, rephānta: computed per-dict assignments",
@@ -35589,8 +36003,8 @@
     },
     {
       "assignees": [],
-      "closed_at": null,
-      "comments": 1,
+      "closed_at": "2026-12-02T14:36:00Z",
+      "comments": 2,
       "created_at": "2026-05-22T19:27:40Z",
       "is_pull_request": false,
       "labels": [
@@ -35600,19 +36014,19 @@
       ],
       "milestone": "Developer Experience",
       "number": 20,
-      "state": "open",
+      "state": "closed",
       "title": "[docs-pass] Add documentation files (dataset/processing-tool)",
-      "updated_at": "2026-05-28T23:44:03Z",
+      "updated_at": "2026-12-02T14:36:00Z",
       "user": "gasyoun",
       "project_fields": {
         "Title": "[docs-pass] Add documentation files (dataset/processing-tool)",
-        "Status": "Todo"
+        "Status": "Done"
       }
     },
     {
       "assignees": [],
-      "closed_at": null,
-      "comments": 6,
+      "closed_at": "2026-12-02T14:35:56Z",
+      "comments": 7,
       "created_at": "2021-07-06T16:53:08Z",
       "is_pull_request": false,
       "labels": [
@@ -35622,13 +36036,13 @@
       ],
       "milestone": "User Experience",
       "number": 19,
-      "state": "open",
+      "state": "closed",
       "title": "Update of hwnorm1",
-      "updated_at": "2026-05-28T23:43:55Z",
+      "updated_at": "2026-12-02T14:35:56Z",
       "user": "funderburkjim",
       "project_fields": {
         "Title": "Update of hwnorm1",
-        "Status": "Todo"
+        "Status": "Done"
       }
     },
     {
@@ -35705,8 +36119,8 @@
     },
     {
       "assignees": [],
-      "closed_at": null,
-      "comments": 1,
+      "closed_at": "2026-12-02T14:35:51Z",
+      "comments": 2,
       "created_at": "2020-01-21T21:17:04Z",
       "is_pull_request": false,
       "labels": [
@@ -35716,21 +36130,21 @@
       ],
       "milestone": "Developer Experience",
       "number": 14,
-      "state": "open",
+      "state": "closed",
       "title": "sanhw1 moved",
-      "updated_at": "2026-05-28T23:44:44Z",
+      "updated_at": "2026-12-02T14:35:51Z",
       "user": "funderburkjim",
       "project_fields": {
         "Title": "sanhw1 moved",
-        "Status": "Todo"
+        "Status": "Done"
       }
     },
     {
       "assignees": [
         "drdhaval2785"
       ],
-      "closed_at": null,
-      "comments": 0,
+      "closed_at": "2026-12-02T14:36:04Z",
+      "comments": 1,
       "created_at": "2019-09-17T09:32:05Z",
       "is_pull_request": false,
       "labels": [
@@ -35740,19 +36154,19 @@
       ],
       "milestone": "User Experience",
       "number": 13,
-      "state": "open",
+      "state": "closed",
       "title": "4 years after",
-      "updated_at": "2026-05-28T23:43:22Z",
+      "updated_at": "2026-12-02T14:36:04Z",
       "user": "gasyoun",
       "project_fields": {
         "Title": "4 years after",
-        "Status": "Todo"
+        "Status": "Done"
       }
     },
     {
       "assignees": [],
       "closed_at": null,
-      "comments": 12,
+      "comments": 13,
       "created_at": "2017-10-19T21:49:57Z",
       "is_pull_request": false,
       "labels": [
@@ -35764,7 +36178,7 @@
       "number": 12,
       "state": "open",
       "title": "A viable 'ending am -> a' normalization rule",
-      "updated_at": "2026-05-28T23:43:14Z",
+      "updated_at": "2026-12-02T14:43:40Z",
       "user": "funderburkjim",
       "project_fields": {
         "Title": "A viable 'ending am -> a' normalization rule",
@@ -35796,7 +36210,7 @@
     {
       "assignees": [],
       "closed_at": null,
-      "comments": 0,
+      "comments": 1,
       "created_at": "2017-05-20T15:20:16Z",
       "is_pull_request": false,
       "labels": [
@@ -35808,7 +36222,7 @@
       "number": 10,
       "state": "open",
       "title": "Add headwords for alternate renderings resulting from यरो द्वे ",
-      "updated_at": "2026-05-28T23:42:59Z",
+      "updated_at": "2026-12-02T14:43:33Z",
       "user": "vvasuki",
       "project_fields": {
         "Title": "Add headwords for alternate renderings resulting from यरो द्वे ",
@@ -35864,7 +36278,7 @@
         "drdhaval2785"
       ],
       "closed_at": null,
-      "comments": 5,
+      "comments": 6,
       "created_at": "2017-02-02T04:43:48Z",
       "is_pull_request": false,
       "labels": [
@@ -35876,7 +36290,7 @@
       "number": 7,
       "state": "open",
       "title": "ऋकारान्त words",
-      "updated_at": "2026-05-28T23:42:38Z",
+      "updated_at": "2026-12-02T14:43:26Z",
       "user": "drdhaval2785",
       "project_fields": {
         "Title": "ऋकारान्त words",
@@ -36752,6 +37166,20 @@
     }
   ],
   "VEI": [
+    {
+      "assignees": [],
+      "closed_at": "2026-12-01T13:52:44Z",
+      "comments": 0,
+      "created_at": "2026-12-01T13:09:28Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 18,
+      "state": "closed",
+      "title": "docs(ai-state): add canonical .ai_state.md session journal",
+      "updated_at": "2026-12-01T13:52:46Z",
+      "user": "gasyoun"
+    },
     {
       "assignees": [],
       "closed_at": "2026-10-27T00:27:26Z",
@@ -37690,6 +38118,20 @@
     }
   ],
   "cologne-stardict": [
+    {
+      "assignees": [],
+      "closed_at": "2026-12-04T08:51:06Z",
+      "comments": 0,
+      "created_at": "2026-12-04T08:39:12Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 58,
+      "state": "closed",
+      "title": "docs(license): state that dictionary data follows the csl-orig header files",
+      "updated_at": "2026-12-04T08:51:09Z",
+      "user": "drdhaval2785"
+    },
     {
       "assignees": [],
       "closed_at": "2026-11-11T19:08:58Z",
@@ -38666,6 +39108,20 @@
   "ACC": [
     {
       "assignees": [],
+      "closed_at": "2026-12-01T13:52:49Z",
+      "comments": 0,
+      "created_at": "2026-12-01T13:07:56Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 37,
+      "state": "closed",
+      "title": "docs(ai-state): add canonical .ai_state.md session journal",
+      "updated_at": "2026-12-01T13:52:52Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
       "closed_at": "2026-11-04T21:15:03Z",
       "comments": 0,
       "created_at": "2026-11-04T21:09:31Z",
@@ -39286,6 +39742,20 @@
     }
   ],
   "rvlinks": [
+    {
+      "assignees": [],
+      "closed_at": "2026-12-01T13:54:05Z",
+      "comments": 0,
+      "created_at": "2026-12-01T13:10:56Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 11,
+      "state": "closed",
+      "title": "docs(ai-state): add canonical .ai_state.md session journal",
+      "updated_at": "2026-12-01T13:54:07Z",
+      "user": "gasyoun"
+    },
     {
       "assignees": [],
       "closed_at": "2026-10-27T00:05:25Z",
@@ -41240,6 +41710,34 @@
     }
   ],
   "csl-apidev": [
+    {
+      "assignees": [],
+      "closed_at": "2026-12-01T13:53:07Z",
+      "comments": 0,
+      "created_at": "2026-12-01T13:21:47Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 196,
+      "state": "closed",
+      "title": "docs(ai-state): normalize duplicate canonical sections",
+      "updated_at": "2026-12-01T13:53:10Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-25T21:17:16Z",
+      "comments": 0,
+      "created_at": "2026-11-25T21:12:59Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 195,
+      "state": "closed",
+      "title": "security: scorecard hardening (fleet lane)",
+      "updated_at": "2026-11-25T21:17:20Z",
+      "user": "gasyoun"
+    },
     {
       "assignees": [],
       "closed_at": "2026-11-13T08:10:09Z",
@@ -44330,6 +44828,20 @@
   "csl-pywork": [
     {
       "assignees": [],
+      "closed_at": "2026-12-04T08:54:21Z",
+      "comments": 0,
+      "created_at": "2026-12-04T08:39:45Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 111,
+      "state": "closed",
+      "title": "docs(license): state that dictionary data follows the csl-orig header files",
+      "updated_at": "2026-12-04T08:54:24Z",
+      "user": "drdhaval2785"
+    },
+    {
+      "assignees": [],
       "closed_at": "2026-11-18T05:34:04Z",
       "comments": 0,
       "created_at": "2026-11-18T05:33:38Z",
@@ -46646,7 +47158,7 @@
     {
       "assignees": [],
       "closed_at": "2026-07-30T03:17:05Z",
-      "comments": 7,
+      "comments": 9,
       "created_at": "2026-07-28T14:00:53Z",
       "is_pull_request": false,
       "labels": [
@@ -46656,7 +47168,7 @@
       "number": 2881,
       "state": "closed",
       "title": "[feature] single interface for online requests",
-      "updated_at": "2026-11-21T07:53:11Z",
+      "updated_at": "2026-11-26T02:21:40Z",
       "user": "dhammagift"
     },
     {
@@ -95989,6 +96501,20 @@
   "csl-westergaard": [
     {
       "assignees": [],
+      "closed_at": "2026-12-01T13:53:29Z",
+      "comments": 0,
+      "created_at": "2026-12-01T13:10:13Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 14,
+      "state": "closed",
+      "title": "docs(ai-state): add canonical .ai_state.md session journal",
+      "updated_at": "2026-12-01T13:53:31Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
       "closed_at": "2026-11-11T19:09:41Z",
       "comments": 0,
       "created_at": "2026-11-11T19:06:27Z",
@@ -96191,6 +96717,20 @@
   "csl-whitroot": [
     {
       "assignees": [],
+      "closed_at": "2026-12-01T13:53:34Z",
+      "comments": 0,
+      "created_at": "2026-12-01T13:10:21Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 13,
+      "state": "closed",
+      "title": "docs(ai-state): add canonical .ai_state.md session journal",
+      "updated_at": "2026-12-01T13:53:37Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
       "closed_at": "2026-11-11T19:09:45Z",
       "comments": 0,
       "created_at": "2026-11-11T19:06:28Z",
@@ -96369,6 +96909,20 @@
     }
   ],
   "csl-kale": [
+    {
+      "assignees": [],
+      "closed_at": "2026-12-01T13:53:18Z",
+      "comments": 0,
+      "created_at": "2026-12-01T13:09:57Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 15,
+      "state": "closed",
+      "title": "docs(ai-state): add canonical .ai_state.md session journal",
+      "updated_at": "2026-12-01T13:53:21Z",
+      "user": "gasyoun"
+    },
     {
       "assignees": [],
       "closed_at": "2026-11-11T19:09:26Z",
@@ -97293,6 +97847,190 @@
   "csl-corrections": [
     {
       "assignees": [],
+      "closed_at": "2026-12-01T13:53:13Z",
+      "comments": 0,
+      "created_at": "2026-12-01T13:21:57Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 479,
+      "state": "closed",
+      "title": "docs(ai-state): deduplicate Completed section and refresh recent entries",
+      "updated_at": "2026-12-01T13:53:15Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-01T13:09:00Z",
+      "comments": 0,
+      "created_at": "2026-12-01T13:05:35Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 478,
+      "state": "closed",
+      "title": "chore(batch_pending): archive landed csl-pyutil_decided_at and 22 merged changelog PRs",
+      "updated_at": "2026-12-01T13:09:03Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 0,
+      "created_at": "2026-12-01T11:04:08Z",
+      "is_pull_request": false,
+      "labels": [
+        "daily-corrections"
+      ],
+      "milestone": null,
+      "number": 477,
+      "state": "open",
+      "title": "Daily Corrections - 2026-11-30",
+      "updated_at": "2026-12-01T11:04:08Z",
+      "user": "github-actions[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-01T05:48:13Z",
+      "comments": 0,
+      "created_at": "2026-12-01T05:44:48Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 476,
+      "state": "closed",
+      "title": "fix: resolve remaining 13-11-2026 bughunt defects (MEDIUM-2..7, LOW-8..11)",
+      "updated_at": "2026-12-01T05:48:15Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-01T05:00:34Z",
+      "comments": 0,
+      "created_at": "2026-12-01T04:52:56Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 475,
+      "state": "closed",
+      "title": "data(derived): refresh correction_loci.tsv (+141 pending pw rows)",
+      "updated_at": "2026-12-01T05:00:37Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 0,
+      "created_at": "2026-11-30T05:28:54Z",
+      "is_pull_request": false,
+      "labels": [
+        "daily-corrections"
+      ],
+      "milestone": null,
+      "number": 474,
+      "state": "open",
+      "title": "Daily Corrections - 2026-11-29",
+      "updated_at": "2026-11-30T05:28:54Z",
+      "user": "github-actions[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 0,
+      "created_at": "2026-11-29T04:52:24Z",
+      "is_pull_request": false,
+      "labels": [
+        "daily-corrections"
+      ],
+      "milestone": null,
+      "number": 473,
+      "state": "open",
+      "title": "Daily Corrections - 2026-11-28",
+      "updated_at": "2026-11-29T04:52:24Z",
+      "user": "github-actions[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 0,
+      "created_at": "2026-11-28T05:43:53Z",
+      "is_pull_request": false,
+      "labels": [
+        "daily-corrections"
+      ],
+      "milestone": null,
+      "number": 472,
+      "state": "open",
+      "title": "Daily Corrections - 2026-11-27",
+      "updated_at": "2026-11-28T05:43:53Z",
+      "user": "github-actions[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 0,
+      "created_at": "2026-11-27T06:01:26Z",
+      "is_pull_request": false,
+      "labels": [
+        "daily-corrections"
+      ],
+      "milestone": null,
+      "number": 471,
+      "state": "open",
+      "title": "Daily Corrections - 2026-11-26",
+      "updated_at": "2026-11-27T06:01:26Z",
+      "user": "github-actions[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 0,
+      "created_at": "2026-11-26T06:12:27Z",
+      "is_pull_request": false,
+      "labels": [
+        "daily-corrections"
+      ],
+      "milestone": null,
+      "number": 470,
+      "state": "open",
+      "title": "Daily Corrections - 2026-11-25",
+      "updated_at": "2026-11-26T06:12:27Z",
+      "user": "github-actions[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 0,
+      "created_at": "2026-11-25T06:20:34Z",
+      "is_pull_request": false,
+      "labels": [
+        "daily-corrections"
+      ],
+      "milestone": null,
+      "number": 469,
+      "state": "open",
+      "title": "Daily Corrections - 2026-11-24",
+      "updated_at": "2026-11-25T06:20:34Z",
+      "user": "github-actions[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 0,
+      "created_at": "2026-11-24T07:48:06Z",
+      "is_pull_request": false,
+      "labels": [
+        "daily-corrections"
+      ],
+      "milestone": null,
+      "number": 468,
+      "state": "open",
+      "title": "Daily Corrections - 2026-11-23",
+      "updated_at": "2026-11-24T07:48:06Z",
+      "user": "github-actions[bot]"
+    },
+    {
+      "assignees": [],
       "closed_at": "2026-11-18T05:33:49Z",
       "comments": 0,
       "created_at": "2026-11-18T05:33:25Z",
@@ -98058,7 +98796,7 @@
     {
       "assignees": [],
       "closed_at": null,
-      "comments": 23,
+      "comments": 31,
       "created_at": "2026-10-02T17:08:38Z",
       "is_pull_request": false,
       "labels": [
@@ -98068,7 +98806,7 @@
       "number": 417,
       "state": "open",
       "title": "Sanskrit Questions for Andhrabharati (Part-8)",
-      "updated_at": "2026-11-17T04:05:26Z",
+      "updated_at": "2026-11-29T04:08:24Z",
       "user": "aumsanskrit",
       "project_fields": {
         "Title": "Sanskrit Questions for Andhrabharati (Part-8)",
@@ -105136,6 +105874,20 @@
   "hwnorm2": [
     {
       "assignees": [],
+      "closed_at": "2026-12-04T08:56:11Z",
+      "comments": 0,
+      "created_at": "2026-12-04T08:39:55Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 10,
+      "state": "closed",
+      "title": "docs(license): state that dictionary data follows the csl-orig header files",
+      "updated_at": "2026-12-04T08:56:13Z",
+      "user": "drdhaval2785"
+    },
+    {
+      "assignees": [],
       "closed_at": "2026-10-27T00:04:47Z",
       "comments": 0,
       "created_at": "2026-10-26T17:04:06Z",
@@ -108097,6 +108849,20 @@
   "STC": [
     {
       "assignees": [],
+      "closed_at": "2026-12-01T13:52:39Z",
+      "comments": 0,
+      "created_at": "2026-12-01T13:09:10Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 17,
+      "state": "closed",
+      "title": "docs(ai-state): add canonical .ai_state.md session journal",
+      "updated_at": "2026-12-01T13:52:42Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
       "closed_at": "2026-10-27T00:06:09Z",
       "comments": 0,
       "created_at": "2026-10-26T17:02:54Z",
@@ -108350,6 +109116,20 @@
     }
   ],
   "BEN": [
+    {
+      "assignees": [],
+      "closed_at": "2026-12-01T13:53:02Z",
+      "comments": 0,
+      "created_at": "2026-12-01T13:08:04Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 44,
+      "state": "closed",
+      "title": "docs(ai-state): add canonical .ai_state.md session journal",
+      "updated_at": "2026-12-01T13:53:05Z",
+      "user": "gasyoun"
+    },
     {
       "assignees": [],
       "closed_at": "2026-10-26T23:39:35Z",
@@ -109354,6 +110134,20 @@
   "avlinks": [
     {
       "assignees": [],
+      "closed_at": "2026-12-01T13:52:55Z",
+      "comments": 0,
+      "created_at": "2026-12-01T13:09:38Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 13,
+      "state": "closed",
+      "title": "docs(ai-state): add canonical .ai_state.md session journal",
+      "updated_at": "2026-12-01T13:52:59Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
       "closed_at": "2026-10-26T23:39:29Z",
       "comments": 0,
       "created_at": "2026-10-26T17:03:22Z",
@@ -109971,6 +110765,20 @@
     }
   ],
   "csl-devanagari": [
+    {
+      "assignees": [],
+      "closed_at": "2026-12-04T09:01:07Z",
+      "comments": 0,
+      "created_at": "2026-12-04T08:57:04Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 84,
+      "state": "closed",
+      "title": "docs(license): state that dictionary data follows the csl-orig header…",
+      "updated_at": "2026-12-04T09:01:10Z",
+      "user": "drdhaval2785"
+    },
     {
       "assignees": [],
       "closed_at": "2026-11-14T04:51:46Z",
@@ -113076,6 +113884,20 @@
   "literarysource": [
     {
       "assignees": [],
+      "closed_at": "2026-12-01T13:53:51Z",
+      "comments": 0,
+      "created_at": "2026-12-01T13:10:38Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 10,
+      "state": "closed",
+      "title": "docs(ai-state): add canonical .ai_state.md session journal",
+      "updated_at": "2026-12-01T13:53:54Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
       "closed_at": "2026-10-26T23:15:58Z",
       "comments": 0,
       "created_at": "2026-10-26T17:04:12Z",
@@ -114569,6 +115391,20 @@
     }
   ],
   "mw-dev": [
+    {
+      "assignees": [],
+      "closed_at": "2026-12-01T13:54:01Z",
+      "comments": 0,
+      "created_at": "2026-12-01T13:10:49Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 38,
+      "state": "closed",
+      "title": "docs(ai-state): add canonical .ai_state.md session journal",
+      "updated_at": "2026-12-01T13:54:02Z",
+      "user": "gasyoun"
+    },
     {
       "assignees": [],
       "closed_at": "2026-11-07T05:14:48Z",
@@ -119050,6 +119886,20 @@
   "csl-lslink": [
     {
       "assignees": [],
+      "closed_at": "2026-12-01T13:53:24Z",
+      "comments": 0,
+      "created_at": "2026-12-01T13:10:04Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 9,
+      "state": "closed",
+      "title": "docs(ai-state): add canonical .ai_state.md session journal",
+      "updated_at": "2026-12-01T13:53:26Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
       "closed_at": "2026-10-26T23:41:07Z",
       "comments": 0,
       "created_at": "2026-10-26T17:03:49Z",
@@ -119438,6 +120288,20 @@
   "csl-sqlite": [
     {
       "assignees": [],
+      "closed_at": "2026-12-04T08:53:35Z",
+      "comments": 0,
+      "created_at": "2026-12-04T08:39:41Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 10,
+      "state": "closed",
+      "title": "docs(license): state that dictionary data follows the csl-orig header files",
+      "updated_at": "2026-12-04T08:53:37Z",
+      "user": "drdhaval2785"
+    },
+    {
+      "assignees": [],
       "closed_at": "2026-11-12T14:58:45Z",
       "comments": 0,
       "created_at": "2026-11-12T14:58:21Z",
@@ -119577,6 +120441,248 @@
   "csl-observatory": [
     {
       "assignees": [],
+      "closed_at": "2026-12-07T14:08:32Z",
+      "comments": 0,
+      "created_at": "2026-12-07T14:04:41Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 356,
+      "state": "closed",
+      "title": "feat(compliance): OpenSSF Best Practices answer sheet + the evidence gaps behind it (H8840)",
+      "updated_at": "2026-12-07T14:08:34Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-07T05:17:18Z",
+      "comments": 0,
+      "created_at": "2026-12-07T05:14:30Z",
+      "is_pull_request": true,
+      "labels": [
+        "minor",
+        "dependencies",
+        "github_actions"
+      ],
+      "milestone": null,
+      "number": 355,
+      "state": "closed",
+      "title": "chore(deps): bump actions/setup-node from 7.1.0 to 7.2.0",
+      "updated_at": "2026-12-07T05:17:27Z",
+      "user": "dependabot[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-04T08:41:18Z",
+      "comments": 0,
+      "created_at": "2026-12-04T08:39:38Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 354,
+      "state": "closed",
+      "title": "docs(license): state that dictionary data follows the csl-orig header files",
+      "updated_at": "2026-12-04T08:41:21Z",
+      "user": "drdhaval2785"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-02T19:54:43Z",
+      "comments": 0,
+      "created_at": "2026-12-02T19:53:05Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 353,
+      "state": "closed",
+      "title": "docs(index): register Part 4.5 graph CSVs and add scripts/README.md",
+      "updated_at": "2026-12-02T19:54:47Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-02T14:45:09Z",
+      "comments": 0,
+      "created_at": "2026-12-02T14:43:22Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 352,
+      "state": "closed",
+      "title": "feat(network): add cross-repo reference graph (Part 4.5)",
+      "updated_at": "2026-12-02T14:45:12Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-28T21:28:04Z",
+      "comments": 0,
+      "created_at": "2026-11-28T21:27:00Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 351,
+      "state": "closed",
+      "title": "H8444 follow-up: changelog_queue entry for the A12 external-validity instrument (#332 landed without one)",
+      "updated_at": "2026-11-28T21:28:06Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-28T19:38:22Z",
+      "comments": 0,
+      "created_at": "2026-11-28T19:36:26Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 350,
+      "state": "closed",
+      "title": "H8443 follow-up: the org-metrics --check is not wired into CI (datasheet truth-fix + changelog_queue entry)",
+      "updated_at": "2026-11-28T19:38:24Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-25T22:53:49Z",
+      "comments": 0,
+      "created_at": "2026-11-25T22:41:52Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 349,
+      "state": "closed",
+      "title": "fix(chandas): deterministic LF line terminator in distribution TSV (H6257 follow-up)",
+      "updated_at": "2026-11-25T22:53:51Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-25T21:17:27Z",
+      "comments": 1,
+      "created_at": "2026-11-25T21:11:59Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 348,
+      "state": "closed",
+      "title": "security: scorecard hardening (fleet lane)",
+      "updated_at": "2026-11-25T21:17:29Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-25T01:15:13Z",
+      "comments": 0,
+      "created_at": "2026-11-25T00:55:43Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 347,
+      "state": "closed",
+      "title": "feat(chandas): meter detector + DCS corpus meter profile (H6257)",
+      "updated_at": "2026-11-25T01:15:16Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 0,
+      "created_at": "2026-11-23T17:45:01Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 346,
+      "state": "open",
+      "title": "data: weekly snapshot 2026-11-23",
+      "updated_at": "2026-11-30T18:45:10Z",
+      "user": "github-actions[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 0,
+      "created_at": "2026-11-23T11:47:33Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 345,
+      "state": "open",
+      "title": "data: monthly refresh (2026-11-23)",
+      "updated_at": "2026-12-07T12:40:39Z",
+      "user": "github-actions[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-22T15:56:20Z",
+      "comments": 0,
+      "created_at": "2026-11-22T15:51:07Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 344,
+      "state": "closed",
+      "title": "A12: frozen external-validity instrument with honest channel labels (H8444)",
+      "updated_at": "2026-11-22T15:56:22Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-22T03:36:50Z",
+      "comments": 0,
+      "created_at": "2026-11-22T03:35:41Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 343,
+      "state": "closed",
+      "title": "data(identity): fold 10 recovery email identities into canonical aliases (YPI)",
+      "updated_at": "2026-11-22T03:36:53Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-21T20:27:18Z",
+      "comments": 0,
+      "created_at": "2026-11-21T20:25:46Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 342,
+      "state": "closed",
+      "title": "data: recover csl-orig's 2,328 commits into the 21-11 live snapshot",
+      "updated_at": "2026-11-21T20:27:21Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-21T19:25:03Z",
+      "comments": 0,
+      "created_at": "2026-11-21T19:23:50Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 341,
+      "state": "closed",
+      "title": "fix(refresh): fail loud on partial commit-history coverage",
+      "updated_at": "2026-11-21T19:25:05Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-21T18:59:48Z",
+      "comments": 0,
+      "created_at": "2026-11-21T18:52:34Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 340,
+      "state": "closed",
+      "title": "data: weekly snapshot 2026-11-21",
+      "updated_at": "2026-11-21T18:59:48Z",
+      "user": "github-actions[bot]"
+    },
+    {
+      "assignees": [],
       "closed_at": "2026-11-21T18:30:57Z",
       "comments": 0,
       "created_at": "2026-11-21T18:29:47Z",
@@ -119684,7 +120790,7 @@
       "number": 332,
       "state": "closed",
       "title": "H8444: A12 external-validity instrument (acl-uplift shape 3)",
-      "updated_at": "2026-11-18T14:00:20Z",
+      "updated_at": "2026-11-22T15:56:22Z",
       "user": "gasyoun"
     },
     {
@@ -122749,7 +123855,7 @@
     {
       "assignees": [],
       "closed_at": null,
-      "comments": 0,
+      "comments": 1,
       "created_at": "2026-07-27T20:44:17Z",
       "is_pull_request": false,
       "labels": [
@@ -122761,7 +123867,7 @@
       "number": 121,
       "state": "open",
       "title": "[integrity] looks_hk skips word-initial Harvard-Kyoto capitals — 113 correction-event headwords entered the corpus mis-transcoded",
-      "updated_at": "2026-07-27T20:44:17Z",
+      "updated_at": "2026-12-07T15:51:48Z",
       "user": "gasyoun",
       "project_fields": {
         "Title": "[integrity] looks_hk skips word-initial Harvard-Kyoto capitals — 113 correction-event headwords entered the corpus mis-transcoded",
@@ -124632,7 +125738,7 @@
     {
       "assignees": [],
       "closed_at": null,
-      "comments": 0,
+      "comments": 1,
       "created_at": "2026-05-07T19:24:09Z",
       "is_pull_request": false,
       "labels": [
@@ -124643,7 +125749,7 @@
       "number": 1,
       "state": "open",
       "title": "Identify nine unidentified contributors in the contributor map",
-      "updated_at": "2026-05-28T22:06:23Z",
+      "updated_at": "2026-12-07T15:51:56Z",
       "user": "gasyoun",
       "project_fields": {
         "Title": "Identify nine unidentified contributors in the contributor map",
@@ -124652,6 +125758,130 @@
     }
   ],
   "csl-atlas": [
+    {
+      "assignees": [],
+      "closed_at": "2026-12-07T05:18:43Z",
+      "comments": 0,
+      "created_at": "2026-12-07T05:14:28Z",
+      "is_pull_request": true,
+      "labels": [
+        "minor",
+        "dependencies",
+        "github_actions"
+      ],
+      "milestone": null,
+      "number": 733,
+      "state": "closed",
+      "title": "chore(deps): bump actions/setup-node from 7.1.0 to 7.2.0",
+      "updated_at": "2026-12-07T05:18:50Z",
+      "user": "dependabot[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 0,
+      "created_at": "2026-12-04T05:35:21Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 732,
+      "state": "open",
+      "title": "chore(dicts): refresh comparison outputs from csl-orig cf53a42",
+      "updated_at": "2026-12-04T05:35:22Z",
+      "user": "github-actions[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-02T10:55:39Z",
+      "comments": 1,
+      "created_at": "2026-11-30T05:15:33Z",
+      "is_pull_request": true,
+      "labels": [
+        "major",
+        "dependencies",
+        "github_actions"
+      ],
+      "milestone": null,
+      "number": 731,
+      "state": "closed",
+      "title": "chore(deps): bump actions/setup-python from 5.6.0 to 7.1.0",
+      "updated_at": "2026-12-02T10:55:41Z",
+      "user": "dependabot[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-02T10:52:42Z",
+      "comments": 0,
+      "created_at": "2026-11-30T05:15:27Z",
+      "is_pull_request": true,
+      "labels": [
+        "major",
+        "dependencies",
+        "github_actions"
+      ],
+      "milestone": null,
+      "number": 730,
+      "state": "closed",
+      "title": "chore(deps): bump actions/checkout from 4.4.0 to 7.0.1",
+      "updated_at": "2026-12-02T10:52:45Z",
+      "user": "dependabot[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-25T21:38:33Z",
+      "comments": 0,
+      "created_at": "2026-11-25T21:15:15Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 729,
+      "state": "closed",
+      "title": "security: scorecard hardening (fleet lane)",
+      "updated_at": "2026-11-25T21:38:35Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-25T10:44:34Z",
+      "comments": 0,
+      "created_at": "2026-11-25T10:26:24Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 728,
+      "state": "closed",
+      "title": "agent-docs SLA 25-11: csl-atlas CLAUDE.md truth-refresh",
+      "updated_at": "2026-11-25T10:44:37Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-24T23:28:17Z",
+      "comments": 0,
+      "created_at": "2026-11-24T23:25:52Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 727,
+      "state": "closed",
+      "title": "docs(ai_state): record H124 Xref vote blocker",
+      "updated_at": "2026-11-25T00:11:54Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 0,
+      "created_at": "2026-11-22T18:14:19Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 726,
+      "state": "open",
+      "title": "salvage: primary-clone dirty state — L0 regen data + authority-tiers validator/ADRs/tests",
+      "updated_at": "2026-11-22T18:14:19Z",
+      "user": "gasyoun"
+    },
     {
       "assignees": [],
       "closed_at": "2026-11-21T04:39:48Z",
@@ -135015,6 +136245,34 @@
   "csl-standards": [
     {
       "assignees": [],
+      "closed_at": null,
+      "comments": 0,
+      "created_at": "2026-11-29T16:16:03Z",
+      "is_pull_request": false,
+      "labels": [],
+      "milestone": null,
+      "number": 173,
+      "state": "open",
+      "title": "Advisory proposal: provenance stamps for the derived views hwnorm1 and hwnorm2 (regeneration command + upstream csl-orig commit)",
+      "updated_at": "2026-11-29T16:16:03Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 0,
+      "created_at": "2026-11-25T13:23:30Z",
+      "is_pull_request": false,
+      "labels": [],
+      "milestone": null,
+      "number": 172,
+      "state": "open",
+      "title": "Advisory proposal: local sub-umbrella grouping of the 89 sanskrit-lexicon repos",
+      "updated_at": "2026-11-25T13:23:30Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
       "closed_at": "2026-11-05T13:41:43Z",
       "comments": 0,
       "created_at": "2026-11-05T13:40:24Z",
@@ -137456,6 +138714,229 @@
     }
   ],
   "csl-guides": [
+    {
+      "assignees": [],
+      "closed_at": "2026-12-07T05:20:13Z",
+      "comments": 0,
+      "created_at": "2026-12-07T05:17:30Z",
+      "is_pull_request": true,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "milestone": null,
+      "number": 290,
+      "state": "closed",
+      "title": "build(deps-dev): bump playwright from 1.65.1 to 1.65.2",
+      "updated_at": "2026-12-07T05:20:22Z",
+      "user": "dependabot[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-07T05:20:39Z",
+      "comments": 0,
+      "created_at": "2026-12-07T05:17:18Z",
+      "is_pull_request": true,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "milestone": null,
+      "number": 289,
+      "state": "closed",
+      "title": "build(deps): bump dompurify from 3.5.0 to 3.5.1",
+      "updated_at": "2026-12-07T05:20:48Z",
+      "user": "dependabot[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 0,
+      "created_at": "2026-12-07T05:17:07Z",
+      "is_pull_request": true,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "milestone": null,
+      "number": 288,
+      "state": "open",
+      "title": "build(deps): bump satori from 0.63.2 to 0.64.3",
+      "updated_at": "2026-12-07T05:17:22Z",
+      "user": "dependabot[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-07T05:20:41Z",
+      "comments": 0,
+      "created_at": "2026-12-07T05:17:00Z",
+      "is_pull_request": true,
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "milestone": null,
+      "number": 287,
+      "state": "closed",
+      "title": "build(deps): bump actions/setup-node from 7.1.0 to 7.2.0",
+      "updated_at": "2026-12-07T05:20:41Z",
+      "user": "dependabot[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-04T07:58:14Z",
+      "comments": 0,
+      "created_at": "2026-12-04T07:54:45Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 286,
+      "state": "closed",
+      "title": "docs(license): scope the repo license to the guide; data terms live in csl-orig headers",
+      "updated_at": "2026-12-04T07:58:16Z",
+      "user": "drdhaval2785"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-02T14:38:09Z",
+      "comments": 0,
+      "created_at": "2026-12-02T14:35:00Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 285,
+      "state": "closed",
+      "title": "docs(users): add meters (chandas) quiz and sync .ai_state.md",
+      "updated_at": "2026-12-02T14:38:10Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-02T08:40:41Z",
+      "comments": 0,
+      "created_at": "2026-12-02T08:36:25Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 284,
+      "state": "closed",
+      "title": "docs(pd,users): update PDScan digital text + A68 links; add verbs & cases quizzes",
+      "updated_at": "2026-12-02T08:40:43Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-30T05:20:46Z",
+      "comments": 0,
+      "created_at": "2026-11-30T05:16:42Z",
+      "is_pull_request": true,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "milestone": null,
+      "number": 283,
+      "state": "closed",
+      "title": "build(deps): bump dompurify from 3.4.18 to 3.5.0",
+      "updated_at": "2026-11-30T05:20:55Z",
+      "user": "dependabot[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-25T21:17:22Z",
+      "comments": 1,
+      "created_at": "2026-11-25T21:12:32Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 282,
+      "state": "closed",
+      "title": "security: scorecard hardening (fleet lane)",
+      "updated_at": "2026-11-25T21:17:24Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-24T01:27:35Z",
+      "comments": 0,
+      "created_at": "2026-11-24T01:12:09Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 281,
+      "state": "closed",
+      "title": "H8479: docs fixwaves F1-F5 apply over csl-guides (MG chat vote 19-11, 7/7 Apply)",
+      "updated_at": "2026-11-24T01:27:36Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-23T05:21:03Z",
+      "comments": 0,
+      "created_at": "2026-11-23T05:17:13Z",
+      "is_pull_request": true,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "milestone": null,
+      "number": 280,
+      "state": "closed",
+      "title": "build(deps-dev): bump playwright from 1.65.0 to 1.65.1",
+      "updated_at": "2026-11-23T05:21:03Z",
+      "user": "dependabot[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-23T05:21:17Z",
+      "comments": 0,
+      "created_at": "2026-11-23T05:17:01Z",
+      "is_pull_request": true,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "milestone": null,
+      "number": 279,
+      "state": "closed",
+      "title": "build(deps): bump dompurify from 3.4.17 to 3.4.18",
+      "updated_at": "2026-11-23T05:21:27Z",
+      "user": "dependabot[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-23T05:20:56Z",
+      "comments": 0,
+      "created_at": "2026-11-23T05:16:49Z",
+      "is_pull_request": true,
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "milestone": null,
+      "number": 278,
+      "state": "closed",
+      "title": "build(deps): bump actions/checkout from 4 to 7",
+      "updated_at": "2026-11-23T05:21:05Z",
+      "user": "dependabot[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-25T21:22:35Z",
+      "comments": 0,
+      "created_at": "2026-11-23T05:16:42Z",
+      "is_pull_request": true,
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "milestone": null,
+      "number": 277,
+      "state": "closed",
+      "title": "build(deps): bump actions/upload-artifact from 4.6.2 to 7.0.2",
+      "updated_at": "2026-11-25T21:22:44Z",
+      "user": "dependabot[bot]"
+    },
     {
       "assignees": [],
       "closed_at": "2026-11-17T07:46:54Z",
@@ -141513,6 +142994,34 @@
   "sanskrit-util": [
     {
       "assignees": [],
+      "closed_at": "2026-12-02T08:04:20Z",
+      "comments": 0,
+      "created_at": "2026-11-30T05:16:58Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 95,
+      "state": "closed",
+      "title": "docs(CLAUDE.md): H8660 R1 truth pass — agent-docs SLA refresh",
+      "updated_at": "2026-12-02T08:04:23Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-22T15:56:24Z",
+      "comments": 0,
+      "created_at": "2026-11-22T15:51:10Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 94,
+      "state": "closed",
+      "title": "docs: clarify exact lookup vs folded recall at the reuse entry points (H8042)",
+      "updated_at": "2026-11-22T15:56:26Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
       "closed_at": "2026-11-11T19:14:50Z",
       "comments": 0,
       "created_at": "2026-11-11T18:43:38Z",
@@ -141522,7 +143031,7 @@
       "number": 93,
       "state": "closed",
       "title": "docs: clarify exact lookup vs folded recall at the API (H8042)",
-      "updated_at": "2026-11-11T19:14:52Z",
+      "updated_at": "2026-11-22T15:56:27Z",
       "user": "gasyoun"
     },
     {
@@ -143214,6 +144723,34 @@
   "csl-pyutil": [
     {
       "assignees": [],
+      "closed_at": "2026-12-07T00:04:52Z",
+      "comments": 0,
+      "created_at": "2026-12-07T00:04:16Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 59,
+      "state": "closed",
+      "title": "fix(nkrya): guard damaged cache entries, write the cache atomically + nightly bug-hunt report 07-12-2026",
+      "updated_at": "2026-12-07T00:04:54Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-12-01T13:04:00Z",
+      "comments": 0,
+      "created_at": "2026-12-01T12:56:15Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 58,
+      "state": "closed",
+      "title": "feat(review-sheet): record decided_at timestamp in decisions.json payloads",
+      "updated_at": "2026-12-01T13:04:03Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
       "closed_at": "2026-11-21T05:57:06Z",
       "comments": 0,
       "created_at": "2026-11-21T05:56:56Z",
@@ -144035,6 +145572,68 @@
   "PD": [
     {
       "assignees": [],
+      "closed_at": "2026-11-30T07:52:55Z",
+      "comments": 1,
+      "created_at": "2026-11-30T05:58:20Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 45,
+      "state": "closed",
+      "title": "docs: fig5 section placement + strip links into private repos (H7574)",
+      "updated_at": "2026-11-30T08:11:58Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 0,
+      "created_at": "2026-11-30T05:18:22Z",
+      "is_pull_request": true,
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "milestone": null,
+      "number": 44,
+      "state": "open",
+      "title": "chore(deps): bump actions/checkout from 4.4.0 to 7.0.1",
+      "updated_at": "2026-11-30T05:18:26Z",
+      "user": "dependabot[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 0,
+      "created_at": "2026-11-30T05:18:19Z",
+      "is_pull_request": true,
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "milestone": null,
+      "number": 43,
+      "state": "open",
+      "title": "chore(deps): bump actions/setup-python from 5.6.0 to 7.1.0",
+      "updated_at": "2026-11-30T05:18:24Z",
+      "user": "dependabot[bot]"
+    },
+    {
+      "assignees": [],
+      "closed_at": "2026-11-25T20:48:33Z",
+      "comments": 1,
+      "created_at": "2026-11-25T20:44:30Z",
+      "is_pull_request": true,
+      "labels": [],
+      "milestone": null,
+      "number": 42,
+      "state": "closed",
+      "title": "security: scorecard hardening (fleet lane)",
+      "updated_at": "2026-11-25T20:48:35Z",
+      "user": "gasyoun"
+    },
+    {
+      "assignees": [],
       "closed_at": "2026-11-11T19:08:54Z",
       "comments": 0,
       "created_at": "2026-11-11T19:06:09Z",
@@ -144095,8 +145694,8 @@
     },
     {
       "assignees": [],
-      "closed_at": null,
-      "comments": 0,
+      "closed_at": "2026-11-30T05:18:30Z",
+      "comments": 1,
       "created_at": "2026-11-02T05:19:56Z",
       "is_pull_request": true,
       "labels": [
@@ -144105,15 +145704,15 @@
       ],
       "milestone": null,
       "number": 37,
-      "state": "open",
-      "title": "chore(deps): bump actions/checkout from 4 to 7",
-      "updated_at": "2026-11-02T05:20:00Z",
+      "state": "closed",
+      "title": "chore(deps): bump actions/checkout from 4.4.0 to 7.0.1",
+      "updated_at": "2026-11-30T05:18:34Z",
       "user": "dependabot[bot]"
     },
     {
       "assignees": [],
-      "closed_at": null,
-      "comments": 0,
+      "closed_at": "2026-11-30T05:18:27Z",
+      "comments": 1,
       "created_at": "2026-11-02T05:19:53Z",
       "is_pull_request": true,
       "labels": [
@@ -144122,9 +145721,9 @@
       ],
       "milestone": null,
       "number": 36,
-      "state": "open",
-      "title": "chore(deps): bump actions/setup-python from 5 to 7",
-      "updated_at": "2026-11-02T05:19:57Z",
+      "state": "closed",
+      "title": "chore(deps): bump actions/setup-python from 5.6.0 to 7.1.0",
+      "updated_at": "2026-11-30T05:18:31Z",
       "user": "dependabot[bot]"
     },
     {

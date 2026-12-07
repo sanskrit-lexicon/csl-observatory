@@ -1,6 +1,6 @@
 # CDSL ecosystem dashboard
 
-**Snapshot date**: 2026-11-21 · **Fetched**: 2026-11-21T18:52:16.881550Z · **Snapshot**: `csl-obs/org-live@1.0.0` (as of 2026-11-21)
+**Snapshot date**: 2026-12-07 · **Fetched**: 2026-12-07T18:47:06.766960Z · **Snapshot**: `csl-obs/org-live@1.0.0` (as of 2026-12-07)
 
 ## Headline numbers
 
@@ -8,10 +8,10 @@
 |---|---|
 | Repositories in `sanskrit-lexicon` | 89 |
 | Repositories with issues enabled | 89 |
-| Total issues (incl. closed) | 8,791 |
-| Total pull requests | 3,020 |
-| Total commits in default branches | 15,156 |
-| Distinct contributors (commit authors + issue authors) | 70 |
+| Total issues (incl. closed) | 8,900 |
+| Total pull requests | 3,119 |
+| Total commits in default branches | 15,346 |
+| Distinct contributors (commit authors + issue authors) | 73 |
 | Triaged repositories (taxonomy applied) | 63 |
 
 ## Issue type distribution across all triaged repos
@@ -26,7 +26,7 @@
 | `encoding` | 73 | 1.7 % |
 | `scan-quality` | 46 | 1.1 % |
 | `bug` | 320 | 7.3 % |
-| `question` | 280 | 6.4 % |
+| `question` | 281 | 6.4 % |
 
 ```mermaid
 pie title Issue type distribution
@@ -38,7 +38,7 @@ pie title Issue type distribution
     "encoding" : 73
     "scan-quality" : 46
     "bug" : 320
-    "question" : 280
+    "question" : 281
 ```
 
 ## Type × repository heatmap
@@ -53,15 +53,15 @@ pie title Issue type distribution
 | `encoding` | 1 | 0 | 2 | 4 | 0 | 0 | 2 | 0 | 1 | 1 | 0 | 0 | 0 | 5 | 0 | 1 | 3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 2 | 10 | 0 | 2 | 11 | 1 | 2 | 1 | 2 | 0 | 1 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **73** |
 | `scan-quality` | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 3 | 0 | 0 | 5 | 3 | 0 | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **46** |
 | `bug` | 0 | 1 | 3 | 1 | 2 | 0 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 40 | 1 | 0 | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 8 | 0 | 1 | 0 | 19 | 0 | 0 | 16 | 4 | 0 | 0 | 2 | 0 | 5 | 0 | 1 | 0 | 1 | 13 | 13 | 4 | 39 | 9 | 3 | 1 | 2 | 6 | 0 | 0 | 0 | 2 | 85 | 17 | 0 | 1 | 4 | 0 | 0 | 1 | 1 | **320** |
-| `question` | 4 | 0 | 2 | 3 | 2 | 3 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 78 | 1 | 0 | 1 | 3 | 1 | 2 | 0 | 0 | 0 | 5 | 1 | 0 | 2 | 22 | 8 | 1 | 12 | 10 | 1 | 1 | 4 | 0 | 6 | 0 | 0 | 0 | 5 | 1 | 4 | 1 | 46 | 1 | 0 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 38 | 2 | 0 | 0 | 2 | 0 | 0 | 2 | 0 | **280** |
+| `question` | 4 | 0 | 2 | 3 | 2 | 3 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 78 | 1 | 0 | 1 | 3 | 1 | 2 | 0 | 0 | 0 | 5 | 1 | 0 | 2 | 22 | 8 | 1 | 12 | 10 | 1 | 1 | 4 | 0 | 6 | 0 | 0 | 0 | 5 | 1 | 4 | 1 | 46 | 1 | 0 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 38 | 2 | 0 | 0 | 3 | 0 | 0 | 2 | 0 | **281** |
 
 ## Activity by year
 
 | Year | Commits | Issues opened | Issues closed |
 |---|---:|---:|---:|
 | 2014 | 125 | 190 | 65 |
-| 2015 | 419 | 271 | 170 |
-| 2016 | 397 | 175 | 140 |
+| 2015 | 420 | 271 | 170 |
+| 2016 | 396 | 175 | 140 |
 | 2017 | 276 | 268 | 130 |
 | 2018 | 152 | 98 | 30 |
 | 2019 | 417 | 246 | 144 |
@@ -71,59 +71,59 @@ pie title Issue type distribution
 | 2023 | 580 | 534 | 542 |
 | 2024 | 620 | 372 | 381 |
 | 2025 | 873 | 1169 | 213 |
-| 2026 | 8254 | 888 | 1753 |
+| 2026 | 8444 | 898 | 1768 |
 
 ## Top contributors (by commits)
 
 | Real name | GitHub | Role | Commits | Repos | Span | Lines + / − |
 |---|---|---|---:|---:|---|---:|
-| Mārcis Gasūns | [@gasyoun](https://github.com/gasyoun) | lead | 5,101 | 79 | 2014-01 → 2026-11 | +35,742,983 / −3,285,921 |
-| Jim Funderburk | [@funderburkjim](https://github.com/funderburkjim) | maintainer | 3,273 | 55 | 2014-01 → 2026-09 | +53,937,366 / −5,139,551 |
-| Dhaval Patel | [@drdhaval2785](https://github.com/drdhaval2785) | core | 1,941 | 33 | 2015-11 → 2026-11 | +35,291,000 / −6,995,413 |
-| drdhaval2785@gmail.com | [@drdhaval2785@gmail.com](https://github.com/drdhaval2785@gmail.com) | contributor | 1,896 | 8 | 2015-11 → 2026-11 | +0 / −0 |
-| funderburkjim@gmail.com | [@funderburkjim@gmail.com](https://github.com/funderburkjim@gmail.com) | contributor | 1,350 | 4 | 2014-02 → 2026-07 | +0 / −0 |
+| Mārcis Gasūns | [@gasyoun](https://github.com/gasyoun) | lead | 4,871 | 77 | 2014-01 → 2026-12 | +31,025,536 / −2,830,826 |
+| Jim Funderburk | [@funderburkjim](https://github.com/funderburkjim) | maintainer | 2,582 | 55 | 2014-01 → 2026-09 | +45,715,134 / −4,120,014 |
+| drdhaval2785@gmail.com | [@drdhaval2785@gmail.com](https://github.com/drdhaval2785@gmail.com) | contributor | 2,130 | 10 | 2015-11 → 2026-12 | +0 / −0 |
+| funderburkjim@gmail.com | [@funderburkjim@gmail.com](https://github.com/funderburkjim@gmail.com) | contributor | 2,041 | 6 | 2014-01 → 2026-07 | +0 / −0 |
+| Dhaval Patel | [@drdhaval2785](https://github.com/drdhaval2785) | core | 1,726 | 33 | 2015-11 → 2026-12 | +21,328,223 / −4,208,679 |
+| gasyoun@users.noreply.github.com | [@gasyoun@users.noreply.github.com](https://github.com/gasyoun@users.noreply.github.com) | contributor | 553 | 10 | 2015-02 → 2026-12 | +0 / −0 |
 | drdhaval2785gmail.com | [@drdhaval2785gmail.com](https://github.com/drdhaval2785gmail.com) | contributor | 344 | 1 | 2026-03 → 2026-11 | +0 / −0 |
-| dependabot[bot] | [@dependabot[bot]](https://github.com/dependabot[bot]) | contributor | 332 | 74 | 2026-05 → 2026-11 | +1,556 / −972 |
-| gasyoun@users.noreply.github.com | [@gasyoun@users.noreply.github.com](https://github.com/gasyoun@users.noreply.github.com) | contributor | 284 | 8 | 2026-05 → 2026-11 | +0 / −0 |
-| GitHub Actions (bot) | [@github-actions[bot]](https://github.com/github-actions[bot]) | bot | 209 | 3 | 2026-04 → 2026-11 | +1,909,084 / −304,914 |
-| gasyoun@ya.ru | [@gasyoun@ya.ru](https://github.com/gasyoun@ya.ru) | contributor | 93 | 8 | 2014-01 → 2026-11 | +0 / −0 |
-| Anna Rybakova | [@AnnaRybakovaT](https://github.com/AnnaRybakovaT) | occasional | 82 | 11 | 2020-12 → 2023-06 | +71,555 / −6,432 |
-| Nagabhushana Rao | [@Andhrabharati](https://github.com/Andhrabharati) | core | 63 | 3 | 2021-01 → 2023-04 | +5,941,482 / −1,768,472 |
+| dependabot[bot] | [@dependabot[bot]](https://github.com/dependabot[bot]) | contributor | 329 | 72 | 2026-05 → 2026-12 | +1,572 / −988 |
+| GitHub Actions (bot) | [@github-actions[bot]](https://github.com/github-actions[bot]) | bot | 218 | 3 | 2026-04 → 2026-12 | +2,215,998 / −312,552 |
+| gasyoun@ya.ru | [@gasyoun@ya.ru](https://github.com/gasyoun@ya.ru) | contributor | 199 | 10 | 2014-01 → 2026-12 | +0 / −0 |
+| Anna Rybakova | [@AnnaRybakovaT](https://github.com/AnnaRybakovaT) | occasional | 82 | 11 | 2020-12 → 2023-06 | +67,265 / −4,309 |
+| 49699333+dependabot[bot]@users.noreply.github.com | [@49699333+dependabot[bot]@users.noreply.github.com](https://github.com/49699333+dependabot[bot]@users.noreply.github.com) | contributor | 48 | 10 | 2026-06 → 2026-12 | +0 / −0 |
 | GitHub Actions (bot) | [@actions-user](https://github.com/actions-user) | bot | 46 | 4 | 2026-04 → 2026-09 | +67,888 / −39,702 |
+| 75209130+Andhrabharati@users.noreply.github.com | [@75209130+Andhrabharati@users.noreply.github.com](https://github.com/75209130+Andhrabharati@users.noreply.github.com) | contributor | 38 | 1 | 2021-01 → 2021-03 | +0 / −0 |
 | (misconfigured git client) | [@you@example.com](https://github.com/you@example.com) | occasional | 30 | 5 | 2021-01 → 2021-09 | +11,395 / −8,887 |
-| 49699333+dependabot[bot]@users.noreply.github.com | [@49699333+dependabot[bot]@users.noreply.github.com](https://github.com/49699333+dependabot[bot]@users.noreply.github.com) | contributor | 29 | 8 | 2026-06 → 2026-11 | +0 / −0 |
 | actions@github.com | [@actions@github.com](https://github.com/actions@github.com) | contributor | 25 | 1 | 2026-04 → 2026-08 | +0 / −0 |
+| Nagabhushana Rao | [@Andhrabharati](https://github.com/Andhrabharati) | core | 24 | 2 | 2021-05 → 2023-04 | +1,374,787 / −226,487 |
 | Scott Rhodes | [@aumsanskrit](https://github.com/aumsanskrit) | contributor | 17 | 1 | 2024-01 → 2024-01 | +0 / −0 |
 | shenyileirob | [@shenyileirob](https://github.com/shenyileirob) | occasional | 8 | 1 | 2024-01 → 2025-11 | +0 / −0 |
 | root@localhost.localdomain | [@root@localhost.localdomain](https://github.com/root@localhost.localdomain) | occasional | 5 | 3 | 2019-10 → 2019-10 | +3 / −3 |
-| DmitriSKT | [@DmitriSKT](https://github.com/DmitriSKT) | occasional | 3 | 1 | 2017-05 → 2017-11 | +33 / −2 |
 
 ## Per-repository summary
 
 | Repo | Commits | Issues | Open | Closed | Triaged | First | Last |
 |---|---:|---:|---:|---:|:---:|---|---|
-| [csl-orig](https://github.com/sanskrit-lexicon/csl-orig) | 2,328 | 2816 | 31 | 2785 | ✓ | 2019-07-20 | 2026-11-15 |
-| [csl-corrections](https://github.com/sanskrit-lexicon/csl-corrections) | 1,201 | 383 | 70 | 313 | ✓ | 2019-12-16 | 2026-11-18 |
-| [csl-atlas](https://github.com/sanskrit-lexicon/csl-atlas) | 932 | 66 | 6 | 60 |  | 2026-05-23 | 2026-11-21 |
-| [cologne-stardict](https://github.com/sanskrit-lexicon/cologne-stardict) | 896 | 48 | 3 | 45 | ✓ | 2017-04-04 | 2026-11-15 |
-| [csl-apidev](https://github.com/sanskrit-lexicon/csl-apidev) | 764 | 68 | 19 | 49 | ✓ | 2018-04-17 | 2026-11-18 |
-| [csl-observatory](https://github.com/sanskrit-lexicon/csl-observatory) | 718 | 60 | 19 | 41 | ✓ | 2026-05-07 | 2026-11-21 |
-| [CORRECTIONS](https://github.com/sanskrit-lexicon/CORRECTIONS) | 708 | 443 | 83 | 360 |  | 2014-09-30 | 2026-11-07 |
-| [csl-pywork](https://github.com/sanskrit-lexicon/csl-pywork) | 604 | 60 | 7 | 53 | ✓ | 2019-07-20 | 2026-11-18 |
-| [MWS](https://github.com/sanskrit-lexicon/MWS) | 597 | 221 | 39 | 182 | ✓ | 2014-01-16 | 2026-11-08 |
-| [PWG](https://github.com/sanskrit-lexicon/PWG) | 503 | 199 | 32 | 167 | ✓ | 2014-09-25 | 2026-11-08 |
+| [csl-orig](https://github.com/sanskrit-lexicon/csl-orig) | 2,331 | 2816 | 31 | 2785 | ✓ | 2019-07-20 | 2026-12-04 |
+| [csl-corrections](https://github.com/sanskrit-lexicon/csl-corrections) | 1,213 | 391 | 78 | 313 | ✓ | 2019-12-16 | 2026-12-01 |
+| [csl-atlas](https://github.com/sanskrit-lexicon/csl-atlas) | 938 | 66 | 6 | 60 |  | 2026-05-23 | 2026-12-07 |
+| [cologne-stardict](https://github.com/sanskrit-lexicon/cologne-stardict) | 898 | 48 | 3 | 45 | ✓ | 2017-04-04 | 2026-12-04 |
+| [csl-apidev](https://github.com/sanskrit-lexicon/csl-apidev) | 766 | 68 | 19 | 49 | ✓ | 2018-04-17 | 2026-12-01 |
+| [csl-observatory](https://github.com/sanskrit-lexicon/csl-observatory) | 740 | 60 | 19 | 41 | ✓ | 2026-05-07 | 2026-12-07 |
+| [CORRECTIONS](https://github.com/sanskrit-lexicon/CORRECTIONS) | 721 | 443 | 83 | 360 |  | 2014-09-29 | 2026-12-01 |
+| [MWS](https://github.com/sanskrit-lexicon/MWS) | 643 | 221 | 37 | 184 | ✓ | 2014-01-16 | 2026-11-29 |
+| [csl-pywork](https://github.com/sanskrit-lexicon/csl-pywork) | 607 | 60 | 7 | 53 | ✓ | 2019-07-20 | 2026-12-04 |
+| [PWG](https://github.com/sanskrit-lexicon/PWG) | 505 | 199 | 32 | 167 | ✓ | 2014-09-25 | 2026-12-01 |
 | [PWK](https://github.com/sanskrit-lexicon/PWK) | 328 | 117 | 38 | 79 | ✓ | 2014-11-08 | 2026-11-07 |
-| [csl-guides](https://github.com/sanskrit-lexicon/csl-guides) | 299 | 37 | 2 | 35 |  | 2026-06-13 | 2026-11-17 |
-| [csl-standards](https://github.com/sanskrit-lexicon/csl-standards) | 286 | 14 | 3 | 11 |  | 2026-06-04 | 2026-11-05 |
-| [COLOGNE](https://github.com/sanskrit-lexicon/COLOGNE) | 253 | 472 | 188 | 284 | ✓ | 2014-01-14 | 2026-11-07 |
+| [csl-guides](https://github.com/sanskrit-lexicon/csl-guides) | 315 | 37 | 2 | 35 |  | 2026-06-13 | 2026-12-07 |
+| [csl-standards](https://github.com/sanskrit-lexicon/csl-standards) | 286 | 16 | 5 | 11 |  | 2026-06-04 | 2026-11-05 |
+| [COLOGNE](https://github.com/sanskrit-lexicon/COLOGNE) | 272 | 472 | 179 | 293 | ✓ | 2014-01-14 | 2026-12-02 |
 | [csl-app](https://github.com/sanskrit-lexicon/csl-app) | 227 | 43 | 1 | 42 | ✓ | 2026-03-18 | 2026-11-12 |
-| [hwnorm1](https://github.com/sanskrit-lexicon/hwnorm1) | 215 | 21 | 17 | 4 | ✓ | 2015-11-19 | 2026-11-07 |
-| [csl-devanagari](https://github.com/sanskrit-lexicon/csl-devanagari) | 210 | 43 | 13 | 30 | ✓ | 2021-09-02 | 2026-11-15 |
+| [hwnorm1](https://github.com/sanskrit-lexicon/hwnorm1) | 224 | 21 | 13 | 8 | ✓ | 2015-11-19 | 2026-12-07 |
+| [csl-devanagari](https://github.com/sanskrit-lexicon/csl-devanagari) | 215 | 43 | 13 | 30 | ✓ | 2021-09-02 | 2026-12-04 |
 | [AP](https://github.com/sanskrit-lexicon/AP) | 179 | 35 | 11 | 24 | ✓ | 2025-07-06 | 2026-10-26 |
-| [BEN](https://github.com/sanskrit-lexicon/BEN) | 173 | 28 | 5 | 23 | ✓ | 2020-04-30 | 2026-10-26 |
+| [BEN](https://github.com/sanskrit-lexicon/BEN) | 174 | 28 | 5 | 23 | ✓ | 2020-04-30 | 2026-12-01 |
 | [LRV](https://github.com/sanskrit-lexicon/LRV) | 167 | 32 | 3 | 29 | ✓ | 2022-09-20 | 2026-10-26 |
 | [VCP](https://github.com/sanskrit-lexicon/VCP) | 166 | 32 | 19 | 13 | ✓ | 2014-01-21 | 2026-10-27 |
-| [sanskrit-util](https://github.com/sanskrit-lexicon/sanskrit-util) | 137 | 14 | 1 | 13 |  | 2026-06-15 | 2026-11-18 |
+| [sanskrit-util](https://github.com/sanskrit-lexicon/sanskrit-util) | 140 | 14 | 1 | 13 |  | 2026-06-15 | 2026-12-02 |
 | [alternateheadwords](https://github.com/sanskrit-lexicon/alternateheadwords) | 130 | 25 | 18 | 7 | ✓ | 2016-10-01 | 2026-10-26 |
 | [GRA](https://github.com/sanskrit-lexicon/GRA) | 126 | 40 | 10 | 30 | ✓ | 2015-01-04 | 2026-11-07 |
 | [MWinflect](https://github.com/sanskrit-lexicon/MWinflect) | 124 | 50 | 48 | 2 | ✓ | 2018-10-16 | 2026-11-07 |
@@ -132,54 +132,54 @@ pie title Issue type distribution
 | [WIL](https://github.com/sanskrit-lexicon/WIL) | 107 | 19 | 13 | 6 | ✓ | 2014-12-28 | 2026-10-26 |
 | [PUI](https://github.com/sanskrit-lexicon/PUI) | 99 | 4 | 2 | 2 | ✓ | 2026-04-05 | 2026-10-27 |
 | [csl-inflect](https://github.com/sanskrit-lexicon/csl-inflect) | 95 | 21 | 13 | 8 | ✓ | 2019-11-27 | 2026-11-11 |
-| [SKD](https://github.com/sanskrit-lexicon/SKD) | 87 | 20 | 11 | 9 | ✓ | 2014-07-19 | 2026-10-27 |
+| [SKD](https://github.com/sanskrit-lexicon/SKD) | 88 | 20 | 11 | 9 | ✓ | 2014-07-19 | 2026-12-01 |
 | [AP90](https://github.com/sanskrit-lexicon/AP90) | 86 | 32 | 14 | 18 | ✓ | 2020-03-14 | 2026-11-07 |
 | [csl-ldev](https://github.com/sanskrit-lexicon/csl-ldev) | 84 | 9 | 7 | 2 | ✓ | 2021-10-05 | 2026-10-27 |
 | [ApteES](https://github.com/sanskrit-lexicon/ApteES) | 76 | 17 | 2 | 15 | ✓ | 2014-07-15 | 2026-10-26 |
-| [sanskrit-lexicon.github.io](https://github.com/sanskrit-lexicon/sanskrit-lexicon.github.io) | 74 | 0 | 0 | 0 |  | 2015-11-24 | 2026-11-21 |
+| [sanskrit-lexicon.github.io](https://github.com/sanskrit-lexicon/sanskrit-lexicon.github.io) | 75 | 0 | 0 | 0 |  | 2015-11-24 | 2026-11-30 |
 | [BHS](https://github.com/sanskrit-lexicon/BHS) | 74 | 8 | 4 | 4 | ✓ | 2016-01-02 | 2026-10-26 |
 | [BOP](https://github.com/sanskrit-lexicon/BOP) | 73 | 9 | 1 | 8 | ✓ | 2022-05-02 | 2026-11-07 |
 | [csl-newsletter](https://github.com/sanskrit-lexicon/csl-newsletter) | 72 | 4 | 2 | 2 | ✓ | 2021-09-13 | 2026-10-26 |
 | [csl-lnum](https://github.com/sanskrit-lexicon/csl-lnum) | 72 | 4 | 1 | 3 | ✓ | 2021-10-02 | 2026-10-27 |
-| [mw-dev](https://github.com/sanskrit-lexicon/mw-dev) | 70 | 23 | 17 | 6 | ✓ | 2023-01-19 | 2026-11-07 |
-| [SCH](https://github.com/sanskrit-lexicon/SCH) | 69 | 12 | 4 | 8 | ✓ | 2014-01-15 | 2026-11-07 |
+| [mw-dev](https://github.com/sanskrit-lexicon/mw-dev) | 71 | 23 | 17 | 6 | ✓ | 2023-01-19 | 2026-12-01 |
+| [SCH](https://github.com/sanskrit-lexicon/SCH) | 70 | 12 | 4 | 8 | ✓ | 2014-01-15 | 2026-12-01 |
 | [CAE](https://github.com/sanskrit-lexicon/CAE) | 64 | 4 | 3 | 1 | ✓ | 2020-04-12 | 2026-10-26 |
+| [hwnorm2](https://github.com/sanskrit-lexicon/hwnorm2) | 63 | 5 | 4 | 1 | ✓ | 2020-02-01 | 2026-12-04 |
 | [csl-doc](https://github.com/sanskrit-lexicon/csl-doc) | 62 | 6 | 2 | 4 | ✓ | 2018-10-23 | 2026-10-26 |
-| [hwnorm2](https://github.com/sanskrit-lexicon/hwnorm2) | 61 | 5 | 4 | 1 | ✓ | 2020-02-01 | 2026-10-27 |
-| [BUR](https://github.com/sanskrit-lexicon/BUR) | 61 | 6 | 1 | 5 | ✓ | 2020-04-09 | 2026-10-26 |
-| [csl-pyutil](https://github.com/sanskrit-lexicon/csl-pyutil) | 56 | 6 | 1 | 5 |  | 2026-07-14 | 2026-11-21 |
+| [BUR](https://github.com/sanskrit-lexicon/BUR) | 62 | 6 | 1 | 5 | ✓ | 2020-04-09 | 2026-11-30 |
+| [csl-pyutil](https://github.com/sanskrit-lexicon/csl-pyutil) | 59 | 6 | 1 | 5 |  | 2026-07-14 | 2026-12-07 |
 | [csl-santam](https://github.com/sanskrit-lexicon/csl-santam) | 54 | 4 | 0 | 4 |  | 2015-06-02 | 2026-10-26 |
 | [SHS](https://github.com/sanskrit-lexicon/SHS) | 54 | 4 | 3 | 1 | ✓ | 2025-12-22 | 2026-10-27 |
+| [VEI](https://github.com/sanskrit-lexicon/VEI) | 48 | 2 | 1 | 1 | ✓ | 2016-01-02 | 2026-12-01 |
 | [BOR](https://github.com/sanskrit-lexicon/BOR) | 48 | 4 | 3 | 1 | ✓ | 2021-09-14 | 2026-10-26 |
-| [VEI](https://github.com/sanskrit-lexicon/VEI) | 47 | 2 | 1 | 1 | ✓ | 2016-01-02 | 2026-10-27 |
+| [PD](https://github.com/sanskrit-lexicon/PD) | 48 | 1 | 1 | 0 |  | 2026-07-21 | 2026-11-30 |
 | [KRM](https://github.com/sanskrit-lexicon/KRM) | 47 | 4 | 3 | 1 | ✓ | 2020-03-31 | 2026-10-26 |
 | [INM](https://github.com/sanskrit-lexicon/INM) | 47 | 11 | 3 | 8 | ✓ | 2021-12-03 | 2026-10-26 |
-| [PD](https://github.com/sanskrit-lexicon/PD) | 46 | 1 | 1 | 0 |  | 2026-07-21 | 2026-11-11 |
+| [STC](https://github.com/sanskrit-lexicon/STC) | 43 | 3 | 2 | 1 | ✓ | 2020-04-19 | 2026-12-01 |
+| [literarysource](https://github.com/sanskrit-lexicon/literarysource) | 43 | 3 | 3 | 0 | ✓ | 2022-02-12 | 2026-12-01 |
 | [FRI](https://github.com/sanskrit-lexicon/FRI) | 43 | 11 | 3 | 8 | ✓ | 2024-01-26 | 2026-10-26 |
 | [CCS](https://github.com/sanskrit-lexicon/CCS) | 42 | 3 | 2 | 1 | ✓ | 2020-04-15 | 2026-10-26 |
-| [STC](https://github.com/sanskrit-lexicon/STC) | 42 | 3 | 2 | 1 | ✓ | 2020-04-19 | 2026-10-27 |
-| [literarysource](https://github.com/sanskrit-lexicon/literarysource) | 42 | 3 | 3 | 0 | ✓ | 2022-02-12 | 2026-10-26 |
-| [MCI](https://github.com/sanskrit-lexicon/MCI) | 40 | 2 | 1 | 1 | ✓ | 2026-05-15 | 2026-10-26 |
+| [MCI](https://github.com/sanskrit-lexicon/MCI) | 41 | 2 | 1 | 1 | ✓ | 2026-05-15 | 2026-12-01 |
 | [temp_corrections_ap90](https://github.com/sanskrit-lexicon/temp_corrections_ap90) | 40 | 2 | 1 | 1 |  | 2021-01-13 | 2026-10-27 |
-| [DCS](https://github.com/sanskrit-lexicon/DCS) | 38 | 4 | 4 | 0 | ✓ | 2014-01-17 | 2026-11-04 |
-| [ACC](https://github.com/sanskrit-lexicon/ACC) | 38 | 19 | 9 | 10 | ✓ | 2017-05-28 | 2026-11-04 |
+| [DCS](https://github.com/sanskrit-lexicon/DCS) | 39 | 4 | 4 | 0 | ✓ | 2014-01-17 | 2026-12-01 |
+| [ACC](https://github.com/sanskrit-lexicon/ACC) | 39 | 19 | 9 | 10 | ✓ | 2017-05-28 | 2026-12-01 |
 | [MW72](https://github.com/sanskrit-lexicon/MW72) | 36 | 6 | 1 | 5 | ✓ | 2014-08-24 | 2026-10-26 |
 | [AMAR](https://github.com/sanskrit-lexicon/AMAR) | 36 | 3 | 2 | 1 | ✓ | 2024-01-30 | 2026-10-26 |
-| [csl-lslink](https://github.com/sanskrit-lexicon/csl-lslink) | 34 | 2 | 2 | 0 | ✓ | 2026-03-31 | 2026-10-26 |
-| [rvlinks](https://github.com/sanskrit-lexicon/rvlinks) | 30 | 2 | 1 | 1 | ✓ | 2018-08-29 | 2026-10-27 |
-| [avlinks](https://github.com/sanskrit-lexicon/avlinks) | 29 | 1 | 1 | 0 |  | 2021-04-08 | 2026-10-26 |
-| [csl-kale](https://github.com/sanskrit-lexicon/csl-kale) | 26 | 3 | 2 | 1 | ✓ | 2019-11-09 | 2026-11-11 |
+| [csl-lslink](https://github.com/sanskrit-lexicon/csl-lslink) | 35 | 2 | 2 | 0 | ✓ | 2026-03-31 | 2026-12-01 |
+| [rvlinks](https://github.com/sanskrit-lexicon/rvlinks) | 31 | 2 | 1 | 1 | ✓ | 2018-08-29 | 2026-12-01 |
+| [avlinks](https://github.com/sanskrit-lexicon/avlinks) | 30 | 1 | 1 | 0 |  | 2021-04-08 | 2026-12-01 |
+| [csl-kale](https://github.com/sanskrit-lexicon/csl-kale) | 27 | 3 | 2 | 1 | ✓ | 2019-11-09 | 2026-12-01 |
 | [KNA](https://github.com/sanskrit-lexicon/KNA) | 26 | 1 | 1 | 0 | ✓ | 2026-02-21 | 2026-11-08 |
+| [csl-westergaard](https://github.com/sanskrit-lexicon/csl-westergaard) | 25 | 2 | 2 | 0 | ✓ | 2019-11-08 | 2026-12-01 |
 | [Wil-YAT](https://github.com/sanskrit-lexicon/Wil-YAT) | 24 | 6 | 0 | 6 | ✓ | 2015-03-10 | 2026-10-26 |
-| [csl-westergaard](https://github.com/sanskrit-lexicon/csl-westergaard) | 24 | 2 | 2 | 0 | ✓ | 2019-11-08 | 2026-11-11 |
 | [KOW](https://github.com/sanskrit-lexicon/KOW) | 24 | 1 | 1 | 0 | ✓ | 2026-02-21 | 2026-10-26 |
 | [GreekInSanskrit](https://github.com/sanskrit-lexicon/GreekInSanskrit) | 22 | 44 | 1 | 43 | ✓ | 2015-04-15 | 2026-10-27 |
-| [csl-whitroot](https://github.com/sanskrit-lexicon/csl-whitroot) | 21 | 1 | 1 | 0 |  | 2019-11-08 | 2026-11-11 |
+| [csl-whitroot](https://github.com/sanskrit-lexicon/csl-whitroot) | 22 | 1 | 1 | 0 |  | 2019-11-08 | 2026-12-01 |
+| [csl-sqlite](https://github.com/sanskrit-lexicon/csl-sqlite) | 19 | 1 | 1 | 0 | ✓ | 2026-04-08 | 2026-12-04 |
 | [cologne-skills](https://github.com/sanskrit-lexicon/cologne-skills) | 19 | 0 | 0 | 0 |  | 2026-06-16 | 2026-10-26 |
 | [csl-usage](https://github.com/sanskrit-lexicon/csl-usage) | 19 | 0 | 0 | 0 |  | 2026-11-09 | 2026-11-11 |
 | [ArabicInSanskrit](https://github.com/sanskrit-lexicon/ArabicInSanskrit) | 18 | 16 | 0 | 16 | ✓ | 2015-01-18 | 2026-10-26 |
 | [temp_corrections_mw](https://github.com/sanskrit-lexicon/temp_corrections_mw) | 18 | 2 | 1 | 1 |  | 2021-04-11 | 2026-10-27 |
-| [csl-sqlite](https://github.com/sanskrit-lexicon/csl-sqlite) | 17 | 1 | 1 | 0 | ✓ | 2026-04-08 | 2026-11-12 |
 | [IEG](https://github.com/sanskrit-lexicon/IEG) | 17 | 2 | 1 | 1 | ✓ | 2026-06-24 | 2026-10-26 |
 | [sanskrit-fonts](https://github.com/sanskrit-lexicon/sanskrit-fonts) | 15 | 0 | 0 | 0 |  | 2018-09-05 | 2026-10-27 |
 | [cologne-hugo](https://github.com/sanskrit-lexicon/cologne-hugo) | 13 | 0 | 0 | 0 |  | 2021-01-20 | 2026-10-26 |
@@ -189,4 +189,4 @@ pie title Issue type distribution
 | [csl-websanlexicon](https://github.com/sanskrit-lexicon/csl-websanlexicon) | 0 | 0 | 0 | 0 |  | - | - |
 
 ---
-*Generated by `scripts/render_reports.py`. Data: `data/snapshots/2026-11-21/`. License: data CC BY-SA 4.0.*
+*Generated by `scripts/render_reports.py`. Data: `data/snapshots/2026-12-07/`. License: data CC BY-SA 4.0.*
