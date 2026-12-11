@@ -5,7 +5,6 @@ Read-only. Reports the REAL `.license.spdx_id` and whether a LICENSE file
 exists, retrying through the session's flaky TLS so transient failures are
 never mistaken for 'no license' / 'repo not found'.
 """
-import json
 import sys
 
 from _common import gh_api_state

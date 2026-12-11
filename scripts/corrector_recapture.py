@@ -56,8 +56,14 @@ Outputs
 
 Usage:  python scripts/corrector_recapture.py [--keep-joint] [--selftest]
 """
-import argparse, csv, math, os, re, sys
+import argparse
+import csv
+import math
+import os
+import re
+import sys
 from collections import defaultdict
+
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -68,8 +74,8 @@ OUT_MD = os.path.join(ROOT, 'reports', 'corrector_recapture.md')
 OUT_CSV = os.path.join(DATA, 'corrector_recapture.csv')
 
 sys.path.insert(0, HERE)
-import headword_linkage as HL              # noqa: E402
-from error_recapture import chapman, MIN_M  # noqa: E402  (one estimator, one home)
+import headword_linkage as HL  # noqa: E402
+from error_recapture import MIN_M, chapman  # noqa: E402  (one estimator, one home)
 
 MIN_OCCASION = 5      # a person with fewer sites is not a usable capture occasion
 MIN_Q2 = 10           # Chao2 divides by Q2: below this the estimate is not reportable

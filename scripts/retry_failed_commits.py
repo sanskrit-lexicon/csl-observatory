@@ -4,11 +4,13 @@ commits in the previous snapshot (typically due to GraphQL HTTP 502 errors).
 
 Usage: python scripts/retry_failed_commits.py
 """
-import json, sys, datetime
+import datetime
+import json
+import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from pull_data import fetch_commits, DATA  # reuse fetch + retry logic
+from pull_data import DATA, fetch_commits  # reuse fetch + retry logic
 
 sys.stdout.reconfigure(encoding='utf-8')
 sys.stderr.reconfigure(encoding='utf-8')

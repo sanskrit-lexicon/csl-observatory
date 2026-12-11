@@ -22,12 +22,13 @@ Output schema:
     enrichment_status: "complete" | "needs_name" | "needs_orcid" | "needs_all"
 """
 
-import subprocess
-import json
-import sys
 import csv
-import yaml  # pip install pyyaml if missing
+import json
+import subprocess
+import sys
 from pathlib import Path
+
+import yaml  # pip install pyyaml if missing
 
 sys.stdout.reconfigure(encoding='utf-8')
 sys.stderr.reconfigure(encoding='utf-8')
@@ -105,7 +106,7 @@ def fetch_contributors(repo):
 
 def main():
     print(f"\n{'='*60}")
-    print(f"BUILDING people.yaml")
+    print("BUILDING people.yaml")
     print(f"{'='*60}")
 
     repos = load_repo_inventory()
@@ -131,7 +132,7 @@ def main():
         if i % 10 == 0:
             print(f"  [{i}/{len(repos)}]...")
 
-    print(f"\nStep 3: Consolidating people index...")
+    print("\nStep 3: Consolidating people index...")
 
     # Pass 1: Add CITATION.cff authors (richer metadata)
     for repo, authors in citation_authors_by_repo.items():
@@ -270,7 +271,7 @@ people:
     print(f"\n{'='*60}")
     print(f"Total people: {len(sorted_people)}")
     print(f"Output: {output_yaml}")
-    print(f"\nEnrichment status breakdown:")
+    print("\nEnrichment status breakdown:")
     for status, count in sorted(by_status.items()):
         print(f"  {status}: {count}")
     print(f"{'='*60}")

@@ -14,9 +14,13 @@ Outputs: observatory/site/src/data/obs_t_campaigns.csv
 
 Usage:  python scripts/obs_t_campaigns.py
 """
-import csv, os, re, sys
+import csv
+import os
+import re
+import sys
 from collections import Counter, defaultdict
 from datetime import datetime
+
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))

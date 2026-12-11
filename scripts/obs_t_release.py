@@ -14,9 +14,13 @@ Output: observatory/site/src/data/correction_events_release.csv  (+ split column
 
 Usage:  python scripts/obs_t_release.py
 """
-import csv, json, os, sys
+import csv
+import json
+import os
+import sys
 from collections import Counter
 from datetime import datetime, timezone
+
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))

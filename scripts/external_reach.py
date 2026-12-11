@@ -700,7 +700,7 @@ def main() -> None:
           "missing from this checkout.")
     if zstatus == "ok":
         A("- **The OBS-T Zenodo DOI is verified real** (concept "
-          f"`10.5281/zenodo.21346705`) — the paper may cite it, and this tier "
+          "`10.5281/zenodo.21346705`) — the paper may cite it, and this tier "
           "counts the dataset's own downloads.")
     else:
         A("- **Fix the OBS-T DOI before the paper ships** — the current DOI "

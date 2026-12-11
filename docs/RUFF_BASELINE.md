@@ -9,7 +9,7 @@ count that can only move down** — never a silent zero.
 
 | Fact | Value |
 |---|---|
-| Baseline violation count | **690** (machine mirror: `.ruff-baseline`) — was 702 at the 2026-10-27 re-record, see *Re-record 2026-10-28* below |
+| Baseline violation count | **508** (machine mirror: `.ruff-baseline`) — was 690 before the 2026-12-11 safe-fix sweep, see *Re-record 2026-12-11* below |
 | Ruleset | `ruff.toml`: `E4, E7, E9, F, I, B, S, C4` (+ per-file-ignores for `tests/**` and the gate script) |
 | Ruff version | **pinned 0.17.1** (`requirements-dev.txt`); the count is version-sensitive, so the pin and the baseline move together |
 | Command | `ruff check . --output-format concise` |
@@ -66,6 +66,17 @@ S603 −9, S607 −2, F401 −1. Three wrappers stay LOCAL as documented excepti
 (obs_t_gold_roundtrip sandbox harness; pre_push_stale_base_check stdout-only
 git pair; envelope_check bytes-mode git) — named in the `_common` docstring.
 Measured with the pinned 0.17.1.
+
+### Re-record 2026-12-11 (safe-fix sweep)
+
+690 → 508: one `ruff check . --fix` pass with the pinned 0.17.1, 169 violations
+fixed across 69 files. The delta is exactly the auto-fixable classes: `I001`
+unsorted imports, `F541` f-string without placeholders, `E401` multiple
+imports on one line, `F401` unused imports, `C420`. Only ruff's *safe* fixes
+were applied (`--unsafe-fixes` left off: the 248 `E702` / 42 `E701`
+semicolon-and-colon splits stay for a reviewed follow-up). pytest suite green
+before the refresh; gate re-run with 0.17.1 on PATH (`ruff_baseline_gate:
+live=508 baseline=690` → PASS, then `--refresh` → 508).
 
 ## The gate
 

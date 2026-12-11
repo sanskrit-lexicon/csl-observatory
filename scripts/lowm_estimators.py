@@ -76,7 +76,14 @@ Outputs
 
 Usage:  python scripts/lowm_estimators.py [--selftest] [--reps N]
 """
-import argparse, csv, math, os, random, statistics, sys, zlib
+import argparse
+import csv
+import math
+import os
+import random
+import statistics
+import sys
+import zlib
 from collections import defaultdict
 
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
@@ -91,8 +98,7 @@ OUT_CSV = os.path.join(DATA, 'error_recapture_lowm.csv')
 OUT_CAL = os.path.join(DATA, 'error_recapture_calibrated.csv')
 
 sys.path.insert(0, HERE)
-import error_recapture as ER          # noqa: E402  (chapman, collect, RECORD_COUNTS)
-import headword_linkage as HL         # noqa: E402
+import error_recapture as ER  # noqa: E402  (chapman, collect, RECORD_COUNTS)
 
 MIN_M = ER.MIN_M                      # 10 — the floor this whole exercise is about
 TARGET_EXP_M = 5                      # censoring stress test thins to E[m] = 5

@@ -739,7 +739,7 @@ def build(cache_dir: Path | None) -> dict:
         b = anchors.get(wid, {})
         A(f"| [{label}](https://openalex.org/{wid}) | {b.get('total_count', 0)} |")
     A("")
-    A(f"**Family B — name-unique phrases.** Strings that cannot plausibly denote anything "
+    A("**Family B — name-unique phrases.** Strings that cannot plausibly denote anything "
       "but the Cologne digital resource or a tool that exists only because of it. A hit "
       "here is C1.")
     A("")
@@ -762,7 +762,7 @@ def build(cache_dir: Path | None) -> dict:
     # obvious referee objection — that a long probe list implies a broad
     # evidence base — and costs nothing, since no count depends on it.
     nu_ids = [p for p, _q, k, _a in PROBES if k == "name-unique"]
-    contrib: dict[str, int] = {p: 0 for p in nu_ids}
+    contrib: dict[str, int] = dict.fromkeys(nu_ids, 0)
     for w in c1:
         for p, k, _a in w["matched_probes"]:
             if k == "name-unique":

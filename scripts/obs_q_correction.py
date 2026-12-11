@@ -32,9 +32,16 @@ Outputs
 
 Usage:  python scripts/obs_q_correction.py [--fetch-latency]
 """
-import argparse, csv, json, os, re, subprocess, sys
+import argparse
+import csv
+import json
+import os
+import re
+import subprocess
+import sys
 from collections import defaultdict
 from datetime import datetime, timezone
+
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))

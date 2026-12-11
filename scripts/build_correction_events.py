@@ -24,9 +24,16 @@ Outputs
 
 Usage:  python scripts/build_correction_events.py
 """
-import csv, json, os, re, sys, unicodedata, hashlib
+import csv
+import hashlib
+import json
+import os
+import re
+import sys
+import unicodedata
 from collections import Counter
 from datetime import datetime, timezone
+
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))

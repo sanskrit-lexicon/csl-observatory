@@ -14,7 +14,12 @@ Usage:
     python scripts/retry_via_clone.py             # auto-detect failed repos
     python scripts/retry_via_clone.py csl-orig    # specific repo(s)
 """
-import json, sys, datetime, tempfile, shutil, argparse
+import argparse
+import datetime
+import json
+import shutil
+import sys
+import tempfile
 from pathlib import Path
 
 from _common import run

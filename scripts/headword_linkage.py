@@ -70,8 +70,14 @@ Usage
     python scripts/headword_linkage.py            # refresh both sidecars from csl-orig
     python scripts/headword_linkage.py --selftest # key-ladder unit checks, no csl-orig needed
 """
-import argparse, csv, os, re, sys, unicodedata
+import argparse
+import csv
+import os
+import re
+import sys
+import unicodedata
 from collections import defaultdict
+
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))

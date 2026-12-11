@@ -23,9 +23,12 @@ Note: cloning the whole org from scratch pulls several GB (some repos hold
 large binary/generated data). On an existing layout only the missing/shallow
 repos are touched. Requires an authenticated `gh`.
 """
-import json, os, sys
+import json
+import os
+import sys
 
 from _common import run
+
 sys.stdout.reconfigure(encoding='utf-8')
 
 ORG = 'sanskrit-lexicon'

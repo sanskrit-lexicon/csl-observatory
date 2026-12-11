@@ -26,9 +26,16 @@ Outputs
 
 Usage:  python scripts/reconstruct_git_events.py
 """
-import csv, json, os, re, subprocess, sys, hashlib, unicodedata
+import csv
+import json
+import os
+import re
+import subprocess
+import sys
+import unicodedata
 from collections import Counter
 from datetime import datetime, timezone
+
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -49,8 +56,15 @@ csv.field_size_limit(10_000_000)
 
 # reuse Phase-1 helpers and OBS-Q git classifier/resolver
 sys.path.insert(0, HERE)
-from build_correction_events import edit_ops, detect_script, empirical_cluster, public_identity, event_id_v1  # noqa: E402
-from obs_q_correction import classify, load_resolver as load_git_resolver        # noqa: E402
+from build_correction_events import (  # noqa: E402
+    detect_script,
+    edit_ops,
+    empirical_cluster,
+    event_id_v1,
+    public_identity,
+)
+from obs_q_correction import classify  # noqa: E402
+from obs_q_correction import load_resolver as load_git_resolver
 
 FIELDS = ['event_id', 'date', 'source_layer', 'dict', 'lcode', 'headword_iast',
           'old_iast', 'new_iast', 'old_raw', 'new_raw', 'inline_comment',

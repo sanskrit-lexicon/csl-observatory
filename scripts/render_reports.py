@@ -4,7 +4,8 @@ render_reports.py — render Markdown dashboards from computed metrics.
 Reads:  data/{summary,contributors,repo_metrics,timeline,cross_repo}.json
 Writes: reports/{dashboard,contributors,timeline,coverage}.md
 """
-import json, sys, datetime
+import json
+import sys
 from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
@@ -138,7 +139,7 @@ def render_contributors(contributors):
             L.append(f'- **GitHub**: [@{c["login"]}](https://github.com/{c["login"]})')
             if c.get('orcid'):
                 if 'PLACEHOLDER' in c['orcid']:
-                    L.append(f'- **ORCID**: *(awaiting)*')
+                    L.append('- **ORCID**: *(awaiting)*')
                 else:
                     L.append(f'- **ORCID**: [{c["orcid"]}](https://orcid.org/{c["orcid"]})')
             if c.get('affiliation'): L.append(f'- **Affiliation**: {c["affiliation"]}')
@@ -158,7 +159,7 @@ def render_contributors(contributors):
             if c.get('notes'): L.append(f'- **Role notes**: {c["notes"]}')
             top_repos = list(c['commits_per_repo'].items())[:8]
             if top_repos:
-                L.append(f'- **Top repositories** (by commits): ' +
+                L.append('- **Top repositories** (by commits): ' +
                          ', '.join(f'`{r}` ({n})' for r, n in top_repos))
             L.append('')
     return '\n'.join(L) + '\n'
@@ -213,7 +214,7 @@ def render_coverage(repos_metrics, headwords):
         if unbal:
             L.append(f'- **Markup integrity**: ⚠ unbalanced in {", ".join(unbal)}')
         else:
-            L.append(f'- **Markup integrity**: ✓ all `<L>`/`<LEND>` markers balance')
+            L.append('- **Markup integrity**: ✓ all `<L>`/`<LEND>` markers balance')
         L.append('')
 
     if headwords:

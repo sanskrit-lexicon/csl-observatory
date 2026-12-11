@@ -23,9 +23,14 @@ Outputs: observatory/site/src/data/correction_events_final.csv  (+ 3 columns)
 
 Usage:  python scripts/attribute_crosswalks.py
 """
-import csv, json, os, sys, unicodedata
+import csv
+import json
+import os
+import sys
+import unicodedata
 from collections import Counter
 from datetime import datetime, timezone
+
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))

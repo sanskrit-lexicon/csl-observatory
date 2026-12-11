@@ -4,9 +4,10 @@ compute_metrics.py — derive cross-cutting metrics from a CDSL snapshot.
 Reads:  data/{repos,issues,commits}.json + scripts/contributors_map.json
 Writes: data/{contributors,repo_metrics,timeline,cross_repo}.json
 """
-import json, sys
+import json
+import sys
+from collections import Counter, defaultdict
 from pathlib import Path
-from collections import defaultdict, Counter
 
 sys.stdout.reconfigure(encoding='utf-8')
 
@@ -220,7 +221,7 @@ def main():
         (DATA / fname).write_text(json.dumps(content, indent=2, ensure_ascii=False), encoding='utf-8')
 
     print(f'Contributors: {len(contributors)} unique logins/identities')
-    print(f'Top 12 by commits:')
+    print('Top 12 by commits:')
     for c in contributors[:12]:
         name = c.get('real_name') or c['login']
         sf = (c.get('span_first') or '-')[:7]; sl = (c.get('span_last') or '-')[:7]

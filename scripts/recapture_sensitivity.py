@@ -75,7 +75,14 @@ Outputs
 
 Usage:  python scripts/recapture_sensitivity.py [--selftest] [--reps N] [--quick]
 """
-import argparse, csv, hashlib, math, os, random, statistics, sys
+import argparse
+import csv
+import hashlib
+import math
+import os
+import random
+import statistics
+import sys
 from collections import defaultdict
 
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
@@ -90,8 +97,8 @@ OUT_CSV = os.path.join(DATA, 'recapture_sensitivity.csv')
 OUT_CTRL = os.path.join(DATA, 'recapture_sensitivity_controls.csv')
 
 sys.path.insert(0, HERE)
-import error_recapture as ER          # noqa: E402  (chapman, collect, estimates, RECORD_COUNTS)
-import headword_linkage as HL         # noqa: E402
+import error_recapture as ER  # noqa: E402  (chapman, collect, estimates, RECORD_COUNTS)
+import headword_linkage as HL  # noqa: E402
 
 # ---- preregistered grid (reports/recapture_sensitivity_prereg.md, frozen 20-09-2026)
 GAMMA_GRID = (0.50, 0.60, 0.75, 0.90, 1.00, 1.10, 1.25, 1.50, 2.00)

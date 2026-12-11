@@ -18,7 +18,6 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 
-
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "observatory" / "site"
 DEFAULT_MANIFEST = ROOT / "reports" / "refresh_observatory_manifest.json"

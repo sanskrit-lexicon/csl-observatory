@@ -833,7 +833,7 @@ def main():
           f"{round(n/p, 1) if p else '—'} |")
     A("")
     if ongoing:
-        A(f"In progress: " + ", ".join(
+        A("In progress: " + ", ".join(
             f"`{r['ls_code']}` ({fmt(r['citation_count'] or 0)} citations, "
             f"{r['volunteer'] or 'unassigned'})" for r in ongoing) + ".\n")
 
@@ -942,7 +942,7 @@ def main():
     A("> **Closed, with one residue.** H1706 recorded this column's provenance as open and "
       "barred it from any denominator; H2874 traced it to the 2024-09-11 count table above "
       "and replaced the ban with a contract "
-      f"(`python scripts/pwg_citation_count_provenance.py --check`). The residue is "
+      "(`python scripts/pwg_citation_count_provenance.py --check`). The residue is "
       "`NAIGH.`, whose sheet cell reads 1,477 against 1,417 in the source table and matches "
       "no committed snapshot of the count — carried as a near-miss, never silently "
       "corrected. What remains genuinely unrecorded is *who* ran the extraction and when "

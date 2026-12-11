@@ -19,7 +19,10 @@ bounded number of times before giving up and logging the failure.
 
 Run: python scripts/pull_data.py
 """
-import json, sys, datetime, time
+import datetime
+import json
+import sys
+import time
 from pathlib import Path
 
 from _common import gh_api_harvest as gh  # gh(args: list) — list-in, stdout-or-None (H7879)

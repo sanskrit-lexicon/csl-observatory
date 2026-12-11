@@ -10,7 +10,11 @@ Exit 0 when every named mutation is caught and the unmutated copy passes.
 
 Usage:  python scripts/recapture_mutation_check.py
 """
-import os, shutil, subprocess, sys, tempfile
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
 
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
 

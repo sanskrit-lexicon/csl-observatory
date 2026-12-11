@@ -37,10 +37,15 @@ Usage:  python scripts/obs_t_gold.py --make [N_PER_CELL] [--force]
         python scripts/obs_t_gold.py --score
         python scripts/obs_t_gold.py --ingest DECISIONS.json [--sheet PATH] [--force]
 """
-import csv, json, os, random, sys
+import csv
+import json
+import os
+import random
+import sys
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from typing import NoReturn
+
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -440,7 +445,7 @@ def score():
               f'{sum(rekey_join_verdicts.values())} rows ('
               + ', '.join(f'`{k}`×{v}' for k, v in
                           sorted(rekey_join_verdicts.items())) + ')')
-        A(f'> — accuracy and the evidence split cover the resolved subset only; '
+        A('> — accuracy and the evidence split cover the resolved subset only; '
           '**the kappa below is unaffected** — it compares the two annotator '
           'columns on the sheet itself.')
         A('')

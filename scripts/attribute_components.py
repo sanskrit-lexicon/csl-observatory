@@ -24,9 +24,16 @@ Outputs: observatory/site/src/data/correction_events_typed.csv  (+ error_compone
 
 Usage:  python scripts/attribute_components.py
 """
-import csv, json, os, random, re, sys, unicodedata
+import csv
+import json
+import os
+import random
+import re
+import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
+
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))

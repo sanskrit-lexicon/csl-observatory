@@ -41,7 +41,6 @@ Run:  python scripts/pwg_citation_count_provenance.py
 
 import argparse
 import csv
-import json
 import sys
 from collections import defaultdict
 from datetime import date
@@ -49,8 +48,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from pwg_ls_counts import (  # noqa: E402
-    CURRENT_TABLE, TRACKER_ERA_TABLE, ambiguous_case_groups, fold, read_table)
+from pwg_ls_counts import CURRENT_TABLE, TRACKER_ERA_TABLE, ambiguous_case_groups, fold, read_table  # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
@@ -273,7 +271,7 @@ def write_report(rows, src_meta, cur_meta, src_all, cur_all, src_ambiguous):
     A("4. text with no such prefix counts as `UNKNOWN`.")
     A("")
     A("Every element lands in exactly one bucket, so the buckets partition the dictionary "
-      f"and `ALL` is a real denominator. Three consequences follow, and they are the whole "
+      "and `ALL` is a real denominator. Three consequences follow, and they are the whole "
       "of the contract:")
     A("")
     A("- The number is a **work family**, not a citation string. That is why H1706's "
@@ -406,7 +404,7 @@ def write_report(rows, src_meta, cur_meta, src_all, cur_all, src_ambiguous):
     A("- **Which human ran that extraction, and when they pasted it into the sheet**, is "
       "still unrecorded. The provenance established here is of the *number*, from committed "
       "artefacts; it does not need the coordinator's testimony, and it does not replace it.")
-    A(f"- **`NAIGH.`** stays a near-miss. The count reads 1,378 (2023-01-13), 1,417 "
+    A("- **`NAIGH.`** stays a near-miss. The count reads 1,378 (2023-01-13), 1,417 "
       "(2024-09-11) and 1,456 (2026-06-24) across committed snapshots; the sheet's 1,477 "
       "matches none of them.")
     A("- **The 2024-09-11 pwg.txt itself** is not re-derivable here: the local `csl-orig` "

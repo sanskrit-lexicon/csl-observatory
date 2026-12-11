@@ -20,9 +20,15 @@ Output: reports/obs_t_rigor.md, observatory/site/src/data/obs_t_rigor.json
 
 Usage:  python scripts/obs_t_rigor.py
 """
-import csv, json, math, os, random, sys
+import csv
+import json
+import math
+import os
+import random
+import sys
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
+
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
