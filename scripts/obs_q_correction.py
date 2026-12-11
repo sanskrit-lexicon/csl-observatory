@@ -42,6 +42,8 @@ import sys
 from collections import defaultdict
 from datetime import datetime, timezone
 
+from _common import git, run
+
 sys.stdout.reconfigure(encoding='utf-8')
 sys.stderr.reconfigure(encoding='utf-8')
 
@@ -108,10 +110,9 @@ def read_git():
     """Yield (year, login, subject, kind, set_of_dicts) per v02-touching commit."""
     US, RS = '\x1f', '\x1e'
     fmt = f'{RS}%H{US}%ae{US}%an{US}%ad{US}%s'
-    out = subprocess.run(
-        ['git', '-C', CSL_ORIG, 'log', f'--pretty=format:{fmt}',
-         '--date=format:%Y', '--name-only', '--', 'v02'],
-        capture_output=True, encoding='utf-8', errors='replace').stdout
+    out = git(
+        CSL_ORIG, 'log', f'--pretty=format:{fmt}',
+        '--date=format:%Y', '--name-only', '--', 'v02').stdout
     resolve, bots = load_resolver()
     for rec in out.split(RS):
         if not rec.strip():
@@ -141,16 +142,19 @@ def fetch_latency():
           '[(.created_at),(.closed_at//""),([.labels[].name]|join(";"))] | @tsv')
     rows = []
     for attempt in range(1, 6):
-        p = subprocess.run(
-            ['gh', 'api', '--paginate',
-             f'repos/{CORR_REPO}/issues?state=all&per_page=100', '--jq', jq],
-            capture_output=True, encoding='utf-8', errors='replace')
-        got = [ln for ln in p.stdout.splitlines() if ln.strip()]
+        try:
+            p = run(
+                ['gh', 'api', '--paginate',
+                 f'repos/{CORR_REPO}/issues?state=all&per_page=100', '--jq', jq])
+            stdout, stderr = p.stdout, p.stderr
+        except subprocess.TimeoutExpired:
+            stdout, stderr = '', 'timeout'
+        got = [ln for ln in stdout.splitlines() if ln.strip()]
         if len(got) > 50:
             rows = got
             break
         print(f'  latency fetch attempt {attempt}: '
-              f'{(p.stderr.strip().splitlines() or ["partial"])[-1]}', file=sys.stderr)
+              f'{(stderr.strip().splitlines() or ["partial"])[-1]}', file=sys.stderr)
     if not rows:
         print('  latency fetch failed; keeping existing cache', file=sys.stderr)
         return False

@@ -36,6 +36,8 @@ import unicodedata
 from collections import Counter
 from datetime import datetime, timezone
 
+from _common import git
+
 sys.stdout.reconfigure(encoding='utf-8')
 sys.stderr.reconfigure(encoding='utf-8')
 
@@ -168,10 +170,9 @@ def correction_commits():
     resolve, bots = load_git_resolver()
     US, RS = '\x1f', '\x1e'
     fmt = f'{RS}%H{US}%ae{US}%an{US}%ad{US}%s'
-    out = subprocess.run(
-        ['git', '-C', CSL_ORIG, 'log', f'--pretty=format:{fmt}',
-         '--date=format:%Y-%m-%d', '--', 'v02'],
-        capture_output=True, encoding='utf-8', errors='replace').stdout
+    out = git(
+        CSL_ORIG, 'log', f'--pretty=format:{fmt}',
+        '--date=format:%Y-%m-%d', '--', 'v02').stdout
     for rec in out.split(RS):
         if not rec.strip():
             continue

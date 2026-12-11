@@ -9,7 +9,7 @@ count that can only move down** — never a silent zero.
 
 | Fact | Value |
 |---|---|
-| Baseline violation count | **115** (machine mirror: `.ruff-baseline`) — was 127 before the 2026-12-11 rh1/rh3 migration, see *Re-record 2026-12-11 (rh1/rh3 migration + timeout ratchet)* below |
+| Baseline violation count | **105** (machine mirror: `.ruff-baseline`) — was 115 before the 2026-12-11 drain-2 migration, see *Re-record 2026-12-11 (drain-2)* below |
 | Ruleset | `ruff.toml`: `E4, E7, E9, F, I, B, S, C4` (+ per-file-ignores for `tests/**` and the gate script) |
 | Ruff version | **pinned 0.17.1** (`requirements-dev.txt`); the count is version-sensitive, so the pin and the baseline move together |
 | Command | `ruff check . --output-format concise` |
@@ -136,6 +136,18 @@ form here: they are deployed copies (`changelog-dupe-guard`) and one consumer
 generation-compatible with the deployed generation. The drift gate caught the
 post-#362 divergence (`changelog_duplicate_bullets.py DIVERGED`,
 `changelog_released_headings.py DIVERGED`).
+
+### Re-record 2026-12-11 (drain-2)
+
+115 → 105: five more direct `subprocess` call sites moved onto
+`_common.git()`/`run()`: `reconstruct_git_events.py` (1 of 2 — the `git log`
+read; the streaming `Popen` diff stays raw by design, bounded memory), and both
+calls each in `g17_delta_audit.py` (`cat-file -s`, `config core.autocrlf`) and
+`obs_q_correction.py` (`git log`, the paginated latency fetch, whose retry loop
+now treats a timeout as a failed attempt). `S603` −5, `S607` −5. The timeout
+ratchet baseline drops the two emptied files and `reconstruct_git_events.py`
+2 → 1. pytest green; gate re-run with the pinned 0.17.1 (`live=105
+baseline=105` → PASS, then `--refresh`).
 
 ## The gate
 
