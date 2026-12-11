@@ -105,7 +105,6 @@ def _candidates(minimum):
             out = subprocess.check_output(
                 [p, "-c", "import sys;print('%d.%d.%d' % sys.version_info[:3])"],
                 stderr=subprocess.STDOUT,
-                timeout=60,
             )
         except Exception as exc:
             print(f"warn: interpreter candidate {p} probe failed: {exc}", file=sys.stderr)

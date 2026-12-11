@@ -172,9 +172,14 @@ drops all four files. pytest green; gate re-run with the pinned 0.17.1
 `obs_t_gold_rekey.py` (`git log`), `pwg_kosa_ocr_probe.py` (tesseract with a
 600 s timeout), `recapture_mutation_check.py` (the selftest runner, 600 s).
 `pyfloor.py` keeps its raw `check_output` on purpose -- it is a portable
-stdlib-only floor probe that must not depend on `_common` -- but now passes
-`timeout=60`. `S603` −3, `S607` −4. The ratchet baseline drops all six files.
-pytest green; gate re-run with the pinned 0.17.1 (`live=91 baseline=91` →
+stdlib-only floor probe that must not depend on `_common` -- and the one-line
+`timeout=60` added to it in drain-4 was reverted: `pyfloor.py` is itself a
+deployed copy (prepush-guard ships it from `Uprava/tools/pyfloor.py`), so a
+consumer-side edit makes it DIVERGED. It stays at the canonical generation
+(no timeout) and its ratchet row stays 1; the timeout belongs upstream in
+the Uprava canonical if ever wanted. `S603` −3, `S607` −4. The ratchet
+baseline drops the five migrated files. pytest green; gate re-run with the
+pinned 0.17.1 (`live=91 baseline=91` →
 PASS, then `--refresh`).
 
 ### Re-record 2026-12-11 (S311 triage)
@@ -186,7 +191,11 @@ scripts (attribute_components, lowm_estimators, obs_hypotheses_phase3,
 obs_t_*, recapture_sensitivity, validation/, two data/publication scripts) --
 none produces a token, key, or nonce, so `secrets` would be wrong, not safer.
 pytest green; gate re-run with the pinned 0.17.1 (`live=66 baseline=66` →
-PASS, then `--refresh`).
+PASS, then `--refresh`). The same PR reverts the drain-4 `pyfloor.py` timeout
+edit: `pyfloor.py` is a deployed copy (prepush-guard ships it from
+`Uprava/tools/pyfloor.py`), so the consumer-side edit made it DIVERGED; it is
+restored to the canonical generation and its ratchet row stays 1 (the
+upstream Uprava PR for the timeout was closed, not merged).
 
 ## The gate
 

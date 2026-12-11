@@ -52,6 +52,7 @@ NO_TIMEOUT_BASELINE = {
     "obs_t_gold_roundtrip_check.py": 1,
     "pre_push_stale_base_check.py": 2,
     "pwg_ls_counts.py": 1,
+    "pyfloor.py": 1,
     "reconstruct_git_events.py": 1,
 }
 
