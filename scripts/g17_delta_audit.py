@@ -10,9 +10,10 @@ attributed arithmetically instead of guessed at.
 from __future__ import annotations
 
 import csv
-import subprocess
 import sys
 from pathlib import Path
+
+from _common import git
 
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
@@ -24,12 +25,7 @@ REL = "observatory/site/src/data"
 
 
 def blob_size(name: str) -> int | None:
-    proc = subprocess.run(
-        ["git", "-C", str(ROOT), "cat-file", "-s", f"HEAD:{REL}/{name}"],
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-    )
+    proc = git(ROOT, "cat-file", "-s", f"HEAD:{REL}/{name}")
     if proc.returncode != 0:
         return None
     return int(proc.stdout.strip())
@@ -71,12 +67,7 @@ def main() -> int:
 
     print()
     print("summary:", counts)
-    autocrlf = subprocess.run(
-        ["git", "-C", str(ROOT), "config", "core.autocrlf"],
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-    ).stdout.strip()
+    autocrlf = git(ROOT, "config", "core.autocrlf").stdout.strip()
     print(f"core.autocrlf here: {autocrlf or '(unset)'}")
     return 0
 
