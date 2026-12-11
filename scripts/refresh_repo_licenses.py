@@ -16,6 +16,8 @@ import subprocess
 import sys
 import time
 
+from _common import gh
+
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
 
@@ -27,14 +29,17 @@ REPOS = os.path.join(ROOT, "observatory", "site", "src", "data", "repos.csv")
 
 def gh_state(repo, tries=6):
     for i in range(tries):
-        r = subprocess.run(
-            ["gh", "api", f"repos/{OWNER}/{repo}",
-             "--jq", '{lic:(.license.spdx_id // ""), arch:.archived}'],
-            capture_output=True, encoding="utf-8")
-        if r.returncode == 0:
-            j = json.loads(r.stdout)
+        try:
+            r = gh(
+                "api", f"repos/{OWNER}/{repo}",
+                "--jq", '{lic:(.license.spdx_id // ""), arch:.archived}')
+            ok, err, out = r.returncode == 0, r.stderr or "", r.stdout
+        except subprocess.TimeoutExpired:
+            ok, err, out = False, "timeout", ""
+        if ok:
+            j = json.loads(out)
             return j.get("lic", ""), bool(j.get("arch")), None
-        err = (r.stderr or "").strip()
+        err = err.strip()
         if "Not Found" in err or '"status":"404"' in err:
             return None, None, "404"
         time.sleep(2 * (i + 1))
