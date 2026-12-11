@@ -59,7 +59,7 @@ def main():
         rows = list(csv.DictReader(fh))
     assert len(rows) == 390, f"expected 390 rows, got {len(rows)}"
     blind = [{c: r[c] for c in BLIND_COLS} for r in rows]
-    rng = random.Random(SEED)
+    rng = random.Random(SEED)  # noqa: S311 -- seeded sampling RNG, not crypto
     rng.shuffle(blind)
 
     OUT_ALL.write_text(json.dumps(blind, ensure_ascii=False, indent=1),

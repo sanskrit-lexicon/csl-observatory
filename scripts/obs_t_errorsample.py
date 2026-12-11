@@ -105,7 +105,7 @@ def make(n, force=False):
             f'discard them. Use --score to read the current sheet, or back it up '
             f'and pass --force to draw a new sample.'
         )
-    rng = random.Random(SEED)
+    rng = random.Random(SEED)  # noqa: S311 -- seeded sampling RNG, not crypto
     per = max(1, n // len(DICTS))
     picked = []
     for d in DICTS:

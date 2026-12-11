@@ -285,7 +285,7 @@ def write_audit_sample(rows):
         if route not in {'segment_fuzzy', 'value_headword_unique', 'value_headword_weak'}:
             continue
         buckets[route].append(r)
-    rng = random.Random(7)
+    rng = random.Random(7)  # noqa: S311 -- seeded sampling RNG, not crypto
     picked = []
     for _route, items in sorted(buckets.items()):
         rng.shuffle(items)

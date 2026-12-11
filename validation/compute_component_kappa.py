@@ -79,7 +79,7 @@ def kappa_block(pairs, cats):
     n = len(pairs)
     k = cohen_kappa(pairs, cats)
     agree = sum(1 for a, b in pairs if a == b) / n
-    rng = random.Random(SEED)
+    rng = random.Random(SEED)  # noqa: S311 -- seeded sampling RNG, not crypto
     boots = sorted(cohen_kappa([pairs[rng.randrange(n)] for _ in range(n)], cats)
                    for _ in range(N_BOOT))
     return {

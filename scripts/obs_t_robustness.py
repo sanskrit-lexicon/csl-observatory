@@ -61,7 +61,7 @@ def bootstrap_v(sub, top_dicts):
     keys = list(groups)
     if not keys:
         return 0.0, 0.0
-    rng = random.Random(0)
+    rng = random.Random(0)  # noqa: S311 -- seeded sampling RNG, not crypto
     vs = []
     for _ in range(B):
         table = Counter()

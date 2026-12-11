@@ -310,7 +310,7 @@ def censor_scores(panel, truth, reps=REPS, seed=SEED, exp_m=None):
         # zlib.crc32, NOT hash(): CPython salts string hashing per process
         # (PYTHONHASHSEED), so hash(name) would make every run of this script
         # produce different numbers while claiming a fixed seed.
-        rng = random.Random(seed + zlib.crc32(name.encode('utf-8')) % 10007
+        rng = random.Random(seed + zlib.crc32(name.encode('utf-8')) % 10007  # noqa: S311 -- seeded sampling RNG, not crypto
                             + int(exp_m * 101))
         acc = defaultdict(list)
         for _ in range(reps):
@@ -1107,12 +1107,12 @@ def selftest():
     # CPython salts str hashing per process, so a seed derived from hash(name)
     # silently varies run to run. This asserts the crc32 route is deterministic
     # both within a process and against a value pinned from a separate one.
-    seeds = [random.Random(SEED + zlib.crc32(n.encode('utf-8')) % 10007 + 505).random()
+    seeds = [random.Random(SEED + zlib.crc32(n.encode('utf-8')) % 10007 + 505).random()  # noqa: S311 -- seeded sampling RNG, not crypto
              for n in ('pw', 'pw')]
     check('same dictionary name gives the same seeded draw', seeds[0] == seeds[1])
     check('different dictionary names give different draws',
-          random.Random(SEED + zlib.crc32(b'pw') % 10007).random()
-          != random.Random(SEED + zlib.crc32(b'mw') % 10007).random())
+          random.Random(SEED + zlib.crc32(b'pw') % 10007).random()  # noqa: S311 -- seeded sampling RNG, not crypto
+          != random.Random(SEED + zlib.crc32(b'mw') % 10007).random())  # noqa: S311 -- seeded sampling RNG, not crypto
     check('crc32 of a name is process-independent (pinned value)',
           zlib.crc32(b'pw') == 2693238678)
     print('SELFTEST', 'OK' if ok else 'FAILED')

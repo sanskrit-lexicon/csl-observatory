@@ -173,7 +173,7 @@ def pearson(pairs):
 def main():
     v02, outdir = Path(sys.argv[1]), Path(sys.argv[2])
     outdir.mkdir(parents=True, exist_ok=True)
-    rng = random.Random(20261004)
+    rng = random.Random(20261004)  # noqa: S311 -- seeded sampling RNG, not crypto
 
     mw = parse_dict(v02 / 'mw' / 'mw.txt')
     pwg = parse_dict(v02 / 'pwg' / 'pwg.txt')
