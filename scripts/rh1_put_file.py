@@ -14,6 +14,7 @@ import sys
 import time
 
 from _common import gh_api as gh
+from _common import run
 
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
@@ -37,13 +38,17 @@ def put(repo, path, text, branch, message, sha=None, tries=4):
         payload = {"message": message, "content": b64, "branch": branch}
         if sha:
             payload["sha"] = sha
-        r = subprocess.run(
-            ["gh", "api", "--method", "PUT",
-             f"repos/{OWNER}/{repo}/contents/{path}", "--input", "-"],
-            input=json.dumps(payload), capture_output=True, encoding="utf-8")
-        if r.returncode == 0:
+        try:
+            r = run(
+                ["gh", "api", "--method", "PUT",
+                 f"repos/{OWNER}/{repo}/contents/{path}", "--input", "-"],
+                input_text=json.dumps(payload))
+            ok, err = r.returncode == 0, r.stderr or ""
+        except subprocess.TimeoutExpired:
+            ok, err = False, "timeout"
+        if ok:
             return json.loads(r.stdout)["commit"]["sha"][:8], None
-        last = (r.stderr or "").strip()[:160]
+        last = err.strip()[:160]
         time.sleep(3 * (i + 1))
         cur_sha, cur_text = get_file(repo, path)
         if cur_text is not None and cur_text == text:

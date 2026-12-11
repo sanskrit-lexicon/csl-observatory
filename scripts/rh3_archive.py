@@ -14,7 +14,7 @@ import subprocess
 import sys
 import time
 
-from _common import gh_api
+from _common import gh_api, run
 
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
@@ -33,12 +33,16 @@ def state(repo):
 def archive(repo, tries=4):
     last = "unknown"
     for i in range(tries):
-        r = subprocess.run(
-            ["gh", "api", "--method", "PATCH", f"repos/{OWNER}/{repo}",
-             "-F", "archived=true"], capture_output=True, encoding="utf-8")
-        if r.returncode == 0:
+        try:
+            r = run(
+                ["gh", "api", "--method", "PATCH", f"repos/{OWNER}/{repo}",
+                 "-F", "archived=true"])
+            ok, err = r.returncode == 0, r.stderr or ""
+        except subprocess.TimeoutExpired:
+            ok, err = False, "timeout"
+        if ok:
             return True, None
-        last = (r.stderr or "").strip()[:160]
+        last = err.strip()[:160]
         time.sleep(3 * (i + 1))
         st = state(repo)
         if st and st["arch"]:           # a timed-out PATCH may still have landed
