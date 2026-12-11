@@ -141,7 +141,7 @@ jobs:
                    "csl-newsletter","csl-westergaard","csl-kale","csl-lnum",
                    "csl-lslink","csl-sqlite","avlinks","rvlinks","csl-whitroot",
                    "csl-json","csl-atlas","csl-santam","sanskrit-fonts",
-                   "cologne-hugo","sanskrit-lexicon.github.io","csl-orig",
+                   "sanskrit-lexicon.github.io","csl-orig",
                    "csl-apidev","csl-websanlexicon","csl-corrections",
                    "cologne-stardict"]
           # mirrors tooling_runbook.py EXEMPT_LABELS — keep the two in lockstep
