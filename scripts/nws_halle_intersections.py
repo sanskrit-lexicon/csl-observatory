@@ -34,10 +34,11 @@ import argparse
 import hashlib
 import json
 import re
-import subprocess
 import sys
 import tarfile
 from pathlib import Path
+
+from _common import git
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -128,10 +129,7 @@ def sha256_of(path: Path) -> str:
 
 def csl_orig_head(csl_orig: Path) -> str:
     try:
-        return subprocess.run(
-            ["git", "rev-parse", "--short", "HEAD"],
-            cwd=csl_orig, capture_output=True, text=True, check=True,
-        ).stdout.strip()
+        return git(csl_orig, "rev-parse", "--short", "HEAD", check=True).stdout.strip()
     except Exception:
         return "(not a git checkout)"
 

@@ -9,7 +9,7 @@ count that can only move down** — never a silent zero.
 
 | Fact | Value |
 |---|---|
-| Baseline violation count | **98** (machine mirror: `.ruff-baseline`) — was 105 before the 2026-12-11 drain-3 migration, see *Re-record 2026-12-11 (drain-3)* below |
+| Baseline violation count | **91** (machine mirror: `.ruff-baseline`) — was 98 before the 2026-12-11 drain-4 migration, see *Re-record 2026-12-11 (drain-4)* below |
 | Ruleset | `ruff.toml`: `E4, E7, E9, F, I, B, S, C4` (+ per-file-ignores for `tests/**` and the gate script) |
 | Ruff version | **pinned 0.17.1** (`requirements-dev.txt`); the count is version-sensitive, so the pin and the baseline move together |
 | Command | `ruff check . --output-format concise` |
@@ -163,6 +163,19 @@ its two raw calls on purpose: the `cat-file --batch` pipe is streaming, and the
 its argv from a variable, so bandit sees no partial path). The ratchet baseline
 drops all four files. pytest green; gate re-run with the pinned 0.17.1
 (`live=98 baseline=98` → PASS, then `--refresh`).
+
+### Re-record 2026-12-11 (drain-4)
+
+98 → 91: five more direct subprocess call sites moved onto
+`_common.git()`/`run()`: `build_article_snapshot.py` (`rev-parse origin/main`),
+`nws_halle_intersections.py` (`rev-parse --short HEAD`),
+`obs_t_gold_rekey.py` (`git log`), `pwg_kosa_ocr_probe.py` (tesseract with a
+600 s timeout), `recapture_mutation_check.py` (the selftest runner, 600 s).
+`pyfloor.py` keeps its raw `check_output` on purpose -- it is a portable
+stdlib-only floor probe that must not depend on `_common` -- but now passes
+`timeout=60`. `S603` −3, `S607` −4. The ratchet baseline drops all six files.
+pytest green; gate re-run with the pinned 0.17.1 (`live=91 baseline=91` →
+PASS, then `--refresh`).
 
 ## The gate
 

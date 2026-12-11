@@ -37,12 +37,13 @@ Run:  python scripts/pwg_kosa_ocr_probe.py                 # cached, offline aft
 import argparse
 import csv
 import re
-import subprocess
 import sys
 import urllib.parse
 import urllib.request
 from datetime import date
 from pathlib import Path
+
+from _common import run
 
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
@@ -118,8 +119,8 @@ def tesseract_page(pdf: Path, cache: Path, dpi=300, psm="6", top=0.04, bot=0.60)
     clip = fitz.Rect(r.x0, r.y0 + r.height * top, r.x1, r.y0 + r.height * bot)
     png = cache / f"{pdf.stem}_{dpi}_{psm}.png"
     pg.get_pixmap(dpi=dpi, clip=clip).save(png)
-    out = subprocess.run(["tesseract", str(png), "stdout", "-l", "san", "--psm", psm],
-                         capture_output=True, encoding="utf-8", errors="replace")
+    out = run(["tesseract", str(png), "stdout", "-l", "san", "--psm", psm],
+              timeout=600)
     return out.stdout or ""
 
 

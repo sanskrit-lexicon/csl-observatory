@@ -67,10 +67,11 @@ import csv
 import hashlib
 import json
 import os
-import subprocess
 import sys
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
+
+from _common import git
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -134,10 +135,9 @@ def load_jsonl(path):
 
 def _load_widen_tables(lcode_space, commit_dates):
     """One git call each: all v02 commits by date + the observed lcode space."""
-    out = subprocess.run(
-        ['git', '-C', _RGE_CSL_ORIG, 'log', '--date=short',
-         '--pretty=format:%H%x1f%ad', '--', 'v02'],
-        capture_output=True, encoding='utf-8', errors='replace').stdout
+    out = git(
+        _RGE_CSL_ORIG, 'log', '--date=short',
+        '--pretty=format:%H%x1f%ad', '--', 'v02').stdout
     for rec in out.split('\n'):
         if '\x1f' not in rec:
             continue
