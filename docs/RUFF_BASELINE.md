@@ -130,6 +130,13 @@ must pass `timeout=`, measured against a per-file baseline that may only move
 down. pytest green; gate re-run with the pinned 0.17.1 (`live=115
 baseline=115` → PASS, then `--refresh`).
 
+The two changelog guards migrated in #362 are reverted to their self-contained
+form here: they are deployed copies (`changelog-dupe-guard`) and one consumer
+(`csl-guides`) ships no `_common.py`, so the canonical copy must stay
+generation-compatible with the deployed generation. The drift gate caught the
+post-#362 divergence (`changelog_duplicate_bullets.py DIVERGED`,
+`changelog_released_headings.py DIVERGED`).
+
 ## The gate
 
 `scripts/ruff_baseline_gate.py` (wired into `.github/workflows/smoke-tests.yml`):

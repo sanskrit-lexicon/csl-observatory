@@ -79,9 +79,8 @@ judgment call the report hands you the recipe for:
 import json
 import os
 import re
+import subprocess
 import sys
-
-from _common import git
 
 sys.stdout.reconfigure(encoding='utf-8')
 sys.stderr.reconfigure(encoding='utf-8')
@@ -141,7 +140,9 @@ def load_allowlist(repo_root):
 def git_show(repo_root, spec):
     """Content of `spec` (e.g. `HEAD:CHANGELOG.md`), or None if unavailable."""
     try:
-        res = git(repo_root, 'show', spec, timeout=30)
+        res = subprocess.run(['git', 'show', spec], cwd=repo_root,  # noqa: S603, S607 (fixed argv, no shell)
+                             capture_output=True, text=True, encoding='utf-8',
+                             errors='replace', timeout=30)
     except Exception:
         return None
     return res.stdout if res.returncode == 0 else None
@@ -158,7 +159,9 @@ def find_removed(base_text, head_text, allowlist=()):
 
 def repo_root_of(start):
     try:
-        res = git(start, 'rev-parse', '--show-toplevel', timeout=30)
+        res = subprocess.run(['git', 'rev-parse', '--show-toplevel'], cwd=start,  # noqa: S603, S607 (fixed argv, no shell)
+                             capture_output=True, text=True, encoding='utf-8',
+                             errors='replace', timeout=30)
     except Exception:
         return None
     return res.stdout.strip() if res.returncode == 0 else None
@@ -180,7 +183,9 @@ def fork_point(repo_root, base):
     after you branched is not something your change removed.
     """
     try:
-        res = git(repo_root, 'merge-base', base, 'HEAD', timeout=30)
+        res = subprocess.run(['git', 'merge-base', base, 'HEAD'], cwd=repo_root,  # noqa: S603, S607 (fixed argv, no shell)
+                             capture_output=True, text=True, encoding='utf-8',
+                             errors='replace', timeout=30)
     except Exception:
         return None
     out = res.stdout.strip()
