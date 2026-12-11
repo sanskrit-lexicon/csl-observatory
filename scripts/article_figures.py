@@ -57,7 +57,7 @@ def load_contributor_spans():
             alias_index[alias] = canonical
 
     rows = {}
-    for repo, commits in commits_by_repo.items():
+    for _repo, commits in commits_by_repo.items():
         for c in commits:
             raw = c.get('author_login') or c.get('author_email') or c.get('author_name')
             if not raw:

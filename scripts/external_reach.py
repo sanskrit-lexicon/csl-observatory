@@ -391,7 +391,7 @@ def main() -> None:
     # ---- tier 3: dependents ----
     code_search = load_cache("code_search.json") or {}
     external_repos: set[str] = set()
-    for q, res in code_search.items():
+    for _q, res in code_search.items():
         for full in res.get("repos", []):
             owner = full.split("/", 1)[0]
             if owner not in INTERNAL_OWNERS:

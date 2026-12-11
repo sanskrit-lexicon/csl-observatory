@@ -178,7 +178,7 @@ def within1(a, b):
     if abs(la - lb) > 1:
         return False
     if la == lb:
-        return sum(1 for x, y in zip(a, b) if x != y) == 1
+        return sum(1 for x, y in zip(a, b, strict=False) if x != y) == 1
     if la > lb:
         a, b, la, lb = b, a, lb, la
     i = j = diff = 0
@@ -287,7 +287,7 @@ def write_audit_sample(rows):
         buckets[route].append(r)
     rng = random.Random(7)
     picked = []
-    for route, items in sorted(buckets.items()):
+    for _route, items in sorted(buckets.items()):
         rng.shuffle(items)
         picked.extend(items[:25])
     os.makedirs(VDIR, exist_ok=True)

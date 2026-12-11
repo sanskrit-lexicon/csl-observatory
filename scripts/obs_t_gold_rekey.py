@@ -127,7 +127,7 @@ def old_git_id(sha12, path, dct, lcode, kind, old_line, new_line):
 
 def load_jsonl(path):
     with open(path, encoding='utf-8') as f:
-        return [json.loads(l) for l in f if l.strip()]
+        return [json.loads(line) for line in f if line.strip()]
 
 
 

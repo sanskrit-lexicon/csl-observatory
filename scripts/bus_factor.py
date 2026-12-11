@@ -132,7 +132,7 @@ def main():
     # Org-wide person totals.
     person_total = defaultdict(int)
     person_repos = defaultdict(int)
-    for repo, d in per_repo.items():
+    for _repo, d in per_repo.items():
         for login, n in d.items():
             if is_bot.get(login):
                 continue

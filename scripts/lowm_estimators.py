@@ -452,14 +452,14 @@ def eb_prior_weight(panel, truth):
 
 def verdict(cand, loo, cen):
     """Apply the pre-registered rule to one candidate across all targets."""
-    l = [r for r in loo if r['candidate'] == cand]
+    loo_rows = [r for r in loo if r['candidate'] == cand]
     c = [r for r in cen if r['candidate'] == cand]
-    if not l or not c:
+    if not loo_rows or not c:
         return 'DOES NOT QUALIFY', 'no evaluable target'
     reasons = []
-    all_ci = all(r['in_ci'] for r in l)
+    all_ci = all(r['in_ci'] for r in loo_rows)
     if not all_ci:
-        miss = [r['target'] for r in l if not r['in_ci']]
+        miss = [r['target'] for r in loo_rows if not r['in_ci']]
         reasons.append('outside Chapman 95%% CI for %s' % ', '.join(miss))
     fac = [r for r in c if r['ratio'] is not None
            and (1 / FACTOR_TOL) <= r['ratio'] <= FACTOR_TOL]

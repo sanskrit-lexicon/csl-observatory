@@ -229,7 +229,7 @@ def run_h4():
     med, ci = bootstrap_median_ci(entropies)
 
     return {
-        'contributors': len({l for l, _ in fam_table}),
+        'contributors': len({contributor for contributor, _ in fam_table}),
         'families': len({f for _, f in fam_table}),
         'chi2': chi2, 'dof': dof, 'cramers_v': v,
         'permutation_p': perm_p, 'n_perm': N_PERM,
@@ -475,7 +475,7 @@ def render_md(h4, h5, h6, h7, h8):
     A('')
     A('| edit_space | pair (dominant direction) | total | share | 95% CI | p | q (BH) | sig (q<0.05) |')
     A('|---|---|---:|---:|---|---:|---:|:---:|')
-    for label, d in sorted(h8['pairs'].items(), key=lambda kv: -kv[1]['total'])[:40]:
+    for _label, d in sorted(h8['pairs'].items(), key=lambda kv: -kv[1]['total'])[:40]:
         sig = 'yes' if d['q_value'] < 0.05 else 'no'
         A(f'| {d["edit_space"]} | {d["from"]}->{d["to"]} | {d["total"]:,} | '
           f'{d["directional_share"]:.1%} | [{d["ci95"][0]:.1%}, {d["ci95"][1]:.1%}] | '

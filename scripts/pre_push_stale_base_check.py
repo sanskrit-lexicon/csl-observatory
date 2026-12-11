@@ -724,7 +724,7 @@ def changelog_tag_drift(remote_ref: str, local_ref: str,
             pushed_body = pushed_lines[b0:b1]
             sm = difflib.SequenceMatcher(a=tag_body, b=pushed_body, autojunk=False)
             drift: list[tuple[int, str]] = []
-            for op, i0, i1, j0, j1 in sm.get_opcodes():
+            for op, _i0, _i1, j0, j1 in sm.get_opcodes():
                 if op == "equal":
                     continue
                 kind = "changed" if op == "replace" else "added"
@@ -817,7 +817,7 @@ def changelog_structure_findings(text: str) -> list[dict]:
 
     ranked = [(rank(ver), ver, i + 1) for ver, i in heads
               if ver != "Unreleased"]
-    for a, b in zip(ranked, ranked[1:]):
+    for a, b in zip(ranked, ranked[1:], strict=False):
         if not (a[0] < b[0]):
             findings.append({"kind": "order-violation",
                              "version": "%s then %s" % (a[1], b[1]),

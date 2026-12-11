@@ -208,7 +208,7 @@ def main() -> int:
                 bad.append(f"n_{d} {got} != {want}")
         for row, (ukey, akey) in zip(ladder, [
                 ("union3", "absent3"), ("union_sch", "absent_sch"),
-                ("union_acc", "absent_acc"), ("union_pwkv", "absent_pwkvn")]):
+                ("union_acc", "absent_acc"), ("union_pwkv", "absent_pwkvn")], strict=False):
             if row["union"] != PINNED[ukey]:
                 bad.append(f"{ukey} {row['union']} != {PINNED[ukey]}")
             if row["absent"] != PINNED[akey]:

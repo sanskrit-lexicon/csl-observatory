@@ -81,7 +81,7 @@ _ONE = """query($o:String!,$n:String!,$num:Int!){repository(owner:$o,name:$n){
 
 def _node(x):
     return {"number": x["number"],
-            "labels": [l["name"] for l in x["labels"]["nodes"]],
+            "labels": [label["name"] for label in x["labels"]["nodes"]],
             "milestone": (x["milestone"] or {}).get("title"),
             "projects": [p["project"]["number"] for p in x["projectItems"]["nodes"]]}
 

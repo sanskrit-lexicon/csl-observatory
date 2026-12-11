@@ -120,11 +120,11 @@ def main() -> None:
     assert max_c == FIRST_C_ID - 1, f"append block moved: max c.{max_c}, expected c.{FIRST_C_ID - 1}"
 
     # --- inputs -----------------------------------------------------------
-    unknowns = [norm(l.split("\t")[0]) for l in UNKNOWN_TSV.read_text("utf-8").splitlines()[1:] if l.strip()]
+    unknowns = [norm(line.split("\t")[0]) for line in UNKNOWN_TSV.read_text("utf-8").splitlines()[1:] if line.strip()]
     taxonomy = {}
-    for l in TAXONOMY_TSV.read_text("utf-8").splitlines()[1:]:
-        if l.strip():
-            p = l.split("\t")
+    for line in TAXONOMY_TSV.read_text("utf-8").splitlines()[1:]:
+        if line.strip():
+            p = line.split("\t")
             taxonomy[norm(p[0])] = p[1] if len(p) > 1 else ""
 
     assert len(unknowns) == 215, f"expected 215 unknowns, got {len(unknowns)}"

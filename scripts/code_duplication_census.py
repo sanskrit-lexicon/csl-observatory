@@ -272,7 +272,7 @@ def main():
         "root": str(root),
         "repos_in_census": len(repos),
         "repo_names": [r.name for r in repos],
-        "loc": {r: {l: {"files": v[0], "lines": v[1]} for l, v in langs.items()}
+        "loc": {r: {lang: {"files": v[0], "lines": v[1]} for lang, v in langs.items()}
                 for r, langs in loc.items()},
         "families": families_out,
         "top_duplicated_basenames": top[:40],

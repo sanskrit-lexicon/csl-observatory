@@ -171,7 +171,7 @@ def compute_timeline(commits_by_repo, issues_by_repo):
                 by_year_repo[year][repo] += 1
     issues_year = Counter()
     closed_year = Counter()
-    for repo, issues in issues_by_repo.items():
+    for _repo, issues in issues_by_repo.items():
         for i in issues:
             if i.get('is_pull_request'):
                 continue

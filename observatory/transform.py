@@ -263,7 +263,7 @@ def main():
     print("\nAnnual aggregates:")
     annual = defaultdict(lambda: defaultdict(int))
 
-    for ym, repo, io, ic, po, pc, cm, ua in ts_rows:
+    for ym, repo, io, ic, po, pc, cm, _ua in ts_rows:
         year = ym[:4]
         annual[(year, repo)]["issues_opened"] += io
         annual[(year, repo)]["issues_closed"] += ic

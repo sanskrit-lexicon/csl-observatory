@@ -190,7 +190,7 @@ def main():
                 entry["repos_contributed"].append(repo)
 
     # Pass 3: Determine enrichment status
-    for key, entry in people.items():
+    for _key, entry in people.items():
         missing = []
         if not entry.get("name"):
             missing.append("name")

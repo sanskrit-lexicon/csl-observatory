@@ -301,7 +301,7 @@ def build():
                     'what kind of edit it is (axis B) · first-annotator labels hidden · '
                     'H5312',
         'dict_opts': ''.join('<option>%s</option>' % d for d in dicts),
-        'layer_opts': ''.join('<option>%s</option>' % l for l in layers),
+        'layer_opts': ''.join('<option>%s</option>' % layer for layer in layers),
         'ntotal': len(blind),
         'loc_table': loc_table,
     }]

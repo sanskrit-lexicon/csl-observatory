@@ -253,7 +253,7 @@ def main():
                 print("  " + f)
             sys.exit(1)
         if not failures:
-            print(f"digests OK ({sum(1 for l in SUMS_PATH.read_text().splitlines() if l.strip())} files)")
+            print(f"digests OK ({sum(1 for line in SUMS_PATH.read_text().splitlines() if line.strip())} files)")
     elif not args.recompute:
         print("SHA256SUMS missing — run once with --sums before verifying")
         sys.exit(1)

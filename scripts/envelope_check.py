@@ -201,7 +201,7 @@ def main() -> int:
         if blob.startswith(b"version https://git-lfs.github.com/spec/v1"):
             # The committed blob is an LFS pointer, not the real content — the
             # pointer's own `oid sha256:...` line IS the content digest.
-            oid_line = next((l for l in blob.split(b"\n") if l.startswith(b"oid sha256:")), b"")
+            oid_line = next((line for line in blob.split(b"\n") if line.startswith(b"oid sha256:")), b"")
             dig = oid_line.decode("ascii", "replace").split(":", 1)[-1].strip()
         else:
             dig = digest_for(blob, sp.get("sha256_form", "lf-canonical"))

@@ -151,7 +151,7 @@ def krippendorff_alpha_nominal(units):
     if n < 2:
         return None
     marg = Counter()
-    for (a, b), v in coinc.items():
+    for (a, _b), v in coinc.items():
         marg[a] += v
     d_o = sum(v for (a, b), v in coinc.items() if a != b) / n
     d_e = sum(ma * mb for a, ma in marg.items() for b, mb in marg.items()
@@ -171,7 +171,7 @@ def cohen_kappa(pairs):
     p_o = sum(1 for a, b in pairs if a == b) / n
     c_a = Counter(a for a, _ in pairs)
     c_b = Counter(b for _, b in pairs)
-    p_e = sum((c_a[l] / n) * (c_b[l] / n) for l in labels)
+    p_e = sum((c_a[label] / n) * (c_b[label] / n) for label in labels)
     return (p_o - p_e) / (1 - p_e) if p_e != 1 else 1.0
 
 
@@ -387,7 +387,7 @@ def classify(rows, include_empirical=True):
             per[pred][1] += 1
             per[y][2] += 1
     f1s = []
-    for y, (tp, fp, fn) in per.items():
+    for _y, (tp, fp, fn) in per.items():
         pr = tp / (tp + fp) if tp + fp else 0
         rc = tp / (tp + fn) if tp + fn else 0
         f1s.append(2 * pr * rc / (pr + rc) if pr + rc else 0)
@@ -429,7 +429,7 @@ def selftest():
     units = [('a', 'a'), ('a', 'b'), ('b', 'b'), ('b', 'b'), ('a', 'a'),
              ('b', 'a'), ('a', 'a')]
     n_labels = 2 * len(units)
-    marg = Counter(l for u in units for l in u)
+    marg = Counter(item for u in units for item in u)
     d = sum(1 for x, y in units if x != y)
     pi = 1 - (4 * len(units) * d) / (n_labels ** 2 - sum(v * v for v in marg.values()))
     expected = 1 - (n_labels - 1) / n_labels * (1 - pi)

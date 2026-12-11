@@ -189,7 +189,7 @@ def slim_issue(issue):
         "closed_at": issue.get("closed_at"),
         "user": (issue.get("user") or {}).get("login"),
         "assignees": [a.get("login") for a in (issue.get("assignees") or [])],
-        "labels": [l.get("name") for l in (issue.get("labels") or [])],
+        "labels": [label.get("name") for label in (issue.get("labels") or [])],
         "milestone": (issue.get("milestone") or {}).get("title"),
         "comments": issue.get("comments", 0),
         "is_pr": "pull_request" in issue,
