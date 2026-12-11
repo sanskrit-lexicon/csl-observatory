@@ -9,7 +9,7 @@ count that can only move down** — never a silent zero.
 
 | Fact | Value |
 |---|---|
-| Baseline violation count | **105** (machine mirror: `.ruff-baseline`) — was 115 before the 2026-12-11 drain-2 migration, see *Re-record 2026-12-11 (drain-2)* below |
+| Baseline violation count | **98** (machine mirror: `.ruff-baseline`) — was 105 before the 2026-12-11 drain-3 migration, see *Re-record 2026-12-11 (drain-3)* below |
 | Ruleset | `ruff.toml`: `E4, E7, E9, F, I, B, S, C4` (+ per-file-ignores for `tests/**` and the gate script) |
 | Ruff version | **pinned 0.17.1** (`requirements-dev.txt`); the count is version-sensitive, so the pin and the baseline move together |
 | Command | `ruff check . --output-format concise` |
@@ -148,6 +148,21 @@ now treats a timeout as a failed attempt). `S603` −5, `S607` −5. The timeout
 ratchet baseline drops the two emptied files and `reconstruct_git_events.py`
 2 → 1. pytest green; gate re-run with the pinned 0.17.1 (`live=105
 baseline=105` → PASS, then `--refresh`).
+
+### Re-record 2026-12-11 (drain-3)
+
+105 → 98: four more direct subprocess call sites moved onto
+`_common.git()`/`gh()`/`run()`: `check_workspace.py` (`run_git` now delegates to
+`git()`), `validate_mermaid.py` (the `gh api markdown` render check),
+`refresh_observatory.py` (`run_text` keeps the combined stdout+stderr shape but
+gains a 900 s timeout and a timeout exit code), `refresh_repo_licenses.py`
+(`gh_state`, a timeout treated as a transient attempt). `eol_census.py` keeps
+its two raw calls on purpose: the `cat-file --batch` pipe is streaming, and the
+`git grep` reads NUL-separated bytes with surrogateescape, which text-mode
+`_common.run()` would corrupt. `S603` −4, `S607` −3 (the `run_text` call takes
+its argv from a variable, so bandit sees no partial path). The ratchet baseline
+drops all four files. pytest green; gate re-run with the pinned 0.17.1
+(`live=98 baseline=98` → PASS, then `--refresh`).
 
 ## The gate
 

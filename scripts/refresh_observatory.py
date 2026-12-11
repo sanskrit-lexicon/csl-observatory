@@ -18,6 +18,8 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 
+from _common import run
+
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "observatory" / "site"
 DEFAULT_MANIFEST = ROOT / "reports" / "refresh_observatory_manifest.json"
@@ -71,19 +73,12 @@ def base_phases(args: argparse.Namespace) -> list[Phase]:
 
 def run_text(command: list[str], cwd: Path = ROOT) -> tuple[int, str]:
     try:
-        result = subprocess.run(
-            command,
-            cwd=cwd,
-            text=True,
-            encoding="utf-8",
-            errors="replace",
-            stdout=subprocess.PIPE,
-            stderr=subprocess.STDOUT,
-            check=False,
-        )
+        result = run(command, cwd=cwd, timeout=900)
     except OSError as exc:
         return 127, f"failed to start command: {exc}\n"
-    return result.returncode, result.stdout
+    except subprocess.TimeoutExpired:
+        return 124, "command timed out after 900s\n"
+    return result.returncode, (result.stdout or "") + (result.stderr or "")
 
 
 def git_status() -> list[str]:

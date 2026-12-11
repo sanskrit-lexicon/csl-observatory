@@ -13,8 +13,9 @@ diagram types GitHub renders (`pie`, `flowchart`, `graph`, `sequenceDiagram`,
 `gantt`); never use `xychart-beta` (unsupported).
 """
 import re
-import subprocess
 import sys
+
+from _common import gh
 
 sys.stdout.reconfigure(encoding='utf-8')
 
@@ -24,9 +25,9 @@ def check_file(path):
     blocks = re.findall(r'```mermaid\n(.*?)```', text, re.DOTALL)
     ok = True
     for i, b in enumerate(blocks, 1):
-        r = subprocess.run(
-            ['gh', 'api', 'markdown', '-X', 'POST', '-f', f'text=```mermaid\n{b}```', '-f', 'mode=markdown'],
-            capture_output=True, encoding='utf-8')
+        r = gh(
+            'api', 'markdown', '-X', 'POST',
+            '-f', f'text=```mermaid\n{b}```', '-f', 'mode=markdown')
         valid = ('highlight-source-mermaid' in r.stdout) and ('pl-' in r.stdout)
         title = next((ln.strip() for ln in b.strip().splitlines() if ln.strip()), '')[:48]
         print(f'  {path} [block {i}: {title}]: {"VALID" if valid else "INVALID"}')

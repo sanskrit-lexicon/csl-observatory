@@ -20,8 +20,9 @@ Usage:
 import argparse
 import json
 import os
-import subprocess
 import sys
+
+from _common import git
 
 sys.stdout.reconfigure(encoding='utf-8')
 sys.stderr.reconfigure(encoding='utf-8')
@@ -71,11 +72,7 @@ REPOS = [
 
 
 def run_git(path, *args):
-    return subprocess.run(
-        ['git', '-C', path, *args],
-        capture_output=True,
-        encoding='utf-8',
-    )
+    return git(path, *args)
 
 
 def scalar_git(path, *args):
