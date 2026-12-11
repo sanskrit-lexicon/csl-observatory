@@ -95,8 +95,8 @@ def fetch_issues(repo):
         for it in json.loads(r.stdout or '[]'):
             out.append((it.get('user', {}).get('login') if it.get('user') else None,
                         it['created_at'], 'pull_request' in it))
-    except Exception:
-        pass
+    except (json.JSONDecodeError, KeyError, TypeError) as exc:
+        print(f"warning: gh output not parsed: {exc}", file=sys.stderr)
     return out
 
 def git_churn(path):

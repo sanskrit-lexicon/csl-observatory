@@ -1955,7 +1955,7 @@ def main(argv: list[str] | None = None) -> int:
                            "path(s) not scanned: %s"
                            % (sum(len(v) for v in found.values()), len(found),
                               ",".join(sorted(found))[:400]))
-            except Exception:  # noqa: SE3 -- telemetry must never break the guard
+            except Exception:  # noqa: SE3, S110 -- telemetry must never break the guard
                 pass
         if args.json:
             print(json.dumps({
@@ -2033,7 +2033,7 @@ def main(argv: list[str] | None = None) -> int:
             elif uncheckable:
                 log_firing(toplevel, "stale-base", "circuit-break",
                            "allowed; " + "; ".join(classes))
-        except Exception:  # noqa: SE3 -- telemetry must never break the guard
+        except Exception:  # noqa: SE3, S110 -- telemetry must never break the guard
             pass
 
     if args.json:

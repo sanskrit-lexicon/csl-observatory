@@ -86,11 +86,13 @@ def corpus_cell_tokens():
 
 def check(tokens, mine_fn, src):
     agree = 0
+    skipped = 0
     diffs = Counter()
     for t in tokens:
         try:
             ref = sanscript.transliterate(t, src, sanscript.IAST)
         except Exception:
+            skipped += 1
             continue
         mine = mine_fn(t)
         if mine == ref:
@@ -98,7 +100,8 @@ def check(tokens, mine_fn, src):
         else:
             diffs[(t, mine, ref)] += 1
     n = len(tokens)
-    return {'n': n, 'agree': agree, 'rate': round(agree / n, 4) if n else 0,
+    return {'n': n, 'agree': agree, 'skipped': skipped,
+            'rate': round(agree / n, 4) if n else 0,
             'sample_diffs': [{'tok': t, 'mine': m, 'ref': r, 'n': c}
                              for (t, m, r), c in diffs.most_common(15)]}
 

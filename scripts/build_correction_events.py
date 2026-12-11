@@ -363,7 +363,7 @@ def public_identity(login, name, raw='', layer='form'):
     raw = (raw or '').strip()
     if _EMAIL_RE.search(candidate) or _EMAIL_RE.search(display) or _EMAIL_RE.search(raw):
         seed = (raw or candidate or display).lower().rstrip('.')
-        token = hashlib.sha1(seed.encode('utf-8')).hexdigest()[:10]
+        token = hashlib.sha1(seed.encode('utf-8'), usedforsecurity=False).hexdigest()[:10]
         prefix, title = ('git_corrector', 'Git corrector') if layer == 'git' \
             else ('form_corrector', 'Form corrector')
         return f'{prefix}_{token}', f'{title} {token}'

@@ -188,5 +188,5 @@ def force_utf8_stdio() -> None:
     for stream in (sys.stdout, sys.stderr):
         try:
             stream.reconfigure(encoding="utf-8")
-        except Exception:
-            pass
+        except (AttributeError, OSError):
+            pass  # noqa: S110 -- a non-TextIO stream (pipe wrapper) cannot reconfigure

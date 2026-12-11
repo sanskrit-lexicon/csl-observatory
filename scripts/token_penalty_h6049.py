@@ -115,13 +115,13 @@ def dcs_sentences(db_path: Path, limit: int):
     db = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
     q = db.execute
     names = ",".join("?" * len(DCS_PROSE_TEXTS))
-    rows = q(
-        f"""SELECT s.id, s.text_sandhied FROM sentence s
-            JOIN chapter c ON s.chapter_id = c.chapter_id
-            JOIN text t ON c.text_id = t.text_id
-            WHERE t.name IN ({names}) ORDER BY s.id""",
-        DCS_PROSE_TEXTS,
-    ).fetchall()
+    sql = (
+        "SELECT s.id, s.text_sandhied FROM sentence s "  # noqa: S608 -- only "?" placeholders are interpolated; values stay bound params
+        "JOIN chapter c ON s.chapter_id = c.chapter_id "
+        "JOIN text t ON c.text_id = t.text_id "
+        f"WHERE t.name IN ({names}) ORDER BY s.id"
+    )
+    rows = q(sql, DCS_PROSE_TEXTS).fetchall()
     rows = [(i, re.sub(r"\s+", " ", t).strip()) for i, t in rows]
     rows = [(i, t) for i, t in rows if len(t) >= MIN_UNIT_CHARS]
     stride = max(1, -(-len(rows) // limit))

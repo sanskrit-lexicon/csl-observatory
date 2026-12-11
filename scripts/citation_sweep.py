@@ -255,12 +255,14 @@ class BudgetExhausted(RuntimeError):
 
 def _http_json(url: str, retries: int = 3):
     """Fetch a JSON URL with the stdlib and bounded exponential backoff."""
+    if urllib.parse.urlparse(url).scheme not in ("http", "https"):
+        raise ValueError(f"refusing non-http(s) URL: {url}")
     last = "unknown http error"
     for attempt in range(retries + 1):
         try:
-            req = urllib.request.Request(
+            req = urllib.request.Request(  # noqa: S310 -- scheme guarded above
                 url, headers={"Accept": "application/json", "User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=90) as resp:
+            with urllib.request.urlopen(req, timeout=90) as resp:  # noqa: S310 -- scheme guarded above
                 return json.loads(resp.read().decode("utf-8")), ""
         except urllib.error.HTTPError as exc:
             last = f"HTTP {exc.code}"
