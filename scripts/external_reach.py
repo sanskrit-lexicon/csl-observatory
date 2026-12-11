@@ -214,8 +214,8 @@ def _gh_json(endpoint: str, args: list[str], retries: int = 2):
     last = "unknown gh api error"
     for attempt in range(retries + 1):
         try:
-            res = subprocess.run(
-                ["gh", "api", endpoint, *args],
+            res = subprocess.run(  # noqa: S603, S607 -- gh CLI via argv list; PATH lookup intentional
+                ["gh", "api", endpoint, *args],  # noqa: S607 -- gh CLI resolved via PATH
                 cwd=ROOT, text=True, encoding="utf-8", errors="replace",
                 stdout=subprocess.PIPE, stderr=subprocess.PIPE,
                 timeout=60, check=False,

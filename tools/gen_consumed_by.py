@@ -37,7 +37,7 @@ def load_edges(p):
         c = ln.rstrip("\n").split("\t")
         if c[0] == "source" or len(c) != 7:
             continue
-        rows.append(dict(source=c[0], target=c[1], asset=c[2], kind=c[3], status=c[4]))
+        rows.append({'source': c[0], 'target': c[1], 'asset': c[2], 'kind': c[3], 'status': c[4]})
     return rows
 
 

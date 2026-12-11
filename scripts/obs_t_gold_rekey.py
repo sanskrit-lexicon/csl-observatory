@@ -318,20 +318,19 @@ def selftest():
                 miss += 1
             if checked >= 200:
                 break
-    assert checked > 0, 'no git rows with a unique crosswalk old id?'
+    assert checked > 0, 'no git rows with a unique crosswalk old id?'  # noqa: S101 -- script invariant, abort loudly on violation
     rate = hit / checked
-    assert rate > 0.9, f'intermediate recipe reproduces only {rate:.1%} of ' \
-                       f'crosswalk old ids ({hit}/{checked}) — recipe drifted'
+    assert rate > 0.9, f'intermediate recipe reproduces only {rate:.1%} of crosswalk old ids ({hit}/{checked}) — recipe drifted'  # noqa: S101 -- script invariant, abort loudly on violation
     # Phase-7 recipe must be a DIFFERENT function of the same fields.
     r = next(csv.DictReader(open(git_csv, encoding='utf-8')))
     p7 = old_git_id_p7(r['commit_sha'][:12], r['dict'], r['lcode'],
                        r['old_raw'], r['new_raw'])
     inter = old_git_id(r['commit_sha'][:12], r['source_path'], r['dict'],
                        r['lcode'], 'replace', r['old_raw'], r['new_raw'])
-    assert p7 != inter, 'p7 and intermediate recipes collide?!'
-    assert len(p7) == 16 and all(c in '0123456789abcdef' for c in p7)
+    assert p7 != inter, 'p7 and intermediate recipes collide?!'  # noqa: S101 -- script invariant, abort loudly on violation
+    assert len(p7) == 16 and all(c in '0123456789abcdef' for c in p7)  # noqa: S101 -- script invariant, abort loudly on violation
     # perturbation sensitivity for the p7 recipe
-    assert old_git_id_p7(r['commit_sha'][:12], r['dict'], r['lcode'] + 'X',
+    assert old_git_id_p7(r['commit_sha'][:12], r['dict'], r['lcode'] + 'X',  # noqa: S101 -- script invariant, abort loudly on violation
                          r['old_raw'], r['new_raw']) != p7
     print(f'selftest OK: intermediate recipe reproduces {hit}/{checked} '
           f'({rate:.1%}) crosswalk old ids; p7 recipe distinct + '

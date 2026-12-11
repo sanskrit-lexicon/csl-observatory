@@ -117,7 +117,7 @@ def main() -> None:
                 num = ident[2:].rstrip("abcdefgh")
                 if num.isdigit():
                     max_c = max(max_c, int(num))
-    assert max_c == FIRST_C_ID - 1, f"append block moved: max c.{max_c}, expected c.{FIRST_C_ID - 1}"
+    assert max_c == FIRST_C_ID - 1, f"append block moved: max c.{max_c}, expected c.{FIRST_C_ID - 1}"  # noqa: S101 -- script invariant, abort loudly on violation
 
     # --- inputs -----------------------------------------------------------
     unknowns = [norm(line.split("\t")[0]) for line in UNKNOWN_TSV.read_text("utf-8").splitlines()[1:] if line.strip()]
@@ -127,15 +127,15 @@ def main() -> None:
             p = line.split("\t")
             taxonomy[norm(p[0])] = p[1] if len(p) > 1 else ""
 
-    assert len(unknowns) == 215, f"expected 215 unknowns, got {len(unknowns)}"
-    assert len(set(unknowns)) == 215, "duplicate unknowns"
+    assert len(unknowns) == 215, f"expected 215 unknowns, got {len(unknowns)}"  # noqa: S101 -- script invariant, abort loudly on violation
+    assert len(set(unknowns)) == 215, "duplicate unknowns"  # noqa: S101 -- script invariant, abort loudly on violation
 
     # --- draft records ------------------------------------------------------
     records, audit, kinds = [], [], {}
     for i, code in enumerate(unknowns):
-        assert code not in existing_codes, f"unknown collides with existing code: {code}"
+        assert code not in existing_codes, f"unknown collides with existing code: {code}"  # noqa: S101 -- script invariant, abort loudly on violation
         cid = f"c.{FIRST_C_ID + i}"
-        assert cid not in existing_ids, f"id collision: {cid}"
+        assert cid not in existing_ids, f"id collision: {cid}"  # noqa: S101 -- script invariant, abort loudly on violation
         cls = taxonomy.get(code, "")
 
         if code in CONFIDENT:
@@ -153,7 +153,7 @@ def main() -> None:
         kinds[kind] = kinds.get(kind, 0) + 1
 
         rec = f"{cid}\t{code}\t{display(code)}\t{tip}"
-        assert rec.count("\t") == 3 and "\n" not in rec
+        assert rec.count("\t") == 3 and "\n" not in rec  # noqa: S101 -- script invariant, abort loudly on violation
         records.append(rec)
         audit.append({"id": cid, "ls_string": code, "class_draft": cls, "kind": kind, "tooltip": tip})
 

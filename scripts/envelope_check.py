@@ -74,7 +74,7 @@ def digest_for(b: bytes, form: str) -> str:
 
 
 def git(repo: Path, *args, binary: bool = False):
-    out = subprocess.run(["git", "-C", str(repo)] + list(args), capture_output=True)
+    out = subprocess.run(["git", "-C", str(repo)] + list(args), capture_output=True)  # noqa: S603 -- bytes-mode git, text mode would corrupt
     if out.returncode != 0:
         return None
     return out.stdout if binary else out.stdout.decode("utf-8", "replace").strip()

@@ -220,7 +220,7 @@ def detection(form_rows):
     wrong = n - correct - ties
     tp, fp = correct, wrong
     fn, tn = wrong + ties, correct + ties          # TN: correct pairs' unflagged
-    assert tp + fp + fn + tn == 2 * n, 'confusion must sum to 2n'  # H6388 verifier gate
+    assert tp + fp + fn + tn == 2 * n, 'confusion must sum to 2n'  # H6388 verifier gate  # noqa: S101 -- script invariant, abort loudly on violation
 
     def prf(tp_, fp_, fn_):
         p = tp_ / (tp_ + fp_) if tp_ + fp_ else 0.0

@@ -69,8 +69,8 @@ def load_pass(name):
         # old guard because `out` was keyed by int while the assert compared
         # the raw value.
         rid = int(r["row_id"])
-        assert lab in L0, f"{name}: illegal label {lab!r} on row {rid}"
-        assert rid not in out, f"{name}: duplicate row_id {rid}"
+        assert lab in L0, f"{name}: illegal label {lab!r} on row {rid}"  # noqa: S101 -- script invariant, abort loudly on violation
+        assert rid not in out, f"{name}: duplicate row_id {rid}"  # noqa: S101 -- script invariant, abort loudly on violation
         out[rid] = lab
     return out
 

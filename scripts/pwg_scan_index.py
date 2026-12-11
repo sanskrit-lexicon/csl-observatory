@@ -224,7 +224,7 @@ def parse_works(path: Path):
     with path.open(encoding="utf-8", newline="") as fh:
         raw = list(csv.reader(fh))
     header = raw[0]
-    assert "Index Status" in [c.strip() for c in header], f"unexpected header: {header}"
+    assert "Index Status" in [c.strip() for c in header], f"unexpected header: {header}"  # noqa: S101 -- script invariant, abort loudly on violation
     for r in raw[1:]:
         if not any(clean(c) for c in r):
             continue

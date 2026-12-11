@@ -42,7 +42,7 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
 
-from indic_transliteration import sanscript
+from indic_transliteration import sanscript  # noqa: E402 -- after stdio reconfigure
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 AMAR_PATH = Path(r"C:\Users\user\Documents\GitHub\AMAR\amar.txt")

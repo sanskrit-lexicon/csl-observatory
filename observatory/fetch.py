@@ -74,7 +74,7 @@ def log(msg):
 def gh(*args, timeout=120):
     """Run gh with arg list (no shell). Returns stdout, success."""
     try:
-        result = subprocess.run(
+        result = subprocess.run(  # noqa: S603 -- gh CLI via argv list, no shell
             ["gh"] + list(args),
             capture_output=True, text=True, timeout=timeout, encoding='utf-8'
         )

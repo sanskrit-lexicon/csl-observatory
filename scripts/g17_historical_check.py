@@ -42,8 +42,8 @@ def main() -> int:
             print(f"{name:44} {recorded:>9} {'ABSENT':>9}")
             continue
         blob = int(blob_proc.stdout.strip())
-        content = subprocess.run(
-            ["git", "-C", str(ROOT), "cat-file", "-p", f"{COMMIT}:{REL}/{name}"],
+        content = subprocess.run(  # noqa: S603, S607 -- bytes-mode git, text mode would corrupt
+            ["git", "-C", str(ROOT), "cat-file", "-p", f"{COMMIT}:{REL}/{name}"],  # noqa: S607 -- git resolved via PATH
             capture_output=True,
         ).stdout
         lines = content.count(b"\n") - content.count(b"\r\n")
