@@ -34,7 +34,8 @@ import unicodedata
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 
-sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
+sys.stdout.reconfigure(encoding='utf-8')
+sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -183,9 +184,11 @@ def within1(a, b):
     i = j = diff = 0
     while i < la and j < lb:
         if a[i] == b[j]:
-            i += 1; j += 1
+            i += 1
+            j += 1
         else:
-            diff += 1; j += 1
+            diff += 1
+            j += 1
             if diff > 1:
                 return False
     return True
@@ -292,7 +295,8 @@ def write_audit_sample(rows):
               'error_component', 'headword_iast', 'old_iast', 'new_iast',
               'old_raw', 'new_raw', 'comment_raw']
     with open(OUT_AUDIT, 'w', encoding='utf-8', newline='') as f:
-        w = csv.DictWriter(f, fieldnames=fields); w.writeheader()
+        w = csv.DictWriter(f, fieldnames=fields)
+        w.writeheader()
         for r in picked:
             w.writerow({k: r.get(k, '') for k in fields})
     return len(picked), {k: len(v) for k, v in sorted(buckets.items())}
@@ -354,12 +358,15 @@ def main():
 
     rows.sort(key=lambda r: (r.get('date', ''), r['event_id']))
     with open(OUT_CSV, 'w', encoding='utf-8', newline='') as f:
-        w = csv.DictWriter(f, fieldnames=fields); w.writeheader(); w.writerows(rows)
+        w = csv.DictWriter(f, fieldnames=fields)
+        w.writeheader()
+        w.writerows(rows)
 
     # component x layer x dict summary
     summ = Counter((r['error_component'], r['source_layer'], r['dict']) for r in rows)
     with open(OUT_COMP, 'w', encoding='utf-8', newline='') as f:
-        w = csv.writer(f); w.writerow(['component', 'layer', 'dict', 'count'])
+        w = csv.writer(f)
+        w.writerow(['component', 'layer', 'dict', 'count'])
         for (comp, layer, dct), n in sorted(summ.items(), key=lambda kv: -kv[1]):
             w.writerow([comp, layer, dct, n])
     audit_n, audit_pool = write_audit_sample(rows)

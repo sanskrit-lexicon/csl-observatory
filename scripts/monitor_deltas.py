@@ -33,7 +33,8 @@ import subprocess
 import sys
 from datetime import datetime, timezone
 
-sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
+sys.stdout.reconfigure(encoding='utf-8')
+sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -165,7 +166,8 @@ def main():
     # ---- write digest ----
     alerts = [f for f in flags if f[0] == 'ALERT']
     notes = [f for f in flags if f[0] == 'NOTE']
-    L = []; A = L.append
+    L = []
+    A = L.append
     A('# Observatory monitor digest')
     A('')
     A(f'_Generated {now_utc.strftime("%Y-%m-%d %H:%M UTC")} by '

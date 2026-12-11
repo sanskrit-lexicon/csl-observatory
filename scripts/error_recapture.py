@@ -68,7 +68,8 @@ import os
 import sys
 from collections import defaultdict
 
-sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
+sys.stdout.reconfigure(encoding='utf-8')
+sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -289,7 +290,8 @@ def main():
     exact_by = {r['dict']: r for r in exact_est}
     comp_by = {r['dict']: r for r in comp_est}
 
-    L = []; A = L.append
+    L = []
+    A = L.append
     # Dated header, emitted rather than hand-added: a docs pass added one to the
     # committed report in Aug 2026 and every regeneration since would have
     # silently stripped it again.

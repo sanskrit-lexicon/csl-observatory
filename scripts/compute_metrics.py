@@ -20,14 +20,16 @@ SEV_LABELS = {'minor','medium','hard'}
 MS_TITLES = {'Dictionary to Book','Digitization Quality','Structured Data','Major Enhancements'}
 
 
-def load(name): return json.loads((DATA / name).read_text(encoding='utf-8'))
+def load(name):
+    return json.loads((DATA / name).read_text(encoding='utf-8'))
 
 
 def compute_contributors(commits_by_repo, issues_by_repo, contributors_map):
     # Build alias → canonical map from contributors_map
     alias_index = {}
     for canonical, meta in contributors_map.items():
-        if canonical.startswith('_'): continue
+        if canonical.startswith('_'):
+            continue
         alias_index[canonical] = canonical
         for alias in (meta.get('aliases') or []):
             alias_index[alias] = canonical
@@ -53,7 +55,8 @@ def compute_contributors(commits_by_repo, issues_by_repo, contributors_map):
     for repo, commits in commits_by_repo.items():
         for c in commits:
             raw_login = c.get('author_login') or c.get('author_email') or c.get('author_name')
-            if not raw_login: continue
+            if not raw_login:
+                continue
             login = canonical(raw_login)
             r = row(login)
             if raw_login != login:
@@ -65,14 +68,18 @@ def compute_contributors(commits_by_repo, issues_by_repo, contributors_map):
             r['repos_touched'].add(repo)
             d = c.get('date')
             if d:
-                if not r['first_commit'] or d < r['first_commit']: r['first_commit'] = d
-                if not r['last_commit']  or d > r['last_commit']:  r['last_commit']  = d
+                if not r['first_commit'] or d < r['first_commit']:
+                    r['first_commit'] = d
+                if not r['last_commit']  or d > r['last_commit']:
+                    r['last_commit']  = d
 
     for repo, issues in issues_by_repo.items():
         for i in issues:
-            if i.get('is_pull_request'): continue
+            if i.get('is_pull_request'):
+                continue
             raw_login = i.get('user')
-            if not raw_login: continue
+            if not raw_login:
+                continue
             login = canonical(raw_login)
             r = row(login)
             if raw_login != login:
@@ -119,9 +126,12 @@ def compute_repo_metrics(repos, issues_by_repo, commits_by_repo):
         ms_counter = Counter()
         for i in non_pr:
             for lbl in i.get('labels', []):
-                if lbl in TYPE_LABELS: type_counter[lbl] += 1
-                if lbl in SEV_LABELS: sev_counter[lbl] += 1
-            if i.get('milestone'): ms_counter[i['milestone']] += 1
+                if lbl in TYPE_LABELS:
+                    type_counter[lbl] += 1
+                if lbl in SEV_LABELS:
+                    sev_counter[lbl] += 1
+            if i.get('milestone'):
+                ms_counter[i['milestone']] += 1
         contributors = sorted({c['author_login'] for c in commits if c.get('author_login')})
         first_commit = min((c['date'] for c in commits if c.get('date')), default=None)
         last_commit = max((c['date'] for c in commits if c.get('date')), default=None)
@@ -163,9 +173,12 @@ def compute_timeline(commits_by_repo, issues_by_repo):
     closed_year = Counter()
     for repo, issues in issues_by_repo.items():
         for i in issues:
-            if i.get('is_pull_request'): continue
-            if i.get('created_at'): issues_year[i['created_at'][:4]] += 1
-            if i.get('closed_at'):  closed_year[i['closed_at'][:4]] += 1
+            if i.get('is_pull_request'):
+                continue
+            if i.get('created_at'):
+                issues_year[i['created_at'][:4]] += 1
+            if i.get('closed_at'):
+                closed_year[i['closed_at'][:4]] += 1
     return {
         'commits_by_year': dict(sorted(by_year.items())),
         'commits_by_year_per_repo': {y: dict(sorted(reps.items(), key=lambda kv: -kv[1]))
@@ -224,7 +237,8 @@ def main():
     print('Top 12 by commits:')
     for c in contributors[:12]:
         name = c.get('real_name') or c['login']
-        sf = (c.get('span_first') or '-')[:7]; sl = (c.get('span_last') or '-')[:7]
+        sf = (c.get('span_first') or '-')[:7]
+        sl = (c.get('span_last') or '-')[:7]
         print(f'  {c["commits_total"]:>5} commits | {len(c["repos_touched"]):>2} repos | '
               f'{sf} → {sl} | {c.get("role", "-"):<12} | {name}')
     print(f'\nRepos: {len(repos_metrics)}; triaged: {len(cross["triaged_repos"])}')

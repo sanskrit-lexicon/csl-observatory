@@ -36,7 +36,8 @@ import unicodedata
 from collections import Counter
 from datetime import datetime, timezone
 
-sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
+sys.stdout.reconfigure(encoding='utf-8')
+sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -222,13 +223,16 @@ def parse_show(sha):
         for new_line in adds[common:]:
             stats['insertions'] += 1
             acc.append((cur_path, cur_dict, lcode, k1, '', new_line, 'insert'))
-        dels.clear(); adds.clear()
+        dels.clear()
+        adds.clear()
 
     acc = []
     for raw in proc.stdout:
         line = raw.rstrip('\n')
         if len(acc) + len(dels) + len(adds) > MAX_PAIRS_PER_COMMIT:
-            proc.kill(); proc.stdout.close(); proc.wait()
+            proc.kill()
+            proc.stdout.close()
+            proc.wait()
             return [], True, stats   # bulk reformat — discard, flag (bounded memory)
         if line.startswith('+++ b/'):
             flush(acc)
@@ -243,24 +247,33 @@ def parse_show(sha):
             continue
         if line.startswith('-') and not line.startswith('---'):
             body = line[1:]
-            m = _L_RE.search(body); k = _K1_RE.search(body)
-            if m: lcode = m.group(1)
-            if k: k1 = k.group(1)
+            m = _L_RE.search(body)
+            k = _K1_RE.search(body)
+            if m:
+                lcode = m.group(1)
+            if k:
+                k1 = k.group(1)
             dels.append(body)
         elif line.startswith('+') and not line.startswith('+++'):
             body = line[1:]
-            m = _L_RE.search(body); k = _K1_RE.search(body)
-            if m: lcode = m.group(1)
-            if k: k1 = k.group(1)
+            m = _L_RE.search(body)
+            k = _K1_RE.search(body)
+            if m:
+                lcode = m.group(1)
+            if k:
+                k1 = k.group(1)
             adds.append(body)
         else:  # context line (' ') or other — update record markers, break the run
             m = _L_RE.search(line[1:] if line[:1] == ' ' else line)
             k = _K1_RE.search(line[1:] if line[:1] == ' ' else line)
-            if m: lcode = m.group(1)
-            if k: k1 = k.group(1)
+            if m:
+                lcode = m.group(1)
+            if k:
+                k1 = k.group(1)
             flush(acc)
     flush(acc)
-    proc.stdout.close(); proc.wait()
+    proc.stdout.close()
+    proc.wait()
     return acc, False, stats
 
 
@@ -277,7 +290,9 @@ def merge_only():
     all_rows = form_rows + git_rows
     all_rows.sort(key=lambda r: (r.get('date', ''), r['event_id']))
     with open(OUT_ALL, 'w', encoding='utf-8', newline='') as f:
-        w = csv.DictWriter(f, fieldnames=FIELDS); w.writeheader(); w.writerows(all_rows)
+        w = csv.DictWriter(f, fieldnames=FIELDS)
+        w.writeheader()
+        w.writerows(all_rows)
     print(f'merge-only: wrote {OUT_ALL}  '
           f'({len(form_rows)} form + {len(git_rows)} git = {len(all_rows)})')
 
@@ -342,11 +357,14 @@ def main():
         key = (r['source_path'], r['dict'], r['lcode'], r['old_raw'], r['new_raw'])
         if key in seen:
             continue
-        seen.add(key); git_rows.append(r)
+        seen.add(key)
+        git_rows.append(r)
     git_rows.sort(key=lambda r: (r['date'], r['event_id']))
 
     with open(OUT_GIT, 'w', encoding='utf-8', newline='') as f:
-        w = csv.DictWriter(f, fieldnames=FIELDS); w.writeheader(); w.writerows(git_rows)
+        w = csv.DictWriter(f, fieldnames=FIELDS)
+        w.writeheader()
+        w.writerows(git_rows)
 
     # ---- merged all-layers table (form + git) ----
     form_rows = []
@@ -359,7 +377,9 @@ def main():
     all_rows = form_rows + git_rows
     all_rows.sort(key=lambda r: (r.get('date', ''), r['event_id']))
     with open(OUT_ALL, 'w', encoding='utf-8', newline='') as f:
-        w = csv.DictWriter(f, fieldnames=FIELDS); w.writeheader(); w.writerows(all_rows)
+        w = csv.DictWriter(f, fieldnames=FIELDS)
+        w.writeheader()
+        w.writerows(all_rows)
 
     # ---- meta ----
     by_year = Counter(r['date'][:4] for r in git_rows if r['date'])

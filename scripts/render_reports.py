@@ -17,10 +17,12 @@ TYPE_ORDER = ['link-target','link-splitting','markup','text-correction',
               'content-enhancement','encoding','scan-quality','bug','question']
 
 
-def load(name): return json.loads((DATA / name).read_text(encoding='utf-8'))
+def load(name):
+    return json.loads((DATA / name).read_text(encoding='utf-8'))
 
 
-def fmt_int(n): return f'{n:,}'.replace(',', ',')
+def fmt_int(n):
+    return f'{n:,}'.replace(',', ',')
 
 
 def render_dashboard(summary, repos_metrics, timeline, cross, contributors):
@@ -54,7 +56,8 @@ def render_dashboard(summary, repos_metrics, timeline, cross, contributors):
     L.append('pie title Issue type distribution')
     for t in TYPE_ORDER:
         n = cross['type_totals'].get(t, 0)
-        if n: L.append(f'    "{t}" : {n}')
+        if n:
+            L.append(f'    "{t}" : {n}')
     L.append('```')
     L.append('')
 
@@ -100,7 +103,8 @@ def render_dashboard(summary, repos_metrics, timeline, cross, contributors):
     L.append('| Repo | Commits | Issues | Open | Closed | Triaged | First | Last |')
     L.append('|---|---:|---:|---:|---:|:---:|---|---|')
     for rm in sorted(repos_metrics, key=lambda r: -r['commits_count']):
-        if rm.get('archived'): continue
+        if rm.get('archived'):
+            continue
         first = (rm.get('first_commit') or '-')[:10]
         last = (rm.get('last_commit') or '-')[:10]
         triaged = '✓' if rm.get('triaged') else ''
@@ -131,7 +135,8 @@ def render_contributors(contributors):
         r = c.get('role', 'contributor')
         by_role.setdefault(r, []).append(c)
     for r in role_order + ['other']:
-        if not by_role.get(r): continue
+        if not by_role.get(r):
+            continue
         L.append(f'## {r.title()} ({len(by_role[r])})\n')
         for c in by_role[r]:
             name = c.get('real_name') or c['login']
@@ -142,7 +147,8 @@ def render_contributors(contributors):
                     L.append('- **ORCID**: *(awaiting)*')
                 else:
                     L.append(f'- **ORCID**: [{c["orcid"]}](https://orcid.org/{c["orcid"]})')
-            if c.get('affiliation'): L.append(f'- **Affiliation**: {c["affiliation"]}')
+            if c.get('affiliation'):
+                L.append(f'- **Affiliation**: {c["affiliation"]}')
             sf = c.get("span_first") or "—"
             sl = c.get("span_last") or "—"
             yrs = c.get("span_years")
@@ -156,7 +162,8 @@ def render_contributors(contributors):
             L.append(f'- **Issues created**: {c["issues_created"]}')
             L.append(f'- **Lines changed**: +{c["additions_total"]:,} '
                      f'/ −{c["deletions_total"]:,}')
-            if c.get('notes'): L.append(f'- **Role notes**: {c["notes"]}')
+            if c.get('notes'):
+                L.append(f'- **Role notes**: {c["notes"]}')
             top_repos = list(c['commits_per_repo'].items())[:8]
             if top_repos:
                 L.append('- **Top repositories** (by commits): ' +
@@ -179,7 +186,8 @@ def render_timeline(timeline, contributors):
     role_order = ['lead', 'maintainer', 'core', 'contributor', 'occasional']
     for role in role_order:
         people = [c for c in contributors if c.get('role') == role and c.get('span_first')]
-        if not people: continue
+        if not people:
+            continue
         L.append(f'    section {role.title()}')
         for c in people[:25]:
             name = (c.get('real_name') or c['login']).replace(':', ' ')
@@ -246,9 +254,11 @@ def render_coverage(repos_metrics, headwords):
     L.append('|---|---|:---:|')
     no_license = 0
     for rm in sorted(repos_metrics, key=lambda r: r['name']):
-        if rm.get('archived'): continue
+        if rm.get('archived'):
+            continue
         lic = rm.get('license') or '*(none)*'
-        if lic == '*(none)*': no_license += 1
+        if lic == '*(none)*':
+            no_license += 1
         triaged = '✓' if rm.get('triaged') else ''
         L.append(f'| {rm["name"]} | {lic} | {triaged} |')
     L.append('')

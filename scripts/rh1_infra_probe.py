@@ -36,7 +36,8 @@ def main():
         m = json.loads(meta)
         _, langs = gh_api([f"repos/{OWNER}/{repo}/languages"], err_max=80)
         try:
-            lj = json.loads(langs); t = sum(lj.values()) or 1
+            lj = json.loads(langs)
+            t = sum(lj.values()) or 1
             langstr = ", ".join(f"{k} {v*100//t}%" for k, v in
                                 sorted(lj.items(), key=lambda kv: -kv[1])) or "(no code)"
         except Exception:

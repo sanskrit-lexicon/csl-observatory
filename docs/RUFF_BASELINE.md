@@ -9,7 +9,7 @@ count that can only move down** — never a silent zero.
 
 | Fact | Value |
 |---|---|
-| Baseline violation count | **508** (machine mirror: `.ruff-baseline`) — was 690 before the 2026-12-11 safe-fix sweep, see *Re-record 2026-12-11* below |
+| Baseline violation count | **218** (machine mirror: `.ruff-baseline`) — was 508 after the 2026-12-11 safe-fix sweep, then 218 after the same day's E702/E701 split, see *Re-record 2026-12-11* below |
 | Ruleset | `ruff.toml`: `E4, E7, E9, F, I, B, S, C4` (+ per-file-ignores for `tests/**` and the gate script) |
 | Ruff version | **pinned 0.17.1** (`requirements-dev.txt`); the count is version-sensitive, so the pin and the baseline move together |
 | Command | `ruff check . --output-format concise` |
@@ -74,9 +74,18 @@ fixed across 69 files. The delta is exactly the auto-fixable classes: `I001`
 unsorted imports, `F541` f-string without placeholders, `E401` multiple
 imports on one line, `F401` unused imports, `C420`. Only ruff's *safe* fixes
 were applied (`--unsafe-fixes` left off: the 248 `E702` / 42 `E701`
-semicolon-and-colon splits stay for a reviewed follow-up). pytest suite green
-before the refresh; gate re-run with 0.17.1 on PATH (`ruff_baseline_gate:
+semicolon-and-colon splits stay for a reviewed follow-up). pytest suite green before the refresh; gate re-run with 0.17.1 on PATH (`ruff_baseline_gate:
 live=508 baseline=690` → PASS, then `--refresh` → 508).
+
+### Re-record 2026-12-11 (E702/E701 split)
+
+508 → 218: the 248 `E702` semicolon statements and 42 `E701` inline blocks the
+safe-fix sweep deliberately left behind are split across 43 files. ruff offers
+no autofix for these (not even under `--unsafe-fixes`), so the split was done by
+a tokenize-based transformer that only acts on depth-0 `;`/`:` and refuses any
+file whose `ast.dump` changes; all 43 files passed that check, and the pytest
+suite is green after. Remaining top classes are the judgment-carrying security
+ones (`S603` 49, `S607` 40, `S311` 25, `E741` 24, `B007` 19, `S101` 18, `B905` 15).
 
 ## The gate
 

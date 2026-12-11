@@ -77,9 +77,11 @@ def fetch_commits_via_clone(repo, max_commits=200000):
 
     commits = []
     for line in r.stdout.splitlines():
-        if not line.strip(): continue
+        if not line.strip():
+            continue
         parts = line.split(DELIM, 4)
-        if len(parts) < 5: continue
+        if len(parts) < 5:
+            continue
         oid, date, email, name, msg = parts
         commits.append({
             'oid': oid,
@@ -104,8 +106,10 @@ def autodetect_failed():
     commits = json.loads((DATA / 'commits.json').read_text(encoding='utf-8'))
     failed = []
     for r in repos:
-        if r.get('fork') or r.get('archived'): continue
-        if r['name'] == 'csl-observatory': continue
+        if r.get('fork') or r.get('archived'):
+            continue
+        if r['name'] == 'csl-observatory':
+            continue
         if commits.get(r['name'], []) == [] and (r.get('size') or 0) > 0:
             failed.append(r['name'])
     return failed
