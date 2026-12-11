@@ -34,7 +34,8 @@ import unicodedata
 from collections import Counter
 from datetime import datetime, timezone
 
-sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
+sys.stdout.reconfigure(encoding='utf-8')
+sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -104,16 +105,26 @@ def deva_to_iast(s):
             i = j
             continue
         if ch in _V_IND:
-            out.append(_V_IND[ch]); i += 1; continue
+            out.append(_V_IND[ch])
+            i += 1
+            continue
         if ch in _MARK:
-            out.append(_MARK[ch]); i += 1; continue
+            out.append(_MARK[ch])
+            i += 1
+            continue
         if ch in _DIGIT:
-            out.append(_DIGIT[ch]); i += 1; continue
+            out.append(_DIGIT[ch])
+            i += 1
+            continue
         if ch in _V_SIGN:                 # orphan matra (malformed) — emit vowel
-            out.append(_V_SIGN[ch]); i += 1; continue
+            out.append(_V_SIGN[ch])
+            i += 1
+            continue
         if ch in (_VIRAMA, _NUKTA):
-            i += 1; continue
-        out.append(ch); i += 1            # pass through Latin/space/punct/IAST
+            i += 1
+            continue
+        out.append(ch)
+        i += 1            # pass through Latin/space/punct/IAST
     return unicodedata.normalize('NFC', ''.join(out))
 
 
@@ -141,9 +152,12 @@ def hk_to_iast(tok):
     while i < n:
         for k in _HK_KEYS:
             if tok.startswith(k, i):
-                out.append(_HK[k]); i += len(k); break
+                out.append(_HK[k])
+                i += len(k)
+                break
         else:
-            out.append(tok[i]); i += 1
+            out.append(tok[i])
+            i += 1
     return unicodedata.normalize('NFC', ''.join(out))
 
 
@@ -249,17 +263,24 @@ def edit_ops(old, new):
                 and d[i][j] == d[i - 2][j - 2] + 1):
             ops.append({'op': 'transpose', 'from': a[i - 2] + a[i - 1],
                         'to': b[j - 2] + b[j - 1], 'unit': _unit(a[i - 1], b[j - 1])})
-            i -= 2; j -= 2; continue
+            i -= 2
+            j -= 2
+            continue
         if i > 0 and j > 0 and a[i - 1] == b[j - 1]:
-            i -= 1; j -= 1; continue
+            i -= 1
+            j -= 1
+            continue
         if i > 0 and j > 0 and d[i][j] == d[i - 1][j - 1] + 1:
             ops.append({'op': 'sub', 'from': a[i - 1], 'to': b[j - 1],
                         'unit': _unit(a[i - 1], b[j - 1])})
-            i -= 1; j -= 1; continue
+            i -= 1
+            j -= 1
+            continue
         if i > 0 and d[i][j] == d[i - 1][j] + 1:
             ops.append({'op': 'del', 'from': a[i - 1], 'to': '',
                         'unit': _unit(a[i - 1], None)})
-            i -= 1; continue
+            i -= 1
+            continue
         ops.append({'op': 'ins', 'from': '', 'to': b[j - 1],
                     'unit': _unit(None, b[j - 1])})
         j -= 1
@@ -469,7 +490,8 @@ def main():
               'evidence_level']
     with open(OUT_CSV, 'w', encoding='utf-8', newline='') as f:
         w = csv.DictWriter(f, fieldnames=fields)
-        w.writeheader(); w.writerows(rows)
+        w.writeheader()
+        w.writerows(rows)
 
     # ---- envelope / meta ----
     cluster_counts = Counter(r['error_type_empirical'] for r in rows)

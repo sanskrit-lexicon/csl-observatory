@@ -21,7 +21,8 @@ import sys
 from collections import Counter
 from datetime import datetime, timezone
 
-sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
+sys.stdout.reconfigure(encoding='utf-8')
+sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -59,7 +60,9 @@ def main():
         counts[r['split']] += 1
         by_layer[(r['split'], r['source_layer'])] += 1
     with open(OUT_CSV, 'w', encoding='utf-8', newline='') as f:
-        w = csv.DictWriter(f, fieldnames=fields); w.writeheader(); w.writerows(rows)
+        w = csv.DictWriter(f, fieldnames=fields)
+        w.writeheader()
+        w.writerows(rows)
 
     meta = {
         'schemaVersion': '1.0.0',

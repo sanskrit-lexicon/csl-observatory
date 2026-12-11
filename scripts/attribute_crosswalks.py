@@ -31,7 +31,8 @@ import unicodedata
 from collections import Counter
 from datetime import datetime, timezone
 
-sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
+sys.stdout.reconfigure(encoding='utf-8')
+sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -143,17 +144,21 @@ def main():
                            r.get('edit_space', ''))] += 1
 
     with open(OUT_CSV, 'w', encoding='utf-8', newline='') as f:
-        w = csv.DictWriter(f, fieldnames=fields); w.writeheader(); w.writerows(rows)
+        w = csv.DictWriter(f, fieldnames=fields)
+        w.writeheader()
+        w.writerows(rows)
 
     # confusion matrix (layer-tagged: form = IAST Sanskrit, git = SLP1 source)
     with open(OUT_CONF, 'w', encoding='utf-8', newline='') as f:
-        w = csv.writer(f); w.writerow(['from', 'to', 'unit', 'layer', 'edit_space', 'count'])
+        w = csv.writer(f)
+        w.writerow(['from', 'to', 'unit', 'layer', 'edit_space', 'count'])
         for (a, b, u, lyr, spc), n in sorted(confusion.items(), key=lambda kv: -kv[1]):
             w.writerow([a, b, u, lyr, spc, n])
 
     # crosswalk distributions (one tidy table for figures)
     with open(OUT_CROSS, 'w', encoding='utf-8', newline='') as f:
-        w = csv.writer(f); w.writerow(['scheme', 'label', 'layer', 'count'])
+        w = csv.writer(f)
+        w.writerow(['scheme', 'label', 'layer', 'count'])
         for scheme, col in (('errant', 'errant_type'), ('ocr', 'ocr_class'),
                             ('textcrit', 'textcrit_class')):
             c = Counter((r[col], r['source_layer']) for r in rows)

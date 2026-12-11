@@ -36,7 +36,8 @@ import os
 import sys
 from collections import Counter, defaultdict
 
-sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
+sys.stdout.reconfigure(encoding='utf-8')
+sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -79,14 +80,22 @@ def main():
 
             b = by_year[year]
             b['total'] += 1
-            if type_hits: b['typed'] += 1
-            if len(type_hits) == 1: b['one_type'] += 1
-            if len(type_hits) > 1: b['multi_type'] += 1
-            if sev_hits: b['sev'] += 1
-            if len(sev_hits) == 1: b['one_sev'] += 1
-            if has_ms: b['milestone'] += 1
-            if conformant: b['conformant'] += 1
-            if stray: b['stray'] += 1
+            if type_hits:
+                b['typed'] += 1
+            if len(type_hits) == 1:
+                b['one_type'] += 1
+            if len(type_hits) > 1:
+                b['multi_type'] += 1
+            if sev_hits:
+                b['sev'] += 1
+            if len(sev_hits) == 1:
+                b['one_sev'] += 1
+            if has_ms:
+                b['milestone'] += 1
+            if conformant:
+                b['conformant'] += 1
+            if stray:
+                b['stray'] += 1
             for s in stray:
                 stray_labels[s] += 1
             if not type_hits and len(untyped_examples) < 15:
@@ -120,7 +129,8 @@ def main():
                         round(100*b['milestone']/t, 1), round(100*b['conformant']/t, 1)])
 
     # ---- report ----
-    L = []; A = L.append
+    L = []
+    A = L.append
     A('# Issue-taxonomy adoption & conformance')
     A('')
     span = f'{years[0]}–{years[-1]}' if years else 'n/a (empty window)'
@@ -154,7 +164,8 @@ def main():
     A('| Year | Issues | Typed | Severity | Milestone | Conformant |')
     A('|---|---:|---:|---:|---:|---:|')
     for y in years:
-        b = by_year[y]; t = b['total']
+        b = by_year[y]
+        t = b['total']
         A(f'| {y} | {t:,} | {pct(b["typed"], t)} | {pct(b["sev"], t)} | '
           f'{pct(b["milestone"], t)} | {pct(b["conformant"], t)} |')
     A('')

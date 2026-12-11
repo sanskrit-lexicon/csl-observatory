@@ -46,7 +46,8 @@ from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from typing import NoReturn
 
-sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
+sys.stdout.reconfigure(encoding='utf-8')
+sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -144,7 +145,8 @@ def make(cap, force=False):
     rng.shuffle(picked)
     os.makedirs(VDIR, exist_ok=True)
     with open(SHEET, 'w', encoding='utf-8', newline='') as f:
-        w = csv.DictWriter(f, fieldnames=SHEET_COLS); w.writeheader()
+        w = csv.DictWriter(f, fieldnames=SHEET_COLS)
+        w.writeheader()
         for i, r in enumerate(picked, 1):
             w.writerow({'row_id': i, 'event_id': r['event_id'],
                         'source_layer': r['source_layer'], 'dict': r['dict'],
@@ -168,7 +170,8 @@ def cohen_kappa(pairs):
     if not n:
         return 0.0
     po = sum(1 for a, b in pairs if a == b) / n
-    ca = Counter(a for a, _ in pairs); cb = Counter(b for _, b in pairs)
+    ca = Counter(a for a, _ in pairs)
+    cb = Counter(b for _, b in pairs)
     pe = sum((ca[l] / n) * (cb[l] / n) for l in labels)
     return (po - pe) / (1 - pe) if pe != 1 else 1.0
 
@@ -297,7 +300,8 @@ def ingest(decisions_path, sheet_path=SHEET, force=False):
         by_id[rid]['gold_component_2'] = d['location'].strip()
         applied += 1
     with open(sheet_path, 'w', encoding='utf-8', newline='') as f:
-        w = csv.DictWriter(f, fieldnames=SHEET_COLS); w.writeheader()
+        w = csv.DictWriter(f, fieldnames=SHEET_COLS)
+        w.writeheader()
         w.writerows(rows)
     print(f'ingested {applied} decision(s) into '
           f'{os.path.relpath(sheet_path, ROOT)} '
@@ -363,12 +367,14 @@ def score():
         n += 1
         ok = a_comp == gold
         correct += ok
-        by_ev[ev][0] += ok; by_ev[ev][1] += 1
+        by_ev[ev][0] += ok
+        by_ev[ev][1] += 1
         confusion[(a_comp, gold)] += 1
         if ok:
             per[gold][0] += 1
         else:
-            per[a_comp][1] += 1; per[gold][2] += 1
+            per[a_comp][1] += 1
+            per[gold][2] += 1
 
     f1s = {}
     for lab, (tp, fp, fn) in per.items():
@@ -415,7 +421,8 @@ def score():
     with open(OUT_JSON, 'w', encoding='utf-8') as f:
         json.dump(metrics, f, ensure_ascii=False, indent=2)
 
-    L = []; A = L.append
+    L = []
+    A = L.append
     A('_Created: 29-06-2026 · '
       f'Last updated: {datetime.now(timezone.utc).strftime("%d-%m-%Y")}_')
     A('')

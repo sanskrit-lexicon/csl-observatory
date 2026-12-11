@@ -85,7 +85,8 @@ import statistics
 import sys
 from collections import defaultdict
 
-sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
+sys.stdout.reconfigure(encoding='utf-8')
+sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -433,7 +434,9 @@ def textbook_chapman_medians(n_true, p1, p2, reps, seed):
         for _s in range(n_true):
             a = rng.random() < p1
             b = rng.random() < p2
-            n1 += a; n2 += b; m += a and b
+            n1 += a
+            n2 += b
+            m += a and b
         if m:
             out.append((n1 + 1) * (n2 + 1) / (m + 1) - 1)
     out.sort()
@@ -458,7 +461,9 @@ def table_frequency(n_true, p11, p10, p01, target, reps, seed):
         for _s in range(n_true):
             u = rng.random()
             if u < p11:
-                n1 += 1; n2 += 1; m += 1
+                n1 += 1
+                n2 += 1
+                m += 1
             elif u < c1:
                 n1 += 1
             elif u < c2:
@@ -635,7 +640,8 @@ def control_b(targets, reps, seed, cvs=CV_GRID):
                 if r is None:
                     continue
                 # does the envelope, evaluated at the analytic gamma, recover the truth?
-                n1s = int(round(n_true * p1m)); n2s = int(round(n_true * p2m))
+                n1s = int(round(n_true * p1m))
+                n2s = int(round(n_true * p2m))
                 ms = int(round(n_true * p11))
                 rec = envelope(n1s, n2s, ms, g_emp_family)
                 r.update(control='B heterogeneous detectability', dict=t['dict'], cv=cv,
@@ -1116,7 +1122,8 @@ def main():
 
     with open(OUT_CSV, 'w', encoding='utf-8', newline='') as f:
         w = csv.DictWriter(f, fieldnames=list(env_rows[0].keys()))
-        w.writeheader(); w.writerows(env_rows)
+        w.writeheader()
+        w.writerows(env_rows)
     # Every field a control computes is exported. The earlier list omitted the
     # per-family and per-mechanism columns while `data_index.py` and section 9
     # promised them -- extrasaction='ignore' dropped them silently (review 2,
@@ -1131,7 +1138,8 @@ def main():
     with open(OUT_CTRL, 'w', encoding='utf-8', newline='') as f:
         w = csv.DictWriter(f, fieldnames=ctrl_fields, extrasaction='ignore',
                            restval='')
-        w.writeheader(); w.writerows(ctrl)
+        w.writeheader()
+        w.writerows(ctrl)
 
     write_md(est, estimable, env_rows, thr, swaps, nonid, od, ctrl, zero_m,
              repro, repro_fail, reps, order)
@@ -1151,7 +1159,8 @@ def main():
 def write_md(est, estimable, env_rows, thr, swaps, nonid, od, ctrl, zero_m,
              repro, repro_fail, reps, order):
     from datetime import date
-    L = []; A = L.append
+    L = []
+    A = L.append
     A('_Created: 20-09-2026 · Last updated: %s_' % date.today().strftime('%d-%m-%Y'))
     A('')
     A('# What the recapture numbers survive: a dependence and detectability envelope')
@@ -2033,7 +2042,8 @@ def selftest():
         # Knuth Poisson draw, rejected when zero (that is the truncation)
         p, target = 1.0, math.exp(-lam)
         while p > target:
-            p *= rng.random(); k += 1
+            p *= rng.random()
+            k += 1
         k -= 1
         if k:
             ztp.append(k)
@@ -2047,12 +2057,14 @@ def selftest():
 
     # and it must RECOVER planted heterogeneity across an order of magnitude
     def ztnb_sample(lam_, k_, n, seed):
-        r = random.Random(seed); out = []
+        r = random.Random(seed)
+        out = []
         while len(out) < n:
             mu = lam_ * r.gammavariate(k_, 1.0 / k_)
             x, p, t = 0, 1.0, math.exp(-mu)
             while p > t:
-                p *= r.random(); x += 1
+                p *= r.random()
+                x += 1
             x -= 1
             if x:
                 out.append(x)
@@ -2174,7 +2186,9 @@ def selftest():
         bad = [0.0, 0, 0, 0.0, 0.0]
         for a, b in ((a_, b_bad), (a2, b2)):
             ea, eb = 1.0 - math.exp(-lam * a), 1.0 - math.exp(-lam * b)
-            bad[3] += 0.5 * ea / z; bad[4] += 0.5 * eb / z; bad[0] += 0.5 * ea * eb / z
+            bad[3] += 0.5 * ea / z
+            bad[4] += 0.5 * eb / z
+            bad[0] += 0.5 * ea * eb / z
         worst_power = min(worst_power, generative_z(bad, emp, n_gen))
     chk('GENERATIVE: joint, closed-form and sequential cells match an event-by-event '
         'simulation of the mechanism', worst_z < GEN_Z_MAX,

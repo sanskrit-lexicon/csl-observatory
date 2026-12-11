@@ -212,7 +212,10 @@ def main():
         t_hit, t_tot = score(tesseract_page(pdf, cache), vocab)
         btxt, err = bsb_hocr(bsb_id, int(p) + offset, cache)
         b_hit, b_tot = score(btxt, vocab) if btxt else (0, 0)
-        tt += t_tot; th += t_hit; bt += b_tot; bh += b_hit
+        tt += t_tot
+        th += t_hit
+        bt += b_tot
+        bh += b_hit
         t_r = 100 * t_hit / t_tot if t_tot else 0
         b_r = 100 * b_hit / b_tot if b_tot else 0
         rows.append({"repo_page": f"{repo}-{p}", "bsb_page": int(p) + offset,
@@ -249,7 +252,8 @@ def main():
                 for p in pages[:3]:
                     a, b = score(tesseract_page(page_pdf(repo, p, cache), cache,
                                                 dpi=dpi, psm=psm), vocab)
-                    h += a; t += b
+                    h += a
+                    t += b
                 print(f"  psm={psm} dpi={dpi}: {h}/{t} = {100*h/t if t else 0:.1f}%")
 
 

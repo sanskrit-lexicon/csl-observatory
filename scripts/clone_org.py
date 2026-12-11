@@ -47,9 +47,11 @@ def main():
         if not os.path.isdir(os.path.join(d, '.git')):
             rc = run(['git', 'clone', '--quiet', f'https://github.com/{ORG}/{name}', d], timeout=600).returncode
             if rc == 0:
-                cloned += 1; print(f'  cloned        {name}')
+                cloned += 1
+                print(f'  cloned        {name}')
             else:
-                failed += 1; print(f'  CLONE-FAILED  {name}')
+                failed += 1
+                print(f'  CLONE-FAILED  {name}')
             continue
         shallow = run(['git', '-C', d, 'rev-parse', '--is-shallow-repository']).stdout.strip()
         if shallow == 'true':

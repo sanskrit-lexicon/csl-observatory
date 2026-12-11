@@ -185,10 +185,13 @@ def issue(repo, number, check_project=True):
 def main():
     p = argparse.ArgumentParser(prog="dict_runbook")
     sub = p.add_subparsers(dest="cmd", required=True)
-    sp = sub.add_parser("verify"); sp.add_argument("repo")
-    sp = sub.add_parser("audit"); sp.add_argument("repos", help="comma-separated repo names")
+    sp = sub.add_parser("verify")
+    sp.add_argument("repo")
+    sp = sub.add_parser("audit")
+    sp.add_argument("repos", help="comma-separated repo names")
     sp = sub.add_parser("issue")
-    sp.add_argument("repo"); sp.add_argument("number", type=int)
+    sp.add_argument("repo")
+    sp.add_argument("number", type=int)
     sp.add_argument("--no-project", action="store_true",
                     help="skip the project-membership check (use when the token lacks read:project)")
     a = p.parse_args()
