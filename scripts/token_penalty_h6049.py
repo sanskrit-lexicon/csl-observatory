@@ -50,7 +50,7 @@ from pathlib import Path
 
 import numpy as np
 from indic_transliteration import sanscript
-from indic_transliteration.sanscript import SCHEMES, transliterate
+from indic_transliteration.sanscript import transliterate
 
 REPO = Path(__file__).resolve().parent.parent
 SCHEMES_ORDER = ["devanagari", "iast", "hk", "slp1"]

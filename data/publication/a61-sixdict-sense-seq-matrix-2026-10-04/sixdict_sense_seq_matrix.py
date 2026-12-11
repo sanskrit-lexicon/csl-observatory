@@ -28,8 +28,11 @@ Usage:  python3 sixdict_sense_seq_matrix.py <csl-orig-v02-dir> <outdir>
 Writes: matrix.csv, summary.json, metrics/<A>-<B>.csv (one per pair).  Deterministic
 (sorted iteration; per-pair seeded RNGs).
 """
-import json, math, random, re, sys
-from collections import defaultdict
+import json
+import math
+import random
+import re
+import sys
 from pathlib import Path
 
 LS_RE = re.compile(r'<ls(?:\s+n="([^"]*)")?[^>]*>(.*?)</ls>', re.S)

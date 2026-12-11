@@ -12,7 +12,10 @@ Use this before committing generated docs/READMEs that embed Mermaid. Stick to
 diagram types GitHub renders (`pie`, `flowchart`, `graph`, `sequenceDiagram`,
 `gantt`); never use `xychart-beta` (unsupported).
 """
-import subprocess, sys, re
+import re
+import subprocess
+import sys
+
 sys.stdout.reconfigure(encoding='utf-8')
 
 

@@ -23,7 +23,9 @@ This is the conservative default; pass `--force` to overwrite.
 Each target repo is expected to be cloned at ../<REPO>/ (sibling to
 csl-observatory). The script aborts if a repo is missing.
 """
-import shutil, sys, argparse
+import argparse
+import shutil
+import sys
 from pathlib import Path
 
 from _common import run as _run
@@ -87,7 +89,7 @@ def propagate(repo_name, force=False, dry_run=False):
         return False
     rc, out, err = run(['git', 'diff', '--cached', '--quiet'], repo_dir)
     if rc == 0:
-        print(f'    (no staged changes)')
+        print('    (no staged changes)')
         return True
     msg = ('docs: add community files (CONTRIBUTING, CoC, SECURITY, '
            'ISSUE_TEMPLATE, PR template) from csl-observatory templates\n\n'
@@ -98,7 +100,7 @@ def propagate(repo_name, force=False, dry_run=False):
     if rc != 0:
         print(f'    ! git commit failed: {err[:200]}', file=sys.stderr)
         return False
-    print(f'    committed')
+    print('    committed')
     return True
 
 
@@ -122,7 +124,7 @@ def main():
             if args.push and not args.dry_run:
                 rc, out, err = run(['git', 'push'], PARENT / r)
                 if rc == 0:
-                    print(f'    pushed')
+                    print('    pushed')
                 else:
                     print(f'    ! git push failed: {err[:200]}', file=sys.stderr)
 

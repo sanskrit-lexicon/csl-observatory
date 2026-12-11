@@ -19,8 +19,11 @@ Outputs
 
 Usage:  python scripts/velocity_timeline.py
 """
-import csv, os, sys
+import csv
+import os
+import sys
 from collections import defaultdict
+
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -38,7 +41,7 @@ INT_COLS = ['issues_opened', 'issues_closed', 'prs_opened', 'prs_closed', 'commi
 
 
 def main():
-    agg = defaultdict(lambda: {c: 0 for c in INT_COLS})
+    agg = defaultdict(lambda: dict.fromkeys(INT_COLS, 0))
     active_repos = defaultdict(set)
     with open(ANNUAL, encoding='utf-8') as f:
         for row in csv.DictReader(f):

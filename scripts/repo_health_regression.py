@@ -27,7 +27,6 @@ from repo_health import (  # noqa: E402
     license_class,
 )
 
-
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "observatory" / "site" / "src" / "data"
 REPOS_CSV = DATA / "repos.csv"

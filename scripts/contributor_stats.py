@@ -15,11 +15,16 @@ extended period across a 77-repo burst, so they are not relied on here.
 
 Usage:  python scripts/contributor_stats.py      (requires an authenticated `gh`)
 """
-import subprocess, json, os, sys, shutil
+import json
+import os
+import shutil
+import subprocess
+import sys
 from collections import defaultdict
 from datetime import datetime, timezone
 
 from _common import gh
+
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
 
 ORG = 'sanskrit-lexicon'

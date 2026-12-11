@@ -8,7 +8,11 @@ drift, and documentation of human-gated validation commands.
 
 Usage:  python scripts/obs_t_regression.py
 """
-import csv, json, os, re, sys
+import csv
+import json
+import os
+import re
+import sys
 
 sys.stdout.reconfigure(encoding='utf-8')
 sys.stderr.reconfigure(encoding='utf-8')

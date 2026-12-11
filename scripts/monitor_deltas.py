@@ -26,8 +26,13 @@ Outputs
 
 Usage:  python scripts/monitor_deltas.py
 """
-import csv, io, os, subprocess, sys
+import csv
+import io
+import os
+import subprocess
+import sys
 from datetime import datetime, timezone
+
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))

@@ -14,12 +14,12 @@ Plus CSVs for human inspection and chart consumption.
 Uses DuckDB if available; falls back to pure pandas otherwise.
 """
 
+import csv
 import json
 import sys
-import csv
-from pathlib import Path
-from datetime import datetime
 from collections import defaultdict
+from datetime import datetime
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 sys.stderr.reconfigure(encoding='utf-8')

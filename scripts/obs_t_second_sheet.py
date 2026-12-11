@@ -32,7 +32,11 @@ MG's behalf: this unit ships the apparatus only.
 
 Usage:  python scripts/obs_t_second_sheet.py            # build the sheet
 """
-import csv, html, json, os, sys
+import csv
+import html
+import json
+import os
+import sys
 from datetime import datetime, timezone
 
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
@@ -335,10 +339,10 @@ def build():
     kb = os.path.getsize(OUT) // 1024
     print(f'wrote {OUT}  ({len(blind)} cards, {kb} KB)')
     print(f'  coverage: {len(blind_ids)}/{len(sheet_ids)} gold rows')
-    print(f'  blind: gold_component/gold_component_2/notes absent from payload OK')
-    print(f'  -> open in a browser, annotate, "Download decisions.json", then:')
-    print(f'     python scripts/obs_t_gold.py --ingest <decisions.json> [--force]')
-    print(f'     python scripts/obs_t_gold.py --score   # kappa appears in gold_metrics.json')
+    print('  blind: gold_component/gold_component_2/notes absent from payload OK')
+    print('  -> open in a browser, annotate, "Download decisions.json", then:')
+    print('     python scripts/obs_t_gold.py --ingest <decisions.json> [--force]')
+    print('     python scripts/obs_t_gold.py --score   # kappa appears in gold_metrics.json')
 
 
 if __name__ == '__main__':

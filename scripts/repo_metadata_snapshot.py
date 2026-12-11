@@ -20,7 +20,6 @@ from pathlib import Path
 
 from _gh import run_gh
 
-
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "observatory" / "site" / "src" / "data"
 REPOS_CSV = DATA / "repos.csv"

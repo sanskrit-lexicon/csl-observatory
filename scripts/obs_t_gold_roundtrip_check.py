@@ -22,7 +22,12 @@ PASS prints the round-tripped kappa and exits 0. Deterministic; stdlib only.
 
 Usage:  python scripts/obs_t_gold_roundtrip_check.py
 """
-import json, os, shutil, subprocess, sys, tempfile
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
 
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
 

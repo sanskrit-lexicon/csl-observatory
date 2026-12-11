@@ -29,7 +29,12 @@ Output: reports/obs_phase3_rigor.md, observatory/site/src/data/obs_phase3_rigor.
 
 Usage: python scripts/obs_hypotheses_phase3.py
 """
-import csv, json, math, os, random, sys
+import csv
+import json
+import math
+import os
+import random
+import sys
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 

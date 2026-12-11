@@ -17,13 +17,13 @@ Usage:
   python fetch.py --since 2024-01-01 # incremental
 """
 
-import subprocess
-import json
-import sys
 import argparse
+import json
+import subprocess
+import sys
 import time
-from pathlib import Path
 from datetime import datetime, timezone
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 sys.stderr.reconfigure(encoding='utf-8')
@@ -95,7 +95,7 @@ def fetch_paginated(endpoint, repo, jq_filter=None):
         out, ok, err = gh("api", url)
         if not ok:
             if "403" in err and "rate limit" in err.lower():
-                log(f"  RATE LIMIT — sleeping 60s")
+                log("  RATE LIMIT — sleeping 60s")
                 time.sleep(60)
                 continue
             log(f"  ERROR fetching {endpoint} page {page}: {err[:100]}")
@@ -299,7 +299,7 @@ def fetch_issues_and_prs(repo, meta):
     dataset when the repo has a committed history of real issues.
     """
     if meta.get("has_issues") is False:
-        log(f"  issues: skipped (has_issues=false)")
+        log("  issues: skipped (has_issues=false)")
         save_jsonl("issues", repo, [])
         return True, ""
     issues_raw, ok = fetch_paginated("issues", repo)
@@ -335,7 +335,7 @@ def fetch_repo_commits_since(repo, since="2014-01-01"):
         out, ok, err = gh("api", url, timeout=180)
         if not ok:
             if "403" in err and "rate" in err.lower():
-                log(f"  RATE LIMIT — sleep 60s")
+                log("  RATE LIMIT — sleep 60s")
                 time.sleep(60)
                 continue
             if "409" in err:  # empty repo
@@ -410,13 +410,13 @@ def main():
     else:
         repos = ALL_REPOS
 
-    log(f"=" * 60)
-    log(f"csl-observatory FETCHER — Phase 1 backfill")
+    log("=" * 60)
+    log("csl-observatory FETCHER — Phase 1 backfill")
     log(f"Snapshot: {SNAPSHOT_DATE}")
     log(f"Repos: {len(repos)}")
     log(f"Since: {args.since}")
     log(f"Output: {SNAPSHOT_DIR}")
-    log(f"=" * 60)
+    log("=" * 60)
 
     # Rate limit check
     out, ok, _ = gh("api", "rate_limit", "--jq", ".resources.core")
@@ -456,11 +456,11 @@ def main():
             log(f"  [progress] {i}/{len(repos)} repos in {elapsed:.0f}s")
 
     elapsed = time.time() - start
-    log(f"\n" + "=" * 60)
+    log("\n" + "=" * 60)
     log(f"COMPLETE: {success}/{len(repos)} repos in {elapsed:.0f}s")
     if failed:
         log(f"Failed: {', '.join(f['repo'] for f in failed)}")
-    log(f"=" * 60)
+    log("=" * 60)
 
     # Final rate limit
     out, ok, _ = gh("api", "rate_limit", "--jq", ".resources.core")

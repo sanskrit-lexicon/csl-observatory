@@ -23,9 +23,14 @@ would discard them); pass --force to draw a fresh sample anyway.
 Usage:  python scripts/obs_t_errorsample.py --make [N] [--force]
         python scripts/obs_t_errorsample.py --score
 """
-import csv, json, os, random, re, sys
+import csv
+import json
+import os
+import random
+import re
+import sys
 from collections import Counter
-from datetime import datetime, timezone
+
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))

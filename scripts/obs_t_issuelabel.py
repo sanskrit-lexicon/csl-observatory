@@ -15,8 +15,11 @@ Output: reports/obs_t_issuelabel.md
 
 Usage:  python scripts/obs_t_issuelabel.py
 """
-import csv, os, sys
+import csv
+import os
+import sys
 from collections import Counter
+
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))

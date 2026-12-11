@@ -62,8 +62,12 @@ Outputs
 
 Usage:  python scripts/error_recapture.py [--selftest]
 """
-import csv, math, os, sys
+import csv
+import math
+import os
+import sys
 from collections import defaultdict
+
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -76,7 +80,7 @@ OUT_CSV = os.path.join(DATA, 'error_recapture.csv')
 OUT_LADDER = os.path.join(DATA, 'linkage_ladder.csv')
 
 sys.path.insert(0, HERE)
-import headword_linkage as HL   # noqa: E402
+import headword_linkage as HL  # noqa: E402
 
 MIN_M = 10   # minimum recaptures for a point estimate
 
@@ -458,21 +462,21 @@ def main():
       '(`scripts/lowm_estimators.py`). Three results bear on how the table above '
       'should be read.')
     A('')
-    A(f'1. **No estimator that borrows strength across dictionaries reproduces the '
-      f'known answers.** Pooled-prevalence and correction-density extrapolation — '
-      f'the two candidates that are defined where m = 0 — land between x0.35 and '
-      f'x3.4 of Chapman on pw, mw and bur, because error-site prevalence across '
-      f'those three spans a factor of 4.1 and exchangeability across dictionaries '
-      f'is therefore false. Chao2 over the two eras and Chao2 over correctors fail '
-      f'their own scorings (x1.02-x2.33 and x0.96-x2.17). **For the dictionaries '
-      f'with m = 0 the observed count in the table above is not a placeholder '
-      f'awaiting a better formula — it is the answer, as a lower bound.**')
-    A(f'2. **The floor is a precision convention, not an identifiability '
-      f'boundary.** Below it Chapman is median-shifted by a factor that depends on '
-      f'the sample size and barely on the dictionary (x0.54 at m = 1, x0.69 at '
-      f'm = 2, x0.88 at m = 5; the three agree to within 9% at every rung). '
-      f'Dividing that measured shift out yields corrected estimates with 5-95% '
-      f'bands for the dictionaries that have at least one recapture.')
+    A('1. **No estimator that borrows strength across dictionaries reproduces the '
+      'known answers.** Pooled-prevalence and correction-density extrapolation — '
+      'the two candidates that are defined where m = 0 — land between x0.35 and '
+      'x3.4 of Chapman on pw, mw and bur, because error-site prevalence across '
+      'those three spans a factor of 4.1 and exchangeability across dictionaries '
+      'is therefore false. Chao2 over the two eras and Chao2 over correctors fail '
+      'their own scorings (x1.02-x2.33 and x0.96-x2.17). **For the dictionaries '
+      'with m = 0 the observed count in the table above is not a placeholder '
+      'awaiting a better formula — it is the answer, as a lower bound.**')
+    A('2. **The floor is a precision convention, not an identifiability '
+      'boundary.** Below it Chapman is median-shifted by a factor that depends on '
+      'the sample size and barely on the dictionary (x0.54 at m = 1, x0.69 at '
+      'm = 2, x0.88 at m = 5; the three agree to within 9% at every rung). '
+      'Dividing that measured shift out yields corrected estimates with 5-95% '
+      'bands for the dictionaries that have at least one recapture.')
     free, capped_low = load_calibrated()
     if free or capped_low:
         A('3. **That correction reaches %d of them** — %s — in '

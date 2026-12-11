@@ -10,12 +10,12 @@ For each dict, also adds a "preferred-citation" entry that cites the printed
 source the dict digitises.
 """
 
+import base64
+import csv
+import os
 import subprocess
 import sys
-import csv
-import base64
 import tempfile
-import os
 from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
@@ -127,7 +127,7 @@ def make_cff(code, year, full_name, language_pair, author_str, notes):
 
 def main():
     print(f"\n{'='*60}")
-    print(f"ENRICHING CITATION.cff for 35 dict repos")
+    print("ENRICHING CITATION.cff for 35 dict repos")
     print(f"Source: {INVENTORY}")
     print(f"{'='*60}\n")
 

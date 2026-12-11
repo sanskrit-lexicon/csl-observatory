@@ -19,11 +19,11 @@ Output:
   - data/contributor_repo_heatmap.csv
 """
 
-import sys
 import csv
 import math
-from pathlib import Path
+import sys
 from collections import defaultdict
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 sys.stderr.reconfigure(encoding='utf-8')
@@ -153,7 +153,7 @@ def main():
 
     # Print summary
     print(f"\n{'='*70}")
-    print(f"Top 10 contributors by reach (n_repos) and concentration (entropy)")
+    print("Top 10 contributors by reach (n_repos) and concentration (entropy)")
     print(f"{'='*70}")
     print(f"{'Login':<25} {'Repos':>5} {'Commits':>10} {'Entropy':>8} {'Norm':>6} {'Dominant family':<25} {'Share':>6}")
     for r in rows[:10]:
@@ -161,7 +161,7 @@ def main():
               f"{r['shannon_entropy']:>8.2f} {r['normalized_entropy']:>6.2f} "
               f"{r['dominant_family']:<25} {r['dominant_family_share']:>6.2f}")
 
-    print(f"\n=== Family-focus distribution ===")
+    print("\n=== Family-focus distribution ===")
     family_counts = defaultdict(int)
     for r in rows:
         family_counts[r['dominant_family']] += 1

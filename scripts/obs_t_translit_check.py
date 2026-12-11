@@ -16,9 +16,14 @@ Outputs: reports/obs_t_translit_validation.md
 
 Usage:  python scripts/obs_t_translit_check.py
 """
-import csv, json, os, re, sys
+import csv
+import json
+import os
+import re
+import sys
 from collections import Counter
 from datetime import datetime, timezone
+
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))

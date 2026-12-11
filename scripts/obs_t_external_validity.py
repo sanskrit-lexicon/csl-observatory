@@ -132,7 +132,7 @@ def make(force=False):
             base['ev_key'] = r['_ev_key']
             base['stratum'] = r['_stratum']
             w.writerow({c: base.get(c, '') for c in INPUT_COLS} |
-                       {c: '' for c in ANNOTATION_COLS})
+                       dict.fromkeys(ANNOTATION_COLS, ''))
     manifest = {
         'instrument': 'OBS-T external-validity stratified sample',
         'handoff': 'H8444',

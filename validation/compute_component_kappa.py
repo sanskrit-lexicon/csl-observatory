@@ -183,7 +183,7 @@ def main(argv=None):
                         "B_agrees": round(sum(1 for x, y in cp if x == y) / len(cp), 3)
                         if cp else None}
     stats["per_label_A_base"] = per_label
-    conf = {x: {y: 0 for y in L0} for x in L0}
+    conf = {x: dict.fromkeys(L0, 0) for x in L0}
     for x, y in pairs0:
         conf[x][y] += 1
     stats["confusion_A_rows_B_cols"] = conf

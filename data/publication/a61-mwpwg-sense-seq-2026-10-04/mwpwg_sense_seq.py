@@ -17,8 +17,11 @@ high-concordance control; (c) semicolon "sense-count" and length correlations.
 Usage:  python3 mwpwg_sense_seq.py <csl-orig-v02-dir> <outdir>
 Writes: metrics.csv, summary.json.  Deterministic (seeded).
 """
-import json, math, random, re, sys
-from collections import Counter, defaultdict
+import json
+import math
+import random
+import re
+import sys
 from pathlib import Path
 
 LS_RE = re.compile(r'<ls(?:\s+n="([^"]*)")?[^>]*>(.*?)</ls>', re.S)

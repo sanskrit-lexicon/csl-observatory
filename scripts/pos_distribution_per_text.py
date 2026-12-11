@@ -110,7 +110,7 @@ def main():
              "[VisualDCS `dcs_full.sqlite`](https://github.com/gasyoun/VisualDCS) "
              "(5,688,416 tokens · 754,726 sentences · 270 texts, per "
              "[ROADMAP_STATISTICS_ORG_CENSUS_2026_2027.md L3](https://github.com/gasyoun/SanskritLexicography/blob/master/ROADMAP_STATISTICS_ORG_CENSUS_2026_2027.md))._\n")
-    L.append(f"**Ceiling.** DCS UD-tagging runs on unaccented text — it cannot split verb "
+    L.append("**Ceiling.** DCS UD-tagging runs on unaccented text — it cannot split verb "
               "class I/VI or IV/passive, and `Tense=Past` conflates aorist/perfect. This "
               "census reports the coarse 11-way UD `upos` tag only; it makes no finer "
               "root-class or tense claim (roadmap Part IV risk list).\n")

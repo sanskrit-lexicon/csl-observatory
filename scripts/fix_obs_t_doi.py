@@ -21,7 +21,12 @@ After --apply, finish by hand (the script prints this too):
   2. update the narrative files it lists (prose: "resolved, new DOI ...")
   3. rebuild the site, commit csl-observatory + Uprava, regen the dashboard.
 """
-import argparse, json, os, re, sys, urllib.request
+import argparse
+import json
+import os
+import sys
+import urllib.request
+
 sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
