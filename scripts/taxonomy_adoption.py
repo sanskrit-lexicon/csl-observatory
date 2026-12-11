@@ -71,9 +71,9 @@ def main():
                 continue
             year = row['created_at'][:4]
             labels = [x.strip() for x in row['labels'].split('|') if x.strip()]
-            type_hits = [l for l in labels if l in TYPE]
-            sev_hits = [l for l in labels if l in SEVERITY]
-            stray = [l for l in labels if l not in TYPE and l not in SEVERITY]
+            type_hits = [label for label in labels if label in TYPE]
+            sev_hits = [label for label in labels if label in SEVERITY]
+            stray = [label for label in labels if label not in TYPE and label not in SEVERITY]
             has_ms = bool(row['milestone'].strip())
             conformant = (len(type_hits) == 1 and len(sev_hits) == 1
                           and has_ms and not stray)

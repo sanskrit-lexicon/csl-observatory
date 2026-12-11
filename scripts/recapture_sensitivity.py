@@ -414,7 +414,7 @@ def generative_z(cells, emp, n_sites):
     """max |z| over (p1, p2, p11) between analytic `cells` and an empirical triple."""
     ana = (cells[3], cells[4], cells[0])
     zs = []
-    for a, e in zip(ana, emp):
+    for a, e in zip(ana, emp, strict=False):
         se = math.sqrt(max(a * (1 - a), 1e-300) / n_sites)
         zs.append(abs(a - e) / se)
     return max(zs)
@@ -1945,7 +1945,7 @@ def selftest():
         abs(envelope(n1, n2, m, 1.0) - chap) < 1e-9, f'{envelope(n1, n2, m, 1.0):.6f}')
     chk('envelope monotone in gamma',
         all(envelope(n1, n2, m, a) < envelope(n1, n2, m, b)
-            for a, b in zip(GAMMA_GRID, GAMMA_GRID[1:])))
+            for a, b in zip(GAMMA_GRID, GAMMA_GRID[1:], strict=False)))
     g = gamma_for_target(n1, n2, m, 80000.0)
     chk('gamma_for_target inverts envelope',
         abs(envelope(n1, n2, m, g) - 80000.0) < 1e-6, f'gamma={g:.6f}')
@@ -2002,9 +2002,9 @@ def selftest():
     # Poisson mixture reaches moments the Gamma family cannot, so "not a mixed
     # Poisson process" was too strong a reading of it.
     rates, weights = (0.01, 5.6159883122), (1 - 0.0004813620, 0.0004813620)
-    p0 = sum(w * math.exp(-r) for r, w in zip(rates, weights))
-    mu_mix = sum(w * r for r, w in zip(rates, weights)) / (1 - p0)
-    ex2 = sum(w * (r + r * r) for r, w in zip(rates, weights)) / (1 - p0)
+    p0 = sum(w * math.exp(-r) for r, w in zip(rates, weights, strict=False))
+    mu_mix = sum(w * r for r, w in zip(rates, weights, strict=False)) / (1 - p0)
+    ex2 = sum(w * (r + r * r) for r, w in zip(rates, weights, strict=False)) / (1 - p0)
     var_mix = ex2 - mu_mix * mu_mix
     ceiling = gamma_family_variance_ceiling(mu_mix)
     chk('a two-point Poisson mixture exceeds the Gamma-family ceiling',
@@ -2017,7 +2017,7 @@ def selftest():
     chk('sequential removal gives gamma < 1', all(x < 1 for x in gs),
         ', '.join(f'{x:.4f}' for x in gs))
     chk('sequential gamma rises toward 1 with mean error count',
-        all(a < b for a, b in zip(gs, gs[1:])))
+        all(a < b for a, b in zip(gs, gs[1:], strict=False)))
 
     # exact binomial sampler: mean and variance
     rng = random.Random(1)
@@ -2123,7 +2123,7 @@ def selftest():
                     if a_ is None or b_ is None:
                         continue
                     n_cmp += 1
-                    worst = max(worst, max(abs(x - y) for x, y in zip(a_, b_)))
+                    worst = max(worst, max(abs(x - y) for x, y in zip(a_, b_, strict=False)))
     chk('joint model agrees with an INDEPENDENT closed-form derivation',
         n_cmp > 0 and worst < 1e-12,
         f'{n_cmp} settings, max cell discrepancy {worst:.2e}')
@@ -2133,7 +2133,7 @@ def selftest():
     ind = joint_cells_closed(0.2, 0.1, 1.5, 0.85)
     corrupt = (ref[0] * 0.8, ref[3] - ref[0] * 0.8, ref[4] - ref[0] * 0.8,
                ref[3], ref[4])
-    caught = max(abs(x - y) for x, y in zip(corrupt, ind)) > 1e-12
+    caught = max(abs(x - y) for x, y in zip(corrupt, ind, strict=False)) > 1e-12
     chk('that agreement check REJECTS the p11 x 0.8 corruption review 2 slipped past '
         'every control', caught,
         f'gamma {gamma_of(*ref[:1], ref[3], ref[4]):.6f} vs corrupted '

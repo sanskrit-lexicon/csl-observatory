@@ -123,7 +123,7 @@ def spearman(xs, ys):
         return rk
     rx, ry = _r(xs), _r(ys)
     mx, my = sum(rx) / n, sum(ry) / n
-    num = sum((a - mx) * (b - my) for a, b in zip(rx, ry))
+    num = sum((a - mx) * (b - my) for a, b in zip(rx, ry, strict=False))
     den = math.sqrt(sum((a - mx) ** 2 for a in rx) * sum((b - my) ** 2 for b in ry))
     return num / den if den else None
 
@@ -265,7 +265,7 @@ def main():
     (outdir / 'metrics').mkdir(parents=True, exist_ok=True)
 
     dicts = {}
-    for code, slug, label in DICTS:
+    for code, slug, _label in DICTS:
         dicts[code] = parse_dict(v02 / slug / f'{slug}.txt')
         print(f'parsed {code}: {len(dicts[code])} k1 keys', file=sys.stderr)
 

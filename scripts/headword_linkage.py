@@ -217,7 +217,7 @@ def within1(a, b):
     if abs(la - lb) > 1:
         return False
     if la == lb:
-        return sum(1 for x, y in zip(a, b) if x != y) == 1
+        return sum(1 for x, y in zip(a, b, strict=False) if x != y) == 1
     if la > lb:
         a, b, la, lb = b, a, lb, la
     i = j = diff = 0

@@ -9,7 +9,7 @@ count that can only move down** — never a silent zero.
 
 | Fact | Value |
 |---|---|
-| Baseline violation count | **218** (machine mirror: `.ruff-baseline`) — was 508 after the 2026-12-11 safe-fix sweep, then 218 after the same day's E702/E701 split, see *Re-record 2026-12-11* below |
+| Baseline violation count | **160** (machine mirror: `.ruff-baseline`) — was 218 before the 2026-12-11 B905/B007/E741 pass, see *Re-record 2026-12-11* below |
 | Ruleset | `ruff.toml`: `E4, E7, E9, F, I, B, S, C4` (+ per-file-ignores for `tests/**` and the gate script) |
 | Ruff version | **pinned 0.17.1** (`requirements-dev.txt`); the count is version-sensitive, so the pin and the baseline move together |
 | Command | `ruff check . --output-format concise` |
@@ -86,6 +86,15 @@ a tokenize-based transformer that only acts on depth-0 `;`/`:` and refuses any
 file whose `ast.dump` changes; all 43 files passed that check, and the pytest
 suite is green after. Remaining top classes are the judgment-carrying security
 ones (`S603` 49, `S607` 40, `S311` 25, `E741` 24, `B007` 19, `S101` 18, `B905` 15).
+
+### Re-record 2026-12-11 (B905/B007/E741)
+
+218 → 160: the mechanical judgment-lite rung. `B905` zip-without-strict (15)
+got an explicit `strict=False`, which is exactly the pre-existing behaviour;
+`B007` unused loop variables (19, 22 sites fixed by ruff's unsafe fix and 12
+renamed by hand to `_name`) and `E741` ambiguous `l` (24) were renamed to
+contextual names (`line`, `label`, `lang`, `loc`, …). pytest green; the counts
+were measured with the pinned 0.17.1.
 
 ## The gate
 

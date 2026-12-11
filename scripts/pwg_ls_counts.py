@@ -288,7 +288,7 @@ def do_verify_port(pwg_repo: Path, csl_orig: Path) -> int:
               f"(ALL={mine[0].split(chr(9))[0]})")
         return 0
     print("FAIL port diverges from upstream", file=sys.stderr)
-    for i, (a, b) in enumerate(zip(mine, theirs)):
+    for i, (a, b) in enumerate(zip(mine, theirs, strict=False)):
         if a != b and i:
             print(f"  line {i}: port={a!r} upstream={b!r}", file=sys.stderr)
     return 1

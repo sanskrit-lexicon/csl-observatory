@@ -238,9 +238,9 @@ def main():
 
     # ---- location x edit_type cross (derived) ----
     cross = Counter((r['error_component'], r['edit_type']) for r in derived)
-    locs = sorted({l for l, _ in cross})
+    locs = sorted({loc for loc, _ in cross})
     types = [t for t, _ in Counter(r['edit_type'] for r in derived).most_common()]
-    cross_tbl = {l: {t: cross.get((l, t), 0) for t in types} for l in locs}
+    cross_tbl = {loc: {t: cross.get((loc, t), 0) for t in types} for loc in locs}
 
     out = {'generatedAt': datetime.now(timezone.utc).isoformat(),
            'h1_micro_edit': h1, 'h2_cross_dictionary': h2,
@@ -279,7 +279,7 @@ def main():
     A('')
     A('| location | n | minor-edit rate (95% CI) |')
     A('|---|---:|---|')
-    for loc in sorted(loc_minor, key=lambda l: -loc_minor[l]['n']):
+    for loc in sorted(loc_minor, key=lambda location: -loc_minor[location]['n']):
         d = loc_minor[loc]
         A(f'| {loc} | {d["n"]:,} | {d["minor_rate"]:.1%} '
           f'[{d["ci95"][0]:.1%}, {d["ci95"][1]:.1%}] |')
@@ -323,8 +323,8 @@ def main():
     A('')
     A('| location \\\\ type | ' + ' | '.join(types) + ' |')
     A('|---' * (len(types) + 1) + '|')
-    for l in sorted(locs, key=lambda l: -sum(cross_tbl[l].values())):
-        A(f'| {l} | ' + ' | '.join(str(cross_tbl[l][t]) for t in types) + ' |')
+    for loc in sorted(locs, key=lambda location: -sum(cross_tbl[location].values())):
+        A(f'| {loc} | ' + ' | '.join(str(cross_tbl[loc][t]) for t in types) + ' |')
     A('')
     A('*Caveat: shares are over corrected events (curatorial attention), not the raw '
       'error rate. Object of analysis in scope per `docs/BOUNDARY_RULES.md`.*')

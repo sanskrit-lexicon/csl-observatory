@@ -139,7 +139,7 @@ def make(cap, force=False):
         cells[(r['error_component'], r['evidence_level'])].append(r)
     rng = random.Random(SEED)
     picked = []
-    for cell, items in sorted(cells.items()):
+    for _cell, items in sorted(cells.items()):
         rng.shuffle(items)
         picked.extend(items[:cap])
     rng.shuffle(picked)
@@ -172,7 +172,7 @@ def cohen_kappa(pairs):
     po = sum(1 for a, b in pairs if a == b) / n
     ca = Counter(a for a, _ in pairs)
     cb = Counter(b for _, b in pairs)
-    pe = sum((ca[l] / n) * (cb[l] / n) for l in labels)
+    pe = sum((ca[label] / n) * (cb[label] / n) for label in labels)
     return (po - pe) / (1 - pe) if pe != 1 else 1.0
 
 
@@ -209,7 +209,7 @@ def krippendorff_alpha_nominal(units):
     if n < 2:
         return None
     marg = Counter()
-    for (a, b), v in coinc.items():
+    for (a, _b), v in coinc.items():
         marg[a] += v
     d_o = sum(v for (a, b), v in coinc.items() if a != b) / n
     d_e = sum(ma * mb for a, ma in marg.items() for b, mb in marg.items()

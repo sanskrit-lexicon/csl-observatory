@@ -434,7 +434,7 @@ def audit(repos):
         # exempt auto-logs would otherwise skew the board count vs the triage set
         if (c.get("__typename") == "Issue" and c.get("state") == "OPEN"
                 and c.get("repository")):
-            lbls = {l["name"] for l in c.get("labels", {}).get("nodes", [])}
+            lbls = {label["name"] for label in c.get("labels", {}).get("nodes", [])}
             if lbls & EXEMPT_LABELS:
                 continue
             by_repo[c["repository"]["name"]] += 1

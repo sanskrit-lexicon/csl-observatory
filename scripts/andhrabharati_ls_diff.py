@@ -87,7 +87,7 @@ def main() -> None:
         p = longest_prefix(a, code_set)
         (added_pref if p else added_unknown).append((a, p))
     deleted_pref = [d for d in deleted_real
-                    if any(l.startswith(d) and l != d for l in ls_set)]
+                    if any(ls_code.startswith(d) and ls_code != d for ls_code in ls_set)]
     deleted_uncited = [d for d in deleted_real if d not in set(deleted_pref)]
 
     # --- write TSVs -------------------------------------------------------

@@ -137,12 +137,12 @@ def main():
     L.append("Most verb-dense:\n")
     L.append("| Text | Tokens | VERB % |")
     L.append("|---|--:|--:|")
-    for name, total, distinct, verb_pct, noun_pct in by_verb:
+    for name, total, _distinct, verb_pct, _noun_pct in by_verb:
         L.append(f"| {name} | {total:,} | {round(verb_pct,2)} |")
     L.append("\nMost noun-dense:\n")
     L.append("| Text | Tokens | NOUN % |")
     L.append("|---|--:|--:|")
-    for name, total, distinct, verb_pct, noun_pct in by_noun:
+    for name, total, _distinct, _verb_pct, noun_pct in by_noun:
         L.append(f"| {name} | {total:,} | {round(noun_pct,2)} |")
 
     L.append(f"\nFull per-text x per-upos table ({len(tsv_lines)-1} rows): "
