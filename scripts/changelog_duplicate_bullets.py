@@ -75,9 +75,10 @@ entry.
 import json
 import os
 import re
-import subprocess
 import sys
 from collections import defaultdict
+
+from _common import git
 
 sys.stdout.reconfigure(encoding='utf-8')
 sys.stderr.reconfigure(encoding='utf-8')
@@ -110,9 +111,7 @@ def _normalise(bullet):
 def git_show(repo_root, spec):
     """Content of `spec` (e.g. `HEAD:CHANGELOG.md`), or None if unavailable."""
     try:
-        res = subprocess.run(['git', 'show', spec], cwd=repo_root,  # noqa: S603, S607 (fixed argv, no shell)
-                             capture_output=True, text=True, encoding='utf-8',
-                             errors='replace', timeout=30)
+        res = git(repo_root, 'show', spec, timeout=30)
     except Exception:
         return None
     return res.stdout if res.returncode == 0 else None
@@ -120,9 +119,7 @@ def git_show(repo_root, spec):
 
 def repo_root_of(start):
     try:
-        res = subprocess.run(['git', 'rev-parse', '--show-toplevel'], cwd=start,  # noqa: S603, S607 (fixed argv, no shell)
-                             capture_output=True, text=True, encoding='utf-8',
-                             errors='replace', timeout=30)
+        res = git(start, 'rev-parse', '--show-toplevel', timeout=30)
     except Exception:
         return None
     return res.stdout.strip() if res.returncode == 0 else None

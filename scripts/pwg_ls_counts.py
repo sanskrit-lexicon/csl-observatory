@@ -48,6 +48,8 @@ import tempfile
 from datetime import date
 from pathlib import Path
 
+from _common import git
+
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
 
@@ -211,8 +213,7 @@ def sha256(path: Path) -> str:
 
 def git_commit(repo: Path) -> str:
     try:
-        r = subprocess.run(["git", "-C", str(repo), "rev-parse", "HEAD"],
-                           capture_output=True, encoding="utf-8", check=True)
+        r = git(repo, "rev-parse", "HEAD", check=True)
         return r.stdout.strip()
     except Exception:  # noqa: BLE001 -- a missing sibling checkout is not fatal
         return ""
