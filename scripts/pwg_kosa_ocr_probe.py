@@ -39,6 +39,7 @@ import csv
 import re
 import subprocess
 import sys
+import urllib.parse
 import urllib.request
 from datetime import date
 from pathlib import Path
@@ -101,7 +102,9 @@ def fetch(url, dest: Path):
     if dest.exists() and dest.stat().st_size:
         return dest
     dest.parent.mkdir(parents=True, exist_ok=True)
-    with urllib.request.urlopen(url, timeout=120) as r:
+    if urllib.parse.urlparse(url).scheme not in ("http", "https"):
+        raise ValueError(f"refusing non-http(s) URL: {url}")
+    with urllib.request.urlopen(url, timeout=120) as r:  # noqa: S310 -- scheme guarded above
         dest.write_bytes(r.read())
     return dest
 

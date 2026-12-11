@@ -114,7 +114,7 @@ def old_git_id_p7(sha12, dct, lcode, old_line, new_line):
     """Phase-7 recipe — the one `validation/gold_sample.csv` was drawn under
     (9bef109 `reconstruct_git_events.py`): NO source_path, NO change_kind."""
     key = 'git|' + sha12 + '|' + dct + '|' + lcode + '|' + old_line + '|' + new_line
-    return hashlib.sha1(key.encode('utf-8')).hexdigest()[:16]
+    return hashlib.sha1(key.encode('utf-8'), usedforsecurity=False).hexdigest()[:16]
 
 
 def old_git_id(sha12, path, dct, lcode, kind, old_line, new_line):
@@ -122,7 +122,7 @@ def old_git_id(sha12, path, dct, lcode, kind, old_line, new_line):
     check; validated at 97.5% against the H1494 crosswalk's own old ids."""
     key = 'git|' + sha12 + '|' + path + '|' + dct + '|' + lcode + '|' + kind \
         + '|' + old_line + '|' + new_line
-    return hashlib.sha1(key.encode('utf-8')).hexdigest()[:16]
+    return hashlib.sha1(key.encode('utf-8'), usedforsecurity=False).hexdigest()[:16]
 
 
 def load_jsonl(path):

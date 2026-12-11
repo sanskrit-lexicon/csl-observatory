@@ -60,6 +60,7 @@ import subprocess
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -241,13 +242,15 @@ def _gh_json(endpoint: str, args: list[str], retries: int = 2):
 
 def _http_json(url: str, retries: int = 2):
     """Fetch a JSON URL with the stdlib and bounded retry."""
+    if urllib.parse.urlparse(url).scheme not in ("http", "https"):
+        raise ValueError(f"refusing non-http(s) URL: {url}")
     last = "unknown http error"
     for attempt in range(retries + 1):
         try:
-            req = urllib.request.Request(
+            req = urllib.request.Request(  # noqa: S310 -- scheme guarded above
                 url, headers={"Accept": "application/json",
                               "User-Agent": "csl-observatory-external-reach"})
-            with urllib.request.urlopen(req, timeout=60) as resp:
+            with urllib.request.urlopen(req, timeout=60) as resp:  # noqa: S310 -- scheme guarded above
                 return json.loads(resp.read().decode("utf-8")), ""
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:
             last = f"http failed: {exc}"

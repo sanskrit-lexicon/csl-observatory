@@ -22,7 +22,7 @@ _TRANSIENT = ("502", "503", "504", "timed out", "timeout", "connection reset",
 
 
 def cache_path(cache_dir: Path, repo: str, topic: str, endpoint: str) -> Path:
-    digest = hashlib.sha1(endpoint.encode("utf-8")).hexdigest()[:10]
+    digest = hashlib.sha1(endpoint.encode("utf-8"), usedforsecurity=False).hexdigest()[:10]
     safe_repo = "".join(ch if ch.isalnum() or ch in "._-" else "_" for ch in repo)
     return cache_dir / f"{safe_repo}.{topic}.{digest}.json"
 

@@ -9,7 +9,7 @@ count that can only move down** — never a silent zero.
 
 | Fact | Value |
 |---|---|
-| Baseline violation count | **160** (machine mirror: `.ruff-baseline`) — was 218 before the 2026-12-11 B905/B007/E741 pass, see *Re-record 2026-12-11* below |
+| Baseline violation count | **141** (machine mirror: `.ruff-baseline`) — was 160 before the 2026-12-11 security triage, see *Re-record 2026-12-11* below |
 | Ruleset | `ruff.toml`: `E4, E7, E9, F, I, B, S, C4` (+ per-file-ignores for `tests/**` and the gate script) |
 | Ruff version | **pinned 0.17.1** (`requirements-dev.txt`); the count is version-sensitive, so the pin and the baseline move together |
 | Command | `ruff check . --output-format concise` |
@@ -95,6 +95,16 @@ got an explicit `strict=False`, which is exactly the pre-existing behaviour;
 renamed by hand to `_name`) and `E741` ambiguous `l` (24) were renamed to
 contextual names (`line`, `label`, `lang`, `loc`, …). pytest green; the counts
 were measured with the pinned 0.17.1.
+
+### Re-record 2026-12-11 (security triage)
+
+160 → 141: the S-class triage ([`reports/ruff_security_triage_2026-12-11.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/ruff_security_triage_2026-12-11.md)).
+19 judgment sites resolved: `S324` ×5 (`usedforsecurity=False`), `S310` ×7
+(http/https scheme guard before every open, residual `# noqa` stating the guard
+is the audit), `S110` ×4 (one now logs, one narrowed, two justified noqa),
+`S112` ×1 (skips counted), `S314`/`S608` ×2 justified. The remaining 132
+(`S603` 49, `S607` 40, `S311` 25, `S101` 18) are accepted with a written
+rationale and deliberately stay counted in the baseline.
 
 ## The gate
 

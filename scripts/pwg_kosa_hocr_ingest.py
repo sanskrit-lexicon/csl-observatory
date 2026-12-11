@@ -35,6 +35,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -70,8 +71,10 @@ PAGE_OFFSET = -3
 
 
 def fetch_url(url, timeout=60):
-    req = urllib.request.Request(url, headers={"User-Agent": "csl-observatory/H1720 (research harvest; contact via github.com/sanskrit-lexicon)"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
+    if urllib.parse.urlparse(url).scheme not in ("http", "https"):
+        raise ValueError(f"refusing non-http(s) URL: {url}")
+    req = urllib.request.Request(url, headers={"User-Agent": "csl-observatory/H1720 (research harvest; contact via github.com/sanskrit-lexicon)"})  # noqa: S310 -- scheme guarded above
+    with urllib.request.urlopen(req, timeout=timeout) as r:  # noqa: S310 -- scheme guarded above
         return r.read()
 
 

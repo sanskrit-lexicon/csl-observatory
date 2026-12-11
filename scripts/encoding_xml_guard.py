@@ -66,7 +66,7 @@ def check_file(path, allow_bom=DEFAULT_BOM_ALLOWLIST):
 
     if path.suffix.lower() == ".xml":
         try:
-            ET.fromstring(raw)
+            ET.fromstring(raw)  # noqa: S314 -- stdlib ET resolves no external entities; a guard must parse arbitrary XML
         except ET.ParseError as e:
             violations.append(("xml-parse", f"{path}: XML did not parse ({e})"))
 

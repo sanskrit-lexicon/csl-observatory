@@ -178,7 +178,7 @@ def main():
                 c[1] += data.count(b"\n") + (1 if data and not data.endswith(b"\n") else 0)
             if f.suffix in DUP_EXTS:
                 dup[f.name].append((repo.name, f.relative_to(root).as_posix(),
-                                    hashlib.md5(data).hexdigest()))
+                                    hashlib.md5(data, usedforsecurity=False).hexdigest()))
 
     # --- family classification ---
     # A family's copies are generation-time vendored instances. Reference set for
