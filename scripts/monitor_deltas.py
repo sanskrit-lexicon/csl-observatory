@@ -29,9 +29,10 @@ Usage:  python scripts/monitor_deltas.py
 import csv
 import io
 import os
-import subprocess
 import sys
 from datetime import datetime, timezone
+
+from _common import git
 
 sys.stdout.reconfigure(encoding='utf-8')
 sys.stderr.reconfigure(encoding='utf-8')
@@ -50,8 +51,7 @@ CONFORMANCE_DROP = 5.0
 
 def read_head(rel):
     """Rows of a CSV as of HEAD, or None if it didn't exist there."""
-    r = subprocess.run(['git', 'show', f'HEAD:{DATA_REL}/{rel}'],
-                       cwd=ROOT, capture_output=True, encoding='utf-8')
+    r = git(ROOT, 'show', f'HEAD:{DATA_REL}/{rel}')
     if r.returncode != 0:
         return None
     return list(csv.DictReader(io.StringIO(r.stdout)))

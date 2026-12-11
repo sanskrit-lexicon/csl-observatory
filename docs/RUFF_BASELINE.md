@@ -9,7 +9,7 @@ count that can only move down** — never a silent zero.
 
 | Fact | Value |
 |---|---|
-| Baseline violation count | **141** (machine mirror: `.ruff-baseline`) — was 160 before the 2026-12-11 security triage, see *Re-record 2026-12-11* below |
+| Baseline violation count | **127** (machine mirror: `.ruff-baseline`) — was 141 before the 2026-12-11 subprocess migration, see *Re-record 2026-12-11 (subprocess migration)* below |
 | Ruleset | `ruff.toml`: `E4, E7, E9, F, I, B, S, C4` (+ per-file-ignores for `tests/**` and the gate script) |
 | Ruff version | **pinned 0.17.1** (`requirements-dev.txt`); the count is version-sensitive, so the pin and the baseline move together |
 | Command | `ruff check . --output-format concise` |
@@ -105,6 +105,17 @@ is the audit), `S110` ×4 (one now logs, one narrowed, two justified noqa),
 `S112` ×1 (skips counted), `S314`/`S608` ×2 justified. The remaining 132
 (`S603` 49, `S607` 40, `S311` 25, `S101` 18) are accepted with a written
 rationale and deliberately stay counted in the baseline.
+
+### Re-record 2026-12-11 (subprocess migration)
+
+141 → 127: twelve direct `subprocess.run` call sites in five scripts moved onto
+the shared `scripts/_common.py` contract (`git()` / `gh()` / `run()`), each
+gaining the mandatory timeout. Seven of the twelve were counted by bandit
+(`S603` −7, `S607` −7); the other five already carried `# noqa: S603, S607`,
+which the migration makes redundant. Files: `changelog_duplicate_bullets.py`,
+`changelog_released_headings.py`, `monitor_deltas.py`, `pwg_ls_counts.py`,
+`contributor_stats.py`. pytest green; gate re-run with the pinned 0.17.1
+(`live=127 baseline=127` → PASS, then `--refresh`).
 
 ## The gate
 

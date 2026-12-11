@@ -18,12 +18,11 @@ Usage:  python scripts/contributor_stats.py      (requires an authenticated `gh`
 import json
 import os
 import shutil
-import subprocess
 import sys
 from collections import defaultdict
 from datetime import datetime, timezone
 
-from _common import gh
+from _common import gh, git, run
 
 sys.stdout.reconfigure(encoding='utf-8')
 sys.stderr.reconfigure(encoding='utf-8')
@@ -66,8 +65,7 @@ def who_of(login, name):
     return ALIAS.get((name or '').strip(), 'name:' + (name or '?'))
 
 def list_repos():
-    r = subprocess.run(['gh', 'api', '--paginate', f'orgs/{ORG}/repos?per_page=100'],
-                       capture_output=True, encoding='utf-8')
+    r = gh('api', '--paginate', f'orgs/{ORG}/repos?per_page=100', timeout=300)
     return [x for x in json.loads(r.stdout) if not x['fork']]
 
 def fetch_commits(repo, br):
@@ -88,8 +86,8 @@ def fetch_commits(repo, br):
     return rows
 
 def fetch_issues(repo):
-    r = subprocess.run(['gh', 'api', '--paginate', f'repos/{ORG}/{repo}/issues?state=all&per_page=100'],
-                       capture_output=True, encoding='utf-8')
+    r = gh('api', '--paginate', f'repos/{ORG}/{repo}/issues?state=all&per_page=100',
+           timeout=300)
     out = []
     try:
         for it in json.loads(r.stdout or '[]'):
@@ -100,8 +98,8 @@ def fetch_issues(repo):
     return out
 
 def git_churn(path):
-    r = subprocess.run(['git', '-C', path, 'log', '--no-merges', '--numstat', '--date=short',
-                        '--format=C|%H|%an|%ad'], capture_output=True, encoding='utf-8', errors='replace')
+    r = git(path, 'log', '--no-merges', '--numstat', '--date=short',
+            '--format=C|%H|%an|%ad')
     per = defaultdict(lambda: {'commits': 0, 'add': 0, 'del': 0, 'files': 0})
     cur = None
     for line in r.stdout.splitlines():
@@ -183,16 +181,15 @@ def main():
         if name not in BLOB_SKIP:
             sib = os.path.join(SIB, name)
             full_local = (os.path.isdir(os.path.join(sib, '.git')) and
-                          subprocess.run(['git', '-C', sib, 'rev-parse', '--is-shallow-repository'],
-                                         capture_output=True, encoding='utf-8').stdout.strip() == 'false')
+                          git(sib, 'rev-parse', '--is-shallow-repository').stdout.strip() == 'false')
             if full_local:                    # reuse an existing full clone
                 churn[name] = git_churn(sib)
             elif FULL_CHURN:                  # clone to temp, churn, delete
                 os.makedirs(TMPDIR, exist_ok=True)
                 tmp = os.path.join(TMPDIR, name)
                 shutil.rmtree(tmp, ignore_errors=True)
-                cl = subprocess.run(['git', 'clone', '--quiet', f'https://github.com/{ORG}/{name}', tmp],
-                                    capture_output=True, encoding='utf-8')
+                cl = run(['git', 'clone', '--quiet', f'https://github.com/{ORG}/{name}', tmp],
+                         timeout=600)
                 if cl.returncode == 0:
                     churn[name] = git_churn(tmp)
                 shutil.rmtree(tmp, ignore_errors=True)
