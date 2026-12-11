@@ -137,7 +137,7 @@ def make(cap, force=False):
         if not any(r[c].strip() for c in ('old_iast', 'new_iast', 'old_raw', 'new_raw')):
             continue
         cells[(r['error_component'], r['evidence_level'])].append(r)
-    rng = random.Random(SEED)
+    rng = random.Random(SEED)  # noqa: S311 -- seeded sampling RNG, not crypto
     picked = []
     for _cell, items in sorted(cells.items()):
         rng.shuffle(items)

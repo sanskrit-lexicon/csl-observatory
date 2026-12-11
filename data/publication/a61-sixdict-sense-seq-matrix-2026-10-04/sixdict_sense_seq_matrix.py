@@ -274,7 +274,7 @@ def main():
         for jdx in range(idx + 1, len(DICTS)):
             code_a, _, label_a = DICTS[idx]
             code_b, _, label_b = DICTS[jdx]
-            rng = random.Random(SEED + idx * 10 + jdx)
+            rng = random.Random(SEED + idx * 10 + jdx)  # noqa: S311 -- seeded sampling RNG, not crypto
             res = pair_study(dicts[code_a], dicts[code_b], code_a, code_b, rng)
             rows = res.pop('_rows')
             pairs_summary[f'{code_a}x{code_b}'] = res

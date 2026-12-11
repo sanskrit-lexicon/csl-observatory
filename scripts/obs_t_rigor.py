@@ -155,7 +155,7 @@ def block_bootstrap_v(rows, top_dicts, b=300):
     keys = list(groups)
     if not keys:
         return [0.0, 0.0]
-    rng = random.Random(0)
+    rng = random.Random(0)  # noqa: S311 -- seeded sampling RNG, not crypto
     vs = []
     for _ in range(b):
         table = Counter()

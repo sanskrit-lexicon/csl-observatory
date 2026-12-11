@@ -85,7 +85,7 @@ def bh_qvalues(pvals):
 def bootstrap_median_ci(values, b=2000, seed=0):
     if not values:
         return 0.0, [0.0, 0.0]
-    rng = random.Random(seed)
+    rng = random.Random(seed)  # noqa: S311 -- seeded sampling RNG, not crypto
     vals = sorted(values)
     n = len(vals)
     med = vals[n // 2] if n % 2 else (vals[n // 2 - 1] + vals[n // 2]) / 2
@@ -113,7 +113,7 @@ def permutation_test_contingency(table, n_perm=N_PERM, seed=0):
     pool = []
     for c in cols:
         pool.extend([c] * col_totals[c])
-    rng = random.Random(seed)
+    rng = random.Random(seed)  # noqa: S311 -- seeded sampling RNG, not crypto
     n_ge = 0
     for _ in range(n_perm):
         shuffled = pool[:]
@@ -142,7 +142,7 @@ def block_bootstrap_v_generic(rows, key_a, key_b, restrict_a=None, b=N_BOOT, see
     keys = list(groups)
     if not keys:
         return [0.0, 0.0]
-    rng = random.Random(seed)
+    rng = random.Random(seed)  # noqa: S311 -- seeded sampling RNG, not crypto
     vs = []
     for _ in range(b):
         table = Counter()
@@ -181,7 +181,7 @@ def block_bootstrap_top2(rows_component, threshold=0.80, b=N_BOOT, seed=0):
     keys = list(groups)
     if not keys:
         return [0.0, 0.0], 1.0
-    rng = random.Random(seed)
+    rng = random.Random(seed)  # noqa: S311 -- seeded sampling RNG, not crypto
     shares = []
     for _ in range(b):
         cnt = Counter()

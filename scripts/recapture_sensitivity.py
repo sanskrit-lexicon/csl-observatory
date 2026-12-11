@@ -392,7 +392,7 @@ def simulate_sites(q1, q2, kbar, cv, n_sites, seed):
     theta from the symmetric two-point family and K ~ zero-truncated Poisson(mean
     kbar) errors; the form era finds each error w.p. q1*theta and FIXES it; the git
     era finds each error that SURVIVED w.p. q2*theta. kbar = 1 is one error per site."""
-    rng = random.Random(seed)
+    rng = random.Random(seed)  # noqa: S311 -- seeded sampling RNG, not crypto
     lam = ztp_lambda_for_mean(kbar) if kbar > 1.0 else None
     c1 = c2 = c12 = 0
     for _ in range(n_sites):
@@ -427,7 +427,7 @@ def textbook_chapman_medians(n_true, p1, p2, reps, seed):
     w.p. p2; the estimate is Chapman's (n1 + 1)(n2 + 1)/(m + 1) - 1 written out here
     rather than borrowed, so a substitution anywhere in the pipeline shows up.
     Replicates with m = 0 are dropped, as `run_cells` drops them."""
-    rng = random.Random(seed)
+    rng = random.Random(seed)  # noqa: S311 -- seeded sampling RNG, not crypto
     out = []
     for _ in range(reps):
         n1 = n2 = m = 0
@@ -453,7 +453,7 @@ def midrank_cdf(sorted_vals, x):
 
 def table_frequency(n_true, p11, p10, p01, target, reps, seed):
     """How often site-by-site multinomial capture yields exactly `target` = (n1, n2, m)."""
-    rng = random.Random(seed)
+    rng = random.Random(seed)  # noqa: S311 -- seeded sampling RNG, not crypto
     c1, c2 = p11 + p10, p11 + p10 + p01
     hit = 0
     for _ in range(reps):
@@ -562,7 +562,7 @@ def run_cells(n_true, p11, p10, p01, reps, seed, ci_widen=1.0):
     `ci_widen` exists only for `selftest`'s interval mutation (defect 6): scaling the
     half-width by a large factor produces the degenerate interval whose coverage the
     two-sided gate must REJECT. Every real control call leaves it at 1.0."""
-    rng = random.Random(seed)
+    rng = random.Random(seed)  # noqa: S311 -- seeded sampling RNG, not crypto
     pts, covered, gammas = [], 0, []
     for _ in range(reps):
         n1, n2, m = draw_table(n_true, p11, p10, p01, rng)
@@ -2020,7 +2020,7 @@ def selftest():
         all(a < b for a, b in zip(gs, gs[1:], strict=False)))
 
     # exact binomial sampler: mean and variance
-    rng = random.Random(1)
+    rng = random.Random(1)  # noqa: S311 -- seeded sampling RNG, not crypto
     draws = [rbinom(5000, 0.3, rng) for _ in range(3000)]
     mu, var = statistics.fmean(draws), statistics.variance(draws)
     chk('rbinom mean', abs(mu - 1500) < 15, f'{mu:.1f} vs 1500')
@@ -2034,7 +2034,7 @@ def selftest():
 
     # dispersion ratio ~ 1 on a genuine ZERO-TRUNCATED Poisson sample, and the latent
     # CV fitted to it ~ 0: the estimator must not invent heterogeneity that is not there
-    rng = random.Random(2)
+    rng = random.Random(2)  # noqa: S311 -- seeded sampling RNG, not crypto
     lam = 1.4
     ztp = []
     while len(ztp) < 30000:
@@ -2057,7 +2057,7 @@ def selftest():
 
     # and it must RECOVER planted heterogeneity across an order of magnitude
     def ztnb_sample(lam_, k_, n, seed):
-        r = random.Random(seed)
+        r = random.Random(seed)  # noqa: S311 -- seeded sampling RNG, not crypto
         out = []
         while len(out) < n:
             mu = lam_ * r.gammavariate(k_, 1.0 / k_)

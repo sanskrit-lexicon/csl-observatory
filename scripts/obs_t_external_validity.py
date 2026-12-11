@@ -81,7 +81,7 @@ def allocate(pool, n=N, floor=MIN_PER_STRATUM):
 
 
 def draw(pool, quota, seed=SEED):
-    rng = random.Random(seed)
+    rng = random.Random(seed)  # noqa: S311 -- seeded sampling RNG, not crypto
     by = defaultdict(list)
     for r in pool:
         by[r['error_component'] or 'unattributed'].append(r)
