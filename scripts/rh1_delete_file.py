@@ -16,7 +16,7 @@ import subprocess
 import sys
 import time
 
-from _common import gh_api
+from _common import gh_api, run
 
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
@@ -41,14 +41,18 @@ def delete_file(repo, path, sha, branch, message, tries=4):
     body = json.dumps({"message": message, "sha": sha, "branch": branch})
     last = "unknown"
     for i in range(tries):
-        r = subprocess.run(
-            ["gh", "api", "--method", "DELETE",
-             f"repos/{OWNER}/{repo}/contents/{path}", "--input", "-"],
-            input=body, capture_output=True, encoding="utf-8",
-        )
-        if r.returncode == 0:
+        try:
+            r = run(
+                ["gh", "api", "--method", "DELETE",
+                 f"repos/{OWNER}/{repo}/contents/{path}", "--input", "-"],
+                input_text=body,
+            )
+            ok, err = r.returncode == 0, r.stderr or ""
+        except subprocess.TimeoutExpired:
+            ok, err = False, "timeout"
+        if ok:
             return json.loads(r.stdout)["commit"]["sha"][:8], None
-        last = (r.stderr or "").strip()[:200]
+        last = err.strip()[:200]
         time.sleep(3 * (i + 1))
         if file_meta(repo, path) is None:  # already gone -> the delete landed
             return "verified-gone", None

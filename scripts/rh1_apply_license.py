@@ -29,6 +29,8 @@ import subprocess
 import sys
 import time
 
+from _common import run
+
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
 
@@ -49,10 +51,14 @@ def gh_json(args, tries=5):
     is never mistaken for 'repo not found' / 'no license'."""
     last = ""
     for i in range(tries):
-        r = subprocess.run(["gh", "api", *args], capture_output=True, encoding="utf-8")
-        if r.returncode == 0:
-            return 0, r.stdout, ""
-        last = (r.stderr or "").strip()
+        try:
+            r = run(["gh", "api", *args])
+            ok, err, out = r.returncode == 0, r.stderr or "", r.stdout
+        except subprocess.TimeoutExpired:
+            ok, err, out = False, "timeout", ""
+        if ok:
+            return 0, out, ""
+        last = err.strip()
         if "Not Found" in last or '"status":"404"' in last:
             return 1, "", "404"
         time.sleep(2 * (i + 1))
@@ -107,14 +113,18 @@ def put_license(repo, branch, text, message, sha=None, target_spdx=None, tries=4
         payload = {"message": message, "content": content_b64, "branch": branch}
         if sha:
             payload["sha"] = sha
-        r = subprocess.run(
-            ["gh", "api", "--method", "PUT",
-             f"repos/{OWNER}/{repo}/contents/LICENSE", "--input", "-"],
-            input=json.dumps(payload), capture_output=True, encoding="utf-8",
-        )
-        if r.returncode == 0:
+        try:
+            r = run(
+                ["gh", "api", "--method", "PUT",
+                 f"repos/{OWNER}/{repo}/contents/LICENSE", "--input", "-"],
+                input_text=json.dumps(payload),
+            )
+            ok, err = r.returncode == 0, r.stderr or ""
+        except subprocess.TimeoutExpired:
+            ok, err = False, "timeout"
+        if ok:
             return json.loads(r.stdout)["commit"]["sha"][:8], None
-        last_err = (r.stderr or "").strip()[:200]
+        last_err = err.strip()[:200]
         time.sleep(3 * (i + 1))
         if target_spdx and current_spdx(repo) == target_spdx:
             return "verified-after-timeout", None

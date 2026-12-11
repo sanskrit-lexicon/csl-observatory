@@ -9,7 +9,7 @@ count that can only move down** — never a silent zero.
 
 | Fact | Value |
 |---|---|
-| Baseline violation count | **127** (machine mirror: `.ruff-baseline`) — was 141 before the 2026-12-11 subprocess migration, see *Re-record 2026-12-11 (subprocess migration)* below |
+| Baseline violation count | **115** (machine mirror: `.ruff-baseline`) — was 127 before the 2026-12-11 rh1/rh3 migration, see *Re-record 2026-12-11 (rh1/rh3 migration + timeout ratchet)* below |
 | Ruleset | `ruff.toml`: `E4, E7, E9, F, I, B, S, C4` (+ per-file-ignores for `tests/**` and the gate script) |
 | Ruff version | **pinned 0.17.1** (`requirements-dev.txt`); the count is version-sensitive, so the pin and the baseline move together |
 | Command | `ruff check . --output-format concise` |
@@ -116,6 +116,26 @@ which the migration makes redundant. Files: `changelog_duplicate_bullets.py`,
 `changelog_released_headings.py`, `monitor_deltas.py`, `pwg_ls_counts.py`,
 `contributor_stats.py`. pytest green; gate re-run with the pinned 0.17.1
 (`live=127 baseline=127` → PASS, then `--refresh`).
+
+### Re-record 2026-12-11 (rh1/rh3 migration + timeout ratchet)
+
+127 → 115: six direct `subprocess.run` call sites in the GitHub-content scripts
+moved to `_common.run()` with `input_text=`: `rh1_put_file.py`,
+`rh1_apply_dual.py`, `rh1_delete_file.py`, `rh3_archive.py`,
+`rh1_apply_license.py` (2). Each retry loop now catches
+`subprocess.TimeoutExpired` as a transient failure instead of hanging forever.
+`S603` −6, `S607` −6. The same commit adds a timeout ratchet to
+`tests/test_subprocess_contract.py`: every direct subprocess call in `scripts/`
+must pass `timeout=`, measured against a per-file baseline that may only move
+down. pytest green; gate re-run with the pinned 0.17.1 (`live=115
+baseline=115` → PASS, then `--refresh`).
+
+The two changelog guards migrated in #362 are reverted to their self-contained
+form here: they are deployed copies (`changelog-dupe-guard`) and one consumer
+(`csl-guides`) ships no `_common.py`, so the canonical copy must stay
+generation-compatible with the deployed generation. The drift gate caught the
+post-#362 divergence (`changelog_duplicate_bullets.py DIVERGED`,
+`changelog_released_headings.py DIVERGED`).
 
 ## The gate
 
