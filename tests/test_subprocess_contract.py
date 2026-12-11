@@ -46,18 +46,12 @@ def test_no_new_private_git_gh_wrappers() -> None:
 # gh() lowers its number here; never raise one, fix the call instead.
 SEAM_FILES = {"_common.py", "git_ops.py", "_gh.py"}
 NO_TIMEOUT_BASELINE = {
-    "build_article_snapshot.py": 1,
     "eol_census.py": 1,
     "envelope_check.py": 1,
     "g17_historical_check.py": 1,
-    "nws_halle_intersections.py": 1,
-    "obs_t_gold_rekey.py": 1,
     "obs_t_gold_roundtrip_check.py": 1,
     "pre_push_stale_base_check.py": 2,
-    "pwg_kosa_ocr_probe.py": 1,
     "pwg_ls_counts.py": 1,
-    "pyfloor.py": 1,
-    "recapture_mutation_check.py": 1,
     "reconstruct_git_events.py": 1,
 }
 

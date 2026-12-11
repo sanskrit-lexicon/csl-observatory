@@ -12,9 +12,10 @@ import csv
 import hashlib
 import io
 import json
-import subprocess
 import sys
 from pathlib import Path
+
+from _common import git
 
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
@@ -96,10 +97,7 @@ def sha256(path: Path) -> str:
 
 
 def git_source_base() -> str:
-    result = subprocess.run(
-        ["git", "rev-parse", "origin/main"], cwd=ROOT, capture_output=True,
-        text=True, encoding="utf-8", check=True,
-    )
+    result = git(ROOT, "rev-parse", "origin/main", check=True)
     return result.stdout.strip()
 
 

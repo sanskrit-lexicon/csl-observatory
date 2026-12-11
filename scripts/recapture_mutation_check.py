@@ -12,9 +12,10 @@ Usage:  python scripts/recapture_mutation_check.py
 """
 import os
 import shutil
-import subprocess
 import sys
 import tempfile
+
+from _common import run
 
 sys.stdout.reconfigure(encoding='utf-8')
 sys.stderr.reconfigure(encoding='utf-8')
@@ -45,8 +46,7 @@ def run_selftest(src_text, workdir):
     path = os.path.join(workdir, 'scripts', 'recapture_sensitivity.py')
     with open(path, 'w', encoding='utf-8') as f:
         f.write(src_text)
-    r = subprocess.run([sys.executable, path, '--selftest'], capture_output=True,
-                       text=True, encoding='utf-8')
+    r = run([sys.executable, path, '--selftest'], timeout=600)
     fails = [ln for ln in r.stdout.splitlines() if ln.startswith('FAIL')]
     return r.returncode, fails
 
