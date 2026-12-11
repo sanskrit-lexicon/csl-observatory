@@ -57,7 +57,7 @@ def main():
     csv.field_size_limit(10_000_000)
     with SHEET.open(encoding="utf-8", newline="") as fh:
         rows = list(csv.DictReader(fh))
-    assert len(rows) == 390, f"expected 390 rows, got {len(rows)}"
+    assert len(rows) == 390, f"expected 390 rows, got {len(rows)}"  # noqa: S101 -- script invariant, abort loudly on violation
     blind = [{c: r[c] for c in BLIND_COLS} for r in rows]
     rng = random.Random(SEED)  # noqa: S311 -- seeded sampling RNG, not crypto
     rng.shuffle(blind)

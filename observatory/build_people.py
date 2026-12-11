@@ -60,7 +60,7 @@ def load_repo_inventory():
 def gh(*args, timeout=60):
     """Run gh with arg list."""
     try:
-        r = subprocess.run(["gh"] + list(args), capture_output=True, text=True,
+        r = subprocess.run(["gh"] + list(args), capture_output=True, text=True,  # noqa: S603 -- gh CLI via argv list, no shell
                           timeout=timeout, encoding='utf-8')
         return r.stdout.strip(), r.returncode == 0
     except Exception:

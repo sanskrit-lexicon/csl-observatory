@@ -40,7 +40,7 @@ N_FIXTURE = 10
 
 
 def run(script_args, expect_ok):
-    p = subprocess.run([PY, os.path.join('scripts', 'obs_t_gold.py')] + script_args,
+    p = subprocess.run([PY, os.path.join('scripts', 'obs_t_gold.py')] + script_args,  # noqa: S603 -- sandbox runner, argv list, no shell
                        capture_output=True, text=True, cwd=sandbox)
     ok = p.returncode == 0
     tag = 'PASS' if ok == expect_ok else 'FAIL'

@@ -256,12 +256,12 @@ def main():
             for s in SCHEMES_ORDER:
                 c = counts[(tname, s)]
                 lo, hi, p = cell_stats(c, ref)
-                stats[(tname, s)] = dict(
-                    mean_tokens=c.mean(), penalty=c.mean() / ref.mean(),
-                    ci_lo=lo, ci_hi=hi, p=p,
-                    char_ratio=chars[s].mean() / ref_chars,
-                    tpc=(c.mean() / chars[s].mean()) / (ref.mean() / ref_chars),
-                )
+                stats[(tname, s)] = {
+                    'mean_tokens': c.mean(), 'penalty': c.mean() / ref.mean(),
+                    'ci_lo': lo, 'ci_hi': hi, 'p': p,
+                    'char_ratio': chars[s].mean() / ref_chars,
+                    'tpc': (c.mean() / chars[s].mean()) / (ref.mean() / ref_chars),
+                }
                 matrix_rows.append(
                     [cname, tname, s, n, round(c.mean(), 2),
                      round(stats[(tname, s)]["penalty"], 4), round(lo, 4), round(hi, 4),

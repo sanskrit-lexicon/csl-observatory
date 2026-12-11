@@ -242,7 +242,8 @@ def lam_for_mean(kbar, lo=1e-6, hi=200.0):
     """lambda of a zero-truncated Poisson whose mean is kbar (kbar > 1)."""
     if kbar <= 1.0:
         return lo
-    f = lambda L: L / (1 - math.exp(-L)) - kbar
+    def f(L):
+        return L / (1 - math.exp(-L)) - kbar
     for _ in range(200):
         mid = (lo + hi) / 2
         if f(mid) > 0:
@@ -1842,7 +1843,7 @@ def write_md(est, estimable, env_rows, thr, swaps, nonid, od, ctrl, zero_m,
     A('3. **Capped dictionaries restored to the controls.** The preregistration promises '
       'the controls for every estimable dictionary; the implementation had excluded the '
       'capped row (cae). All '
-      f'{len(set(r["dict"] for r in ctrl))} estimable dictionaries are now run.')
+      f'{len({r["dict"] for r in ctrl})} estimable dictionaries are now run.')
     A('4. **Coverage gate made two-sided.** The preregistration specifies a coverage '
       '*floor* only. A floor alone is satisfied by any sufficiently wide interval — '
       'review demonstrated that replacing every interval with [0, ∞) passes every '

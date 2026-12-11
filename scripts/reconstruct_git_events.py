@@ -67,7 +67,7 @@ from build_correction_events import (  # noqa: E402
     public_identity,
 )
 from obs_q_correction import classify  # noqa: E402
-from obs_q_correction import load_resolver as load_git_resolver
+from obs_q_correction import load_resolver as load_git_resolver  # noqa: E402
 
 FIELDS = ['event_id', 'date', 'source_layer', 'dict', 'lcode', 'headword_iast',
           'old_iast', 'new_iast', 'old_raw', 'new_raw', 'inline_comment',
@@ -198,8 +198,8 @@ def parse_show(sha):
     # Stream the diff (Popen) instead of buffering it: a bulk commit's diff can
     # be gigabytes, so we read line-by-line and abort early — memory stays bounded
     # no matter how large the commit.
-    proc = subprocess.Popen(
-        ['git', '-C', CSL_ORIG, 'show', sha, '-U10', '--no-color', '--no-renames',
+    proc = subprocess.Popen(  # noqa: S603, S607 -- streaming diff, argv list
+        ['git', '-C', CSL_ORIG, 'show', sha, '-U10', '--no-color', '--no-renames',  # noqa: S607 -- git resolved via PATH
          '--', 'v02'],
         stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
         encoding='utf-8', errors='replace')

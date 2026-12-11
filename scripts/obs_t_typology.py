@@ -198,9 +198,9 @@ def main():
         'topFormConsonantConfusions': [{'from': a, 'to': b, 'count': c}
                                        for a, b, c in form_cons[:15]],
         'dictionaries': len(by_dict),
-        'topDensity': [r for r in sorted(
+        'topDensity': list(sorted(
             [d for d in dict_rows if d['entries'] and d['events'] >= 30],
-            key=lambda r: -r['per_1k_entries'])[:12]],
+            key=lambda r: -r['per_1k_entries'])[:12]),
         'correctors': len(by_corr),
         'latency': {'n': n, 'median': lat[n // 2] if n else 0,
                     'mean': round(sum(lat) / n, 1) if n else 0,

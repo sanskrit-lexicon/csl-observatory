@@ -9,7 +9,7 @@ count that can only move down** — never a silent zero.
 
 | Fact | Value |
 |---|---|
-| Baseline violation count | **66** (machine mirror: `.ruff-baseline`) — was 91 before the 2026-12-11 S311 triage, see *Re-record 2026-12-11 (S311 triage)* below |
+| Baseline violation count | **30** (machine mirror: `.ruff-baseline`) — the deployed-copy floor; was 66 before the 2026-12-11 tail drain, see *Re-record 2026-12-11 (tail drain)* below |
 | Ruleset | `ruff.toml`: `E4, E7, E9, F, I, B, S, C4` (+ per-file-ignores for `tests/**` and the gate script) |
 | Ruff version | **pinned 0.17.1** (`requirements-dev.txt`); the count is version-sensitive, so the pin and the baseline move together |
 | Command | `ruff check . --output-format concise` |
@@ -196,6 +196,33 @@ edit: `pyfloor.py` is a deployed copy (prepush-guard ships it from
 `Uprava/tools/pyfloor.py`), so the consumer-side edit made it DIVERGED; it is
 restored to the canonical generation and its ratchet row stays 1 (the
 upstream Uprava PR for the timeout was closed, not merged).
+
+### Re-record 2026-12-11 (tail drain → the deployed-copy floor)
+
+66 → 30. Two moves. First, the judgment-lite tail: `C416` ×1
+(`obs_t_typology.py`), `C408` ×2 (`token_penalty_h6049.py`,
+`tools/gen_consumed_by.py`), `C401` ×1 (`recapture_sensitivity.py`), `E731` ×1
+(same file, lambda → def) and `E402` ×2 (sys.path/stdio-bootstrap imports in
+`pwg_kosa_hocr_ingest.py`, `reconstruct_git_events.py`) fixed or justified.
+Second, the remaining local `S603`/`S607` sites were read and justified per
+line as argv-list CLI calls (no shell) with intentional PATH lookup
+(`observatory/build_people.py`, `enrich_citations.py`, `fetch.py`,
+`scripts/_gh.py`, `scripts/external_reach.py`, `scripts/g17_historical_check.py`,
+`scripts/reconstruct_git_events.py`) or as the documented bytes-mode/sandbox
+exceptions (`envelope_check.py`, `obs_t_gold_roundtrip_check.py`); 16 `S101`
+script invariants justified per line as "abort loudly on violation".
+
+The remaining **30 are all in deployed copies** and cannot be edited
+consumer-side without tripping the deployed-copy drift gate: `.githooks/
+token_size_gate.py` (6 `S603`/`S607` + 2 `S101`), `scripts/_common.py`,
+`scripts/eol_census.py`, `scripts/git_ops.py`, `scripts/pyfloor.py`,
+`scripts/pre_push_stale_base_check.py` (prepush-guard) and
+`scripts/changelog_duplicate_bullets.py` (changelog-dupe-guard). Fixing those
+belongs in their Uprava canonicals + a deploy, not in this repo. This is the
+floor: `S603` 15, `S607` 11, `S101` 2, `C401` 2.
+
+pytest green; gate re-run with the pinned 0.17.1 (`live=30 baseline=30` →
+PASS, then `--refresh`).
 
 ## The gate
 

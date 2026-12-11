@@ -35,7 +35,7 @@ DICT_REPOS = [
 
 def gh(*args, timeout=60):
     try:
-        r = subprocess.run(["gh"] + list(args),
+        r = subprocess.run(["gh"] + list(args),  # noqa: S603 -- gh CLI via argv list, no shell
                           capture_output=True, text=True, timeout=timeout, encoding='utf-8')
         return r.stdout.strip(), r.returncode == 0
     except Exception as e:

@@ -67,8 +67,8 @@ def run_gh(
     last = "unknown gh api error"
     for attempt in range(retries + 1):
         try:
-            result = subprocess.run(
-                ["gh", "api", endpoint],
+            result = subprocess.run(  # noqa: S603, S607 -- gh CLI via argv list; PATH lookup intentional
+                ["gh", "api", endpoint],  # noqa: S607 -- gh CLI resolved via PATH
                 cwd=ROOT,
                 text=True,
                 stdout=subprocess.PIPE,
