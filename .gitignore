@@ -34,6 +34,15 @@ docs/outreach/
 # forensic intermediate caches — large, regenerable from ../csl-orig via parse_cslorig.py
 data/forensic/parsed/
 
+# OBS-T derived projections — exact projections of the tracked
+# correction_events_release.csv (the only LFS-tracked copy); regenerate with
+# scripts/materialize_correction_events.py
+observatory/site/src/data/correction_events.csv
+observatory/site/src/data/correction_events_git.csv
+observatory/site/src/data/correction_events_all.csv
+observatory/site/src/data/correction_events_typed.csv
+observatory/site/src/data/correction_events_final.csv
+
 # audit sidecars
 .contributing_old.md
 .contributing_audit.txt

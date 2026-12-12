@@ -33,7 +33,7 @@ jobs:
     steps:
       # lfs: true is load-bearing, not a convenience. This job runs
       # scripts/data_index.py, which sizes and row-counts every public data
-      # file. observatory/site/src/data/correction_events*.csv are LFS-backed;
+      # file. observatory/site/src/data/correction_events_release.csv is LFS-backed;
       # without smudging, the runner sees ~133-byte pointer stubs and the
       # published catalog described the citable 52,498-row OBS-T release table
       # as "2 rows / 133 bytes" (issue #127). data_index.py now refuses to run

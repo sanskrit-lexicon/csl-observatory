@@ -29,6 +29,20 @@ WORKFLOW_COPIED = frozenset(
     }
 )
 
+# OBS-T pipeline-stage projections materialized on demand from the tracked
+# correction_events_release.csv by scripts/materialize_correction_events.py.
+# They are gitignored local artifacts, so a checkout that has run the
+# materializer must not catalog them as public data files.
+GENERATED_PROJECTIONS = frozenset(
+    {
+        "correction_events.csv",
+        "correction_events_all.csv",
+        "correction_events_final.csv",
+        "correction_events_git.csv",
+        "correction_events_typed.csv",
+    }
+)
+
 
 @dataclass(frozen=True)
 class Entry:
@@ -81,47 +95,29 @@ CATALOG: dict[str, Entry] = {
         "Repository/login contribution counts from the GitHub snapshot.",
         "Counts are GitHub contribution signals, not a complete scholarly credit model.",
     ),
-    "correction_events.csv": Entry(
-        "obs-t",
-        "scripts/build_correction_events.py",
-        "Base OBS-T correction-event table before later component and release enrichments.",
-        "Intermediate research artifact; cite the release table for stable OBS-T reuse.",
-    ),
     "correction_events.meta.json": Entry(
         "obs-t",
         "scripts/build_correction_events.py",
         "Metadata sidecar for the base OBS-T correction-event table.",
-        "Sidecar describes the local generated artifact and should be read with the matching CSV.",
+        "Sidecar describes the generated base projection (regenerate with scripts/materialize_correction_events.py) and should be read with the matching CSV.",
     ),
-    "correction_events_all.csv": Entry(
+    "correction_events_base_lcode_overrides.csv": Entry(
         "obs-t",
-        "scripts/build_correction_events.py",
-        "Combined OBS-T event table across form and git-derived correction layers.",
-        "Intermediate aggregate; use the release CSV for the citable public dataset.",
-    ),
-    "correction_events_final.csv": Entry(
-        "obs-t",
-        "scripts/obs_t_release.py",
-        "Final typed OBS-T event table before release split annotation.",
-        "Intermediate artifact retained for auditability; release-specific consumers should use correction_events_release.csv.",
+        "scripts/materialize_correction_events.py",
+        "136 original pre-normalization `lcode` values for form rows whose lcode Phase 3 rewrote to the clean record id; keyed by 0-based release row so base/all projections regenerate byte-identically from correction_events_release.csv.",
+        "Snapshot-specific sidecar for the current release; the materializer validates every row against the release and fails loudly on drift.",
     ),
     "correction_events_final.meta.json": Entry(
         "obs-t",
-        "scripts/obs_t_release.py",
+        "scripts/attribute_crosswalks.py",
         "Metadata sidecar for correction_events_final.csv.",
-        "Sidecar describes the generated final table and should be read with the matching CSV.",
-    ),
-    "correction_events_git.csv": Entry(
-        "obs-t",
-        "scripts/reconstruct_git_events.py",
-        "Git-derived OBS-T correction events mined from dictionary entry files.",
-        "Git reconstruction is conservative and should be audited through source_path and commit_sha.",
+        "Sidecar describes the generated final projection (regenerate with scripts/materialize_correction_events.py) and should be read with the matching CSV.",
     ),
     "correction_events_git.meta.json": Entry(
         "obs-t",
         "scripts/reconstruct_git_events.py",
         "Metadata sidecar for git-derived OBS-T correction events.",
-        "Sidecar reports reconstruction scope and hunk accounting for the matching CSV.",
+        "Sidecar reports reconstruction scope and hunk accounting for the generated git projection (regenerate with scripts/materialize_correction_events.py).",
     ),
     "correction_events_release.csv": Entry(
         "obs-t release",
@@ -135,17 +131,11 @@ CATALOG: dict[str, Entry] = {
         "Metadata sidecar for the citable OBS-T release table.",
         "Read with correction_events_release.csv for schema, counts, and release caveats.",
     ),
-    "correction_events_typed.csv": Entry(
-        "obs-t",
-        "scripts/attribute_components.py",
-        "OBS-T correction events with component and attribution-route annotations.",
-        "Intermediate table; component attribution includes conservative and fuzzy routes that require caveat-aware interpretation.",
-    ),
     "correction_events_typed.meta.json": Entry(
         "obs-t",
         "scripts/attribute_components.py",
         "Metadata sidecar for correction_events_typed.csv.",
-        "Sidecar includes attribution-route counts and should be read with the matching CSV.",
+        "Sidecar includes attribution-route counts for the generated typed projection (regenerate with scripts/materialize_correction_events.py).",
     ),
     "pwg_citation_coverage.json": Entry(
         "citation coverage",
@@ -540,7 +530,9 @@ def public_data_files() -> list[Path]:
     listed = {
         path.name: path
         for path in DATA_DIR.iterdir()
-        if path.is_file() and path.suffix.lower() in {".csv", ".json"}
+        if path.is_file()
+        and path.suffix.lower() in {".csv", ".json"}
+        and path.name not in GENERATED_PROJECTIONS
     }
     for name in WORKFLOW_COPIED:
         source = SOURCE_DATA_DIR / name

@@ -14,6 +14,7 @@ from conftest import REPO_ROOT
 # Argparse-confirmed, offline-at---help entry points (H5800 live census 03-10).
 HELP_SMOKE_TARGETS = [
     "scripts/data_index.py",
+    "scripts/materialize_correction_events.py",
     "scripts/eol_census.py",
     "scripts/envelope_check.py",
     "scripts/encoding_xml_guard.py",

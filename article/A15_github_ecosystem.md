@@ -148,12 +148,15 @@ source path, and assumptions, and the merged file's provenance — including its
 
 | Dataset | Rows | Content |
 |---|---:|---|
-| [`correction_events_all.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/correction_events_all.csv) | 52,498 | merged correction-event ledger, both provenance layers, 2014–2026 |
-| [`correction_events.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/correction_events.csv) | 24,441 | form layer: correction-form exports (`cfr.tsv`, [CORRECTIONS](https://github.com/sanskrit-lexicon/CORRECTIONS)), 2014–2019 |
-| [`correction_events_git.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/correction_events_git.csv) | 28,057 | git layer: line-level diffs of `csl-orig/v02` dictionary sources, 2019–2026 |
+| [`correction_events_all.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/correction_events_release.csv) | 52,498 | merged correction-event ledger, both provenance layers, 2014–2026 |
+| [`correction_events.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/correction_events_release.csv) | 24,441 | form layer: correction-form exports (`cfr.tsv`, [CORRECTIONS](https://github.com/sanskrit-lexicon/CORRECTIONS)), 2014–2019 |
+| [`correction_events_git.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/correction_events_release.csv) | 28,057 | git layer: line-level diffs of `csl-orig/v02` dictionary sources, 2019–2026 |
 
 (The `_typed` and `_final` variants of the merged ledger add classification
-columns — those belong to A12 and are not used here.) The data-layer bus-factor
+columns — those belong to A12 and are not used here. Since the LFS dedup,
+only `correction_events_release.csv` is tracked in git; the layer tables
+above are generated projections of it
+(`scripts/materialize_correction_events.py`).) The data-layer bus-factor
 finding (Section 3.7) additionally draws on the sibling
 [`csl-orig`](https://github.com/sanskrit-lexicon/csl-orig) git history (1,849
 dictionary-correction commits, 2019–2026) and the cached issue latencies of the
@@ -337,7 +340,7 @@ which is what makes a longitudinal ledger possible at all.
 ### 4.2 Twelve years of correction events: the ledger
 
 *(Source: the merged
-[`correction_events_all.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/correction_events_all.csv);
+[`correction_events_all.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/correction_events_release.csv);
 provenance and assumptions in the sidecar
 [`.meta.json`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/correction_events_git.meta.json)
 files. Only the process columns — date, provenance layer, volume — are used
@@ -545,7 +548,7 @@ unless stated.
 | 8 | 103 stars; 49 zero-star repos; 6,923 clones / ~1,814 cloners per 14-day window; 18 downstream projects (union derived from the report's 10 curated + 17 code-search tiers) | [`reports/external_reach.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/external_reach.md) (API tiers fetched 2026-07-03) | ⚠️ |
 | 9 | 1,849 correction commits (2019–2026); ≤4 correctors/year; lead share 64–100%; 4/37 dicts ≥80% lead | [`reports/obs_q_correction_sustainability.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/obs_q_correction_sustainability.md) | ✅ |
 | 10 | 244 correction issues; median 6 d / mean 155.7 d / p90 457 d / max 2,337 d; 55-issue tail | same as #9 | ✅ |
-| 11 | 52,498 correction events; form 24,441 (2014-03-18 – 2019-07-21) + git 28,057 (2019-11-04 – 2026-05-30) | [`correction_events_all.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/correction_events_all.csv) + the two layer sidecar metas ([form](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/correction_events.meta.json), [git](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/correction_events_git.meta.json)) | ✅ |
+| 11 | 52,498 correction events; form 24,441 (2014-03-18 – 2019-07-21) + git 28,057 (2019-11-04 – 2026-05-30) | [`correction_events_all.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/correction_events_release.csv) + the two layer sidecar metas ([form](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/correction_events.meta.json), [git](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/correction_events_git.meta.json)) | ✅ |
 | 12 | Annual wave table of Section 4.2 (2015–16 = 41%; 2017–19 trough; 2024–26 = 29%); 206 form-era submitters vs 5 git-era appliers | recomputed from #11 (`date`, `source_layer`, `corrector` columns) | ✅ |
 | 13 | Hand-log campaigns: 361 dated entries, 34,971 stated corrections; 3,015-correction PW pass (Dec 2015); ~4,500 IAST pass (2018) | [`reports/obs_t_campaigns.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/obs_t_campaigns.md) | ✅ |
 | 14 | `csl-orig` opened/closed table (1,023 opened 2025; 923 closed Jan–May 2026; 68 open at snapshot); 2025 cohort 5% one-year survival | [`observatory/site/src/data/issues.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/issues.csv) + [`reports/issue_lifecycle.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/issue_lifecycle.md) | ✅ |

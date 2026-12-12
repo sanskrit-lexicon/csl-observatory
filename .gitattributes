@@ -27,4 +27,4 @@
 *.ifo binary
 *.idx binary
 *.dz binary
-observatory/site/src/data/correction_events*.csv filter=lfs diff=lfs merge=lfs -text
+observatory/site/src/data/correction_events_release.csv filter=lfs diff=lfs merge=lfs -text
