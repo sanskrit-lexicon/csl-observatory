@@ -1,0 +1,137 @@
+release_row,event_id,source_layer,release_lcode,original_lcode
+17,obst:v1:form:skd:e616edf4877c,form,5590,[L=5590] [p= 1-299]
+38,obst:v1:form:skd:2b86c0ce1724,form,4477,[L=4477] [p= 1-223]
+40,obst:v1:form:skd:9433838e2a58,form,20143,[L=20143] [p= 3-026]
+41,obst:v1:form:vcp:270a09cc4665,form,7396,[L=7396] [p= 0801]
+48,obst:v1:form:vcp:f28bf62b07dd,form,44454,[L=44454][p= 5164]
+50,obst:v1:form:vcp:02da590e64c9,form,5971,[L=5971] [p= 0566]
+54,obst:v1:form:vcp:db47a763d9a1,form,2511,[L=2511] [p= 0220]
+56,obst:v1:form:vcp:fcabd1cdebbd,form,38737,[L=38737] [p= 4766]
+59,obst:v1:form:skd:9f170b4d8f45,form,11702,[L=11702] [p= 2-389]
+60,obst:v1:form:vcp:42cdb3198043,form,41310,[L=41310] [p= 4889]
+65,obst:v1:form:skd:eed967f1c36a,form,37823,[L=37823] [p= 5-255]
+78,obst:v1:form:vcp:80d229a7f97e,form,4650,[L=4650] [p= 0411]
+79,obst:v1:form:vcp:909a465995d6,form,3175,[L=3175] [p= 0271]
+82,obst:v1:form:skd:2007fc334a08,form,12476,[L=12476] [p= 2-445]
+83,obst:v1:form:skd:a678c9d999e6,form,14326,[L=14326] [p= 2-583]
+84,obst:v1:form:skd:a678c9d999e6,form,14327,[L=14327]
+93,obst:v1:form:bur:aa726654af5a,form,7829,[L=7829]
+98,obst:v1:form:mw72:7c3e4fb1d203,form,13719,[L=13719] [p= 0204-b]
+99,obst:v1:form:mw72:fe05e356f4cd,form,13719,[L=13719] [p= 0204-b]
+102,obst:v1:form:stc:3225faa47b24,form,17072,[L=17072]
+106,obst:v1:form:stc:ee000e4d4f85,form,21223,[L=21223]
+108,obst:v1:form:vcp:d6b5e6dc9db6,form,48278,[L=48278] [p= 5437]
+110,obst:v1:form:skd:c0cc61963400,form,3809,[L=3809] [p= 1-192]
+113,obst:v1:form:skd:369b460de9b9,form,23641,[L=23641] [p= 3-373]
+114,obst:v1:form:vcp:6521ae891a61,form,11218,[L=11218] [p= 1601]
+193,obst:v1:form:mw:638cad0f41dc,form,161359.1,L=161359.1
+244,obst:v1:form:vcp:26d1d6bb32bd,form,13634,[L=13634] [p= 2047]
+280,obst:v1:form:skd:f7de0a02f382,form,28362,[L=28362] [p= 4-010]
+597,obst:v1:form:mw:fecc17fe142e,form,242370,[L=242370]
+631,obst:v1:form:stc:8bfbee39d45e,form,8952,[L=8952]
+758,obst:v1:form:mw72:0d2583d73d30,form,40835,[L=40835] [p= 0876-c]
+1010,obst:v1:form:mci:083c2755ccd0,form,152,[L=152] [p= 030-a+ 38]
+1456,obst:v1:form:pw:1b4956429d39,form,115834,L=115834
+2087,obst:v1:form:mw:4efdf6479fc4,form,233335,L=233335
+3276,obst:v1:form:pw:a2f8e1e99fd5,form,133951,L=133951
+3290,obst:v1:form:pw:3a1162f28f46,form,60495,L=60495
+3595,obst:v1:form:mw:b8916d8415bf,form,248176,L=248176
+3600,obst:v1:form:vcp:e9951645a50e,form,24438,[L=24438] [p= 3472]
+4058,obst:v1:form:stc:265897fedd30,form,20955,[L=20955]
+4060,obst:v1:form:mw:db85cc6e38b9,form,233552,[L=233552]
+4061,obst:v1:form:stc:ab31a4d524e1,form,9100,[L=9100]
+4068,obst:v1:form:stc:cec037d43b93,form,15847,[L=15847]
+4069,obst:v1:form:stc:bf733cc4640b,form,16609,[L=16609]
+4096,obst:v1:form:stc:ee80a75db5f1,form,20011,[L=20011]
+4105,obst:v1:form:ae:8ecdccebb046,form,10445,[L=10445] [p= 471]
+4106,obst:v1:form:mw:fb4d3a11867f,form,139500,[L=139500]
+4817,obst:v1:form:mw:090980c61f37,form,67836,L=67836
+4848,obst:v1:form:pw:2eaada724c08,form,71118,L=71118
+4870,obst:v1:form:mw:a418c95277bf,form,226473,[L=226473]
+4873,obst:v1:form:pw:4fc5d98dbdfd,form,76969,L=76969
+4896,obst:v1:form:mw:300c367e94fd,form,236761,[L=236761]
+4902,obst:v1:form:pw:b501a486b386,form,106434,L=106434
+4904,obst:v1:form:bur:40df730e3c33,form,10352,[L=10352]
+4915,obst:v1:form:skd:f8b14c3f1712,form,924,L=924
+4919,obst:v1:form:mw:a9fa7337857f,form,177718,[L=177718]
+4921,obst:v1:form:pw:1a3a1b6a5172,form,25585,[L=25585]
+4951,obst:v1:form:ccs:d5ec13796536,form,5403,L=5403
+4980,obst:v1:form:stc:6c5e5a2c1389,form,7892,[L=7892]
+5058,obst:v1:form:vcp:3b275555a363,form,39610,L=39610
+5317,obst:v1:form:bur:f3da0f95e20b,form,9315,[L=9315]
+9044,obst:v1:form:skd:f9c5cbc207ef,form,32978,[L=32978]
+9076,obst:v1:form:mw:5a7ce20e53e7,form,2538,L=2538
+9937,obst:v1:form:skd:c0278ed8e44f,form,9310,[L=9310] [p= 2-220]
+11002,obst:v1:form:vcp:7832ca9f22bf,form,2147,[L=2147] [p= 0191]
+11540,obst:v1:form:bur:025acb86d2ed,form,15797,[L=15797]
+15090,obst:v1:form:mw:d04f9c57c6a7,form,237163,L=237163
+15492,obst:v1:form:stc:0c7a794560a8,form,20594,[L=20594]
+17886,obst:v1:form:mw:20af5adbbd5e,form,145857,L=145857
+17897,obst:v1:form:gra:b08db455022f,form,39,[L=39] [p= 0005
+18076,obst:v1:form:mw72:96fce26520d7,form,12654,L=12654
+18086,obst:v1:form:ae:f4c8af0c9cc7,form,566,[L=566] [p= 021]
+21898,obst:v1:form:mw:8b859c737ae7,form,120431,L=120431
+21908,obst:v1:form:bur:4f3b07c4515a,form,13831,[L=13831]
+21914,obst:v1:form:bur:96edf58ace5b,form,4136,[L=4136]
+21924,obst:v1:form:pw:e17f22e83cc2,form,64907,[L=64907
+22549,obst:v1:form:stc:bd046ce3afbf,form,20209,[L=20209]
+22709,obst:v1:form:mw:bc4782834c21,form,1698,L=1698
+22710,obst:v1:form:mw:f0b8ad43051d,form,48850,L=48850
+22725,obst:v1:form:wil:a558fafcd1c8,form,33231,[L=33231]
+23361,obst:v1:form:bur:9a1a825af46a,form,3630,L=3630
+23404,obst:v1:form:mw:a2a53ec6bb19,form,4222,L=4222
+23405,obst:v1:form:stc:539809bc2a95,form,9004,L=9004
+23408,obst:v1:form:mw:148122c2dd68,form,8560,L=8560
+23417,obst:v1:form:mw:3341acbf5bdb,form,88580,L=88580
+23452,obst:v1:form:ae:19aaef8e4e1d,form,9751,[L=9751] [p= 440]
+23490,obst:v1:form:ap90:b4ffc525ad56,form,27604,L=27604
+23526,obst:v1:form:mw:de859aaf7090,form,248388,L=248388
+23529,obst:v1:form:bur:6a8621cd70dd,form,13417,[L=13417]
+23535,obst:v1:form:stc:fb5f6f40d6b9,form,13908,L=13908
+23536,obst:v1:form:stc:992535a258f3,form,24145,L=24145
+23555,obst:v1:form:mw:48e52f1b8e34,form,14216.1,L=14216.1
+23604,obst:v1:form:vcp:5809a2d78d47,form,45440,L=45440
+23609,obst:v1:form:vcp:628e83204feb,form,35656,[L=35656] [p= 4578]
+23624,obst:v1:form:bur:ca935113577f,form,2151,[L=2151]
+23626,obst:v1:form:stc:8df75f4388fc,form,16270,L=16270
+23634,obst:v1:form:stc:3358a94ed0f8,form,5724,L=5724
+23635,obst:v1:form:mw:25a24ea5fbc2,form,21632,L=21632
+23638,obst:v1:form:stc:f4bc8d144cea,form,19884,L=19884
+23642,obst:v1:form:bur:f4d63b7689df,form,2507,L=2507
+23647,obst:v1:form:mw:6f0db88462ba,form,133619,L=133619
+23653,obst:v1:form:bur:a9df59c0abd8,form,10471,L=10471
+23686,obst:v1:form:stc:0d9d2d5f5abb,form,1980,[L=1980]
+23687,obst:v1:form:mw:8f0791f1518e,form,27452.1,[L=27452.1]
+23690,obst:v1:form:stc:9b8afe9277fd,form,15025,[L=15025]
+23706,obst:v1:form:stc:6a3dda091aba,form,16267,[L=16267]
+23710,obst:v1:form:stc:75f114b9d6cc,form,948,[L=948]
+23711,obst:v1:form:bur:add86b8f2336,form,9683,[L=9683]
+23717,obst:v1:form:stc:d5fd75eb9c19,form,17296,L=17296]
+23718,obst:v1:form:bur:d5e802011ec5,form,6441,[L=6441]
+23719,obst:v1:form:mw:7f8b35989d7b,form,135116,[L=135116]
+23722,obst:v1:form:stc:216f275423a1,form,7723,[L=7723]
+23723,obst:v1:form:mw:5b75ea33601b,form,161441,[L=161441]
+23726,obst:v1:form:mw:3fefab809f66,form,30000.2,[L=30000.2]
+23763,obst:v1:form:mw:4e01a1a9cfeb,form,102621.2,[L=102621.2]
+23771,obst:v1:form:ae:6dc7f30e401c,form,3099,[L=3099] [p= 117]
+23777,obst:v1:form:stc:35b6558a31f1,form,24104,[L=24104]
+23959,obst:v1:form:mw:6fef749476c3,form,185521,L=185521
+23975,obst:v1:form:mw:690337436658,form,241038,L=241038]
+23982,obst:v1:form:mw:5e600c5b9f1a,form,174561,[L=174561]
+24006,obst:v1:form:mw:35f8542043e2,form,101275,L=101275
+24007,obst:v1:form:mw:ea310ca5fc78,form,49843,L=49843
+24074,obst:v1:form:mw:3941e0dad267,form,16653,[L=16653]
+24093,obst:v1:form:mw:45200a77617b,form,179062,L=179062
+24103,obst:v1:form:mw:e26f862bfd49,form,80373,L=80373
+24122,obst:v1:form:mw:5cd0e73ff8c9,form,138775,L=138775
+24124,obst:v1:form:mw:24ccceffd034,form,24737,L=24737
+24126,obst:v1:form:mw:145acd8815d0,form,196888.1,L=196888.1
+24129,obst:v1:form:mw:135091df20cc,form,133872,L=133872
+24151,obst:v1:form:mw:d68e5283a23b,form,91244,L=91244
+24158,obst:v1:form:mw:7a48faf52ef1,form,16173,L=16173
+24164,obst:v1:form:mw:e3ce04013419,form,202512,L=202512
+24165,obst:v1:form:mw:d42954ce8ae8,form,59901,"(H2B) kṣudra [p= 330,3] [L=59901]  m. a base or despicable woman Pāṇ.  4-1, 131 (H2B) kṣudra [p= 330,3] [L=59902]  m. a maimed or crippled woman ib. Pat.  (H2B) kṣudra [p= 330,3] [L=59903]  m. a whore, harlot L.  (H2B) kṣudra [p= 330,3] [L=59904]  m. a dancing girl L.  (H2B) kṣudra [p= 330,3] [L=59905]"
+24166,obst:v1:form:mw:83909865aa09,form,178354,L=178354
+24170,obst:v1:form:mw:96e1487326f1,form,97636,L=97636
+24182,obst:v1:form:mw:18ef5ffa3f70,form,2539,L=2539
+24225,obst:v1:form:bur:553023c0da76,form,2539,L=2539

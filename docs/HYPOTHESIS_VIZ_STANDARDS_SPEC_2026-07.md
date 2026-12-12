@@ -31,7 +31,7 @@ Two corrections to received assumptions, so build sessions don't chase ghosts:
    `etymology_marker_preliminary.csv`, `wil_nirukta_tokens.csv`, …). The **OBS-T
    correction-event layer lives in
    [`observatory/site/src/data/`](https://github.com/sanskrit-lexicon/csl-observatory/tree/main/observatory/site/src/data)**
-   (`correction_events_final.csv` + all `obs_t_*` derivatives). There are **no**
+   (`correction_events_release.csv` + all `obs_t_*` derivatives). There are **no**
    `data/obs_t_*.csv` files — any doc citing that path is stale.
 2. **There is no `palette.css` today.** The site theme is Observable Framework's built-in
    `theme: ["air", "alt", "wide"]` in
@@ -90,7 +90,7 @@ error rates — the standing OBS-T caveat carries over.
   contribute thousands of same-type events).
 - **Correction.** If per-cell standardized residuals are inspected, BH across cells; the headline
   is the single V + CI.
-- **Data.** [`observatory/site/src/data/correction_events_final.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/correction_events_final.csv)
+- **Data.** [`observatory/site/src/data/correction_events_release.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/correction_events_release.csv)
   (fields `edit_type`, `corrector`, `commit_sha` per
   [`data/schema/correction-event.schema.json`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/data/schema/correction-event.schema.json)).
 - **Status.** Answerable from disk. `edit_type` is derived mechanically from edit-ops (not a human
@@ -106,7 +106,7 @@ error rates — the standing OBS-T caveat carries over.
   are inappropriate here because the share is of a ranked pair, not a fixed category); plus a
   per-component Gini coefficient as the descriptive companion.
 - **Correction.** BH across the 8 components for the per-component CI exclusion tests.
-- **Data.** `correction_events_final.csv` (`error_component` × `corrector`), aggregate check
+- **Data.** `correction_events_release.csv` (`error_component` × `corrector`), aggregate check
   against `obs_t_corrector.csv` (`corrector,name,events,top_component,first,last`).
 - **Status.** Answerable from disk, **but κ-gated**: `error_component` labels are 64.3%
   `derived` / rest `inferred`, and the gold pass showed derived-vs-inferred accuracy 0.486 vs

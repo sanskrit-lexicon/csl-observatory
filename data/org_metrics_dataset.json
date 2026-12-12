@@ -95,8 +95,8 @@
       "name": "data_index.csv",
       "contentUrl": "https://github.com/sanskrit-lexicon/csl-observatory/raw/main/observatory/site/src/data/data_index.csv",
       "encodingFormat": "text/csv",
-      "contentSize": 25315,
-      "sha256": "9792c506f23d166585d4e7e9eafeb1326ad6cb8117913fff7fc51e58b2e272c2",
+      "contentSize": 25520,
+      "sha256": "57538844e9bf6d41a79875946d99adc759fdf7c0a2054a4b11862d3067aeb79d",
       "description": "Catalog of public CSV/JSON data files with source scripts, generated dates, and caveats."
     },
     {
@@ -224,6 +224,24 @@
       "contentSize": 1715,
       "sha256": "6b07b9495bdd81548b6beaad3a89ea7a13b502427b7e649522e21f0c2bb44809",
       "description": "Per-dictionary correction-sustainability aggregates."
+    },
+    {
+      "@type": "FileObject",
+      "name": "org_reference_graph_edges.csv",
+      "contentUrl": "https://github.com/sanskrit-lexicon/csl-observatory/raw/main/observatory/site/src/data/org_reference_graph_edges.csv",
+      "encodingFormat": "text/csv",
+      "contentSize": 107314,
+      "sha256": "f5b0b2b6f293626923f7f04f7db7652f198bc5aa17888ca73e97de4c33a898ec",
+      "description": "Part 4.5 directed cross-repo issue/PR reference edges (org/repo#N and GitHub URL mentions) between distinct sanskrit-lexicon repositories."
+    },
+    {
+      "@type": "FileObject",
+      "name": "org_reference_graph_nodes.csv",
+      "contentUrl": "https://github.com/sanskrit-lexicon/csl-observatory/raw/main/observatory/site/src/data/org_reference_graph_nodes.csv",
+      "encodingFormat": "text/csv",
+      "contentSize": 180901,
+      "sha256": "0765055e8ddba88da18b311b2d9aa9da26a0ec5a3fc5d66b395298c2b532a6cc",
+      "description": "Part 4.5 cross-repo reference graph nodes (repos, issues/PRs, commits) with in/out-degree (dataset csl-obs/org-reference-graph@1.0.0)."
     },
     {
       "@type": "FileObject",
@@ -372,27 +390,15 @@
   ],
   "exclusions": [
     {
-      "file": "correction_events.csv",
-      "reason": "OBS-T release — separate concept DOI 10.5281/zenodo.21346705"
-    },
-    {
       "file": "correction_events.meta.json",
       "reason": "OBS-T release — separate concept DOI 10.5281/zenodo.21346705"
     },
     {
-      "file": "correction_events_all.csv",
-      "reason": "OBS-T release — separate concept DOI 10.5281/zenodo.21346705"
-    },
-    {
-      "file": "correction_events_final.csv",
+      "file": "correction_events_base_lcode_overrides.csv",
       "reason": "OBS-T release — separate concept DOI 10.5281/zenodo.21346705"
     },
     {
       "file": "correction_events_final.meta.json",
-      "reason": "OBS-T release — separate concept DOI 10.5281/zenodo.21346705"
-    },
-    {
-      "file": "correction_events_git.csv",
       "reason": "OBS-T release — separate concept DOI 10.5281/zenodo.21346705"
     },
     {
@@ -406,10 +412,6 @@
     {
       "file": "correction_events_release.meta.json",
       "reason": "OBS-T release manifest — separate data release"
-    },
-    {
-      "file": "correction_events_typed.csv",
-      "reason": "OBS-T release — separate concept DOI 10.5281/zenodo.21346705"
     },
     {
       "file": "correction_events_typed.meta.json",

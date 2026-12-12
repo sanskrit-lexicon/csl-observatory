@@ -95,6 +95,15 @@ python scripts/obs_t_issuelabel.py
 python scripts/obs_t_regression.py
 ```
 
+The five pipeline-stage tables (`correction_events.csv`,
+`correction_events_git.csv`, `correction_events_all.csv`,
+`correction_events_typed.csv`, `correction_events_final.csv`) are generated
+local artifacts, not tracked files: only `correction_events_release.csv`
+(git-LFS) is committed. From a fresh clone, materialize them from the release
+with `python scripts/materialize_correction_events.py` (byte-identical to the
+historical tables; `--check` verifies) before running the `obs_t_*` scripts
+that read them.
+
 ## Human-Gated
 
 Do not run these in unattended automation:
