@@ -41,7 +41,7 @@ N_FIXTURE = 10
 
 def run(script_args, expect_ok):
     p = subprocess.run([PY, os.path.join('scripts', 'obs_t_gold.py')] + script_args,  # noqa: S603 -- sandbox runner, argv list, no shell
-                       capture_output=True, text=True, cwd=sandbox)
+                       capture_output=True, text=True, cwd=sandbox, timeout=300)
     ok = p.returncode == 0
     tag = 'PASS' if ok == expect_ok else 'FAIL'
     tail = (p.stdout + p.stderr).strip().splitlines()
@@ -84,8 +84,14 @@ def main():
         os.makedirs(os.path.join(sandbox, 'reports'))
         obs_data = os.path.join(sandbox, 'observatory', 'site', 'src', 'data')
         os.makedirs(obs_data)
-        link_input(os.path.join(ROOT, 'observatory', 'site', 'src', 'data',
-                                'correction_events_final.csv'),
+        final_csv = os.path.join(ROOT, 'observatory', 'site', 'src', 'data',
+                                 'correction_events_final.csv')
+        if not os.path.exists(final_csv):
+            # Generated projection (LFS dedup): materialize it from the tracked
+            # release before linking, or the sandbox --score cannot find it.
+            from materialize_correction_events import materialize
+            materialize(only=['final'])
+        link_input(final_csv,
                    os.path.join(obs_data, 'correction_events_final.csv'))
         # the H1494 id crosswalk too — --score's auto-join resolves old hex ids
         # through it, so the sandbox must carry the same bytes
