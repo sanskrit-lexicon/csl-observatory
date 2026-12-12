@@ -14,7 +14,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from _common import git as _git
+from _common import git
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -23,12 +23,8 @@ REL = "observatory/site/src/data"
 COMMIT = "6f573f1"
 
 
-def git(args: list[str]) -> subprocess.CompletedProcess:
-    return _git(str(ROOT), *args)
-
-
 def main() -> int:
-    index = git(["show", f"{COMMIT}:{REL}/data_index.csv"]).stdout
+    index = git(ROOT, "show", f"{COMMIT}:{REL}/data_index.csv").stdout
     rows = list(csv.DictReader(io.StringIO(index)))
     print(f"{'file':44} {'recorded':>9} {'blob':>9} {'delta':>7} {'lines':>7} verdict")
     exact = other = 0
@@ -37,7 +33,7 @@ def main() -> int:
         if name == "data_index.csv":
             continue
         recorded = int(row["bytes"])
-        blob_proc = git(["cat-file", "-s", f"{COMMIT}:{REL}/{name}"])
+        blob_proc = git(ROOT, "cat-file", "-s", f"{COMMIT}:{REL}/{name}")
         if blob_proc.returncode != 0:
             print(f"{name:44} {recorded:>9} {'ABSENT':>9}")
             continue

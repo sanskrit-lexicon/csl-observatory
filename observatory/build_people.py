@@ -24,7 +24,6 @@ Output schema:
 
 import csv
 import json
-import subprocess
 import sys
 from pathlib import Path
 
@@ -32,6 +31,9 @@ import yaml  # pip install pyyaml if missing
 
 sys.stdout.reconfigure(encoding='utf-8')
 sys.stderr.reconfigure(encoding='utf-8')
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+from _common import gh as _run_gh  # noqa: E402
 
 ORG = "sanskrit-lexicon"
 REPO_ROOT = Path(__file__).parent
@@ -60,8 +62,7 @@ def load_repo_inventory():
 def gh(*args, timeout=60):
     """Run gh with arg list."""
     try:
-        r = subprocess.run(["gh"] + list(args), capture_output=True, text=True,  # noqa: S603 -- gh CLI via argv list, no shell
-                          timeout=timeout, encoding='utf-8')
+        r = _run_gh(*args, timeout=timeout)
         return r.stdout.strip(), r.returncode == 0
     except Exception:
         return "", False
