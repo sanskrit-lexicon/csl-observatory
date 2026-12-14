@@ -48,7 +48,7 @@ import tempfile
 from datetime import date
 from pathlib import Path
 
-from _common import git
+from _common import git, run
 
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
@@ -271,9 +271,15 @@ def do_verify_port(pwg_repo: Path, csl_orig: Path) -> int:
         shutil.copy(script, tmp / "lsextract_all.py")
         shutil.copy(bib, tmp / "pwgbib_input.txt")
         shutil.copy(pwg_txt, tmp / "pwg.txt")
-        r = subprocess.run([sys.executable, "lsextract_all.py", "pwg.txt",
-                            "pwgbib_input.txt", "out.txt"],
-                           cwd=tmp, capture_output=True, encoding="utf-8")
+        # _common.run() (H8990): same captured utf-8 call, plus the mandatory
+        # timeout -- a hung upstream script used to block --verify-port forever.
+        try:
+            r = run([sys.executable, "lsextract_all.py", "pwg.txt",
+                     "pwgbib_input.txt", "out.txt"],
+                    cwd=tmp, timeout=600)
+        except subprocess.TimeoutExpired:
+            print("ERROR: upstream script timed out after 600s", file=sys.stderr)
+            return 2
         if not (tmp / "out.txt").exists():
             print("ERROR: upstream script produced no output\n" + (r.stderr or "")[:2000],
                   file=sys.stderr)
