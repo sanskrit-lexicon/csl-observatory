@@ -34,7 +34,7 @@ the contributor dataset. Landing is PR-only to `sanskrit-lexicon/csl-observatory
 
 | Handoff slug | Model tier | Deliverable |
 |---|---|---|
-| `observatory-move7-linkage-instrument` | DeepSeek (hard, retiered from GLM at mint 14-12-2026 — GLM lane DEAD) | Linkage ladder + LLM matcher instrument; per-level false-match rates measured on the consented/hand-checked sample; zero production linkage output |
+| `observatory-move7-linkage-instrument` | GLM (hard, glm-5.4 — re-tiered back by MG ruling 14-12-2026) | Linkage ladder + LLM matcher instrument; per-level false-match rates measured on the consented/hand-checked sample; zero production linkage output |
 | `observatory-lint-drain-floor` | DeepSeek (medium) | Drain the remaining private subprocess wrappers onto `_common` to the deployed-copy floor; re-pin the baseline; contract test stays green |
 
 Later waves (not minted by this batch): the production Move 7 run, gated on

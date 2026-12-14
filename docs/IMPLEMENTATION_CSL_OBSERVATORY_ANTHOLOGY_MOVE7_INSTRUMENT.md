@@ -7,7 +7,7 @@ _Dr. Mārcis Gasūns_
 Companion to
 [PLAN_CSL_OBSERVATORY_ANTHOLOGY_MOVE7_INSTRUMENT_2026-12.md](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/PLAN_CSL_OBSERVATORY_ANTHOLOGY_MOVE7_INSTRUMENT_2026-12.md).
 
-## W1a — Move 7 instrument (DeepSeek, hard — retiered from GLM at mint)
+## W1a — Move 7 instrument (GLM, hard (glm-5.4) — re-tiered back 14-12-2026)
 
 1. Build the linkage ladder over the contributor dataset: deterministic rungs
    (exact login/ORCID/name keys where consent allows) first, then the
