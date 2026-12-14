@@ -56,7 +56,7 @@ SCRIPTS = script_files()
     "path", SCRIPTS, ids=[str(p.relative_to(REPO_ROOT)) for p in SCRIPTS]
 )
 def test_script_imports_cleanly(path):
-    rel = str(path.relative_to(REPO_ROOT))
+    rel = path.relative_to(REPO_ROOT).as_posix()
     if rel in IMPORT_SKIP:
         pytest.skip(f"named skip: {IMPORT_SKIP[rel]}")
     module = _import_module(path, SCRIPTS.index(path))
@@ -73,6 +73,9 @@ def test_smoke_census_is_not_empty():
 
 def test_named_skips_still_exist():
     """A named skip must point at a real file — dead skip entries rot silently."""
-    all_rel = {str(p.relative_to(REPO_ROOT)) for p in SCRIPTS}
+    # as_posix(): IMPORT_SKIP keys are POSIX paths; str() yields backslashes on
+    # Windows, where the named skips then never matched (H8990, 2026-12-14) and
+    # the import smoke really ran make_sitemap.py -- rewriting a tracked file.
+    all_rel = {p.relative_to(REPO_ROOT).as_posix() for p in SCRIPTS}
     for rel in IMPORT_SKIP:
         assert rel in all_rel, f"IMPORT_SKIP entry {rel} no longer exists — drop it"
