@@ -255,7 +255,10 @@ count never saw because they were noqa'd or unflagged:
   utf-8/replace call, cwd and 60 s timeout preserved; two noqa lines dropped).
 - `scripts/pwg_ls_counts.py::do_verify_port` → `_common.run()` with a 600 s
   timeout (was: no timeout; a hung upstream script blocked `--verify-port`
-  forever; a timeout now exits 2).
+  forever; a timeout now exits 2). One more difference, disclosed rather than
+  waved through: captured-output decoding moves with the shared contract from
+  strict to `errors="replace"` (an undecodable byte used to raise
+  `UnicodeDecodeError`; only stderr's head is printed, on failure).
 - `scripts/g17_historical_check.py` keeps its bytes-mode `git cat-file -p` but
   gains `timeout=60`.
 
