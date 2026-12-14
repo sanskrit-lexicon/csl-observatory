@@ -41,6 +41,7 @@ def main() -> int:
         content = subprocess.run(  # noqa: S603, S607 -- bytes-mode git, text mode would corrupt
             ["git", "-C", str(ROOT), "cat-file", "-p", f"{COMMIT}:{REL}/{name}"],  # noqa: S607 -- git resolved via PATH
             capture_output=True,
+            timeout=60,  # H8990: ratchet row 1 -> 0; bytes-mode stays raw on purpose
         ).stdout
         lines = content.count(b"\n") - content.count(b"\r\n")
         delta = recorded - blob

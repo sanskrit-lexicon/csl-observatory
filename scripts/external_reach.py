@@ -65,6 +65,8 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
+from _common import run
+
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
 
@@ -214,12 +216,10 @@ def _gh_json(endpoint: str, args: list[str], retries: int = 2):
     last = "unknown gh api error"
     for attempt in range(retries + 1):
         try:
-            res = subprocess.run(  # noqa: S603, S607 -- gh CLI via argv list; PATH lookup intentional
-                ["gh", "api", endpoint, *args],  # noqa: S607 -- gh CLI resolved via PATH
-                cwd=ROOT, text=True, encoding="utf-8", errors="replace",
-                stdout=subprocess.PIPE, stderr=subprocess.PIPE,
-                timeout=60, check=False,
-            )
+            # _common.run() (H8990): the same argv-list `gh api` call this
+            # wrapper always made -- captured utf-8/replace text I/O, cwd=ROOT,
+            # 60 s timeout -- now through the shared subprocess contract.
+            res = run(["gh", "api", endpoint, *args], cwd=ROOT, timeout=60)
         except (subprocess.TimeoutExpired, OSError) as exc:
             last = f"gh api failed: {exc}"
             if attempt < retries:

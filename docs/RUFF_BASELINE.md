@@ -9,7 +9,7 @@ count that can only move down** — never a silent zero.
 
 | Fact | Value |
 |---|---|
-| Baseline violation count | **30** (machine mirror: `.ruff-baseline`) — the deployed-copy floor; was 66 before the 2026-12-11 tail drain, see *Re-record 2026-12-11 (tail drain)* below |
+| Baseline violation count | **30** (machine mirror: `.ruff-baseline`) — the deployed-copy floor, frozen 2026-12-14 (H8990, see *Freeze 2026-12-14* below); was 66 before the 2026-12-11 tail drain |
 | Ruleset | `ruff.toml`: `E4, E7, E9, F, I, B, S, C4` (+ per-file-ignores for `tests/**` and the gate script) |
 | Ruff version | **pinned 0.17.1** (`requirements-dev.txt`); the count is version-sensitive, so the pin and the baseline move together |
 | Command | `ruff check . --output-format concise` |
@@ -223,6 +223,57 @@ floor: `S603` 15, `S607` 11, `S101` 2, `C401` 2.
 
 pytest green; gate re-run with the pinned 0.17.1 (`live=30 baseline=30` →
 PASS, then `--refresh`).
+
+### Freeze 2026-12-14 (H8990 — floor verified; 30 stays 30)
+
+No ruff re-pin: measured with the pinned 0.17.1 the live count is 30 and all
+30 findings sit in deployed copies, so nothing consumer-side can lower it. Every
+row below was checked against its canonical on 2026-12-14 (LF-normalised byte
+compare against the Uprava / github-spine checkouts on the authoring box, plus
+the ship lists in `Uprava/tools/cologne_batch_deploy.py`):
+
+| File (findings) | Canonical / unit | Drift state | Why it stays |
+|---|---|---|---|
+| `.githooks/token_size_gate.py` (S603 ×3, S607 ×3, S101 ×2) | Uprava `tools/token_size_gate/token_size_gate.py` | synced (identical) | any edit here diverges the hook from its canonical |
+| `scripts/pyfloor.py` (S603 ×1) | Uprava `tools/pyfloor.py` / prepush-guard | synced (identical) | stdlib-only portable probe; consumer edits made it DIVERGE on 2026-12-11 (drain-4) |
+| `scripts/changelog_duplicate_bullets.py` (C401 ×2) | github-spine `changelog_guard/` / changelog-dupe-guard | synced (identical) | the drift gate caught exactly this consumer-side edit after #362 |
+| `scripts/pre_push_stale_base_check.py` (S603 ×3, S607 ×1) | Uprava `scripts/pre_push_stale_base_check.py` / prepush-guard | deferred | generation gap (canonical 4088 lines vs consumer ~2064), MG ruling 10-11-2026 |
+| `scripts/eol_census.py` (S603 ×2, S607 ×2) | Uprava `tools/eol_census.py` / prepush-guard | deferred | canonical imports `_msk`, which the unit does not ship to consumers |
+| `scripts/git_ops.py` (S603 ×1) | Uprava `tools/git_ops.py` / prepush-guard | deferred | canonical delegates to `_cli`, not shipped to consumers |
+| `scripts/_common.py` (S603 ×5, S607 ×5) | Uprava `tools/_common.py` / prepush-guard | deferred | true API fork (consumer 11 defs incl. run/gh); the seam itself |
+
+The floor is the floor by rule, not by fatigue (O-F2): a synced copy cannot be
+edited without tripping the drift gate, and a deferred copy is reserved to the
+`csl-pyutil` extraction. `.ruff-baseline` moves down only when a canonical fix
+plus a deploy lowers a copy — re-pin in that same PR, never consumer-side.
+Zero is not the target.
+
+**What was still outside the 30** and drained in the same pass — sites the
+count never saw because they were noqa'd or unflagged:
+
+- `scripts/external_reach.py::_gh_json` → `_common.run()` (identical captured
+  utf-8/replace call, cwd and 60 s timeout preserved; two noqa lines dropped).
+- `scripts/pwg_ls_counts.py::do_verify_port` → `_common.run()` with a 600 s
+  timeout (was: no timeout; a hung upstream script blocked `--verify-port`
+  forever; a timeout now exits 2).
+- `scripts/g17_historical_check.py` keeps its bytes-mode `git cat-file -p` but
+  gains `timeout=60`.
+
+Re-pins, both down and both by migration: the timeout ratchet in
+`tests/test_subprocess_contract.py` 7 → 5 (`g17_historical_check.py` and
+`pwg_ls_counts.py` reach 0 and leave), and a new **raw subprocess-site floor**
+in the same file, 26 → 24, frozen exact (a row may only drop; a stale high row
+is a violation too). Ruff gate: `live=30 baseline=30` PASS, unchanged.
+
+Non-deployed sites that stay, each with its reason (also recorded beside the
+floor rows in the contract test): `scripts/_gh.py::run_gh` (shared seam; its
+locale-strict decoding is not `_common.run()`'s utf-8/replace contract — folding
+it in is a behaviour change on non-UTF-8 boxes, so it is a report item, not a
+migration); `scripts/envelope_check.py::git` (bytes-mode) and
+`scripts/obs_t_gold_roundtrip_check.py::run` (sandbox harness), both documented
+in the `_common.py` docstring; `scripts/reconstruct_git_events.py::parse_show`
+(streaming `Popen` diff, bounded memory by design); `scripts/ruff_baseline_gate.py`
+(self-contained CI probe that must not import a deployed copy).
 
 ## The gate
 
