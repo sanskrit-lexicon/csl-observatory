@@ -271,8 +271,11 @@ def do_verify_port(pwg_repo: Path, csl_orig: Path) -> int:
         shutil.copy(script, tmp / "lsextract_all.py")
         shutil.copy(bib, tmp / "pwgbib_input.txt")
         shutil.copy(pwg_txt, tmp / "pwg.txt")
-        # _common.run() (H8990): same captured utf-8 call, plus the mandatory
+        # _common.run() (H8990): the same captured call plus the mandatory
         # timeout -- a hung upstream script used to block --verify-port forever.
+        # Decoding follows the shared contract: captured output that is not
+        # valid UTF-8 is replaced (errors="replace") instead of raising
+        # UnicodeDecodeError; only stderr's head is ever printed, on failure.
         try:
             r = run([sys.executable, "lsextract_all.py", "pwg.txt",
                      "pwgbib_input.txt", "out.txt"],
