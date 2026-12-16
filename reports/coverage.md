@@ -51,17 +51,16 @@ This report tracks **dictionary entry counts** (counted as `<L>` markers in sour
 | Wil-YAT | CC-BY-SA-4.0 | ✓ |
 | alternateheadwords | CC-BY-SA-4.0 | ✓ |
 | avlinks | GPL-3.0 |  |
-| cologne-hugo | GPL-3.0 |  |
 | cologne-skills | MIT |  |
-| cologne-stardict | MIT | ✓ |
+| cologne-stardict | NOASSERTION | ✓ |
 | csl-apidev | GPL-3.0 | ✓ |
 | csl-app | GPL-3.0 | ✓ |
 | csl-atlas | NOASSERTION |  |
 | csl-corrections | GPL-3.0 | ✓ |
-| csl-devanagari | CC-BY-SA-4.0 | ✓ |
+| csl-devanagari | NOASSERTION | ✓ |
 | csl-doc | GPL-3.0 | ✓ |
-| csl-guides | CC-BY-SA-4.0 |  |
-| csl-homepage | CC-BY-SA-4.0 |  |
+| csl-guides | NOASSERTION |  |
+| csl-homepage | NOASSERTION |  |
 | csl-inflect | LGPL-3.0 | ✓ |
 | csl-json | CC-BY-SA-4.0 |  |
 | csl-kale | GPL-3.0 | ✓ |
@@ -69,19 +68,19 @@ This report tracks **dictionary entry counts** (counted as `<L>` markers in sour
 | csl-lnum | CC-BY-SA-4.0 | ✓ |
 | csl-lslink | CC-BY-SA-4.0 | ✓ |
 | csl-newsletter | GPL-3.0 | ✓ |
-| csl-observatory | GPL-3.0 | ✓ |
-| csl-orig | CC-BY-SA-4.0 | ✓ |
+| csl-observatory | NOASSERTION | ✓ |
+| csl-orig | NOASSERTION | ✓ |
 | csl-pyutil | MIT |  |
-| csl-pywork | GPL-3.0 | ✓ |
+| csl-pywork | NOASSERTION | ✓ |
 | csl-santam | NOASSERTION |  |
-| csl-sqlite | GPL-3.0 | ✓ |
+| csl-sqlite | NOASSERTION | ✓ |
 | csl-standards | CC-BY-SA-4.0 |  |
 | csl-usage | *(none)* |  |
-| csl-websanlexicon | GPL-3.0 |  |
+| csl-websanlexicon | NOASSERTION |  |
 | csl-westergaard | GPL-3.0 | ✓ |
 | csl-whitroot | GPL-3.0 |  |
-| hwnorm1 | GPL-3.0 | ✓ |
-| hwnorm2 | GPL-3.0 | ✓ |
+| hwnorm1 | NOASSERTION | ✓ |
+| hwnorm2 | NOASSERTION | ✓ |
 | literarysource | CC-BY-SA-4.0 | ✓ |
 | mw-dev | CC-BY-SA-4.0 | ✓ |
 | pwg-ru-lod | *(none)* |  |
@@ -92,5 +91,5 @@ This report tracks **dictionary entry counts** (counted as `<L>` markers in sour
 | temp_corrections_ap90 | *(none)* |  |
 | temp_corrections_mw | *(none)* |  |
 
-**License coverage**: 78 of 85 repos declare a license; **7 are unlicensed** (FAIR R1.1 violation, addressed by runbook Phase 11).
+**License coverage**: 77 of 84 repos declare a license; **7 are unlicensed** (FAIR R1.1 violation, addressed by runbook Phase 11).
 

@@ -10,22 +10,22 @@ gantt
     dateFormat YYYY-MM-DD
     axisFormat %Y
     section Lead
-    Mārcis Gasūns :2014-01-14, 2026-11-21
+    Mārcis Gasūns :2014-01-14, 2026-12-14
     section Maintainer
     Jim Funderburk :2014-01-15, 2026-09-05
     section Core
-    Dhaval Patel :2015-11-08, 2026-11-12
+    Dhaval Patel :2015-11-24, 2026-12-04
     Nagabhushana Rao :2021-01-23, 2023-04-03
     Thomas Malten :2021-09-26, 2021-09-26
     section Contributor
-    drdhaval2785@gmail.com :2015-11-19, 2026-11-12
-    funderburkjim@gmail.com :2014-02-12, 2026-07-14
+    drdhaval2785@gmail.com :2015-11-08, 2026-12-13
+    funderburkjim@gmail.com :2014-09-29, 2026-07-14
+    dependabot[bot] :2026-05-29, 2026-12-14
     drdhaval2785gmail.com :2026-03-09, 2026-11-15
-    dependabot[bot] :2026-05-29, 2026-11-18
-    gasyoun@users.noreply.github.com :2026-05-06, 2026-11-15
-    gasyoun@ya.ru :2014-01-21, 2026-11-12
-    49699333+dependabot[bot]@users.noreply.github.com :2026-06-02, 2026-11-09
-    actions@github.com :2026-04-08, 2026-08-09
+    gasyoun@users.noreply.github.com :2015-02-19, 2026-12-14
+    gasyoun@ya.ru :2014-10-16, 2026-12-14
+    49699333+dependabot[bot]@users.noreply.github.com :2026-06-02, 2026-12-07
+    actions@github.com :2026-04-08, 2026-12-10
     Scott Rhodes :2024-01-14, 2024-01-28
     github-actions[bot]@users.noreply.github.com :2026-03-07, 2026-03-09
     gasuns@gmail.com :2026-11-18, 2026-11-18
@@ -54,8 +54,8 @@ gantt
 | Year | Commits |
 |---|---:|
 | 2014 | 125 |
-| 2015 | 419 |
-| 2016 | 397 |
+| 2015 | 420 |
+| 2016 | 396 |
 | 2017 | 276 |
 | 2018 | 152 |
 | 2019 | 417 |
@@ -65,5 +65,5 @@ gantt
 | 2023 | 580 |
 | 2024 | 620 |
 | 2025 | 873 |
-| 2026 | 8,254 |
+| 2026 | 8,759 |
 
