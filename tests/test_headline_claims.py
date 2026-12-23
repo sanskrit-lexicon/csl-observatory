@@ -124,6 +124,36 @@ def test_per_contributor_repo_stat_cannot_collide_with_headline_token():
     assert not any(p.search(new) for p in patterns), new
 
 
+def test_derived_delta_line_token_collision_is_not_uncovered(mutate):
+    """2026-12-21 refresh red: the regenerated delta line's commit delta
+    (15,783 − 13,942) landed on 1,841 — the offline snapshot's PR count —
+    and the uncovered-number guard called the derived restatement uncovered.
+    The delta line is recomputed by update_headline_numbers from the
+    claim-covered rows above it, so a token collision there must stay green
+    (the allowlist route flip-flops: on a collision-free week the entry
+    excuses nothing and stale-allowlist fires)."""
+    offline_prs = f"{hc.snapshots(ROOT)[hc.OFFLINE_ID].values['prs']:,}"
+    old = '**Delta** (live − offline): 12 repositories'
+    new = f'**Delta** (live − offline): {offline_prs} repositories'
+    assert old in (ROOT / 'reports/snapshot_divergence.md').read_text(encoding='utf-8')
+    mutate('reports/snapshot_divergence.md', old, new)
+    assert any(p.search(new) for p in hc._headline_tokens(ROOT)), 'positive control rotted'
+    assert hc.check(ROOT) == []
+
+
+def test_uncovered_token_outside_the_delta_line_still_fires(mutate):
+    """Negative control for the derived-line exemption: the same colliding
+    token on an UNLABELED line of the same file must still be refused — the
+    exemption is keyed to the generator's line prefix, not to the file."""
+    offline_prs = f"{hc.snapshots(ROOT)[hc.OFFLINE_ID].values['prs']:,}"
+    old = '**Delta** (live − offline): 12 repositories'
+    new = f'Delta-ish prose: {offline_prs} repositories'
+    mutate('reports/snapshot_divergence.md', old, new)
+    findings = hc.check(ROOT)
+    assert any(f.claim_id == 'uncovered-number'
+               and f.file == 'reports/snapshot_divergence.md' for f in findings), findings
+
+
 def test_missing_claim_pattern_is_refused(mutate):
     """A surface rewritten so the claim no longer matches must fail, not silently pass."""
     mutate('reports/bus_factor.md',
