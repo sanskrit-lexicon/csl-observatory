@@ -421,6 +421,8 @@ def _uncovered_numbers(root: Path, covered: dict[str, set[int]]) -> list[Finding
     for path in files:
         rel = path.relative_to(root).as_posix()
         for idx, line in enumerate(path.read_text(encoding='utf-8').splitlines(), start=1):
+            if line.startswith(DERIVED_LINE_PREFIXES.get(rel, ())):
+                continue  # derived restatement — see DERIVED_LINE_PREFIXES
             line_spans = covered.get(rel, {}).get(idx, [])
             hits = [(p.search(line)) for p in patterns]
             hits = [m for m in hits if m]
