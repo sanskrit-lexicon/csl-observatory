@@ -1,0 +1,27 @@
+{
+  "snapshot_date": "2026-12-23",
+  "org": "sanskrit-lexicon",
+  "fetched_at": "2026-12-23T00:50:46.377097Z",
+  "duration_seconds": 1075.6,
+  "repos_count": 89,
+  "repos_with_issues": 89,
+  "archived_count": 5,
+  "fork_count": 2,
+  "total_issues": 9277,
+  "total_pull_requests": 3493,
+  "total_commits": 15830,
+  "total_project_board_items": 635,
+  "retry_via_clone": {
+    "hwnorm1": 237,
+    "cologne-stardict": 899,
+    "csl-orig": 2363,
+    "csl-json": 114,
+    "csl-devanagari": 222,
+    "csl-lnum": 72,
+    "csl-ldev": 84,
+    "mw-dev": 76,
+    "MWS": 646,
+    "CORRECTIONS": 722
+  },
+  "retry_via_clone_at": "2026-12-23T00:50:57.307940+00:00"
+}

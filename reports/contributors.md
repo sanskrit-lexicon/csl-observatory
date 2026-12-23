@@ -9,12 +9,12 @@ Each contributor section gives canonical identity, GitHub login, role, span of a
 - **GitHub**: [@gasyoun](https://github.com/gasyoun)
 - **ORCID**: [0000-0003-4513-884X](https://orcid.org/0000-0003-4513-884X)
 - **Affiliation**: Cologne Digital Sanskrit Dictionaries
-- **Active span**: 2014-01-14 → 2026-11-21 (13 years)
-- **Commits**: 5,101 across 79 distinct repos
-- **Issues created**: 677
-- **Lines changed**: +35,742,983 / −3,285,921
+- **Active span**: 2014-01-14 → 2026-12-23 (13 years)
+- **Commits**: 5,291 across 77 distinct repos
+- **Issues created**: 682
+- **Lines changed**: +43,799,595 / −2,861,671
 - **Role notes**: Project organisation, documentation, Russian etymologies, accents.
-- **Top repositories** (by commits): `csl-atlas` (918), `csl-observatory` (673), `csl-standards` (281), `MWS` (276), `csl-guides` (268), `csl-apidev` (218), `csl-corrections` (164), `sanskrit-util` (132)
+- **Top repositories** (by commits): `csl-atlas` (934), `csl-observatory` (716), `csl-standards` (286), `csl-guides` (285), `csl-apidev` (270), `csl-corrections` (226), `PWG` (198), `sanskrit-util` (139)
 
 ## Maintainer (1)
 
@@ -24,11 +24,11 @@ Each contributor section gives canonical identity, GitHub login, role, span of a
 - **ORCID**: *(awaiting)*
 - **Affiliation**: Cologne Digital Sanskrit Dictionaries
 - **Active span**: 2014-01-15 → 2026-09-05 (13 years)
-- **Commits**: 3,273 across 55 distinct repos
+- **Commits**: 2,600 across 55 distinct repos
 - **Issues created**: 2592
-- **Lines changed**: +53,937,366 / −5,139,551
+- **Lines changed**: +53,365,212 / −4,984,729
 - **Role notes**: Primary repository maintainer; tooling and correction workflows across all dictionaries.
-- **Top repositories** (by commits): `CORRECTIONS` (482), `csl-apidev` (456), `csl-corrections` (431), `csl-pywork` (329), `PWG` (303), `MWS` (224), `PWK` (201), `MWinflect` (82)
+- **Top repositories** (by commits): `csl-apidev` (456), `csl-corrections` (431), `csl-pywork` (329), `PWG` (303), `PWK` (201), `MWinflect` (82), `COLOGNE` (71), `csl-inflect` (62)
 
 ## Core (3)
 
@@ -37,24 +37,24 @@ Each contributor section gives canonical identity, GitHub login, role, span of a
 - **GitHub**: [@drdhaval2785](https://github.com/drdhaval2785)
 - **ORCID**: *(awaiting)*
 - **Affiliation**: Cologne Digital Sanskrit Dictionaries
-- **Active span**: 2015-11-08 → 2026-11-12 (12 years)
-- **Commits**: 1,941 across 33 distinct repos
+- **Active span**: 2015-11-24 → 2026-12-04 (12 years)
+- **Commits**: 1,789 across 33 distinct repos
 - **Issues created**: 2091
-- **Lines changed**: +35,291,000 / −6,995,413
+- **Lines changed**: +20,711,606 / −5,851,747
 - **Role notes**: Automation of link-splitting, index checking, AB/Cologne comparison tooling, k1k2 clash analysis.
-- **Top repositories** (by commits): `csl-corrections` (398), `csl-app` (186), `CORRECTIONS` (182), `csl-pywork` (154), `LRV` (121), `COLOGNE` (118), `BEN` (109), `alternateheadwords` (93)
+- **Top repositories** (by commits): `csl-corrections` (398), `csl-app` (186), `csl-pywork` (156), `LRV` (121), `COLOGNE` (118), `BEN` (109), `alternateheadwords` (93), `AP` (82)
 
 ### Nagabhushana Rao
 
 - **GitHub**: [@Andhrabharati](https://github.com/Andhrabharati)
 - **ORCID**: *(awaiting)*
 - **Affiliation**: Andhrabharati
-- **Active span**: 2021-01-23 → 2023-04-03 (3 years)
-- **Commits**: 63 across 3 distinct repos
+- **Active span**: 2021-05-28 → 2021-08-17 (1 years)
+- **Commits**: 6 across 1 distinct repos
 - **Issues created**: 90
-- **Lines changed**: +5,941,482 / −1,768,472
+- **Lines changed**: +271,364 / −3,625
 - **Role notes**: AB version of multiple dictionaries; Greek words file; extensive issue contributions.
-- **Top repositories** (by commits): `MWS` (39), `mw-dev` (18), `AP90` (6)
+- **Top repositories** (by commits): `AP90` (6)
 
 ### Thomas Malten
 
@@ -67,25 +67,43 @@ Each contributor section gives canonical identity, GitHub login, role, span of a
 - **Role notes**: Original digitisation of the Cologne Digital Sanskrit Dictionaries (1994–2010); bibliography work.
 - **Top repositories** (by commits): `PWK` (1)
 
-## Contributor (50)
+## Contributor (53)
 
 ### drdhaval2785@gmail.com
 
 - **GitHub**: [@drdhaval2785@gmail.com](https://github.com/drdhaval2785@gmail.com)
-- **Active span**: 2015-11-19 → 2026-11-12 (12 years)
-- **Commits**: 1,896 across 8 distinct repos
+- **Active span**: 2015-11-08 → 2026-12-13 (12 years)
+- **Commits**: 2,068 across 10 distinct repos
 - **Issues created**: 0
 - **Lines changed**: +0 / −0
-- **Top repositories** (by commits): `csl-orig` (914), `cologne-stardict` (520), `csl-devanagari` (122), `csl-json` (92), `hwnorm1` (69), `VCP` (66), `csl-ldev` (62), `csl-lnum` (51)
+- **Top repositories** (by commits): `csl-orig` (915), `cologne-stardict` (523), `CORRECTIONS` (182), `csl-devanagari` (126), `csl-json` (92), `hwnorm1` (71), `csl-ldev` (62), `csl-lnum` (51)
 
 ### funderburkjim@gmail.com
 
 - **GitHub**: [@funderburkjim@gmail.com](https://github.com/funderburkjim@gmail.com)
-- **Active span**: 2014-02-12 → 2026-07-14 (13 years)
-- **Commits**: 1,350 across 4 distinct repos
+- **Active span**: 2014-01-22 → 2026-07-14 (13 years)
+- **Commits**: 2,023 across 6 distinct repos
 - **Issues created**: 0
 - **Lines changed**: +0 / −0
-- **Top repositories** (by commits): `csl-orig` (1225), `hwnorm1` (89), `VCP` (35), `csl-devanagari` (1)
+- **Top repositories** (by commits): `csl-orig` (1225), `CORRECTIONS` (470), `MWS` (221), `hwnorm1` (89), `mw-dev` (17), `csl-devanagari` (1)
+
+### gasyoun@users.noreply.github.com
+
+- **GitHub**: [@gasyoun@users.noreply.github.com](https://github.com/gasyoun@users.noreply.github.com)
+- **Active span**: 2015-02-19 → 2026-12-22 (12 years)
+- **Commits**: 570 across 10 distinct repos
+- **Issues created**: 0
+- **Lines changed**: +0 / −0
+- **Top repositories** (by commits): `MWS` (240), `csl-orig` (123), `csl-devanagari` (52), `CORRECTIONS` (31), `mw-dev` (29), `hwnorm1` (28), `csl-json` (18), `csl-lnum` (17)
+
+### dependabot[bot]
+
+- **GitHub**: [@dependabot[bot]](https://github.com/dependabot[bot])
+- **Active span**: 2026-05-29 → 2026-12-21 (1 years)
+- **Commits**: 359 across 72 distinct repos
+- **Issues created**: 0
+- **Lines changed**: +1,651 / −1,067
+- **Top repositories** (by commits): `csl-guides` (46), `csl-observatory` (28), `csl-atlas` (16), `csl-apidev` (14), `PWK` (9), `GRA` (9), `csl-corrections` (9), `AP` (9)
 
 ### drdhaval2785gmail.com
 
@@ -96,50 +114,50 @@ Each contributor section gives canonical identity, GitHub login, role, span of a
 - **Lines changed**: +0 / −0
 - **Top repositories** (by commits): `cologne-stardict` (344)
 
-### dependabot[bot]
-
-- **GitHub**: [@dependabot[bot]](https://github.com/dependabot[bot])
-- **Active span**: 2026-05-29 → 2026-11-18 (1 years)
-- **Commits**: 332 across 74 distinct repos
-- **Issues created**: 0
-- **Lines changed**: +1,556 / −972
-- **Top repositories** (by commits): `csl-guides` (31), `csl-observatory` (22), `MWS` (12), `csl-apidev` (10), `PWK` (9), `GRA` (9), `AP` (9), `csl-atlas` (9)
-
-### gasyoun@users.noreply.github.com
-
-- **GitHub**: [@gasyoun@users.noreply.github.com](https://github.com/gasyoun@users.noreply.github.com)
-- **Active span**: 2026-05-06 → 2026-11-15 (1 years)
-- **Commits**: 284 across 8 distinct repos
-- **Issues created**: 0
-- **Lines changed**: +0 / −0
-- **Top repositories** (by commits): `csl-orig` (108), `csl-devanagari` (48), `VCP` (44), `csl-json` (18), `hwnorm1` (17), `csl-lnum` (17), `cologne-stardict` (16), `csl-ldev` (16)
-
 ### gasyoun@ya.ru
 
 - **GitHub**: [@gasyoun@ya.ru](https://github.com/gasyoun@ya.ru)
-- **Active span**: 2014-01-21 → 2026-11-12 (13 years)
-- **Commits**: 93 across 8 distinct repos
+- **Active span**: 2014-01-16 → 2026-12-22 (13 years)
+- **Commits**: 214 across 10 distinct repos
 - **Issues created**: 0
 - **Lines changed**: +0 / −0
-- **Top repositories** (by commits): `csl-devanagari` (36), `csl-orig` (22), `VCP` (14), `hwnorm1` (14), `csl-ldev` (3), `csl-lnum` (2), `cologne-stardict` (1), `csl-json` (1)
+- **Top repositories** (by commits): `MWS` (84), `csl-orig` (41), `csl-devanagari` (40), `hwnorm1` (19), `CORRECTIONS` (17), `mw-dev` (6), `csl-ldev` (3), `csl-lnum` (2)
 
 ### 49699333+dependabot[bot]@users.noreply.github.com
 
 - **GitHub**: [@49699333+dependabot[bot]@users.noreply.github.com](https://github.com/49699333+dependabot[bot]@users.noreply.github.com)
-- **Active span**: 2026-06-02 → 2026-11-09 (1 years)
-- **Commits**: 29 across 8 distinct repos
+- **Active span**: 2026-06-02 → 2026-12-07 (1 years)
+- **Commits**: 44 across 10 distinct repos
 - **Issues created**: 0
 - **Lines changed**: +0 / −0
-- **Top repositories** (by commits): `csl-orig` (12), `VCP` (7), `csl-json` (3), `csl-devanagari` (3), `hwnorm1` (1), `cologne-stardict` (1), `csl-lnum` (1), `csl-ldev` (1)
+- **Top repositories** (by commits): `MWS` (12), `csl-orig` (12), `CORRECTIONS` (4), `hwnorm1` (4), `csl-json` (3), `csl-devanagari` (3), `mw-dev` (3), `cologne-stardict` (1)
+
+### 75209130+Andhrabharati@users.noreply.github.com
+
+- **GitHub**: [@75209130+Andhrabharati@users.noreply.github.com](https://github.com/75209130+Andhrabharati@users.noreply.github.com)
+- **Active span**: 2021-01-23 → 2021-03-11 (1 years)
+- **Commits**: 38 across 1 distinct repos
+- **Issues created**: 0
+- **Lines changed**: +0 / −0
+- **Top repositories** (by commits): `MWS` (38)
 
 ### actions@github.com
 
 - **GitHub**: [@actions@github.com](https://github.com/actions@github.com)
-- **Active span**: 2026-04-08 → 2026-08-09 (1 years)
-- **Commits**: 25 across 1 distinct repos
+- **Active span**: 2026-04-08 → 2026-12-10 (1 years)
+- **Commits**: 26 across 1 distinct repos
 - **Issues created**: 0
 - **Lines changed**: +0 / −0
-- **Top repositories** (by commits): `hwnorm1` (25)
+- **Top repositories** (by commits): `hwnorm1` (26)
+
+### knbrao@gmail.com
+
+- **GitHub**: [@knbrao@gmail.com](https://github.com/knbrao@gmail.com)
+- **Active span**: 2022-12-27 → 2023-04-03 (2 years)
+- **Commits**: 19 across 2 distinct repos
+- **Issues created**: 0
+- **Lines changed**: +0 / −0
+- **Top repositories** (by commits): `mw-dev` (18), `MWS` (1)
 
 ### Scott Rhodes
 
@@ -187,6 +205,15 @@ Each contributor section gives canonical identity, GitHub login, role, span of a
 - **Issues created**: 0
 - **Lines changed**: +0 / −0
 - **Top repositories** (by commits): `csl-lnum` (1), `csl-ldev` (1)
+
+### noreply@gasyoun.github.io
+
+- **GitHub**: [@noreply@gasyoun.github.io](https://github.com/noreply@gasyoun.github.io)
+- **Active span**: 2026-11-01 → 2026-11-01 (1 years)
+- **Commits**: 1 across 1 distinct repos
+- **Issues created**: 0
+- **Lines changed**: +0 / −0
+- **Top repositories** (by commits): `MWS` (1)
 
 ### usha.sanka@gmial.com
 
@@ -497,7 +524,7 @@ Each contributor section gives canonical identity, GitHub login, role, span of a
 - **Active span**: 2020-12-15 → 2023-06-25 (4 years)
 - **Commits**: 82 across 11 distinct repos
 - **Issues created**: 0
-- **Lines changed**: +71,555 / −6,432
+- **Lines changed**: +67,265 / −4,309
 - **Role notes**: Onboarding contributor 2020–2023 — Python pipeline development.
 - **Top repositories** (by commits): `MD` (36), `csl-orig` (11), `PWK` (9), `CAE` (7), `CORRECTIONS` (6), `MWS` (3), `BUR` (3), `temp_corrections_ap90` (3)
 
