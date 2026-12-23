@@ -51,6 +51,20 @@ SWEPT_GLOBS = (
     'docs/SNAPSHOT_AUTHORITY.md',
 )
 
+# Lines the refresh pipeline DERIVES rather than quotes: their numbers are
+# recomputed from the claim-covered rows above them by
+# update_headline_numbers.requote_live_claims(), so they may legitimately
+# equal snapshot tokens without any claim of their own. (The 21-12-2026
+# refresh red: the commit delta 15,783 − 13,942 landed on 1,841 — the
+# offline snapshot's PR count — and the guard called it uncovered.
+# Derived ≠ quoted.) An allow_uncovered entry would flip-flop: on a
+# collision-free week the delta line has no token hits at all, the entry
+# excused nothing, and stale-allowlist fired — so this is a code-level
+# exemption keyed to the writer's own line prefix.
+DERIVED_LINE_PREFIXES = {
+    'reports/snapshot_divergence.md': ('**Delta** (live − offline):',),
+}
+
 
 @dataclass
 class Snapshot:
@@ -407,6 +421,8 @@ def _uncovered_numbers(root: Path, covered: dict[str, set[int]]) -> list[Finding
     for path in files:
         rel = path.relative_to(root).as_posix()
         for idx, line in enumerate(path.read_text(encoding='utf-8').splitlines(), start=1):
+            if line.startswith(DERIVED_LINE_PREFIXES.get(rel, ())):
+                continue  # derived restatement — see DERIVED_LINE_PREFIXES
             line_spans = covered.get(rel, {}).get(idx, [])
             hits = [(p.search(line)) for p in patterns]
             hits = [m for m in hits if m]
