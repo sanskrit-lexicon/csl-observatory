@@ -79,6 +79,7 @@ BUILD_CALL = r"^sh generate_\w+\.sh (\w+)\s+\S*?Scan/(\d{4})"
 # Each list, and how to read it. A field that a reader returns is compared too.
 LISTS: dict[str, Callable[[str], Entries]] = {
     "csl-orig/v02": source_tree,
+    "csl-orig/.github/workflows/generate-dict.yml": rows(r"^\s+- (\w+)\s*?$", start="options:", end="jobs:"),
     "csl-pywork/v02/dictparms.py": rows(r'"dictlo"\s*:\s*"(\w+)",\s*"dictname"\s*:\s*"([^"]*)"', "name"),
     "csl-pywork/v02/redo_cologne_all.sh": rows(BUILD_CALL, "folder_year"),
     "csl-pywork/v02/redo_xampp_all.sh": rows(r"^sh generate_dict\.sh (\w+)"),

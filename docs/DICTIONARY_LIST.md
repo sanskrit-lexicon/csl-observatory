@@ -4,9 +4,9 @@ _Created: 26-12-2026 · Last updated: 26-12-2026_
 
 This is item 1.4 of the [code redesign roadmap](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/ROADMAP_CODE_REDESIGN_2027.md).
 
-[`data/dictionaries.json`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/data/dictionaries.json) lists all 46 dictionaries: 45 with a public text, and PD. Until now, each Cologne repository has kept its own list by hand. Adding a dictionary meant editing at least 14 files, and some were forgotten.
+[`data/dictionaries.json`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/data/dictionaries.json) lists all 46 dictionaries: 45 with a public text, and PD. Until now, each Cologne repository has kept its own list by hand. Adding a dictionary meant editing at least 15 files, and some were forgotten.
 
-A [weekly check](https://github.com/sanskrit-lexicon/csl-observatory/actions/workflows/dictionary-list.yml) reads those 14 lists and compares them with this one. It only reads the other repositories.
+A [weekly check](https://github.com/sanskrit-lexicon/csl-observatory/actions/workflows/dictionary-list.yml) reads those 15 lists and compares them with this one. It only reads the other repositories.
 
 ## What each entry holds
 

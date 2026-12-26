@@ -48,6 +48,7 @@
   "yat": {"name": "Yates Sanskrit-English Dictionary", "group": "Sanskrit-English", "headwords": "sanskrit", "accent": false, "folder_year": "2020", "public": true}
  },
  "differences": [
+  {"list": "csl-orig/.github/workflows/generate-dict.yml", "what": "missing", "dictionaries": ["pd"], "status": "intended", "reason": "The PD text is not published."},
   {"list": "csl-orig/v02", "what": "missing", "dictionaries": ["pd"], "status": "intended", "reason": "The PD text is not published."},
   {"list": "cologne-stardict/dictdata.py", "what": "missing", "dictionaries": ["pd"], "status": "intended", "reason": "The PD text is not published, so there is nothing to convert."},
   {"list": "csl-devanagari/scripts/redo_all.sh", "what": "missing", "dictionaries": ["pd"], "status": "intended", "reason": "The PD text is not published, so there is nothing to convert."},

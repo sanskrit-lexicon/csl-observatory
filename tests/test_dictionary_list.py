@@ -13,6 +13,7 @@ import dictionary_list as dl
 # One small sample per list, in that list's own format, for the dictionaries aa and bb.
 SAMPLES = {
     "csl-orig/v02": json.dumps({"tree": [{"path": p} for p in ("aa", "aa/aa.txt", "bb/bb.txt", "stats/readme.txt")]}),
+    "csl-orig/.github/workflows/generate-dict.yml": "        options:\n          - aa\n          - bb\n\njobs:\n  - cc\n",
     "csl-pywork/v02/dictparms.py": ''' "aa": {
   "dictup":"AA",
   "dictlo":"aa",
