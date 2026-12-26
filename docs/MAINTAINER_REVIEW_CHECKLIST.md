@@ -1,4 +1,4 @@
-_Created: 17-06-2026 · Last updated: 05-09-2026_
+_Created: 17-06-2026 · Last updated: 26-12-2026_
 
 # Monthly Maintainer Review Checklist
 
@@ -82,7 +82,7 @@ Questions:
 
 Expected update:
 
-- Update RH1/RH2/RH3/RH7 statuses in `docs/ROADMAP.md`.
+- Update the RH3 row under "Carried over" and task 27.14 in `docs/ROADMAP.md`.
 - Add new maintainer decisions to `docs/DECISIONS_NEEDED.md`.
 
 ### 2. License Backlog
@@ -142,7 +142,7 @@ Questions:
 
 Expected update:
 
-- Update SC1/SC3 in `docs/ROADMAP.md`.
+- Update tasks 27.3 and 27.12 in `docs/ROADMAP.md`.
 - Keep identity changes conservative and consent-aware.
 
 ### 5. Project Board And Taxonomy Drift
@@ -162,7 +162,7 @@ Questions:
 
 Expected update:
 
-- Update RH6 in `docs/ROADMAP.md`.
+- Update task 27.13 in `docs/ROADMAP.md`.
 - Add blockers to `docs/DECISIONS_NEEDED.md` if token or project access is missing.
 
 ### 6. Generated Reports And Regression Checks
@@ -191,7 +191,7 @@ Questions:
 
 Expected update:
 
-- Update AR5 and OT1 statuses in `docs/ROADMAP.md`.
+- Update tasks 27.1 and 27.9 in `docs/ROADMAP.md`.
 - Do not run `obs_t_gold.py --make/--score` or `obs_t_errorsample.py --make/--score`
   unless the maintainer intentionally starts that annotation workflow.
 
@@ -210,6 +210,6 @@ Next implementation session:
 ```
 
 Default next action when no new decision is made: continue with the highest
-priority unblocked repository-health item in `docs/ROADMAP.md`.
+unfinished task of the current year in `docs/ROADMAP.md`, in ID order.
 
 _Dr. Mārcis Gasūns_

@@ -1,4 +1,4 @@
-_Created: 05-06-2026 · Last updated: 05-09-2026_
+_Created: 05-06-2026 · Last updated: 26-12-2026_
 
 # Docs archive & moved-content index
 
@@ -47,6 +47,7 @@ roadmaps stay focused on future work.
 |---|---|
 | [`archive/OBS_T_FIX_PLAN_2026-06-12.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/archive/OBS_T_FIX_PLAN_2026-06-12.md) | OBS-T post-Codex-review fixes implemented, full pipeline rerun, regression checks passed. |
 | [`archive/AGENT_ROADMAP.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/archive/AGENT_ROADMAP.md) | Issue-automation wave drained 2026-09-25 (verdict H5357): all four skills it planned are built; residual open items are maintainer merges / human issue closes tracked in the `sanskrit-lexicon` issue trackers. |
+| [`archive/ROADMAP_2026_2027.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/archive/ROADMAP_2026_2027.md) | One-year maintainer plan, June 2026 to June 2027. Replaced 26-12-2026 by the five-year [`ROADMAP.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/ROADMAP.md), which lists where each unfinished row went. |
 
 ## Still active (not archived)
 

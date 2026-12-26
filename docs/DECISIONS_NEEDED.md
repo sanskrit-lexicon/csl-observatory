@@ -1,4 +1,4 @@
-_Created: 30-05-2026 · Last updated: 05-09-2026_
+_Created: 30-05-2026 · Last updated: 26-12-2026_
 
 # Decisions Needed From The Maintainer
 
@@ -54,6 +54,17 @@ automation and project-board audits.
 |---|---|---|
 | D1 | A Cologne admin will run, or let the cron run, `redo_xampp_selective.sh` so the 2026-05 `csl-orig` fixes propagate to Stardict/JSON/homepage. | Awaiting Cologne admin; not M.G.'s action |
 | D4 | **Taxonomy drift watch** ([DRIFT_WATCH.md](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/DRIFT_WATCH.md)): OK to (a) enable the weekly `dict-audit.yml` backstop now (reuses `TOOLING_AUDIT_TOKEN`), and (b) pilot the event-driven `needs-triage` guard on `GRA` before fanning out to all repos? | Awaiting M.G. decision |
+
+### E. Five-Year Roadmap (added 26-12-2026)
+
+Dates and what happens without an answer: [`ROADMAP.md`, "Decisions this plan waits for"](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/ROADMAP.md#decisions-this-plan-waits-for).
+
+| # | Item | By |
+|---|---|---|
+| E1 | Who labels the 400-row error sample, and who is the second annotator? | 28-02-2027 |
+| E2 | Do the corpus and dictionary-structure pages stay in this repository? | 31-03-2027 |
+| E3 | Will Cologne grant server access (C2 above)? | 30-06-2027 |
+| E4 | Who will be the second operator of the observatory? | 31-12-2027 |
 
 ---
 

@@ -28,7 +28,7 @@ Stdlib-only: a clone runs as-is; commands, flags and outputs in [`docs/CLI_INTER
 
 ## Quick links
 
-- **[Agent Automation Roadmap](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/AGENT_ROADMAP.md)** — living map of 820+ open issues: which agents can fix/supply data for, which need new skills, and in what order (Tier A–D classification)
+- **[Five-year roadmap, 2027–2031](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/ROADMAP.md)** — goals, dated tasks for 2027, targets and open decisions
 - **[Observatory dashboard](https://sanskrit-lexicon.github.io/csl-observatory/)** — live charts, deployed to GitHub Pages via [`.github/workflows/deploy.yml`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/.github/workflows/deploy.yml)
 - **[Findings & reports](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/README.md)** — the five reproducible analyses + the synthesis (start here)
 - **[Synthesis](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/synthesis.md)** — *State of the observatory*, the four findings tied into one picture
@@ -83,7 +83,7 @@ Reports: [typology](https://github.com/sanskrit-lexicon/csl-observatory/blob/mai
 
 | Path | Purpose |
 |---|---|
-| **[`docs/AGENT_ROADMAP.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/AGENT_ROADMAP.md)** | **Living map of 820+ open issues: Tier A (agent-fixable), B (verify+comment), C (needs skill), D (blocked). Start here for any automation session.** |
+| [`docs/ROADMAP.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/ROADMAP.md) | Five-year roadmap, 2027–2031. The finished agent issue-triage plan is in [`docs/archive/AGENT_ROADMAP.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/archive/AGENT_ROADMAP.md) |
 | [`docs/question-research-findings.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/question-research-findings.md) | Digest of question-research sweep (2026-06-27): ~73 posted, ~57 skipped; ready-to-close list |
 | [`docs/bug-triage-findings.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/bug-triage-findings.md) | Digest of bug-triage sweep + P5 network retry (2026-06-27): 12 Tier A PRs opened (2 merged), ~8 already-fixed, ~18 skipped; new Tier A: csl-websanlexicon#25, csl-apidev#21 |
 | [`scripts/`](https://github.com/sanskrit-lexicon/csl-observatory/tree/main/scripts) | `bus_factor.py`, `repo_health.py`, `taxonomy_adoption.py`, `velocity_timeline.py`, `contributor_identity.py` — the five finding analyses (offline, over the committed site CSVs) |
