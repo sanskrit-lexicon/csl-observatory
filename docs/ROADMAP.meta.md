@@ -14,7 +14,9 @@ Record of how the five-year roadmap (2027–2031) was made and how to keep it tr
 | Model | Claude Opus 5.6 (`claude-opus-5-6`), Claude Code |
 | Baseline figures | Committed reports on `main` at `a6b1130`, snapshot `csl-obs/org@1.0.0` of 16-11-2026 |
 | Live checks, 26-12-2026 | Pull requests #345 and #346 (state, checks, files), branch protection on `main`, open issues, workflow runs, npm release dates of Observable Framework |
-| Set by judgement, not measured | All targets, the yearly themes, the default for each decision |
+| Set by judgement, not measured | All targets and the yearly themes |
+| Decided by MG, 26-12-2026 | The four rows under "Decisions taken" |
+| Corrected the same day | The first version called the metre study (#304) planned. It had been merged on 25-11-2026 in pull request #347. |
 | Previous version | [`archive/ROADMAP_2026_2027.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/archive/ROADMAP_2026_2027.md) |
 
 ## Upkeep

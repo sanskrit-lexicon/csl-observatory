@@ -1,0 +1,2 @@
+- **docs(roadmap): the four open decisions of the five-year roadmap are taken**
+  No human labelling of the 400-row error sample; published corpus pages stay under a written exception in [`docs/BOUNDARY_RULES.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/BOUNDARY_RULES.md); one request to Cologne for server access; an open call for a second operator in January 2028. Also corrects the status of the metre study (#304), which was already finished.

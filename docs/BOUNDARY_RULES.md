@@ -1,4 +1,4 @@
-_Created: 04-06-2026 · Last updated: 05-09-2026_
+_Created: 04-06-2026 · Last updated: 26-12-2026_
 
 # Boundary Rules
 
@@ -61,6 +61,17 @@ If it does not start from repo/workflow evidence, it does not belong here.
 - Website usage analytics, dictionary lookup telemetry, Wikipedia/Wiktionary
   backlink studies, and dictionary-content mining, unless a new human decision
   assigns them a separate home.
+
+## Exception: Pages Already Published
+
+Human decision, 26-12-2026. Corpus and dictionary-structure pages, reports and
+data that were already in this repository on that date stay, so that links to
+them keep working. Examples are the site pages on parts of speech by text, verb
+paradigms and word senses, and the
+[metre report](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/chandas_corpus_profile_2026-11-16.md).
+
+They may be corrected but not extended. New work of this kind goes to
+`csl-atlas` or `VisualDCS`.
 
 ## External Links Are Allowed
 

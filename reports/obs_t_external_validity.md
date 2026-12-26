@@ -1,10 +1,12 @@
 # OBS-T external validity — frozen instrument, not yet a result
 
-_Created: 18-11-2026 · Last updated: 18-11-2026_
+_Created: 18-11-2026 · Last updated: 26-12-2026_
 
 **Status:** INSTRUMENT ONLY. The 400-row sample is drawn; **no row has been annotated** and no error-incidence number is claimed here. Human adjudication is a genuine gate and is parked in GTD.
 **Artifacts:** [`scripts/obs_t_external_validity.py`](../scripts/obs_t_external_validity.py) · [`validation/external_validity_sample.csv`](../validation/external_validity_sample.csv) · [`validation/external_validity_manifest.json`](../validation/external_validity_manifest.json).
 **Executes:** acl-uplift shape 3 (annotator validity), agenda move 4 of [`docs/ANTHOLOGY_ALIGNMENT_2026Q4.md`](../docs/ANTHOLOGY_ALIGNMENT_2026Q4.md), handoff H8444.
+
+**Decision, 26-12-2026:** no human labelling is planned, so the question in section 1 stays unanswered and no true error rate may be claimed. The sample stays frozen in case that changes. See [`ROADMAP.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/ROADMAP.md#decisions-taken).
 
 ## 1. The question this answers
 

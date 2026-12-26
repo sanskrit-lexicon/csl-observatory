@@ -20,8 +20,8 @@ corrections. Five years from now:
    without anyone touching them, and can be restored without GitHub.
 2. **Someone else can run it.** At least one person other than the lead
    maintainer has done the full refresh and the annual release.
-3. **The correction figures are checked by people**, not only by scripts and
-   language models.
+3. **The correction figures say how they were made.** The labels come from scripts
+   and language models, and no claim goes further than that supports.
 4. **Others use it.** Researchers outside the project have run their own systems
    on the correction benchmark, and the measurements have been tried on a second
    organisation.
@@ -50,7 +50,6 @@ proposals set with this plan**; the December review can change them.
 | Open issues nobody has ever answered | 230 | ≤ 100 | ≤ 50 | ≤ 50 | [`issue_lifecycle.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/issue_lifecycle.md) |
 | Open issues older than two years | 600 | ≤ 550 | ≤ 400 | ≤ 250 | same |
 | Issues opened that year with complete labels and milestone | 29% (2026) | ≥ 80% | ≥ 90% | ≥ 90% | [`taxonomy_adoption.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/taxonomy_adoption.md) |
-| Rows of the 400-row error sample checked by a person | 0 | 400 | 400 | 400 | [`obs_t_external_validity.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/obs_t_external_validity.md) |
 | Outside teams that have entered the correction benchmark | none recorded | open for entries | ≥ 1 | ≥ 3 | [`obst-bench/v1/`](https://github.com/sanskrit-lexicon/csl-observatory/tree/main/obst-bench/v1) |
 
 The nine core repositories are the ones named in the bus-factor plan: `csl-orig`,
@@ -72,8 +71,8 @@ follows once that has a baseline.
 | **27.1** | **Get the weekly data onto `main` again.** Do this first. See the note below. | Agent | The refresh lands three Mondays in a row with no one touching it, and a check turns red when the data on `main` is more than 14 days old. |
 | 27.2 | Decide how much history to keep. Nine snapshots take 54 MB, about 6 MB each; one a week to the end of 2031 would add roughly 1.5 GB to every clone. Proposed: the small `summary.json` every week, the full files once a month. | Agent | The rule is written down and the refresh workflow follows it. |
 | 27.3 | Settle contributor identity. One reply with ORCID and consent has been waiting on [#306](https://github.com/sanskrit-lexicon/csl-observatory/issues/306) since 11 November; the 8 December reply date has passed. | MG + agent | Each of the 16 people is recorded as confirmed, declined or not reached, and [#1](https://github.com/sanskrit-lexicon/csl-observatory/issues/1), [#20](https://github.com/sanskrit-lexicon/csl-observatory/issues/20) and #306 are closed. |
-| 27.4 | Fix the transliteration fault that let 113 mis-transcoded headwords into the correction data ([#121](https://github.com/sanskrit-lexicon/csl-observatory/issues/121)). Must finish before 27.8, so that nobody labels faulty rows. | Agent | The corrected data is a new version, the old one stays citable, and any affected rows in the 400-row sample are listed. |
-| 27.5 | Settle what belongs here. The [boundary rules](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/BOUNDARY_RULES.md) exclude corpus and dictionary-structure research, yet the site has pages on corpus parts of speech, verb paradigms and word senses, and [#304](https://github.com/sanskrit-lexicon/csl-observatory/issues/304) plans a study of metre. | MG | Either the rules allow them, or each page and #304 has a new home. |
+| 27.4 | Fix the transliteration fault that let 113 mis-transcoded headwords into the correction data ([#121](https://github.com/sanskrit-lexicon/csl-observatory/issues/121)). Must finish before 27.9, so that reviewers get the corrected data. | Agent | The corrected data is a new version and the old one stays citable. |
+| 27.5 | Settle what belongs here. **Done 26-12-2026:** the corpus and dictionary-structure pages already published stay, and no new ones are added. The metre study ([#304](https://github.com/sanskrit-lexicon/csl-observatory/issues/304)) was finished in November and stays too; further work on metre goes to [`VisualDCS`](https://github.com/gasyoun/VisualDCS). | MG | The exception is written into the [boundary rules](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/BOUNDARY_RULES.md). |
 | 27.6 | Move the site build off Node 20, whose support ended in April 2026, and the one workflow still on Python 3.11 (support ends October 2027). | Agent | All workflows run on supported versions. |
 
 **Note on 27.1.** The Monday refresh runs, but its results do not arrive. The two
@@ -93,9 +92,9 @@ to land will be the tenth, the minimum for the trend test registered in
 | ID | Task | Owner | Due | Done when |
 |---|---|---|---|---|
 | 27.7 | First annual release: data, reports, known limits and the commands to reproduce them. Needs 27.1. | MG + agent | 15-04-2027 | A tagged release with a DOI. The same is due every April. |
-| 27.8 | People check the correction data: the 400-row sample, and a second annotator for the gold sample. Needs 27.4. | MG | 30-04-2027 | Labels are scored and published, or the fallback under "Decisions" applies. |
+| 27.8 | Bring the [error-typology paper](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/paper-obs-t-error-typology.md) into line with the decision that no person labels the samples. It already says its labels are model-made. Still to change: the "0.0 % entry-level error rate" in §4.6, and the human reviews it promises in §4.6, §8 and the closing note. The file is over the size limit for commits, so it has to be split first. | Agent, then MG signs | 30-04-2027 | The paper claims no true error rate and promises no human labelling. |
 | 27.9 | Freeze a package for paper reviewers: exact data, scripts, reports and instructions. | MG + agent | 15-06-2027 | A reviewer can reproduce every number from the package alone. |
-| 27.10 | Get a yes or no on access to the Cologne server, needed to rehearse the modernised [refresh script](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/REFRESH_SCRIPT_MODERNIZATION_PLAN.md). | MG | 30-06-2027 | The rehearsal has run, or the task is closed as belonging to the Cologne administrators. |
+| 27.10 | Ask Cologne once for access to the server, needed to rehearse the modernised [refresh script](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/REFRESH_SCRIPT_MODERNIZATION_PLAN.md). The [code redesign plan](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/ROADMAP_CODE_REDESIGN_2027.md) needs an answer from the same people by 31-01-2027, so one request should cover both. | MG | 30-06-2027 | The rehearsal has run, or there is no access by the due date and the task closes. The observatory then reports only the date of the public build. |
 
 ### July to December
 
@@ -111,13 +110,13 @@ to land will be the tenth, the minimum for the trend test registered in
 
 | ID | Goal | By | Done when |
 |---|---|---|---|
-| 28.1 | A second person runs the observatory. | June | Someone other than the lead maintainer completes a refresh and the April release using only the [continuity packet](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/MAINTAINER_CONTINUITY_PACKET.md). Every question they had to ask is answered in it afterwards. |
+| 28.1 | A second person runs the observatory. They are found by an open call to existing contributors in January. | June | Someone other than the lead maintainer completes a refresh and the April release using only the [continuity packet](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/MAINTAINER_CONTINUITY_PACKET.md). Every question they had to ask is answered in it afterwards. |
 | 28.2 | Each core repository has a named second person or a written acceptance of the risk. | June | All nine are listed in the bus-factor plan with a date. |
 | 28.3 | A copy outside GitHub. | June | Repositories, issues and releases are archived elsewhere on a schedule, and one restore has been tested. |
 | 28.4 | Decide the future of the site software. Observable Framework has had one release since April 2025. | June | It is kept with a reason, or replaced. Either way, every chart's data stays downloadable without it. |
 | 28.5 | Move off Python 3.12 before its support ends in October. | September | All workflows run on a supported version. |
-| 28.6 | Re-estimate how many errors remain in each dictionary, using the human labels from 27.8. | December | The [estimate](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/error_recapture.md) carries a range that covers its assumptions, or is withdrawn for dictionaries where it cannot. |
-| 28.7 | Second version of the correction benchmark, with a test part checked by people. | December | Published with a DOI and entry instructions, and announced to researchers. |
+| 28.6 | Re-estimate how many errors remain in each dictionary. There are no human labels to test it against. | December | The [estimate](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/error_recapture.md) carries a range that covers its assumptions, or is withdrawn for dictionaries where it cannot. |
+| 28.7 | Second version of the correction benchmark. Its test part is checked by people only if outside researchers offer to do it; otherwise it says the labels are machine-made. | December | Published with a DOI and entry instructions, and announced to researchers. |
 
 ## 2029 — Learn from the record
 
@@ -160,16 +159,16 @@ to land will be the tenth, the minimum for the trend test registered in
 | June | Check the end of support for Python, Node and the site software over the next 18 months. |
 | December | Review this plan: fill in the year's actual figures and give the next year dated tasks. |
 
-## Decisions this plan waits for
+## Decisions taken
 
-Work goes ahead on the default if there is no answer by the date.
+All four were taken by MG on 26-12-2026. None is open.
 
-| Decision | By | Default if there is no answer |
+| Question | Decision | Task |
 |---|---|---|
-| Do the corpus and dictionary-structure pages stay here (27.5)? | 31-03-2027 | They stay where they are, no new ones are added, and #304 moves to a corpus repository. |
-| Who labels the 400 rows, and who is the second annotator (27.8)? | 28-02-2027 | On 30 April the papers go ahead saying the labels were made by models and not checked by people. Claims about true error rates are removed. |
-| Will Cologne grant server access (27.10)? | 30-06-2027 | The task closes here. The observatory only reports the date of the public build. |
-| Who is the second operator (28.1)? | 31-12-2027 | An open call to existing contributors in January 2028. |
+| Who labels the 400-row error sample, and who is the second annotator? | Nobody. The papers say the labels were made by models and not checked by people, and claims about true error rates are removed. | 27.8 |
+| Do the corpus and dictionary-structure pages stay here? | Yes, but no new ones are added. | 27.5 |
+| How is Cologne server access handled? | One request. Without access by 30-06-2027 the task closes. | 27.10 |
+| Who is the second operator? | An open call to existing contributors in January 2028. | 28.1 |
 
 ## What could break the plan
 
@@ -179,7 +178,7 @@ Work goes ahead on the default if there is no answer by the date.
 | Agents produce more than people can review. | Unanswered issues rise two months running. | Pause new agent work until the count falls. |
 | The Cologne site moves or closes. | The public build is more than 12 months old, or the university gives notice. | Bring 28.3 forward and extend it to the published dictionary data. |
 | GitHub changes its limits or terms. | Two refreshes in a row fail on limits. | Refresh monthly, and work from the outside copy. |
-| No one volunteers to label. | No annotator named by 28-02-2027. | The default above. |
+| Reviewers do not accept labels made only by models. | A review asks for human validation. | Reopen the labelling decision. The 400-row sample stays frozen and ready to use. |
 
 ## Not in this plan
 
@@ -201,7 +200,7 @@ website visitors, and any ranking of individual contributors.
 | PR1 (due 31-01-2027) and E5 (due 15-04-2027), two dates for the same annual release | 27.7, one release, 15 April |
 | PR4, "where to help" page | Done: [`CONTRIBUTOR_ENTRY_PATH.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/CONTRIBUTOR_ENTRY_PATH.md) |
 | OT1, correction data checks stay green | Standing practice, `scripts/obs_t_regression.py` |
-| OT2, human validation samples | 27.8 |
+| OT2, human validation samples | Dropped on 26-12-2026; see "Decisions taken" and 27.8 |
 | OT3 and OT4, paper package and reviewer artefact | 27.9 and 27.15 |
 | Parking lot: reusable report package, comparison with other projects | 2030 |
 
