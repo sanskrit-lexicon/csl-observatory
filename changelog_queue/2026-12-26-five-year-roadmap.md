@@ -1,0 +1,2 @@
+- **docs(roadmap): five-year roadmap for 2027–2031**
+  [`docs/ROADMAP.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/ROADMAP.md) now covers 2027–2031, with a baseline table, dated tasks for 2027 and defaults for open decisions. The 2026–27 plan is in [`docs/archive/ROADMAP_2026_2027.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/archive/ROADMAP_2026_2027.md).

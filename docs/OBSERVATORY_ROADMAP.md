@@ -1,10 +1,11 @@
 # csl-observatory Implementation Roadmap
 
-_Created: 16-05-2026 · Last updated: 24-09-2026_
+_Created: 16-05-2026 · Last updated: 26-12-2026_
 
 > **Truth-pass 24-09-2026** (OxAlpha, GLM 5.3 Flash `opencode/z-ai/glm-5.3-flash`, [H5360](https://github.com/gasyoun/Uprava/blob/main/handoffs/archive/H5360-OxAlpha_csl-observatory_rm-verdict-observatory-roadmap_24.09.26.md)). **Verdict: REFRESH — the file stays alive, not archived.** Read end to end against repo state: Workstreams A/B/D/E tables are shipped or carried by standing scripts (A1/A2 closed by H1877 PR #132 and H1540; B1–B4, D1/D2/D5, E1–E3/E6 verified on disk); Workstream G is fully shipped (G1–G6 on 2026-07-03, H089–H092; G3 extended by H1477; G6 extension by H1478, PR #128). Live residue is exactly: one ungated agent item (A3 `consent` field — the only unminted prose work, so the verdict is refresh, not archive), five human gates (C1/A3 ORCID+consent fill · D3 Cologne credential · D4 Actions secrets/PAT · F2 annotation · G5 `/story` text-read), and three dated future triggers (E5 2027-04-15 · F2 2027-04-30 · F3 2027-06-15) — all rewritten as gated checkboxes in [What is left](#what-is-left-truth-pass-24-09-2026-h5360) below. E4 is already covered by the C3 page ([CONTRIBUTOR_ENTRY_PATH.md](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/CONTRIBUTOR_ENTRY_PATH.md)). Each human gate carries a dated GTD row in [Uprava/GTD_NEXT_ACTIONS.md](https://github.com/gasyoun/Uprava/blob/main/GTD_NEXT_ACTIONS.md); the item-by-item unminted-prose table lives in the H5360 PR body.
 
-Horizon: 2026-06 to 2027-06
+Horizon: 2026-06 to 2027-06. Goals and dates for 2027–2031 are in
+[`ROADMAP.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/ROADMAP.md), which wins if the two files disagree.
 Primary audience: maintainer. Secondary audiences, added later in the year:
 future contributors and paper/release reviewers.
 Phase-2 audience decision (MG, 2026-07-03): scholars first, some of whom may
@@ -137,10 +138,10 @@ action (each carries a dated row in
 - [x] A3 residual (ungated, agent): add a `consent` field to `data/contributors_map.json` and flag it in `scripts/contributor_identity.py` — the A3 acceptance names this gap and it is unminted as of 24-09-2026 (no live handoff carries it; verified 0 `consent` hits in map+script). ✅ 01-10-2026, [PR #241](https://github.com/sanskrit-lexicon/csl-observatory/pull/241): `consent` landed on all 15 non-bot entries of `scripts/contributors_map.json` (the per-person identity map the script and the A3 acceptance actually consume — the checkbox's `data/contributors_map.json` path is the login-alias twin with no per-person fields), `needs-consent` status + `consent` column flagged in `scripts/contributor_identity.py`, outputs regenerated. Values left empty by design — filling them is the C1/A3 human fill below.
 - [ ] C1/A3 fill (human:MG): register ORCIDs for the 7 named contributors, identify the 9 unknown logins, record consent values — tracked upstream as [issue #20](https://github.com/sanskrit-lexicon/csl-observatory/issues/20); Gasūns' ORCID already registered → GTD row 24-09-2026.
 - [ ] D3 rehearsal (human:MG): grant (or decline) Cologne production-server credential 'C2' for the live-server rehearsal ([REFRESH_SCRIPT_MODERNIZATION_PLAN.md](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/REFRESH_SCRIPT_MODERNIZATION_PLAN.md) steps 7–9); a decline closes D3 as "blockers documented" → GTD row 24-09-2026.
-- [ ] D4 hardening (human:MG): provision GitHub Actions secrets/PAT for `refresh-observatory.yml` (the scheduled-workflow credential hardening D4 names) → GTD row 24-09-2026.
+- [ ] D4 hardening (human:MG): provision GitHub Actions secrets/PAT for `refresh-observatory.yml` (the scheduled-workflow credential hardening D4 names) → GTD row 24-09-2026. **26-12-2026:** the weekly runs succeed, but their pull requests #345 and #346 have waited since 23-11-2026 with none of the required checks started; see task 27.1 in the five-year roadmap.
 - [ ] F2 samples (human:MG): gold/error validation samples annotated, scored, or explicitly deferred → GTD row, until 2027-04-30.
 - [ ] G5 text-read (human:MG): read the [`/story`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/story.md) page text — gate open since 03-07-2026 → GTD row 24-09-2026.
-- [ ] E5 release (until:2027-04-15): annual snapshot release — tag with generated reports, data snapshot, manifest, known caveats.
+- [ ] E5 release (until:2027-04-15; task 27.7 in the five-year roadmap, which absorbed the duplicate PR1): annual snapshot release — tag with generated reports, data snapshot, manifest, known caveats.
 - [ ] F3 artifact (until:2027-06-15): paper reviewer artifact — frozen corpus, reports, datasheet, license, reproduction instructions.
 
 Not carried forward: E4 (contributor guide page) — its deliverable already
