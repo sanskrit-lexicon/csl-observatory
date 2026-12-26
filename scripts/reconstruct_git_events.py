@@ -36,7 +36,7 @@ import unicodedata
 from collections import Counter
 from datetime import datetime, timezone
 
-from _common import git
+from _common import git, load_sanskrit_util
 
 sys.stdout.reconfigure(encoding='utf-8')
 sys.stderr.reconfigure(encoding='utf-8')
@@ -76,20 +76,20 @@ FIELDS = ['event_id', 'date', 'source_layer', 'dict', 'lcode', 'headword_iast',
           'corrector', 'corrector_name', 'latency_days', 'evidence_level']
 
 # --------------------------------------------------------------------- SLP1
-_SLP1 = {
-    'a': 'a', 'A': 'ā', 'i': 'i', 'I': 'ī', 'u': 'u', 'U': 'ū', 'f': 'ṛ', 'F': 'ṝ',
-    'x': 'ḷ', 'X': 'ḹ', 'e': 'e', 'E': 'ai', 'o': 'o', 'O': 'au', 'M': 'ṃ', 'H': 'ḥ',
-    '~': 'm̐', 'k': 'k', 'K': 'kh', 'g': 'g', 'G': 'gh', 'N': 'ṅ', 'c': 'c', 'C': 'ch',
-    'j': 'j', 'J': 'jh', 'Y': 'ñ', 'w': 'ṭ', 'W': 'ṭh', 'q': 'ḍ', 'Q': 'ḍh', 'R': 'ṇ',
-    't': 't', 'T': 'th', 'd': 'd', 'D': 'dh', 'n': 'n', 'p': 'p', 'P': 'ph', 'b': 'b',
-    'B': 'bh', 'm': 'm', 'y': 'y', 'r': 'r', 'l': 'l', 'v': 'v', 'S': 'ś', 'z': 'ṣ',
-    's': 's', 'h': 'h', 'L': 'ḻ', "'": '’', '˚': '°', '—': '-',
+# SLP1 -> IAST delegates to the shared `sanskrit-util` package (SHARED_CODE.md
+# §1-2) instead of a private alphabet table. The canonical `from_slp1` covers the
+# SLP1 letters; the extras below are corpus-side noise (Vedic accent markers,
+# editorial punctuation) that `_SLP1` used to strip or map before normalizing.
+SU = load_sanskrit_util()
+_SLP1_EXTRAS = {
+    '~': 'm̐', "'": '’', '˚': '°', '—': '-',
     '/': '', '\\': '', '^': '', '+': '', '|': '', '&': '',
 }
 
 
 def slp1_to_iast(tok):
-    return unicodedata.normalize('NFC', ''.join(_SLP1.get(c, c) for c in tok))
+    pre = ''.join(_SLP1_EXTRAS.get(c, c) for c in tok)
+    return unicodedata.normalize('NFC', SU.from_slp1(pre))
 
 
 _L_RE = re.compile(r'<L>(\S+?)<')

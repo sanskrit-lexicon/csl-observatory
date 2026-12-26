@@ -91,29 +91,9 @@ OUT_COLL = os.path.join(DATA, 'headword_key_collisions.csv')
 
 
 # --------------------------------------------------------------- shared package
-def _load_sanskrit_util():
-    """The canonical transliteration/normalization package (SHARED_CODE.md §1-2).
+from _common import load_sanskrit_util  # noqa: E402
 
-    Installed copy first; sibling-repo checkout as the fallback, matching the shim
-    pattern used by the other Python consumers (e.g. SanskritSpellCheck)."""
-    try:
-        import sanskrit_util
-        return sanskrit_util
-    except ImportError:
-        pass
-    import importlib.util
-    init = os.path.join(GH_ROOT, 'sanskrit-util', 'py', 'sanskrit_util', '__init__.py')
-    if not os.path.exists(init):
-        raise ImportError(
-            "shared 'sanskrit-util' package not found (neither importable nor at %s) — "
-            "restore the sibling repo or `pip install -e <path>/sanskrit-util/py`" % init)
-    spec = importlib.util.spec_from_file_location('sanskrit_util', init)
-    mod = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(mod)
-    return mod
-
-
-SU = _load_sanskrit_util()
+SU = load_sanskrit_util()
 
 
 # ------------------------------------------------------------------ key ladder
