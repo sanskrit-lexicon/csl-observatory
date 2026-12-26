@@ -19,6 +19,7 @@ on:
         type: string
   pull_request:
     paths:
+      - .github/actions/build-dictionaries/**
       - .github/workflows/reference-output.yml
       - data/reference_output/**
       - scripts/reference_output.py
@@ -58,68 +59,12 @@ jobs:
             echo "web=${WEB:-$(pin csl-websanlexicon)}"
           } >> "$GITHUB_OUTPUT"
 
-      # The build expects the three repositories side by side.
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: ./observatory/.github/actions/build-dictionaries
         with:
-          repository: sanskrit-lexicon/csl-orig
-          ref: ${{ steps.src.outputs.orig }}
-          path: build/csl-orig
-          persist-credentials: false
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with:
-          repository: sanskrit-lexicon/csl-pywork
-          ref: ${{ steps.src.outputs.pywork }}
-          path: build/csl-pywork
-          persist-credentials: false
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with:
-          repository: sanskrit-lexicon/csl-websanlexicon
-          ref: ${{ steps.src.outputs.web }}
-          path: build/csl-websanlexicon
-          persist-credentials: false
-
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
-        with:
-          python-version: '3.10' # the version csl-orig's own build uses
-
-      - name: Install build tools
-        run: |
-          pip install mako
-          sudo apt-get update -q && sudo apt-get install -yq libxml2-utils
-          php --version
-          php -m | grep -i sqlite
-
-      # Every dictionary in csl-orig, largest first, dealt out in turn. A new
-      # dictionary is therefore included without editing this file.
-      - name: Choose dictionaries
-        working-directory: build/csl-orig
-        env:
-          PART: ${{ matrix.part }}
-        run: |
-          set -euo pipefail
-          for d in v02/*/; do
-            c=$(basename "$d")
-            if [ -f "v02/$c/$c.txt" ]; then echo "$(stat -c %s "v02/$c/$c.txt") $c"; fi
-          done | sort -k1,1nr -k2 > "$RUNNER_TEMP/all.txt"
-          awk -v p="$PART" '(NR - 1) % 6 == p { print $2 }' "$RUNNER_TEMP/all.txt" > "$RUNNER_TEMP/mine.txt"
-          wc -l < "$RUNNER_TEMP/all.txt" > "$RUNNER_TEMP/count.txt"
-          cat "$RUNNER_TEMP/mine.txt"
-
-      - name: Build
-        working-directory: build/csl-orig
-        run: xargs bash scripts/check_generate_dict.sh --all < "$RUNNER_TEMP/mine.txt"
-
-      - name: Record
-        run: |
-          set -euo pipefail
-          sources=()
-          for r in csl-orig csl-pywork csl-websanlexicon; do
-            sources+=("$r=$(git -C "build/$r" rev-parse HEAD)")
-          done
-          mapfile -t dicts < "$RUNNER_TEMP/mine.txt"
-          python observatory/scripts/reference_output.py snapshot --build build \
-            --out recording --dict "${dicts[@]}" --source "${sources[@]}"
-          cp "$RUNNER_TEMP/count.txt" recording/
+          csl-orig: ${{ steps.src.outputs.orig }}
+          csl-pywork: ${{ steps.src.outputs.pywork }}
+          csl-websanlexicon: ${{ steps.src.outputs.web }}
+          part: ${{ matrix.part }}
 
       # Prove that the comparison fires: change one word in one real dictionary.
       - name: Negative control

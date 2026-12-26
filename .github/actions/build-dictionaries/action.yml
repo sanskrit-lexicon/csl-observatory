@@ -1,0 +1,89 @@
+name: Build dictionaries
+description: >
+  Builds one sixth of the dictionaries with the Cologne build and records the result
+  in recording/. The caller must check out this repository to observatory/ first.
+  The built dictionaries are in build/<code>, their codes in $RUNNER_TEMP/mine.txt.
+
+inputs:
+  csl-orig:
+    description: csl-orig branch or commit
+    required: true
+  csl-pywork:
+    description: csl-pywork branch or commit
+    required: true
+  csl-websanlexicon:
+    description: csl-websanlexicon branch or commit
+    required: true
+  part:
+    description: which sixth to build, 0 to 5
+    required: true
+
+runs:
+  using: composite
+  steps:
+    # The build expects the three repositories side by side.
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      with:
+        repository: sanskrit-lexicon/csl-orig
+        ref: ${{ inputs.csl-orig }}
+        path: build/csl-orig
+        persist-credentials: false
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      with:
+        repository: sanskrit-lexicon/csl-pywork
+        ref: ${{ inputs.csl-pywork }}
+        path: build/csl-pywork
+        persist-credentials: false
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      with:
+        repository: sanskrit-lexicon/csl-websanlexicon
+        ref: ${{ inputs.csl-websanlexicon }}
+        path: build/csl-websanlexicon
+        persist-credentials: false
+
+    - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+      with:
+        python-version: '3.10' # the version csl-orig's own build uses
+
+    - name: Install build tools
+      shell: bash
+      run: |
+        pip install mako
+        sudo apt-get update -q && sudo apt-get install -yq libxml2-utils
+        php --version
+        php -m | grep -i sqlite
+
+    # Every dictionary in csl-orig, largest first, dealt out in turn. A new
+    # dictionary is therefore included without editing this file.
+    - name: Choose dictionaries
+      working-directory: build/csl-orig
+      env:
+        PART: ${{ inputs.part }}
+      shell: bash
+      run: |
+        set -euo pipefail
+        for d in v02/*/; do
+          c=$(basename "$d")
+          if [ -f "v02/$c/$c.txt" ]; then echo "$(stat -c %s "v02/$c/$c.txt") $c"; fi
+        done | sort -k1,1nr -k2 > "$RUNNER_TEMP/all.txt"
+        awk -v p="$PART" '(NR - 1) % 6 == p { print $2 }' "$RUNNER_TEMP/all.txt" > "$RUNNER_TEMP/mine.txt"
+        wc -l < "$RUNNER_TEMP/all.txt" > "$RUNNER_TEMP/count.txt"
+        cat "$RUNNER_TEMP/mine.txt"
+
+    - name: Build
+      working-directory: build/csl-orig
+      shell: bash
+      run: xargs bash scripts/check_generate_dict.sh --all < "$RUNNER_TEMP/mine.txt"
+
+    - name: Record
+      shell: bash
+      run: |
+        set -euo pipefail
+        sources=()
+        for r in csl-orig csl-pywork csl-websanlexicon; do
+          sources+=("$r=$(git -C "build/$r" rev-parse HEAD)")
+        done
+        mapfile -t dicts < "$RUNNER_TEMP/mine.txt"
+        python observatory/scripts/reference_output.py snapshot --build build \
+          --out recording --dict "${dicts[@]}" --source "${sources[@]}"
+        cp "$RUNNER_TEMP/count.txt" recording/
