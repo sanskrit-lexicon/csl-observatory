@@ -1,6 +1,6 @@
 # Pending maintainer actions
 
-_Created: 02-07-2026 · Last updated: 09-07-2026_
+_Created: 02-07-2026 · Last updated: 26-12-2026_
 
 A short, shared worklist of open items across the Sanskrit Lexicon repos that
 need a maintainer's review, merge, deploy, or decision. It is the merge/deploy
@@ -8,7 +8,8 @@ counterpart to [`CROSS_REPO_DECISIONS.md`](https://github.com/sanskrit-lexicon/c
 (scholarly/credential decisions) and the [`MAINTAINER_REVIEW_CHECKLIST.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/MAINTAINER_REVIEW_CHECKLIST.md).
 
 States were re-verified live on 2026-07-09; merged/closed items are dropped as
-they land. Nothing here is urgent-by-default — it is a convenience view so
+they land. The site-regeneration row was added on 2026-12-26; the other rows were
+not re-checked then. Nothing here is urgent-by-default — it is a convenience view so
 nothing slips, not a queue anyone is blocked on.
 
 ## Open PRs awaiting review / merge
@@ -28,6 +29,7 @@ _Dropped since 03-07: [csl-devanagari #45](https://github.com/sanskrit-lexicon/c
 
 | Action | Where | Effect |
 |---|---|---|
+| **Dhaval (@drdhaval2785): regenerate the dictionary sites.** Where checked on 25-12-2026 they were still the 13-10-2026 build. Pull `csl-websanlexicon` first (must include `18f3e5c`), test PWG, then run `sh redo_cologne_all.sh`; steps and rollback are in [section 1a of the deploy request](https://github.com/sanskrit-lexicon/csl-apidev/blob/main/doc/DEPLOY_REQUEST_JIM_REFACTOR_AND_VIDYUT.md) | [csl-websanlexicon](https://github.com/sanskrit-lexicon/csl-websanlexicon) | fixes merged since October reach users ([details](https://github.com/sanskrit-lexicon/csl-websanlexicon/blob/main/reports/LIVE_DEPLOY_GAP_2026-12-25.md)) |
 | Deploy images to `web/images/` on the server — the code path is already correct in `basicdisplay.php` | [csl-apidev #10](https://github.com/sanskrit-lexicon/csl-apidev/issues/10) | `<pic>` element display |
 | Trigger [`csl-pywork/v02/redo_xampp_selective.sh`](https://github.com/sanskrit-lexicon/csl-pywork/blob/main/v02/redo_xampp_selective.sh) (server cron; can be run manually) — merged csl-orig fixes then propagate to Stardict / JSON / homepage | [csl-pywork](https://github.com/sanskrit-lexicon/csl-pywork) | public-artefact + tracking refresh |
 | If `AllowOverride` is off under `/scans`: add the static-asset `Cache-Control`/`mod_expires` block to httpd.conf instead of the queued template `.htaccess` — the biggest measured page-speed win (audit D1) | [PERFORMANCE_AUDIT_2026-07.md](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/PERFORMANCE_AUDIT_2026-07.md) | repeat visits stop revalidating every asset at a full RTT |
