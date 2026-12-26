@@ -7,6 +7,8 @@ _Created: 30-05-2026 · Last updated: 26-12-2026_
 [`archive/ROADMAP_2026_2027.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/archive/ROADMAP_2026_2027.md).
 **Task-level detail:** [`OBSERVATORY_ROADMAP.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/OBSERVATORY_ROADMAP.md)
 holds the workstream tables for the observatory's own scripts and pages.
+**Dictionary code and publishing:** [`ROADMAP_CODE_REDESIGN_2027.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/ROADMAP_CODE_REDESIGN_2027.md),
+a separate proposal that has not been approved.
 
 ## Where we want to be at the end of 2031
 
