@@ -32,6 +32,10 @@ def work(tmp_path: Path) -> Path:
     web = tmp_path / "build" / "xyz" / "web" / "webtc"
     web.mkdir(parents=True)
     (web / "getword.php").write_text("<?php", encoding="utf-8")
+    downloads = tmp_path / "build" / "xyz" / "downloads"
+    downloads.mkdir()
+    for name in ("xyzxml.zip", "redo_xml.sh"):
+        (downloads / name).write_text(name, encoding="utf-8")
     pywork = tmp_path / "build" / "xyz" / "pywork"
     pywork.mkdir()
     for name in ("xyz.xml", "xyzhw.txt", "make_xml.py"):
@@ -61,7 +65,8 @@ def test_archive_is_repeatable_and_holds_only_what_the_site_needs(work: Path) ->
     first = work / "package" / "xyz.tar.gz"
     assert first.read_bytes() == (work / "again" / "xyz.tar.gz").read_bytes()
     with tarfile.open(first) as tar:
-        assert tar.getnames() == ["xyz/pywork/xyz.xml", "xyz/pywork/xyzhw.txt", "xyz/web/webtc/getword.php"]
+        assert tar.getnames() == [
+            "xyz/downloads/xyzxml.zip", "xyz/pywork/xyz.xml", "xyz/pywork/xyzhw.txt", "xyz/web/webtc/getword.php"]
 
 
 def test_contents_and_checksums(work: Path) -> None:

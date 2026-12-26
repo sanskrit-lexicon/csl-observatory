@@ -6,7 +6,7 @@ _Dr. Mārcis Gasūns_
 
 ## Purpose
 
-Explains what a weekly dictionary package holds, how to get one, and what to do when it is stopped.
+Explains what a weekly dictionary package holds, how to get and install one, and what to do when it is stopped.
 
 ## Audience
 
@@ -14,8 +14,8 @@ Explains what a weekly dictionary package holds, how to get one, and what to do 
 
 ## Provenance
 
-Items 1.5 and 1.6 of the code redesign roadmap for 2027. Written with Claude Opus 5.6 (`claude-opus-5-6`) on 26-12-2026.
+Items 1.5 to 1.8 of the code redesign roadmap for 2027. Written with Claude Opus 5.6 (`claude-opus-5-6`) on 26-12-2026.
 
 ## Upkeep
 
-Update the download section when a permanent public place for packages is chosen.
+Update the download section when a permanent public place for packages is chosen, and the installation section after the first rehearsal on the real server.

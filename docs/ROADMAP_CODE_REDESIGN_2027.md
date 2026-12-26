@@ -69,10 +69,10 @@ The dates are latest dates. Writing the code is not what sets the pace. Server a
 | 1.2 | Settle who has server access and record the server's PHP version, folders, scheduled jobs and backups | Two named people can publish. If this is not settled by 31-01-2027, decision A in section 7 applies |
 | 1.3 | **Done on 26-12-2026.** Save a [reference output](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/REFERENCE_OUTPUT.md) for all 45 dictionaries: XML, database contents and a fixed sample of rendered entries | An unchanged rebuild shows zero differences, and a deliberate error is caught |
 | 1.4 | **Done on 26-12-2026.** Create the [single dictionary list](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/DICTIONARY_LIST.md) and check the existing lists against it | The check fails when any list disagrees |
-| 1.5 | Turn the weekly rebuild into a numbered release with checksums and source versions | Two releases in a row are produced without manual steps |
-| 1.6 | Compare record numbers with the previous release | Any lost `<L>` number stops the release until it is listed as retired |
-| 1.7 | Write the server script: download, check, switch, undo | An undo has been rehearsed on the real server |
-| 1.8 | Repair the stale csl-homepage data file by generating it during the release | The csl-homepage check is green |
+| 1.5 | **Built on 26-12-2026, two weekly runs still to come.** Turn the weekly rebuild into a [numbered release](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/DICTIONARY_PACKAGE.md) with checksums and source versions | Two releases in a row are produced without manual steps |
+| 1.6 | **Done on 26-12-2026.** Compare record numbers with the previous release | Any lost `<L>` number stops the release until it is listed as retired |
+| 1.7 | **Written on 26-12-2026, not yet rehearsed on the real server.** Write the [server script](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/DICTIONARY_PACKAGE.md#install-a-package-on-the-server): download, check, switch, undo | An undo has been rehearsed on the real server |
+| 1.8 | **Each package now holds fresh data; csl-homepage does not use it yet.** Repair the stale csl-homepage data file by generating it during the release | The csl-homepage check is green |
 
 **Exit test:** a merged change is live within 7 days, twice in a row, and the second person did one of the two.
 

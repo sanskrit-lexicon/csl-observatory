@@ -2,7 +2,7 @@
 
 _Created: 26-12-2026 · Last updated: 26-12-2026_
 
-These are items 1.5 and 1.6 of the [code redesign roadmap](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/ROADMAP_CODE_REDESIGN_2027.md).
+These are items 1.5 to 1.8 of the [code redesign roadmap](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/ROADMAP_CODE_REDESIGN_2027.md).
 
 Every Monday a [workflow](https://github.com/sanskrit-lexicon/csl-observatory/actions/workflows/dictionary-package.yml) builds all dictionaries from the current Cologne repositories. It keeps the result as one numbered package, such as `2026-12-28.7`: the date, then the number of the run. It only reads the other repositories and changes nothing on the server.
 
@@ -10,13 +10,13 @@ Every Monday a [workflow](https://github.com/sanskrit-lexicon/csl-observatory/ac
 
 | File | Content |
 |---|---|
-| `<code>.tar.gz` | One dictionary: its web folder with the databases, its XML and its headword file |
+| `<code>.tar.gz` | One dictionary: its web folder with the databases, the files of its download page, its XML and its headword file |
 | `<code>.records.gz` | Every record: number, headword and checksum |
 | `package.json` | Version, previous version, the exact commit of each source repository, and for each dictionary its [list entry](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/DICTIONARY_LIST.md), record count, size and checksum |
 | `homepage_dict_updates.json` | The "latest corrections" data of the homepage, made by the homepage's own script |
 | `SHA256SUMS` | Checksums of all files. Check them with `sha256sum --check SHA256SUMS` |
 
-Scanned pages and the files for the download page are not included.
+Scanned pages are not included.
 
 ## Download a package
 
@@ -27,6 +27,29 @@ gh run download <run number> -R sanskrit-lexicon/csl-observatory -n dictionaries
 ```
 
 GitHub keeps a package for 90 days and asks for a login. A permanent public place has not been chosen. Do not publish packages as releases of this repository: each release here creates a permanent DOI at Zenodo.
+
+## Install a package on the server
+
+The script [`server_package.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/server_package.py) needs only Python 3.6 or later. It has been rehearsed on copies, **not yet on the real server**.
+
+```sh
+python3 server_package.py plan    --package <folder> --scans <folder with MWScan, PWGScan, ...> --store <undo folder>
+python3 server_package.py install --package <folder> --scans <...> --store <...>
+python3 server_package.py undo    --scans <...> --store <...>
+```
+
+1. `plan` checks the package and prints what would change. It writes nothing. Read its list of kept files the first time.
+2. `install` unpacks everything beside the site first. Then it switches all dictionaries by renaming folders, which takes about a second. If switching fails, it puts the old site back.
+3. `undo` puts back what the last installation replaced. It also repairs an installation that was interrupted.
+
+Good to know:
+
+- Only `web` and `downloads` of each dictionary are replaced. `orig` and `pywork` stay as they are.
+- Files that came from no package, such as scanned pages and bookmarks, are kept.
+- The undo folder must be on the same disk as the site, and outside the public folders.
+- `--dict mw pwg` installs only these dictionaries. That is a good first try.
+- PD is not in the package, so its folder is not touched.
+- `homepage_dict_updates.json` is not installed by the script. It belongs in the homepage folder.
 
 ## When a package is stopped
 

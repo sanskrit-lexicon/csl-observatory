@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Pack a finished dictionary build into one numbered, checkable package.
 
-    pack    one archive per dictionary: the web folder, the XML and the headword file
+    pack    one archive per dictionary: web folder, download files, XML and headwords
     finish  check the package and write its contents list and checksums
 
 `finish` stops with exit code 1 when
@@ -37,9 +37,11 @@ def sha256(path: Path) -> str:
 def pack_one(code: str, build: Path, out: Path) -> None:
     base = build / code
     files = [base / "pywork" / f"{code}.xml", base / "pywork" / f"{code}hw.txt"]
-    files += [p for p in (base / "web").rglob("*") if p.is_file()]
-    if len(files) < 3:
-        raise ValueError(f"{code}: no web folder was built")
+    web = [p for p in (base / "web").rglob("*") if p.is_file()]
+    downloads = list((base / "downloads").glob("*.zip"))
+    if not web or not downloads:
+        raise ValueError(f"{code}: the web folder or the download files were not built")
+    files += web + downloads
     # Fixed times, owners and order: the same build gives the same bytes.
     with (out / f"{code}.tar.gz").open("wb") as raw, gzip.GzipFile("", "wb", 6, raw, mtime=0) as gz, \
             tarfile.open(fileobj=gz, mode="w", format=tarfile.PAX_FORMAT) as tar:
