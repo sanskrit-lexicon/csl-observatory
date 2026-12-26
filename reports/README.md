@@ -1,4 +1,4 @@
-_Created: 05-06-2026 · Last updated: 25-12-2026_
+_Created: 05-06-2026 · Last updated: 26-12-2026_
 
 # Observatory reports
 
@@ -42,6 +42,7 @@ page.
 | [`citation_sweep.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/citation_sweep.md) | `citation_sweep.py` | [External Reach](https://sanskrit-lexicon.github.io/csl-observatory/reach) | The G6 citation extension: a systematic OpenAlex sweep replaces Tier 4's five hand-picked citations with a documented **lower bound** — 36 works demonstrably naming/citing the *digital* resource, with a separately-fenced 228-work print-dictionary envelope and four stated recall bounds |
 | [`agent_lane.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/agent_lane.md) | `agent_lane.py` (snapshot: `build_pulls_snapshot.py`) | — | The regime change, measured (H7123): 1,481 org PRs — 36 in 2014–2025, 1,445 in 2026 — split human 129 / agent 1,144 / bot 208 by a marker rule with 0.0% measured misclassification on a hand-checked 30-PR sample; agent PRs merge at 93.9% (median 0.06 h) with a 0.7% follow-up-defect rate; 19/30 sampled PRs carry zero reviews — no peer-review step exists |
 | [`org_reference_graph.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/org_reference_graph.md) | `org_reference_graph.py` | [Network](https://sanskrit-lexicon.github.io/csl-observatory/network) | Cross-repo `org/repo#N` and URL reference graph (Part 4.5, `csl-obs/org-reference-graph@1.0.0`): 1,536 nodes, 989 directed edges across 47 connected repos and 13 bridge repos (`csl-orig` → `csl-corrections` 297, `PWG` 103, `MWS` 101); `<ls>` tags explicitly excluded |
+| [`obs_t_translit_sanskrit_util_audit_2026-12-26.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/obs_t_translit_sanskrit_util_audit_2026-12-26.md) | manual parity audit (H9383) | — | `obs_t_translit_check.py` holds no table of its own; its SLP1→IAST converter now delegates to `sanskrit_util.from_slp1` (0 diffs over 4,000 csl-orig `<k1>` tokens), while Devanagari (10/843 cfr tokens diverge on danda/avagraha/digits/nukta/candrabindu) and HK (no canonical scheme) stay local |
 
 ## OBS-T — error typology (language-resource track, Phases 1–8)
 

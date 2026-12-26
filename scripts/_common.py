@@ -22,6 +22,11 @@ The shared subprocess contract (H7356-class):
                      5xx/timeout/EOF retry exponentially, a 404 fails now,
                      returns stdout-or-None
 
+Shared package loader (not a subprocess helper):
+- load_sanskrit_util() — the canonical org `sanskrit-util` package
+                     (SHARED_CODE.md §1-2): installed copy first, sibling
+                     checkout as fallback
+
 Known LOCAL exceptions (semantics deliberately not shared): the sandbox
 test-harness runner in obs_t_gold_roundtrip_check.py, the stdout-only
 git/git_ok pair in pre_push_stale_base_check.py (hot gate, own contract), and
@@ -181,6 +186,29 @@ def gh_api_harvest(args: list, retries: int = 3, backoff: float = 2.0,
         print(f"  … retrying in {wait:.1f}s (attempt {attempt+2}/{retries})", file=sys.stderr)
         time.sleep(wait)
         attempt += 1
+
+
+def load_sanskrit_util():
+    """The canonical org transliteration/normalization package (SHARED_CODE.md §1-2).
+
+    Installed copy first; sibling-repo checkout as the fallback, matching the shim
+    pattern used by the other Python consumers (e.g. SanskritSpellCheck).
+    """
+    try:
+        import sanskrit_util
+        return sanskrit_util
+    except ImportError:
+        pass
+    import importlib.util
+    init = github_root() / 'sanskrit-util' / 'py' / 'sanskrit_util' / '__init__.py'
+    if not init.exists():
+        raise ImportError(
+            "shared 'sanskrit-util' package not found (neither importable nor at %s) — "
+            "restore the sibling repo or `pip install -e <path>/sanskrit-util/py`" % init)
+    spec = importlib.util.spec_from_file_location('sanskrit_util', init)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
 
 
 def force_utf8_stdio() -> None:
