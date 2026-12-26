@@ -1,0 +1,193 @@
+name: Dictionary package
+
+# Every week: builds all dictionaries from the current Cologne repositories,
+# checks that no record number was lost, and keeps one numbered package.
+# Reads the Cologne repositories only. See docs/DICTIONARY_PACKAGE.md.
+
+on:
+  schedule:
+    - cron: '40 5 * * 1'
+  workflow_dispatch:
+    inputs:
+      first:
+        description: There is no previous package to compare with
+        type: boolean
+        default: false
+  pull_request:
+    paths:
+      - .github/actions/build-dictionaries/**
+      - .github/workflows/dictionary-package.yml
+      - data/retired_records.json
+      - scripts/dictionary_package.py
+
+permissions:
+  contents: read
+  actions: read # to download the previous package
+
+concurrency:
+  group: dictionary-package-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  # All parts must use the same commits, so they are chosen once.
+  versions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      orig: ${{ steps.src.outputs.csl-orig }}
+      pywork: ${{ steps.src.outputs.csl-pywork }}
+      web: ${{ steps.src.outputs.csl-websanlexicon }}
+      homepage: ${{ steps.src.outputs.csl-homepage }}
+      version: ${{ steps.src.outputs.version }}
+      previous: ${{ steps.previous.outputs.run }}
+    steps:
+      - name: Choose source versions
+        id: src
+        run: |
+          set -euo pipefail
+          for r in csl-orig csl-pywork csl-websanlexicon csl-homepage; do
+            sha=$(git ls-remote --exit-code "https://github.com/sanskrit-lexicon/$r" HEAD | cut -f1)
+            echo "$r=$sha" | tee -a "$GITHUB_OUTPUT"
+          done
+          echo "version=$(date -u +%F).$GITHUB_RUN_NUMBER" | tee -a "$GITHUB_OUTPUT"
+
+      # A missing previous package must never pass for "nothing was lost".
+      - name: Find the previous package
+        id: previous
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MAY_BE_FIRST: ${{ inputs.first || github.event_name == 'pull_request' }}
+        run: |
+          set -euo pipefail
+          run=$(gh run list -R "$GITHUB_REPOSITORY" --workflow dictionary-package.yml --branch main \
+            --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty' || true)
+          if [ -z "$run" ] && [ "$MAY_BE_FIRST" != true ]; then
+            echo "::error::no previous package was found. If there is none, start this by hand with 'first'"
+            exit 1
+          fi
+          echo "run=$run" | tee -a "$GITHUB_OUTPUT"
+
+  build:
+    needs: versions
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          path: observatory
+          persist-credentials: false
+      - uses: ./observatory/.github/actions/build-dictionaries
+        with:
+          csl-orig: ${{ needs.versions.outputs.orig }}
+          csl-pywork: ${{ needs.versions.outputs.pywork }}
+          csl-websanlexicon: ${{ needs.versions.outputs.web }}
+          part: ${{ matrix.part }}
+      - name: Pack
+        run: |
+          set -euo pipefail
+          mapfile -t dicts < "$RUNNER_TEMP/mine.txt"
+          python observatory/scripts/dictionary_package.py pack --build build --out recording/package --dict "${dicts[@]}"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: part-${{ matrix.part }}
+          path: recording/
+          retention-days: 1
+          compression-level: 0
+
+  package:
+    needs: [versions, build]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      VERSION: ${{ needs.versions.outputs.version }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          pattern: part-*
+          path: parts
+
+      - name: Join the parts
+        run: |
+          set -euo pipefail
+          python scripts/reference_output.py merge --out records parts/part-*
+          mkdir package
+          mv parts/part-*/package/*.tar.gz package/
+
+      - name: Download the previous record lists
+        if: needs.versions.outputs.previous != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ needs.versions.outputs.previous }}
+        run: gh run download "$RUN" -R "$GITHUB_REPOSITORY" -n package-index -D previous
+
+      # The homepage shows the latest corrections. Its own script makes the data.
+      - name: Make the homepage data
+        env:
+          ORIG: ${{ needs.versions.outputs.orig }}
+          HOMEPAGE: ${{ needs.versions.outputs.homepage }}
+        run: |
+          set -euo pipefail
+          git init -q homepage
+          git -C homepage fetch -q --depth 1 https://github.com/sanskrit-lexicon/csl-homepage "$HOMEPAGE"
+          git -C homepage checkout -q FETCH_HEAD
+          git clone -q --no-checkout --filter=blob:none --shallow-since="6 months ago" \
+            https://github.com/sanskrit-lexicon/csl-orig orig
+          git -C orig update-ref --no-deref HEAD "$ORIG"
+          python homepage/scripts/build_dict_updates.py --orig orig --output "$PWD/package/homepage_dict_updates.json"
+
+      - name: Check and finish
+        env:
+          HOMEPAGE: ${{ needs.versions.outputs.homepage }}
+        run: |
+          set +e -o pipefail
+          previous=()
+          if [ -d previous ]; then previous=(--previous previous); fi
+          python scripts/dictionary_package.py finish --version "$VERSION" --package package --records records \
+            --source "csl-homepage=$HOMEPAGE" "${previous[@]}" | tee result.txt
+          status=$?
+          { echo '```'; tail -60 result.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          exit "$status"
+
+      # Prove on the real data that one lost record stops a package.
+      - name: Negative control
+        run: |
+          set -uo pipefail
+          mkdir index
+          cp package/package.json package/SHA256SUMS package/*.records.gz index/
+          cp -r records lost
+          zcat records/mw.records.gz | sed 1000d | gzip > lost/mw.records.gz
+          cp -r package lost-package
+          status=0
+          python scripts/dictionary_package.py finish --version control --package lost-package --records lost \
+            --previous index > control.txt || status=$?
+          cat control.txt
+          if [ "$status" -ne 1 ] || ! grep -q '^STOP  mw: 1 record numbers' control.txt; then
+            echo "::error::a lost record was not caught"
+            exit 1
+          fi
+
+      - name: Check the checksums
+        run: cd package && sha256sum --check --quiet SHA256SUMS && du -sh .
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: dictionaries-${{ needs.versions.outputs.version }}
+          path: package/
+          retention-days: 90
+          compression-level: 0
+      # Small part of the package that the next one is compared with.
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: package-index
+          path: index/
+          retention-days: 90

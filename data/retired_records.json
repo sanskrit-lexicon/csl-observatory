@@ -1,0 +1,4 @@
+{
+ "about": "Record numbers that were removed on purpose, as {dictionary: {number: reason}}. See docs/DICTIONARY_PACKAGE.md.",
+ "retired": {}
+}
