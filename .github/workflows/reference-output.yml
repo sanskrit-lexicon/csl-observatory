@@ -135,6 +135,37 @@ jobs:
             exit 1
           fi
 
+      # Only hashes are committed. When they differ, build the accepted versions of
+      # the same dictionaries too, so that the changed records can be named.
+      - name: Rebuild the accepted versions of dictionaries that differ
+        run: |
+          set -euo pipefail
+          accepted=observatory/data/reference_output/summary.json
+          mkdir -p accepted recording/old build-old
+          [ -f "$accepted" ] || exit 0
+          cp "$accepted" accepted/summary.json
+          mapfile -t dicts < "$RUNNER_TEMP/mine.txt"
+          python observatory/scripts/reference_output.py compare accepted recording --dict "${dicts[@]}" > part.txt || true
+          cat part.txt
+          sources=()
+          for r in csl-orig csl-pywork csl-websanlexicon; do
+            sha=$(jq -er --arg r "$r" '.sources[$r]' "$accepted")
+            sources+=("$r=$sha")
+          done
+          changed=()
+          for d in $(awk '$1 == "DIFFERENT" { sub(":", "", $2); print $2 }' part.txt | sort -u); do
+            if jq -e --arg d "$d" '.dictionaries[$d]' "$accepted" > /dev/null; then changed+=("$d"); fi
+          done
+          if [ "${#changed[@]}" -eq 0 ]; then exit 0; fi
+          for s in "${sources[@]}"; do
+            git init -q "build-old/${s%%=*}"
+            git -C "build-old/${s%%=*}" fetch -q --depth 1 "https://github.com/sanskrit-lexicon/${s%%=*}" "${s#*=}"
+            git -C "build-old/${s%%=*}" checkout -q FETCH_HEAD
+          done
+          (cd build-old/csl-orig && bash scripts/check_generate_dict.sh --all "${changed[@]}")
+          python observatory/scripts/reference_output.py snapshot --build build-old \
+            --out recording/old --dict "${changed[@]}" --source "${sources[@]}"
+
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: part-${{ matrix.part }}
@@ -170,19 +201,13 @@ jobs:
         with:
           name: reference-output
           path: new/
-          retention-days: 90
+          retention-days: 14
 
-      - name: Fetch the accepted recording
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Collect the accepted recording
         run: |
           set -euo pipefail
           mkdir -p old
-          if [ -f data/reference_output/recording.txt ]; then
-            gh release download "$(cat data/reference_output/recording.txt)" --pattern reference-output.tar --dir "$RUNNER_TEMP"
-            tar -xf "$RUNNER_TEMP/reference-output.tar" -C old
-          fi
-          # The committed summary is what was accepted. The release adds detail.
+          find parts -path '*/old/*.gz' -exec cp {} old/ \;
           cp data/reference_output/summary.json old/
 
       - name: Compare

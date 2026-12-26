@@ -31,8 +31,20 @@ The sample for each dictionary holds 100 entries chosen by hash, the 10 longest 
 Do this after an intended change, or to move to newer source versions.
 
 1. Update the versions in [`sources.json`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/data/reference_output/sources.json) in a pull request. The workflow runs and shows the differences.
-2. Download the `reference-output` artifact from that run, and copy its `summary.json` over [`summary.json`](https://github.com/sanskrit-lexicon/csl-observatory/tree/main/data/reference_output).
-3. Attach the whole artifact to a release named `reference-output-<date>`, and put that name in `recording.txt` in the same folder. Without it, the check still works but cannot name the changed records.
+2. Download the `reference-output` artifact from that run, and copy its `summary.json` over [`summary.json`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/data/reference_output/summary.json) in the same pull request. The next run must be green.
+
+Only hashes are stored. When a dictionary differs, the workflow also builds its accepted version, so it can name the changed records. Do not publish recordings as releases: every release of this repository is archived on Zenodo with a permanent DOI.
+
+## Known display errors
+
+The accepted recording contains these errors. The entries exist, but the page says "could not be displayed (malformed record data)". A fix will turn the comparison red once, and the new recording is then accepted.
+
+| Dictionary | Entries (SLP1) | Cause |
+|---|---|---|
+| PWG | `kim`, `vart`, perhaps more | In `basicadjust.php` (csl-websanlexicon), the step that removes `<hom>` from `<key2>` searches the whole entry. Long entries exceed PHP's limit for regular expressions, and the text is lost. Stopping the search at `<body>` gives the same result on all 123,366 PWG records. |
+| GRA | `A`, `Bf`, `Sri`, `mahAyia`, `mahAyya`, `pra`, `praBu`, `vfD` | The source has a correction inside a verse link: `{{{697,8->679,8\|\|…}}}`. `make_xml.py` (csl-pywork) pairs the wrong braces, so the link never closes. |
+
+The Grassmann list is complete for entries with corrections. For PWG, only a sample was rendered. The error seen on the live site for `kim` is in [PWG #224](https://github.com/sanskrit-lexicon/PWG/issues/224).
 
 ## Limits
 
