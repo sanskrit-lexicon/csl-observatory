@@ -65,7 +65,7 @@ The dates are latest dates. Writing the code is not what sets the pace. Server a
 
 | # | Work | Done when |
 |---|---|---|
-| 1.1 | Publish what is already merged, using the [prepared runbook](https://github.com/gasyoun/Uprava/blob/main/docs/COLOGNE_HOST_PULL_REGEN_RUNBOOK_23-12-2026.md). Needs a person with server access, about 30 minutes | PWG `kim` opens, and the four requests are closed |
+| 1.1 | Publish what is already merged, using the [prepared steps](https://github.com/sanskrit-lexicon/csl-apidev/blob/main/doc/DEPLOY_REQUEST_JIM_REFACTOR_AND_VIDYUT.md) (section 1a). Needs a person with server access, about 30 minutes | PWG `kim` opens, and the four requests are closed |
 | 1.2 | Settle who has server access and record the server's PHP version, folders, scheduled jobs and backups | Two named people can publish. If this is not settled by 31-01-2027, decision A in section 7 applies |
 | 1.3 | Save a reference output for all 45 dictionaries: XML, database contents and a fixed sample of rendered entries | An unchanged rebuild shows zero differences, and a deliberate error is caught |
 | 1.4 | Create the single dictionary list and check the existing lists against it | The check fails when any list disagrees |
@@ -161,7 +161,7 @@ Existing git history does not get smaller. Rewriting it would break every existi
 - Record numbers were compared between csl-orig on 25-12-2025 and 26-12-2026 for 22 dictionaries: 312 numbers now have a different headword, 136 are gone and 62,029 are new. The other 23 dictionaries were not compared.
 - Branch counts are pattern counts and therefore approximate.
 - The csl-homepage failure was read from its check log: `homepage_dict_updates.json is stale`.
-- The live site was not fully tested. After a few requests the server began refusing them, probably because of its request limit. The `kim` result comes from the runbook's test of 23-12-2026.
+- The live site was not fully tested. After a few requests the server began refusing them, probably because of its request limit. The `kim` result comes from a [test of 23-12-2026](https://github.com/sanskrit-lexicon/PWG/issues/224#issuecomment-7992690114).
 - The server's PHP version is unknown. Item 1.2 must settle it before Q3.
 - To repeat the copy counts on local clones, run [`code_duplication_census.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/code_duplication_census.py). It covers a different set of files, so totals will differ slightly.
 
