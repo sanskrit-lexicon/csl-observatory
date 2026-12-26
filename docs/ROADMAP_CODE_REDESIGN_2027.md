@@ -2,7 +2,7 @@
 
 _Created: 26-12-2026 · Last updated: 26-12-2026_
 
-**Status: proposal.** Nothing here has started. Changes to Cologne repositories also need the agreement of the people who maintain them. Every retirement, merge or archive of a repository needs its own decision.
+**Status: Q1 approved on 26-12-2026.** Later quarters are still a proposal. Changes to Cologne repositories also need the agreement of the people who maintain them. Every retirement, merge or archive of a repository needs its own decision.
 
 This page covers the code and the way it is published. The observatory's own data, papers and community work stay in the [five-year roadmap](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/ROADMAP.md). Security work on the web code stays in the [csl-websanlexicon roadmap](https://github.com/sanskrit-lexicon/csl-websanlexicon/blob/main/docs/ROADMAP_2026_2027.md).
 
@@ -26,7 +26,7 @@ Measured on 26-12-2026 unless another date is given. Section 9 explains the meth
 | 3 | No test compares output before and after a change | The [weekly rebuild](https://github.com/sanskrit-lexicon/csl-orig/blob/main/.github/workflows/validate-all-xml.yml) checks validity only | Large changes to the builder or the display are unsafe today |
 | 4 | The XML builder is one large template | [`make_xml.py`](https://github.com/sanskrit-lexicon/csl-pywork/blob/main/v02/makotemplates/pywork/make_xml.py): 1,413 lines and about 70 dictionary-specific branches. It is a template, so it cannot be imported, linted or unit-tested directly | A fix for one dictionary can break another without notice |
 | 5 | The display code exists twice | `basicadjust.php` (4,000 lines) and `basicdisplay.php` (1,065 lines) are kept identical in csl-websanlexicon and csl-apidev by a check. Five companion files have already diverged, by 65 to 330 lines each | Every display fix is made and published twice |
-| 6 | Citation links are written as program code | One function for MW links is 979 lines, and one for SCH is 784 | Adding a book means editing PHP |
+| 6 | Most citation links are written as program code | PWG and PW links moved to a [table](https://github.com/sanskrit-lexicon/csl-websanlexicon/blob/main/v02/makotemplates/web/webtc/link_targets.php) in November 2026. MW is still one 979-line function, and SCH one of 784 | For those dictionaries, adding a book means editing PHP |
 | 7 | The web code is copied for every dictionary | The generator writes about 45 PHP files into each of 45 dictionary folders, roughly 2,000 copies | A one-line fix needs a full regeneration on the server |
 | 8 | There is no single list of dictionaries | At least five separate lists: [csl-pywork](https://github.com/sanskrit-lexicon/csl-pywork/blob/main/v02/dictparms.py), [csl-websanlexicon](https://github.com/sanskrit-lexicon/csl-websanlexicon/blob/main/v02/dictparms.py), [csl-apidev](https://github.com/sanskrit-lexicon/csl-apidev/blob/main/dictinfo.php), [csl-homepage](https://github.com/sanskrit-lexicon/csl-homepage/blob/main/indexdirs.xml), [hwnorm2](https://github.com/sanskrit-lexicon/hwnorm2/blob/main/dictlist.txt) | Adding or renaming a dictionary means finding every list |
 | 9 | Generated files are stored in git | Six output repositories take about 4.4 GB, 55% of the organization's 8.1 GB. `cologne-stardict` alone is 2.8 GB | Slow clones and copies that go out of date |
@@ -42,7 +42,7 @@ Measured on 26-12-2026 unless another date is given. Section 9 explains the meth
 | XML builder | One template with branches | A normal Python package in csl-pywork, with one settings file per dictionary and named functions for the few real exceptions | It can be tested, and dictionaries stop affecting each other |
 | Display | Two copies of the PHP code | One PHP library that takes its inputs as arguments instead of reading global request data | One fix, one place |
 | Web pages | 45 generated folders | One application, based on csl-apidev, which already serves many dictionaries from one checkout. The old addresses keep working through small forwarding files | Removes about 2,000 generated copies |
-| Citation links | PHP functions | Tables: abbreviation, pattern, target address. Code remains only for cases a table cannot express | Editors can add a book without touching PHP |
+| Citation links | A table for PWG and PW, PHP functions for the rest | The same kind of table for every dictionary: abbreviation, pattern, target address. Code remains only for cases a table cannot express | Editors can add a book without touching PHP |
 | Dictionary list | Five or more lists | One file in csl-pywork. The others are generated from it or checked against it. The [manifest script in csl-sqlite](https://github.com/sanskrit-lexicon/csl-sqlite/blob/main/scripts/make_manifest.py) is a working start | One edit per new dictionary |
 | Generated data | Committed to git | Attached to releases, as csl-sqlite already does (54 files, 229 MB, on 20-12-2026) | Git stays small, and every file states which source version it came from |
 
@@ -67,7 +67,7 @@ The dates are latest dates. Writing the code is not what sets the pace. Server a
 |---|---|---|
 | 1.1 | Publish what is already merged, using the [prepared steps](https://github.com/sanskrit-lexicon/csl-apidev/blob/main/doc/DEPLOY_REQUEST_JIM_REFACTOR_AND_VIDYUT.md) (section 1a). Needs a person with server access, about 30 minutes | PWG `kim` opens, and the four requests are closed |
 | 1.2 | Settle who has server access and record the server's PHP version, folders, scheduled jobs and backups | Two named people can publish. If this is not settled by 31-01-2027, decision A in section 7 applies |
-| 1.3 | Save a reference output for all 45 dictionaries: XML, database contents and a fixed sample of rendered entries | An unchanged rebuild shows zero differences, and a deliberate error is caught |
+| 1.3 | Save a [reference output](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/REFERENCE_OUTPUT.md) for all 45 dictionaries: XML, database contents and a fixed sample of rendered entries | An unchanged rebuild shows zero differences, and a deliberate error is caught |
 | 1.4 | Create the single dictionary list and check the existing lists against it | The check fails when any list disagrees |
 | 1.5 | Turn the weekly rebuild into a numbered release with checksums and source versions | Two releases in a row are produced without manual steps |
 | 1.6 | Compare record numbers with the previous release | Any lost `<L>` number stops the release until it is listed as retired |
@@ -90,7 +90,7 @@ Item 1.2 depends on the same people as task 27.10 in the [five-year roadmap](htt
 ### Q3, July to September: one display engine
 
 1. Extract the PHP library from the two identical files. Then reconcile the five diverged ones.
-2. Move citation links into tables, starting with MW and SCH.
+2. Move the remaining citation links into tables, starting with MW and SCH.
 3. Make the single application answer the old addresses at a preview location.
 4. Compare old and new pages on the reference sample for every dictionary. Any intended visual change goes to the maintainers with before and after screenshots.
 
@@ -138,7 +138,7 @@ Existing git history does not get smaller. Rewriting it would break every existi
 - **Recommendation:** use releases, starting with csl-json, csl-lnum and csl-ldev, whose copies are already old. Decide `cologne-stardict` separately.
 
 **D. How much of this to approve now.** The 2027 portfolio guarantees no resources to these repositories.
-- **Recommendation:** approve Q1 only. It fixes the worst problem, and stopping afterwards would leave nothing half-built.
+- **Decided on 26-12-2026:** Q1 only. It fixes the worst problem, and stopping afterwards would leave nothing half-built.
 
 ## 8. What could go wrong
 

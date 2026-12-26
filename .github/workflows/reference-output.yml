@@ -1,0 +1,219 @@
+name: Reference output
+
+# Builds every dictionary from the versions in data/reference_output/sources.json
+# and compares the result with the accepted recording. Run it by hand with a
+# branch name to test a code change before it is merged.
+# Reads the Cologne repositories only. See docs/REFERENCE_OUTPUT.md.
+
+on:
+  workflow_dispatch:
+    inputs:
+      csl-pywork:
+        description: csl-pywork branch or commit (empty = pinned version)
+        type: string
+      csl-websanlexicon:
+        description: csl-websanlexicon branch or commit (empty = pinned version)
+        type: string
+      csl-orig:
+        description: csl-orig branch or commit (empty = pinned version)
+        type: string
+  pull_request:
+    paths:
+      - .github/workflows/reference-output.yml
+      - data/reference_output/**
+      - scripts/reference_output.py
+      - scripts/reference_render.php
+
+permissions:
+  contents: read
+
+concurrency:
+  group: reference-output-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          path: observatory
+
+      - name: Choose source versions
+        id: src
+        env:
+          ORIG: ${{ inputs.csl-orig }}
+          PYWORK: ${{ inputs.csl-pywork }}
+          WEB: ${{ inputs.csl-websanlexicon }}
+        run: |
+          pin() { jq -er --arg r "$1" '.[$r]' observatory/data/reference_output/sources.json; }
+          {
+            echo "orig=${ORIG:-$(pin csl-orig)}"
+            echo "pywork=${PYWORK:-$(pin csl-pywork)}"
+            echo "web=${WEB:-$(pin csl-websanlexicon)}"
+          } >> "$GITHUB_OUTPUT"
+
+      # The build expects the three repositories side by side.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          repository: sanskrit-lexicon/csl-orig
+          ref: ${{ steps.src.outputs.orig }}
+          path: build/csl-orig
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          repository: sanskrit-lexicon/csl-pywork
+          ref: ${{ steps.src.outputs.pywork }}
+          path: build/csl-pywork
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          repository: sanskrit-lexicon/csl-websanlexicon
+          ref: ${{ steps.src.outputs.web }}
+          path: build/csl-websanlexicon
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.10' # the version csl-orig's own build uses
+
+      - name: Install build tools
+        run: |
+          pip install mako
+          sudo apt-get update -q && sudo apt-get install -yq libxml2-utils
+          php --version
+          php -m | grep -i sqlite
+
+      # Every dictionary in csl-orig, largest first, dealt out in turn. A new
+      # dictionary is therefore included without editing this file.
+      - name: Choose dictionaries
+        working-directory: build/csl-orig
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          set -euo pipefail
+          for d in v02/*/; do
+            c=$(basename "$d")
+            if [ -f "v02/$c/$c.txt" ]; then echo "$(stat -c %s "v02/$c/$c.txt") $c"; fi
+          done | sort -k1,1nr -k2 > "$RUNNER_TEMP/all.txt"
+          awk -v p="$PART" '(NR - 1) % 6 == p { print $2 }' "$RUNNER_TEMP/all.txt" > "$RUNNER_TEMP/mine.txt"
+          wc -l < "$RUNNER_TEMP/all.txt" > "$RUNNER_TEMP/count.txt"
+          cat "$RUNNER_TEMP/mine.txt"
+
+      - name: Build
+        working-directory: build/csl-orig
+        run: xargs bash scripts/check_generate_dict.sh --all < "$RUNNER_TEMP/mine.txt"
+
+      - name: Record
+        run: |
+          set -euo pipefail
+          sources=()
+          for r in csl-orig csl-pywork csl-websanlexicon; do
+            sources+=("$r=$(git -C "build/$r" rev-parse HEAD)")
+          done
+          mapfile -t dicts < "$RUNNER_TEMP/mine.txt"
+          python observatory/scripts/reference_output.py snapshot --build build \
+            --out recording --dict "${dicts[@]}" --source "${sources[@]}"
+          cp "$RUNNER_TEMP/count.txt" recording/
+
+      # Prove that the comparison fires: change one word in one real dictionary.
+      - name: Negative control
+        run: |
+          set +e -uo pipefail
+          d=$(tail -1 "$RUNNER_TEMP/mine.txt")
+          sed -i '0,/<body>/s//<body>seeded error /' "build/$d/pywork/$d.xml"
+          python observatory/scripts/reference_output.py snapshot --build build --out seeded --dict "$d"
+          python observatory/scripts/reference_output.py compare recording seeded --dict "$d" | tee control.txt
+          status=${PIPESTATUS[0]}
+          if [ "$status" -ne 1 ] || ! grep -q "$d records: 1 changed" control.txt; then
+            echo "::error::the comparison did not catch a seeded error in $d"
+            exit 1
+          fi
+
+      # Only hashes are committed. When they differ, build the accepted versions of
+      # the same dictionaries too, so that the changed records can be named.
+      - name: Rebuild the accepted versions of dictionaries that differ
+        run: |
+          set -euo pipefail
+          accepted=observatory/data/reference_output/summary.json
+          mkdir -p accepted recording/old build-old
+          [ -f "$accepted" ] || exit 0
+          cp "$accepted" accepted/summary.json
+          mapfile -t dicts < "$RUNNER_TEMP/mine.txt"
+          python observatory/scripts/reference_output.py compare accepted recording --dict "${dicts[@]}" > part.txt || true
+          cat part.txt
+          sources=()
+          for r in csl-orig csl-pywork csl-websanlexicon; do
+            sha=$(jq -er --arg r "$r" '.sources[$r]' "$accepted")
+            sources+=("$r=$sha")
+          done
+          changed=()
+          for d in $(awk '$1 == "DIFFERENT" { sub(":", "", $2); print $2 }' part.txt | sort -u); do
+            if jq -e --arg d "$d" '.dictionaries[$d]' "$accepted" > /dev/null; then changed+=("$d"); fi
+          done
+          if [ "${#changed[@]}" -eq 0 ]; then exit 0; fi
+          for s in "${sources[@]}"; do
+            git init -q "build-old/${s%%=*}"
+            git -C "build-old/${s%%=*}" fetch -q --depth 1 "https://github.com/sanskrit-lexicon/${s%%=*}" "${s#*=}"
+            git -C "build-old/${s%%=*}" checkout -q FETCH_HEAD
+          done
+          (cd build-old/csl-orig && bash scripts/check_generate_dict.sh --all "${changed[@]}")
+          python observatory/scripts/reference_output.py snapshot --build build-old \
+            --out recording/old --dict "${changed[@]}" --source "${sources[@]}"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: part-${{ matrix.part }}
+          path: recording/
+          retention-days: 3
+
+  compare:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          pattern: part-*
+          path: parts
+
+      - name: Join the parts
+        run: |
+          set -euo pipefail
+          python scripts/reference_output.py merge --out new parts/part-*
+          want=$(cat parts/part-0/count.txt)
+          have=$(jq '.dictionaries | length' new/summary.json)
+          if [ "$want" != "$have" ]; then
+            echo "::error::csl-orig has $want dictionaries, but $have were recorded"
+            exit 1
+          fi
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: reference-output
+          path: new/
+          retention-days: 14
+
+      - name: Collect the accepted recording
+        run: |
+          set -euo pipefail
+          mkdir -p old
+          find parts -path '*/old/*.gz' -exec cp {} old/ \;
+          cp data/reference_output/summary.json old/
+
+      - name: Compare
+        run: |
+          set +e -o pipefail
+          python scripts/reference_output.py compare old new | tee result.txt
+          status=$?
+          { echo '```'; tail -60 result.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          exit "$status"
