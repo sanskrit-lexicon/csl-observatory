@@ -5,7 +5,7 @@
  *
  * Reads the generated tree and never writes to it. Each request line is
  * {"key": <slp1 headword>, "filter": <output encoding>, "accent": "yes"|"no"}.
- * Each result line adds "status" (ok | not_found | fatal) and "html".
+ * Each result line adds "status" (ok | not_found | error | fatal) and "html".
  * A fatal error is recorded and stops the process. The caller restarts it
  * after the failed request, so one bad entry cannot hide the rest.
  */
@@ -47,6 +47,8 @@ foreach ($lines as $line) {
         $word = new GetwordClass();
         $status = $word->status ? 'ok' : 'not_found';
         $html = $word->table1;
+        // The entry exists, but the display code could not show it.
+        if (strpos($html, "class='errmsg'") !== false) $status = 'error';
     } catch (Throwable $e) {
         $status = 'fatal';
         $html = get_class($e) . ': ' . $e->getMessage();

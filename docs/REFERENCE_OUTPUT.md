@@ -21,10 +21,10 @@ Red is not always a mistake. If the change was meant to alter the output, check 
 | XML | One hash for the file and one per record, with its `<L>` number and headword |
 | Headword file | One hash |
 | SQLite databases | Row count and content hash for each table |
-| Other web files | One hash per file |
+| Other web files | One hash per file, ignoring the build date in `download.html` |
 | Pages | The full HTML of a fixed sample, in Roman and in Devanagari |
 
-The sample for each dictionary holds 100 entries chosen by hash, the 10 longest entries, and up to two entries for every kind of markup in that dictionary. The PWG entry `kim` and the SKD entry `agniH` are always included because they have failed before.
+The sample for each dictionary holds 100 entries chosen by hash, the 10 longest entries, and up to two entries for every kind of markup in that dictionary. Entries that have failed before are always included, such as `kim` in PWG and `agniH` in SKD.
 
 ## Accept a new recording
 
@@ -41,5 +41,6 @@ Do this after an intended change, or to move to newer source versions.
 - Pages are produced through `GetwordClass`, the class behind `getword.php`. The list view, advanced search and mobile pages are compared as files only.
 - csl-apidev is not covered yet.
 - The download archives are not compared.
+- Compare recordings from the same kind of machine. A Windows checkout changes line endings, which adds blank lines to every page.
 
 _Dr. Mārcis Gasūns_

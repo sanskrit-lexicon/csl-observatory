@@ -20,6 +20,7 @@ class GetwordClass {
     $key = $_REQUEST['key'];
     if ($key === 'boom') { undefined_function(); }
     if ($key === 'dead') { exit(1); }
+    if ($key === 'soma') { $this->status = false; $this->table1 = "<p class='errmsg'>x</p>"; return; }
     $this->status = $key !== 'lost';
     $this->table1 = "<b>$key</b> {$_REQUEST['filter']}";
   }
@@ -74,9 +75,20 @@ def test_unchanged_build_is_identical(base: tuple[Path, Path], tmp_path: Path) -
     assert r.returncode == 0, r.stdout
 
 
+def test_the_build_date_is_ignored(base: tuple[Path, Path], tmp_path: Path) -> None:
+    build, _ = base
+    page = build / "xyz" / "web" / "webtc" / "download.html"
+    page.write_text("<p>Last modified: 12/26/2026</p>\n", encoding="utf-8")
+    a = record(build, tmp_path / "a")
+    page.write_text("<p>Last modified: 01/02/2027</p>\n", encoding="utf-8")
+    assert tool("compare", a, record(build, tmp_path / "b")).returncode == 0
+    page.write_text("<p>Last modified: 01/02/2027!</p>\n", encoding="utf-8")
+    assert tool("compare", a, record(build, tmp_path / "c")).returncode == 1
+
+
 def test_fatal_entries_are_recorded_and_do_not_hide_the_rest(base: tuple[Path, Path]) -> None:
     pages = json.loads((base[1] / "summary.json").read_text(encoding="utf-8"))["dictionaries"]["xyz"]["pages"]
-    assert pages["status"] == {"fatal": 4, "not_found": 2, "ok": 6}
+    assert pages["status"] == {"error": 2, "fatal": 4, "not_found": 2, "ok": 4}
 
 
 def edit(path: Path, old: str, new: str) -> None:
@@ -112,7 +124,7 @@ def add_file(b: Path) -> None:
     (change_record, "xyz records: 1 changed (6)"),
     (lose_record, "xyz records: 1 missing (4); 1 new (40)"),
     (change_row, "xyz database tables differ: xyz.sqlite:xyz"),
-    (change_page, "xyz rendered pages: 8 changed"),
+    (change_page, "xyz rendered pages: 6 changed"),
     (add_file, "xyz web files: 1 new (extra.txt)"),
 ])
 def test_each_kind_of_change_is_caught(base: tuple[Path, Path], tmp_path: Path, change, expected: str) -> None:

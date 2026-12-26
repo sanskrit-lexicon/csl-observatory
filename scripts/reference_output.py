@@ -39,7 +39,9 @@ ATTR_RE = re.compile(r"([\w:.-]+)=")
 VIEWS = (("roman", "yes"), ("deva", "no"))
 RANDOM_KEYS, LONGEST_KEYS, KEYS_PER_TAG = 100, 10, 2
 # Entries that have failed on the live site stay in the sample for good.
-ALWAYS = {"pwg": ["kim"], "skd": ["agniH"]}
+ALWAYS = {"pwg": ["kim", "vart"], "skd": ["agniH"], "gra": ["A", "Bf", "pra", "vfD"]}
+# The builder writes the day of the build into download.html.
+BUILD_DATE_RE = re.compile(rb"(Last modified: )\d\d/\d\d/\d{4}")
 TEXT_SUFFIXES = {".php", ".js", ".css", ".html", ".htm", ".txt", ".xml", ".json", ".sh", ".py", ""}
 
 
@@ -48,9 +50,11 @@ def sha(data: bytes) -> str:
 
 
 def text_bytes(path: Path) -> bytes:
-    """File bytes, with line endings normalised for text files only."""
+    """File bytes. Text files are normalised for line endings and the build date."""
     data = path.read_bytes()
-    return data.replace(b"\r\n", b"\n") if path.suffix.lower() in TEXT_SUFFIXES else data
+    if path.suffix.lower() not in TEXT_SUFFIXES:
+        return data
+    return BUILD_DATE_RE.sub(rb"\1DATE", data.replace(b"\r\n", b"\n"))
 
 
 def read_records(xml: Path) -> list[tuple[str, str, str]]:
