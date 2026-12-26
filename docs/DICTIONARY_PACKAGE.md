@@ -45,7 +45,7 @@ python3 server_package.py undo    --scans <...> --store <...>
 Good to know:
 
 - Only `web` and `downloads` of each dictionary are replaced. `orig` and `pywork` stay as they are.
-- Files that came from no package, such as scanned pages and bookmarks, are kept.
+- Files that came from no package, such as scanned pages and bookmarks, are kept. They are hard-linked, not copied. If the server's disk does not allow that, the script stops before it changes the site.
 - The undo folder must be on the same disk as the site, and outside the public folders.
 - `--dict mw pwg` installs only these dictionaries. That is a good first try.
 - PD is not in the package, so its folder is not touched.

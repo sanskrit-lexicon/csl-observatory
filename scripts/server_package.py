@@ -118,7 +118,11 @@ def prepare(code, entry, package, scans, store, write):
             if (live / name).is_symlink():
                 target.symlink_to(os.readlink(str(live / name)))
             else:
-                os.link(str(live / name), str(target))  # no copy: scanned pages are large
+                try:
+                    os.link(str(live / name), str(target))  # no copy: scanned pages are large
+                except OSError as e:
+                    raise Stop("{}: this disk or account does not allow a hard link to {} ({}). "
+                               "Nothing was changed".format(code, live / name, e.strerror)) from e
         (incoming / "files.json").write_text(json.dumps(sorted(packed)), encoding="utf-8")
     print("{}: {} files from the package, {} kept{}, {} removed{}".format(
         code, len(packed), len(keep), examples(keep), len(dropped), examples(dropped)))

@@ -138,6 +138,20 @@ def test_a_failed_switch_puts_everything_back(work: Path, monkeypatch: pytest.Mo
     assert tree(work / "scans") == before
 
 
+def test_a_disk_without_hard_links_stops_before_any_change(
+        work: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture) -> None:
+    before = tree(work / "scans")
+
+    def refuse(source: str, target: str) -> None:
+        raise PermissionError(1, "Operation not permitted")
+
+    monkeypatch.setattr(os, "link", refuse)
+    monkeypatch.setattr(sys, "argv", arguments(work, "install"))
+    assert server_package.main() == 1
+    assert "does not allow a hard link" in capsys.readouterr().out
+    assert tree(work / "scans") == before
+
+
 def test_undo_repairs_an_installation_that_was_killed(work: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     before = tree(work / "scans")
     real = Path.rename
