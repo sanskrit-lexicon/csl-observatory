@@ -114,6 +114,9 @@ jobs:
           python scripts/velocity_timeline.py
           python scripts/contributor_identity.py
           python scripts/issue_lifecycle.py
+          # Prints the row count and digest of contributors.csv; the smoke check
+          # compares it with a fresh run, so it must move with the data.
+          python scripts/identity_linkage.py
 
       - name: Monitor deltas vs previous snapshot
         run: |
@@ -129,13 +132,16 @@ jobs:
       - name: Validate data catalog
         run: python scripts/data_index.py --check
 
-      - name: Sync quoted headline numbers (README.md, STATUS.md)
+      - name: Sync quoted headline numbers
         run: |
           # Last data step, per update_headline_numbers.py's own contract
-          # ("run as the last step of the refresh pipeline"): re-quote README
-          # and STATUS from the snapshot committed below, so the merged state
-          # passes the headline-claims gate instead of drifting from it.
+          # ("run as the last step of the refresh pipeline"): re-quote every
+          # registered number from the snapshot committed below, so the merged
+          # state passes the headline-claims gate instead of drifting from it.
           python scripts/update_headline_numbers.py
+          # Fail here, not on the pull request, if a quoted number still
+          # disagrees with the snapshot about to be committed.
+          python scripts/update_headline_numbers.py --check
 
       - name: Commit data refresh (PR — main is protected)
         id: push
@@ -144,8 +150,16 @@ jobs:
           git config user.email "actions@github.com"
           # Commit the transformed CSVs, the copied site data, the
           # regenerated finding reports/CSVs, and the headline-synced
-          # README/STATUS. Raw JSONL snapshots are gitignored.
-          git add data/ observatory/site/src/data/ reports/ README.md STATUS.md
+          # documents. Raw JSONL snapshots are gitignored.
+          git add data/ observatory/site/src/data/ reports/ README.md STATUS.md \
+            docs/ANTHOLOGY_ALIGNMENT_2026Q4.md
+          # A tracked file changed outside this list would reach the pull
+          # request stale and turn its checks red (#335 did). Stop here instead.
+          if ! git diff --quiet; then
+            echo "::error::refresh left unshipped tracked changes:"
+            git diff --name-only
+            exit 1
+          fi
           if git diff --staged --quiet; then
             echo "No data/report changes to commit."
           else

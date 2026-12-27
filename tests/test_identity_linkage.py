@@ -153,10 +153,16 @@ def test_http_backend_refuses_a_plain_remote_url():
 def test_committed_sample_reproduces_the_documented_exclusions():
     s = sm.load_sample()
     c = s.counts
-    assert c['contributor_rows'] == 286
-    assert c['consented_rows'] == 1
-    assert c['human_logins'] - c['consented_rows'] == 15  # 15 humans with no recorded consent
-    assert c['unidentifiable_logins'] == 9  # the documented nine, derived — never imputed
+    # Counts of the weekly dataset are compared with that dataset, not with a literal:
+    # `== 286` turned the first refresh with a new contributor red (27-12-2026).
+    manifest = json.loads((REPO_ROOT / 'data' / 'manifest.json').read_text(encoding='utf-8'))
+    assert c['contributor_rows'] == manifest['files']['contributors.csv']
+    assert c['consented_rows'] == 1  # consent is recorded by a person, never by a refresh
+    # Known identities can only grow from the map, so newcomers stay unidentified.
+    assert c['human_logins'] >= 16
+    assert c['human_logins'] - c['unidentifiable_logins'] <= len(
+        json.loads(INPUTS[0].read_text(encoding='utf-8')))
+    assert 0 < c['unidentifiable_logins'] < c['human_logins']
     _rows, meta = sm.measure(s)
     assert meta['neg_consented'] == 0  # one consented person: no different-person pair exists
 

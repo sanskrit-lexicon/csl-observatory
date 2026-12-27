@@ -7,7 +7,7 @@ re-quoted — and --check still refused the commit with 16 findings, because
 docs/ANTHOLOGY_ALIGNMENT_2026Q4.md and reports/snapshot_divergence.md carry
 registered live claims that nothing rewrote (past cycles synced them by hand:
 #310, 51b13b7 — and the sync PR's own commits moved the live counts again).
-requote_live_claims() is the write twin of headline_claims.check(); these pins
+requote_claims() is the write twin of headline_claims.check(); these pins
 fail on the pre-fix state (no such function) and hold it to its contract.
 
 Anchors are DERIVED from the committed snapshots, never literal: every value
@@ -85,7 +85,7 @@ def test_clean_tree_is_a_no_op(restore):
     """Idempotence: on an already-synced tree nothing is rewritten — not even
     the divergence delta line's hard wrap (the first implementation reflowed
     it and churned a clean commit)."""
-    assert uhn.requote_live_claims() == []
+    assert uhn.requote_claims() == []
 
 
 def test_stale_live_claim_is_requoted(restore):
@@ -95,7 +95,7 @@ def test_stale_live_claim_is_requoted(restore):
     text = p.read_text(encoding='utf-8')
     assert fresh in text, 'anchor rotted: derive from the committed snapshot'
     p.write_text(text.replace(fresh, stale, 1), encoding='utf-8')
-    changed = uhn.requote_live_claims()
+    changed = uhn.requote_claims()
     assert ANTHOLOGY in changed
     assert fresh in p.read_text(encoding='utf-8')
 
@@ -111,7 +111,7 @@ def test_stale_parenthetical_restatement_is_requoted(restore):
     text = p.read_text(encoding='utf-8')
     assert fresh in text, 'anchor rotted: derive from the committed snapshot'
     p.write_text(text.replace(fresh, stale, 1), encoding='utf-8')
-    changed = uhn.requote_live_claims()
+    changed = uhn.requote_claims()
     assert ANTHOLOGY in changed
     assert fresh in p.read_text(encoding='utf-8')
 
@@ -124,7 +124,7 @@ def test_divergence_live_row_and_as_of_are_requoted(restore):
     text = p.read_text(encoding='utf-8')
     assert fresh in text, 'anchor rotted: derive from the committed snapshot'
     p.write_text(text.replace(fresh, stale, 1), encoding='utf-8')
-    changed = uhn.requote_live_claims()
+    changed = uhn.requote_claims()
     assert DIVERGENCE in changed
     assert fresh in p.read_text(encoding='utf-8')
 
@@ -139,9 +139,49 @@ def test_stale_delta_line_is_recomputed(restore):
     text = p.read_text(encoding='utf-8')
     assert fresh in text, 'anchor rotted: derive from the committed snapshots'
     p.write_text(text.replace(fresh, stale, 1), encoding='utf-8')
-    changed = uhn.requote_live_claims()
+    changed = uhn.requote_claims()
     assert DIVERGENCE in changed
     assert fresh in p.read_text(encoding='utf-8')
+
+
+@pytest.mark.parametrize('rel', ['README.md', 'reports/README.md', 'reports/synthesis.md',
+                                 ANTHOLOGY, DIVERGENCE])
+def test_stale_offline_claims_are_requoted(restore, rel):
+    """The offline half: on 27-12-2026 five hand-written files kept the old totals
+    after an offline refresh, and its pull request could not merge by itself."""
+    p = _keep(restore, rel)
+    fresh = p.read_text(encoding='utf-8')
+    claims = [c for c in hc.load_claims(ROOT) if c.file == rel and c.snapshot == hc.OFFLINE_ID]
+    assert claims, f'no offline claim left on {rel}'
+    lines = fresh.splitlines()
+    for claim in claims:
+        for i, line in enumerate(lines):
+            m = re.search(claim.pattern, line)
+            if not m:
+                continue
+            for metric in sorted(m.groupdict(), key=m.start, reverse=True):
+                old = m.group(metric)
+                line = line[:m.start(metric)] + re.sub(r'\d', lambda d: str(int(d[0]) % 9 + 1), old) + line[m.end(metric):]
+            lines[i] = line
+    stale = '\n'.join(lines) + '\n'
+    assert stale != fresh
+    p.write_text(stale, encoding='utf-8')
+    assert uhn.requote_claims() == [rel]
+    assert p.read_text(encoding='utf-8') == fresh
+
+
+def test_historical_pins_are_never_requoted(restore):
+    """A dated sentence keeps its day's figure, whatever the current snapshot says."""
+    p = _keep(restore, ANTHOLOGY)
+    text = p.read_text(encoding='utf-8')
+    assert 'held 1,841 PRs' in text
+    p.write_text(text.replace('held 1,841 PRs', 'held 1,840 PRs', 1), encoding='utf-8')
+    assert uhn.requote_claims() == []
+
+
+def test_years_are_quoted_without_a_thousands_comma():
+    assert uhn._quoted('backlog_now_year', 2027) == '2027'
+    assert uhn._quoted('backlog_now', 2027) == '2,027'
 
 
 def test_pinned_collision_claims_pass_the_gate():

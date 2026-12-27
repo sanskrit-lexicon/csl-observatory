@@ -86,7 +86,11 @@ approves them, and nobody did. Since 27 December:
 - [`data-freshness.yml`](https://github.com/sanskrit-lexicon/csl-observatory/actions/workflows/data-freshness.yml)
   is red every day that the data on `main` is more than 14 days old;
 - a snapshot that did not land is carried into the next one, not overwritten. The
-  five overwritten since 23 November were recovered.
+  five overwritten since 23 November were recovered;
+- everything the required checks compare with the data now moves with it: the quoted
+  totals, the identity report and the reference graph. The first two test runs, on
+  27 December, had failed on these. A number that only happens to equal a new total no
+  longer blocks a refresh; that would have happened about one week in three.
 
 The three Mondays to prove it are 28 December, 4 January and 11 January. With 14
 snapshots, the trend test registered in

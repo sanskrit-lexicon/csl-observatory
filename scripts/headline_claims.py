@@ -53,7 +53,7 @@ SWEPT_GLOBS = (
 
 # Lines the refresh pipeline DERIVES rather than quotes: their numbers are
 # recomputed from the claim-covered rows above them by
-# update_headline_numbers.requote_live_claims(), so they may legitimately
+# update_headline_numbers.requote_claims(), so they may legitimately
 # equal snapshot tokens without any claim of their own. (The 21-12-2026
 # refresh red: the commit delta 15,783 − 13,942 landed on 1,841 — the
 # offline snapshot's PR count — and the guard called it uncovered.
@@ -157,6 +157,35 @@ def _offline_contributors(root: Path) -> int:
     return len(humans)
 
 
+def _report_counts(site: Path) -> dict:
+    """Whole-number results of the offline reports, read from the CSVs they write.
+
+    Hand-written summaries quote these beside the snapshot totals. While they were
+    pinned by hand, a refresh could move `repos` and leave its numerator behind.
+    """
+    def rows(name: str) -> list[dict]:
+        with (site / name).open(newline='', encoding='utf-8') as f:
+            return list(csv.DictReader(f))
+
+    health = rows('repo_health.csv')
+    years = rows('velocity_timeline.csv')
+    peak_authors = max(years, key=lambda r: int(r['active_authors']))
+    peak_backlog = max(years, key=lambda r: int(r['cumulative_open']))
+    return {
+        'repo_bus_factor_1': sum(1 for r in rows('bus_factor.csv') if r['bus_factor'] == '1'),
+        'repo_no_license': sum(1 for r in health if r['license_class'] == 'none'),
+        'repo_clean': sum(1 for r in health if r['flag_count'] == '0'),
+        'legacy_master': sum(1 for r in health if r['default_branch'] == 'master'),
+        'repos2': len(health),
+        'authors': int(peak_authors['active_authors']),
+        'authors_year': int(peak_authors['year']),
+        'backlog_peak': int(peak_backlog['cumulative_open']),
+        'backlog_peak_year': int(peak_backlog['year']),
+        'backlog_now': int(years[-1]['cumulative_open']),
+        'backlog_now_year': int(years[-1]['year']),
+    }
+
+
 def offline_as_of(root: Path = ROOT) -> str:
     manifest = _load_json(root / 'data/manifest.json')
     transformed = manifest.get('transformed_at', '')
@@ -215,6 +244,7 @@ def offline_snapshot(root: Path = ROOT) -> Snapshot:
         'obst_events': obst_events,
         'span_end_year': int(as_of[:4]),
         'span_years': int(as_of[:4]) - 2014 + 1,
+        **_report_counts(site),
     }
     if obst_dicts is not None:
         values['obst_dicts'] = obst_dicts
@@ -354,6 +384,31 @@ COUNT_METRICS = (
     'contributors_all', 'obst_dicts',
 )
 
+# A total is only "quoted" when the line (or the header of its table) also says what
+# is being counted. Matching the bare digits instead refused any unrelated number
+# that a new weekly total happened to equal: measured on 27-12-2026, about one week
+# in three (reports full of measurements hold some 2,000 such numbers).
+METRIC_WORDS = {
+    'issues': r'\bissues?\b',
+    'prs': r'\bprs?\b|\bpull requests?\b',
+    'issues_prs': r'\bissues?\b|\bprs?\b|\bpull requests?\b',
+    'commits': r'\bcommits?\b',
+    'contributors': r'\b(?:contributors?|authors?|people|humans?)\b',
+    'contributors_all': r'\b(?:contributors?|authors?|people|humans?)\b',
+}
+
+
+def _names_its_metric(value: int, context: str, value_index: dict) -> bool:
+    """Does the context name a quantity this value is the headline total of?
+
+    One- and two-digit totals pass: their pattern already demands "repos" next to them.
+    """
+    if value < 100:
+        return True
+    metrics = {m for by_metric in value_index.get(value, {}).values() for m in by_metric}
+    return any(m not in METRIC_WORDS or re.search(METRIC_WORDS[m], context, re.IGNORECASE)
+               for m in metrics)
+
 
 def _headline_tokens(root: Path = ROOT) -> list[re.Pattern]:
     """Every number a headline claim could legitimately quote, as a boundary-anchored regex."""
@@ -420,7 +475,12 @@ def _uncovered_numbers(root: Path, covered: dict[str, set[int]]) -> list[Finding
 
     for path in files:
         rel = path.relative_to(root).as_posix()
+        table_head = ''
         for idx, line in enumerate(path.read_text(encoding='utf-8').splitlines(), start=1):
+            if not line.startswith('|'):
+                table_head = ''
+            elif not table_head:
+                table_head = line
             if line.startswith(DERIVED_LINE_PREFIXES.get(rel, ())):
                 continue  # derived restatement — see DERIVED_LINE_PREFIXES
             line_spans = covered.get(rel, {}).get(idx, [])
@@ -431,6 +491,7 @@ def _uncovered_numbers(root: Path, covered: dict[str, set[int]]) -> list[Finding
             uncovered = [
                 m for m in hits
                 if not any(start <= m.start() and m.end() <= end for start, end in line_spans)
+                and _names_its_metric(_as_int(m.group(0)), f'{line} {table_head}', value_index)
             ]
             if not uncovered:
                 continue

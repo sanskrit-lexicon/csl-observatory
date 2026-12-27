@@ -12,7 +12,7 @@ Describes the released resource [`data/org_reference_graph_nodes.csv`](../data/o
 
 ## Composition
 
-- **Instances.**
+- **Instances** at the first build, 02-12-2026. The graph is rebuilt every week; current counts are in [`data/manifest.json`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/data/manifest.json).
   - `org_reference_graph_nodes.csv`: **1,536 nodes** (47 connected repository nodes + participating issue/PR and commit nodes).
   - `org_reference_graph_edges.csv`: **989 directed cross-repo reference edges** (`source_node -> target_node` where `source_repo != target_repo`).
 - **Layers / provenance mix.**
@@ -52,7 +52,7 @@ Describes the released resource [`data/org_reference_graph_nodes.csv`](../data/o
 - **Cohen's κ.** Not applicable — extraction is deterministic pattern matching over structured GitHub identifiers rather than subjective annotation.
 - **Per-class P/R/F1.** Not applicable (deterministic parser).
 - **Evidence-level split.** 100% mechanically derived.
-- **Known gaps.** `data/issues.json` stores issue/PR titles (`title`) without issue bodies (`body`) or comment threads (`comments` is an integer count). Cross-repo references occurring only inside issue bodies or comments are therefore not captured in this offline snapshot; `data/commits.json` messages carry the vast majority (971/989) of extracted edges.
+- **Known gaps.** `data/issues.json` stores issue/PR titles (`title`) without issue bodies (`body`) or comment threads (`comments` is an integer count). Cross-repo references occurring only inside issue bodies or comments are therefore not captured in this offline snapshot; `data/commits.json` messages carry the vast majority of extracted edges (971 of 989 at the first build).
 
 ## Uses
 
