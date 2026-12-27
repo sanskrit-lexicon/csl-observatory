@@ -115,10 +115,11 @@ def autodetect_failed():
     return failed
 
 
-def prior_commit_counts(data=DATA):
+def prior_commit_counts(data=None):
     """Per-repo commit counts from the newest committed snapshot that is not
     today's (the script writes today's snapshot at the end of a successful
     run, so it must not become its own baseline on a second run same day)."""
+    data = data or DATA  # at call time: a default would keep the real folder in tests
     today = datetime.date.today().isoformat()
     for path in sorted((data / 'snapshots').glob('*/commits.json'), reverse=True):
         if path.parent.name == today:
@@ -132,12 +133,13 @@ def _material_drop(current, prior):
     return current < prior - max(MIN_PARTIAL_DROP, int(prior * PARTIAL_DROP_FRACTION))
 
 
-def partial_coverage_repos(data=DATA):
+def partial_coverage_repos(data=None):
     """Repos whose current commit count is materially below the last committed
     snapshot. autodetect_failed() only sees `commits == []`, so a GraphQL call
     that paged out early (csl-orig 2,295 -> 200 on 21-11) sailed through and
     got committed as a smaller 'live' snapshot. History is append-only: a drop
     is a fetch defect until proven otherwise, and must be re-cloned."""
+    data = data or DATA
     current = json.loads((data / 'commits.json').read_text(encoding='utf-8'))
     prior = prior_commit_counts(data)
     bad = {}

@@ -1,0 +1,2 @@
+- **fix(refresh): the weekly data reaches `main` again**
+  The two refresh workflows now start their own required checks and turn red when the data does not land; before, their pull requests waited for an approval nobody gave. A new daily check turns red when the data on `main` is more than 14 days old, and the five snapshots overwritten since 23-11-2026 are restored. See [`scripts/land_refresh_pr.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/land_refresh_pr.py).

@@ -35,12 +35,17 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    outputs:
+      sha: ${{ steps.push.outputs.sha }}
     steps:
       # lfs: true so no job can ever read an un-smudged pointer stub as data
       # (issue #127 — the data catalog published 133-byte pointers as dataset sizes).
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           lfs: true
+          # The branch tip, not the commit of the trigger: this run may have
+          # queued behind the other pipeline, which has moved main since.
+          ref: ${{ github.ref_name }}
 
       - name: Set up Python
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
@@ -73,9 +78,24 @@ jobs:
           # before anything is committed. A red step here blocks the refresh commit.
           python scripts/update_headline_numbers.py --check
 
+      - name: Keep snapshots that have not landed yet
+        run: |
+          # The push below overwrites the bot branch. The branch is deleted on
+          # merge, so if it still exists, its snapshot never reached main: carry
+          # the dated folders over instead of losing those weeks.
+          BRANCH="bot/legacy-live-snapshot"
+          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
+            git fetch --depth=1 origin "$BRANCH"
+            for d in $(git ls-tree --name-only FETCH_HEAD data/snapshots/); do
+              if [ ! -e "$d" ]; then
+                echo "carrying over $d"
+                git checkout FETCH_HEAD -- "$d"
+              fi
+            done
+          fi
+
       - name: Commit if changed
-        env:
-          GH_TOKEN: ${{ github.token }}
+        id: push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -99,16 +119,32 @@ jobs:
           else
             git commit -m "data: weekly snapshot $(date +%Y-%m-%d)"
             # main is protected (GH006 on every scheduled run since
-            # 2026-10-12): ship the snapshot through a bot-owned branch and a
-            # PR that auto-merges once required checks pass — the same flow
-            # refresh-observatory.yml has used green since 2026-11-08 (#309).
-            BRANCH="bot/legacy-live-snapshot"
-            git push -f origin "HEAD:$BRANCH"
-            gh pr create --head "$BRANCH" --base main \
-              --title "data: weekly snapshot $(date +%Y-%m-%d)" \
-              --body "Automated live-API snapshot (legacy refresh.yml pipeline, H7879). Auto-merges when required checks pass." 2>/dev/null || true
-            gh pr merge "$BRANCH" --squash --auto
-            # No force-merge fallback: main requires headline-claims + smoke
-            # + paper-priv-guard (YJG, MG 21-11-2026) — a red or check-pending
-            # snapshot PR must never merge; if --auto errors, fail loudly.
+            # 2026-10-12): ship the snapshot through a bot-owned branch; the
+            # `land` job below opens the PR and gets it merged.
+            git push -f origin "HEAD:bot/legacy-live-snapshot"
+            echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           fi
+
+  land:
+    # Opens the pull request, starts the required checks and waits for the
+    # merge. A refresh that does not reach main turns this run red. The
+    # workflow's concurrency group stays held until then, so the other pipeline
+    # starts from the merged state.
+    needs: refresh
+    if: needs.refresh.outputs.sha != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write  # start the required checks by workflow_dispatch
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Land the refresh on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ needs.refresh.outputs.sha }}
+        run: |
+          python3 scripts/land_refresh_pr.py --branch bot/legacy-live-snapshot --sha "$SHA" \
+            --title "data: weekly snapshot ($(date -u +%Y-%m-%d))" \
+            --body "Automated live-API snapshot (legacy refresh.yml pipeline, H7879). Auto-merges when the required checks pass."

@@ -1,0 +1,29 @@
+name: Data freshness
+
+# Turns red when the data on main is more than 14 days old. The refresh runs
+# were green for five weeks while nothing reached main; this check reads the
+# committed files, not the runs. Not a required check: it must never block the
+# pull request that repairs it.
+
+on:
+  schedule:
+    - cron: '0 8 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  data-freshness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+
+      - name: Check the age of the committed data
+        run: python scripts/data_freshness.py --max-days 14

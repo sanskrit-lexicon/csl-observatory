@@ -14,6 +14,8 @@ on:
   push:
     branches:
       - main
+  # Started by scripts/land_refresh_pr.py on the refresh bot's branches.
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -43,6 +45,11 @@ jobs:
               git fetch --no-tags --depth=1 origin "$BASE_SHA" || true
               git diff --name-only "$BASE_SHA" "HEAD" >> /tmp/changed.txt || true
             fi
+          elif [ "$EVENT" = "workflow_dispatch" ]; then
+            # The whole difference to main, not only the last commit: a green
+            # run here satisfies the required check of a pull request.
+            git fetch --no-tags --depth=1 origin main
+            git diff --name-only FETCH_HEAD HEAD >> /tmp/changed.txt
           else
             ZERO=0000000000000000000000000000000000000000
             if [ -n "$BEFORE" ] && [ "$BEFORE" != "$ZERO" ] && git cat-file -e "$BEFORE" 2>/dev/null; then
