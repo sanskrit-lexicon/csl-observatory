@@ -44,7 +44,7 @@ Largest trackers: COLOGNE 180, csl-corrections 91, MWinflect 48, PWK 38, MWS 37,
 
 ## Progress
 
-**27-12-2026, end of the first pass:** 288 issues have an answer backed by a check, and 35 of them are closed. 753 issues are open; there were 792 at the start. Waves 1 to 4 are done. Wave 5 has covered COLOGNE, the daily corrections and most dictionary repositories. What is left there is mostly discussion that the data cannot settle.
+**27-12-2026, end of the first pass:** 290 issues have an answer backed by a check, and 35 of them are closed. 753 issues are open; there were 792 at the start. Waves 1 to 4 are done. Wave 5 has covered COLOGNE, the daily corrections and most dictionary repositories. What is left there is mostly discussion that the data cannot settle.
 
 Queued for the next monthly batch:
 
