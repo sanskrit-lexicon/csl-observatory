@@ -130,6 +130,9 @@ corrections; no released fact changed.
   misread, and `edit_ops` differ in 2,287 of them. Do not draw conclusions about letter
   confusions in the form layer from these columns; use `old_raw` and `new_raw`.
 - **`event_id`** does not depend on the headword, so ids are the same in 1.0 and 1.1.
+  It is **not a unique key**: 52,498 rows carry 44,550 different ids, and 1,935 ids
+  repeat, one of them 912 times. To compare 1.0 with 1.1, match rows by position; the
+  row order is the same. `release_row` in the decisions file is that position, from 0.
 - Git-layer rows keep raw SLP1 source lines in `old_raw`/`new_raw`. Edit operations
   are computed in IAST only when the changed span is inside Sanskrit-bearing
   content; raw source or markup changes are marked with `edit_space`.

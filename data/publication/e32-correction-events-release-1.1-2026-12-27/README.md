@@ -27,6 +27,10 @@ The last three follow from the first: a headword that is now found in its
 dictionary can be placed in its entry. All other columns, the row order and every
 `event_id` are the same. No row of the git years (2019–2026) changed.
 
+To compare the two releases, match rows by position. `event_id` is not a unique key:
+1,935 ids stand on more than one row, often for different headwords. `release_row` in
+the file below is the row position, counted from 0.
+
 Each reading and its evidence are in
 [`correction_events_headword_decisions.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/correction_events_headword_decisions.csv):
 
