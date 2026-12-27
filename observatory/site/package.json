@@ -15,5 +15,9 @@
   },
   "devDependencies": {
     "@observablehq/framework": "^1.13.0"
+  },
+  "overrides": {
+    "esbuild": "^0.28.1",
+    "brace-expansion": "^2.1.7"
   }
 }
