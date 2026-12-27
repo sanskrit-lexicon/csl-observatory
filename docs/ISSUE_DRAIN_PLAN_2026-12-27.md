@@ -44,12 +44,18 @@ Largest trackers: COLOGNE 180, csl-corrections 91, MWinflect 48, PWK 38, MWS 37,
 
 ## Progress
 
-**27-12-2026:** 90 issues have an answer backed by a check. 774 issues are open, 18 fewer than at the start.
+**27-12-2026:** 103 issues have an answer backed by a check, and 21 of the maintainer's own issues are closed. 770 issues are open; there were 792 at the start.
+
+Queued for the next monthly batch, each reading checked against the scan:
+
+- four VCP headwords that lost their final `u` ([#533](https://github.com/sanskrit-lexicon/csl-corrections/pull/533));
+- 32 headwords in seven dictionaries where the print has another spelling ([#534](https://github.com/sanskrit-lexicon/csl-corrections/pull/534), approved by the maintainer).
 
 Waiting for a person:
 
-- csl-corrections [#533](https://github.com/sanskrit-lexicon/csl-corrections/pull/533): four VCP headwords that lost their final `u`, checked against the scan. Checks are green; the merge decision is the maintainer's.
-- csl-corrections [#527](https://github.com/sanskrit-lexicon/csl-corrections/issues/527): 108 headword candidates were read on the scans. 32 are digitisation errors, 68 are printed that way in the book, 8 are not readable with certainty. A person confirms the 32 before they go into the queue.
+- csl-corrections [#535](https://github.com/sanskrit-lexicon/csl-corrections/pull/535): one MW line where the English word *stump* is tagged as Sanskrit.
+- rvlinks [#17](https://github.com/sanskrit-lexicon/rvlinks/pull/17): names the edition and the translators on all 1028 hymn pages. A merge publishes it.
+- csl-corrections [#527](https://github.com/sanskrit-lexicon/csl-corrections/issues/527): 68 headwords are printed that way in the book, 8 are not readable with certainty.
 - csl-corrections [#528](https://github.com/sanskrit-lexicon/csl-corrections/issues/528): 112 MW entries in `-tA` have no meaning, while the `-tva` entry next to them has it.
 - cologne-stardict [#59](https://github.com/sanskrit-lexicon/cologne-stardict/pull/59): waits for its maintainer.
 
