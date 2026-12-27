@@ -42,6 +42,22 @@ Largest trackers: COLOGNE 180, csl-corrections 91, MWinflect 48, PWK 38, MWS 37,
 - csl-orig [#2885](https://github.com/sanskrit-lexicon/csl-orig/pull/2885) (MW, 21,811 lines) and [#2884](https://github.com/sanskrit-lexicon/csl-orig/pull/2884) (57 changes) have been open since August. Later MW corrections touch the same file, so these two come first.
 - Regeneration of the live sites: the build seen on 25-12-2026 dates from 13-10-2026, so fixes merged later are not visible to readers.
 
+## Progress
+
+**27-12-2026:** 90 issues have an answer backed by a check. 774 issues are open, 18 fewer than at the start.
+
+Waiting for a person:
+
+- csl-corrections [#533](https://github.com/sanskrit-lexicon/csl-corrections/pull/533): four VCP headwords that lost their final `u`, checked against the scan. Checks are green; the merge decision is the maintainer's.
+- csl-corrections [#527](https://github.com/sanskrit-lexicon/csl-corrections/issues/527): 108 headword candidates were read on the scans. 32 are digitisation errors, 68 are printed that way in the book, 8 are not readable with certainty. A person confirms the 32 before they go into the queue.
+- csl-corrections [#528](https://github.com/sanskrit-lexicon/csl-corrections/issues/528): 112 MW entries in `-tA` have no meaning, while the `-tva` entry next to them has it.
+- cologne-stardict [#59](https://github.com/sanskrit-lexicon/cologne-stardict/pull/59): waits for its maintainer.
+
+Still to do:
+
+- COLOGNE [#246](https://github.com/sanskrit-lexicon/COLOGNE/issues/246) and AP90 [#10](https://github.com/sanskrit-lexicon/AP90/issues/10) look finished in the code. They need a look at the live site, which did not answer on 27-12-2026. Leave a few seconds between requests: the server blocks bursts.
+- The rest of wave 4, then wave 5.
+
 ## Measure
 
 Progress is the number of issues closed or answered with evidence, not the number of comments. The table above is the baseline.
