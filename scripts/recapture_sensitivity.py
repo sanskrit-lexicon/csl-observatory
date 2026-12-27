@@ -962,12 +962,10 @@ def differential_ratio_swap(a, b):
 # --------------------------------------------------------------------------- #
 # IO helpers
 # --------------------------------------------------------------------------- #
-def sha256(path, limit=None):
-    h = hashlib.sha256()
-    with open(path, 'rb') as f:
-        for chunk in iter(lambda: f.read(1 << 20), b''):
-            h.update(chunk)
-    return h.hexdigest()
+def sha256(path):
+    """Hash with LF line ends, so that the value fits the file in the repository."""
+    with open(path, 'rb') as handle:
+        return hashlib.sha256(handle.read().replace(b'\r\n', b'\n')).hexdigest()
 
 
 def load_published():
@@ -1358,6 +1356,8 @@ def write_md(est, estimable, env_rows, thr, swaps, nonid, od, ctrl, zero_m,
     small = [r for r in b_rows if not r['passes']]
     if small:
         names = ', '.join(sorted({r['dict'] for r in small}))
+        capped_small = sorted({r['dict'] for r in small}
+                              & {t['dict'] for t in estimable if t['capped']})
         few = max(r['gamma_analytic'] * r_n1 * r_n2 / r['n_true']
                   for r in small
                   for t in estimable if t['dict'] == r['dict']
@@ -1373,7 +1373,9 @@ def write_md(est, estimable, env_rows, thr, swaps, nonid, od, ctrl, zero_m,
           "rows to machine precision and the simulated γ is within "
           f"{100*max(abs(r['gamma_emp'] / r['gamma_analytic'] - 1) for r in small):.1f}% "
           "of it. The preregistered limit is not widened: the estimate for "
-          f"{names} should be read as unreliable, which its cap already says.")
+          f"{names} should be read as unreliable"
+          + (f"; for {', '.join(capped_small)} the cap already says so."
+             if capped_small else '.'))
     live_c = [r for r in c_rows if r['n_reps']]
     if live_c:
         gmin = min(r['gamma_analytic'] for r in live_c)
@@ -1709,16 +1711,25 @@ def write_md(est, estimable, env_rows, thr, swaps, nonid, od, ctrl, zero_m,
     A('## 8. The robustness claim')
     A('')
     if in_grid:
-        worst_swap = min(in_grid, key=lambda s: abs(math.log(s['common_gamma'])))
         gs_c = [r['gamma_analytic'] for r in c_rows if r['n_reps']]
         capped_dicts = {r['dict'] for r in estimable if r['capped']}
         narrow = min((w for w in widths if w[0] not in capped_dicts), key=lambda w: w[1])
         reach = [s for s in in_grid
                  if gs_c and min(gs_c) <= s['common_gamma'] <= max(max(gs_c), 1.0)]
+        # The claim names a mechanism, so it must quote a pair that mechanism can
+        # reach: sequential removal only gives γ < 1. The pair nearest to γ = 1 may
+        # lie on the other side (release 1.2: cae / pw at 1.254).
+        def nearness(s):
+            return abs(math.log(s['common_gamma']))
+        nearest = min(in_grid, key=nearness)
+        worst_swap = min(reach or in_grid, key=nearness)
+        above = [s for s in in_grid if s['common_gamma'] > 1]
         claim = ('**The published ordering of dictionaries by remaining error sites is '
                  'NOT robust to the dependence assumption, and the mechanism that breaks '
                  'it is one the existing report already names.** The '
-                 f"{worst_swap['pair']} ordering — the adjacent pair closest to swapping — reverses at a "
+                 f"{worst_swap['pair']} ordering"
+                 + (' — the adjacent pair closest to swapping —'
+                    if worst_swap is nearest else '') + ' reverses at a '
                  f"corpus-common γ of {worst_swap['common_gamma']:.3f}"
                  + (f", and control C puts the sequential-removal mechanism at γ = "
                     f"{min(gs_c):.3f} when sites average 1.5 errors: the flip point is "
@@ -1726,6 +1737,11 @@ def write_md(est, estimable, env_rows, thr, swaps, nonid, od, ctrl, zero_m,
                     "`error_recapture.md` can produce, not out at the edge of a "
                     "hypothetical grid." if reach else
                     ", which is inside the preregistered range.")
+                 + ''.join(
+                     f" On the other side of 1, {s['pair']} reverses at γ = "
+                     f"{s['common_gamma']:.3f}, which uneven detectability alone gives "
+                     f"at CV = {math.sqrt(s['common_gamma'] - 1):.2f} (control B)."
+                     for s in above if reach)
                  + ' The point estimates and their 95% intervals are separately not '
                    f'robust: a dependence departure of {100*narrow[1]:.0f}% already '
                    f'exhausts that of {narrow[0]} (§4).')
@@ -1760,7 +1776,10 @@ def write_md(est, estimable, env_rows, thr, swaps, nonid, od, ctrl, zero_m,
       'corrector design of '
       '[`corrector_recapture.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/corrector_recapture.md) '
       'yields a γ for these sites whose plausible range lies **entirely above the '
-      'headline crossing** — i.e. rules out the γ < crossing region — which would make '
+      'headline crossing** — i.e. rules out the γ < crossing region — '
+      + ''.join(f'and below {s["common_gamma"]:.3f}, where {s["pair"]} reverses, '
+                for s in in_grid if s['common_gamma'] > 1)
+      + 'which would make '
       'the published ordering safe to quote after all. (A γ estimate merely *outside* '
       '[0.5, 2.0] would say the grid is too narrow, not that the ordering is robust: '
       'that is the condition this replaces.) **This condition presumes a γ COMMON to '
@@ -1951,7 +1970,7 @@ def write_md(est, estimable, env_rows, thr, swaps, nonid, od, ctrl, zero_m,
     A('| Input | SHA-256 |')
     A('|---|---|')
     for p in (EVENTS, PUBLISHED):
-        A(f'| `{os.path.relpath(p, ROOT)}` | `{sha256(p)}` |')
+        A(f'| `{os.path.relpath(p, ROOT).replace(os.sep, '/')}` | `{sha256(p)}` |')
     A('')
     A(f'Replicates {reps}, seed {SEED}, grid frozen in '
       '[`recapture_sensitivity_prereg.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/recapture_sensitivity_prereg.md).')

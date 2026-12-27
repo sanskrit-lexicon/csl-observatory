@@ -9,7 +9,8 @@ form the JOHD / LREC resource-publication family expects. Describes the released
 resource `observatory/site/src/data/correction_events_release.csv` and its
 derivation. Snapshot: 2026-06-12. Regenerate with the OBS-T pipeline below.
 **Release 1.1 (27-12-2026)** corrects the spelling of 14,750 form-era headwords
-([#121](https://github.com/sanskrit-lexicon/csl-observatory/issues/121)); see "Preprocessing" for what is still wrong.
+([#121](https://github.com/sanskrit-lexicon/csl-observatory/issues/121)). **Release 1.2 (27-12-2026)** corrects the
+old and new words of the same rows ([#415](https://github.com/sanskrit-lexicon/csl-observatory/issues/415)); see "Preprocessing".
 **Upgrade note (H6390, 11-10-2026):** the datasheet was extended from skeleton to
 the full two-form statement — every B&F data-statement section is now present,
 with honest N/A where a section does not apply to a corpus of written dictionary
@@ -62,9 +63,9 @@ corrections; no released fact changed.
   identify individuals, and per-person performance analysis is an explicitly
   discouraged use (see Uses).
 - **Version and citation.** Release 1.0 (2026-06-12) stays citable as Zenodo
-  [10.5281/zenodo.22853818](https://doi.org/10.5281/zenodo.22853818). Release 1.1
+  [10.5281/zenodo.22853818](https://doi.org/10.5281/zenodo.22853818). Release 1.2
   (27-12-2026) is this file; until the annual release gives it a DOI, cite it by its
-  SHA-256 in [`e32-correction-events-release-1.1-2026-12-27`](../data/publication/e32-correction-events-release-1.1-2026-12-27/README.md).
+  SHA-256 in [`e32-correction-events-release-1.2-2026-12-27`](../data/publication/e32-correction-events-release-1.2-2026-12-27/README.md).
   The concept DOI 10.5281/zenodo.21346705, quoted earlier, holds only a 133-byte
   pointer instead of the CSV. New releases bump the version and require a regenerated
   release CSV with count-delta inspection before publication (see Maintenance).
@@ -81,7 +82,7 @@ corrections; no released fact changed.
 ## Composition
 
 - **Instances.** 52,498 correction events; one row is one old->new correction
-  event. The release is 64.5% derived by evidence label.
+  event. The release is 71.2% derived by evidence label.
 - **Layers.** 24,441 form rows come from `../CORRECTIONS/cfr.tsv`; 28,057 git rows
   are mined only from dictionary entry files matching
   `../csl-orig/v02/<dict>/<dict>.txt`.
@@ -99,8 +100,9 @@ corrections; no released fact changed.
   - **EDIT-TYPE** (`edit_type`) records what changed: `spelling`, `diacritic`,
     `case`, `spacing`, `punctuation`, `digit`, `transposition`, `source-raw`, or
     `none`.
-  - `edit_space` says which character space the edit trace uses: `iast`,
-    `slp1_raw`, or `markup_raw`.
+  - `edit_space` says which character space the words and the edit trace use: `iast`
+    for Sanskrit, `slp1_raw` or `markup_raw` for text kept as typed. Count changes of
+    Sanskrit letters only in rows with `iast`.
 - **Sampling.** Not a sample: it is the full available correction record under the
   reconstruction rules. Bulk reformat commits are excluded and counted in git
   metadata.
@@ -119,20 +121,23 @@ corrections; no released fact changed.
 
 ## Preprocessing, Cleaning, and Labeling
 
-- Form-layer Sanskrit strings are normalized to IAST/NFC from Devanagari or ASCII
-  romanization. Raw source cells remain in `old_raw` and `new_raw`.
+- Form-layer Sanskrit strings are normalized to IAST/NFC from Devanagari, SLP1 or
+  Harvard-Kyoto. Citations, abbreviations, remarks and other languages stay as typed.
+  Raw source cells remain in `old_raw` and `new_raw`.
 - **Headwords.** The form's headword column is typed in SLP1. Release 1.0 read it as
   Harvard-Kyoto. Release 1.1 reads each cell as SLP1 where the evidence supports it:
   14,750 of 24,441 corrected, 367 left undecided. The decision and its reason for every
   cell are in `correction_events_headword_decisions.csv`.
-- **Known fault, not corrected yet.** `old_iast` and `new_iast` of the form layer are
-  still read as Harvard-Kyoto. Of 7,730 single-word pairs that read as SLP1, 5,799 are
-  misread, and `edit_ops` differ in 2,287 of them. Do not draw conclusions about letter
-  confusions in the form layer from these columns; use `old_raw` and `new_raw`.
-- **`event_id`** does not depend on the headword, so ids are the same in 1.0 and 1.1.
+- **Old and new words.** Releases 1.0 and 1.1 read these cells as Harvard-Kyoto too, and
+  converted citations and German or English words with them. Release 1.2 gives each form
+  row one recorded reading: 6,644 are SLP1, 14,806 stay as typed, 40 are Harvard-Kyoto.
+  The reading and its evidence for every row are in `correction_events_word_decisions.csv`.
+  Do not use the letter changes of the form layer in releases 1.0 and 1.1.
+- **`event_id`** is the same in 1.0, 1.1 and 1.2. It was computed from the words as 1.0 read
+  them, so it cannot be recomputed from the words of 1.2.
   It is **not a unique key**: 52,498 rows carry 44,550 different ids, and 1,935 ids
-  repeat, one of them 912 times. To compare 1.0 with 1.1, match rows by position; the
-  row order is the same. `release_row` in the decisions file is that position, from 0.
+  repeat, one of them 912 times. To compare releases, match rows by position; the
+  row order is the same. `release_row` in the decisions files is that position, from 0.
 - Git-layer rows keep raw SLP1 source lines in `old_raw`/`new_raw`. Edit operations
   are computed in IAST only when the changed span is inside Sanskrit-bearing
   content; raw source or markup changes are marked with `edit_space`.

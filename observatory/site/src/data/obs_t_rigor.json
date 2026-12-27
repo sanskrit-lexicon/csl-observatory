@@ -1,62 +1,62 @@
 {
-  "generatedAt": "2026-12-27T07:33:33.363211+00:00",
+  "generatedAt": "2026-12-27T11:30:48.085067+00:00",
   "h1_micro_edit": {
     "edit_distance": {
       "median": 2,
-      "pct_le2": 0.63,
-      "p90": 20,
+      "pct_le2": 0.64,
+      "p90": 19,
       "max": 508
     },
     "edit_type_share": {
-      "spelling": 0.223,
-      "spacing": 0.195,
-      "punctuation": 0.181,
-      "source-raw": 0.15,
-      "diacritic": 0.091,
-      "case": 0.073,
+      "source-raw": 0.302,
+      "spacing": 0.196,
+      "punctuation": 0.182,
+      "spelling": 0.173,
+      "diacritic": 0.058,
       "digit": 0.055,
-      "none": 0.023,
-      "transposition": 0.009
+      "none": 0.025,
+      "transposition": 0.01,
+      "case": 0.0
     },
     "minor_rate_by_location": {
       "headword": {
-        "n": 5841,
-        "minor_rate": 0.855,
+        "n": 9295,
+        "minor_rate": 0.882,
         "ci95": [
-          0.846,
-          0.864
+          0.875,
+          0.888
         ]
       },
       "meta": {
-        "n": 627,
-        "minor_rate": 0.663,
+        "n": 629,
+        "minor_rate": 0.655,
         "ci95": [
-          0.626,
-          0.699
+          0.617,
+          0.691
         ]
       },
       "sense": {
-        "n": 17806,
-        "minor_rate": 0.383,
+        "n": 17843,
+        "minor_rate": 0.378,
         "ci95": [
-          0.375,
-          0.39
+          0.371,
+          0.385
         ]
       },
       "grammar": {
-        "n": 297,
-        "minor_rate": 0.135,
+        "n": 299,
+        "minor_rate": 0.1,
         "ci95": [
-          0.1,
-          0.178
+          0.071,
+          0.14
         ]
       },
       "citation": {
-        "n": 3408,
-        "minor_rate": 0.266,
+        "n": 3406,
+        "minor_rate": 0.227,
         "ci95": [
-          0.251,
-          0.281
+          0.213,
+          0.241
         ]
       },
       "markup": {
@@ -71,81 +71,81 @@
   },
   "h2_cross_dictionary": {
     "dicts_tested": 15,
-    "chi2": 26170.6,
+    "chi2": 30053.6,
     "dof": 70,
     "p_value_descriptive": 0.0,
-    "cramers_v": 0.431,
+    "cramers_v": 0.439,
     "block_bootstrap_v_ci95": [
       0.408,
-      0.481
+      0.482
     ]
   },
   "h3_location_trends": {
     "citation": {
-      "tau": 0.321,
-      "p_value": 0.1431,
+      "tau": 0.346,
+      "p_value": 0.1127,
       "direction": "flat",
       "first": 0.0,
       "last": 0.022,
-      "q_value": 0.2147
+      "q_value": 0.169
     },
     "grammar": {
-      "tau": -0.09,
-      "p_value": 0.7143,
+      "tau": -0.038,
+      "p_value": 0.9029,
       "direction": "flat",
-      "first": 0.005,
+      "first": 0.003,
       "last": 0.015,
-      "q_value": 0.7143
+      "q_value": 0.9029
     },
     "headword": {
       "tau": -0.487,
       "p_value": 0.024,
       "direction": "flat",
-      "first": 0.876,
+      "first": 0.92,
       "last": 0.1,
       "q_value": 0.072
     },
     "markup": {
-      "tau": 0.564,
-      "p_value": 0.0087,
-      "direction": "flat",
+      "tau": 0.59,
+      "p_value": 0.006,
+      "direction": "rising",
       "first": 0.0,
       "last": 0.167,
-      "q_value": 0.0522
+      "q_value": 0.036
     },
     "meta": {
       "tau": 0.282,
       "p_value": 0.2001,
       "direction": "flat",
-      "first": 0.003,
+      "first": 0.002,
       "last": 0.028,
       "q_value": 0.2401
     },
     "sense": {
-      "tau": 0.359,
-      "p_value": 0.0995,
+      "tau": 0.385,
+      "p_value": 0.0769,
       "direction": "flat",
-      "first": 0.116,
+      "first": 0.075,
       "last": 0.668,
-      "q_value": 0.199
+      "q_value": 0.1538
     }
   },
   "h3_edittype_trends": {
     "case": {
-      "tau": -0.577,
-      "p_value": 0.0073,
+      "tau": -0.205,
+      "p_value": 0.3601,
       "direction": "flat",
-      "first": 0.025,
+      "first": 0.001,
       "last": 0.0,
-      "q_value": 0.0657
+      "q_value": 0.5402
     },
     "diacritic": {
-      "tau": -0.385,
-      "p_value": 0.0769,
+      "tau": -0.41,
+      "p_value": 0.0586,
       "direction": "flat",
-      "first": 0.117,
+      "first": 0.139,
       "last": 0.045,
-      "q_value": 0.0989
+      "q_value": 0.1055
     },
     "digit": {
       "tau": 0.179,
@@ -153,96 +153,96 @@
       "direction": "flat",
       "first": 0.003,
       "last": 0.095,
-      "q_value": 0.4812
+      "q_value": 0.5499
     },
     "none": {
-      "tau": -0.051,
-      "p_value": 0.8548,
+      "tau": -0.128,
+      "p_value": 0.583,
       "direction": "flat",
-      "first": 0.016,
+      "first": 0.045,
       "last": 0.019,
-      "q_value": 0.8548
+      "q_value": 0.6559
     },
     "punctuation": {
       "tau": 0.41,
       "p_value": 0.0586,
       "direction": "flat",
-      "first": 0.027,
+      "first": 0.025,
       "last": 0.235,
-      "q_value": 0.0879
+      "q_value": 0.1055
     },
     "source-raw": {
-      "tau": 0.41,
-      "p_value": 0.0586,
+      "tau": 0.103,
+      "p_value": 0.6693,
       "direction": "flat",
-      "first": 0.0,
+      "first": 0.07,
       "last": 0.261,
-      "q_value": 0.0879
+      "q_value": 0.6693
     },
     "spacing": {
-      "tau": 0.513,
-      "p_value": 0.0173,
+      "tau": 0.538,
+      "p_value": 0.0124,
       "direction": "flat",
       "first": 0.054,
       "last": 0.165,
-      "q_value": 0.0779
+      "q_value": 0.1055
     },
     "spelling": {
-      "tau": -0.436,
-      "p_value": 0.0441,
+      "tau": -0.41,
+      "p_value": 0.0586,
       "direction": "flat",
-      "first": 0.726,
+      "first": 0.633,
       "last": 0.178,
-      "q_value": 0.0879
+      "q_value": 0.1055
     },
     "transposition": {
-      "tau": -0.462,
-      "p_value": 0.0327,
+      "tau": -0.487,
+      "p_value": 0.024,
       "direction": "flat",
-      "first": 0.032,
+      "first": 0.03,
       "last": 0.002,
-      "q_value": 0.0879
+      "q_value": 0.1055
     }
   },
   "location_x_edittype": {
     "citation": {
       "spacing": 2248,
-      "source-raw": 249,
+      "source-raw": 381,
+      "spelling": 0,
       "punctuation": 310,
-      "spelling": 133,
       "diacritic": 5,
       "digit": 414,
       "none": 43,
       "transposition": 5,
-      "case": 1
+      "case": 0
     },
     "grammar": {
       "spacing": 207,
-      "source-raw": 57,
+      "source-raw": 68,
+      "spelling": 1,
       "punctuation": 14,
-      "spelling": 12,
       "diacritic": 1,
       "digit": 0,
-      "none": 6,
+      "none": 8,
       "transposition": 0,
       "case": 0
     },
     "headword": {
-      "spacing": 234,
-      "source-raw": 1,
-      "punctuation": 135,
-      "spelling": 3834,
-      "diacritic": 1223,
-      "digit": 120,
-      "none": 168,
-      "transposition": 67,
-      "case": 59
+      "spacing": 214,
+      "source-raw": 224,
+      "spelling": 6049,
+      "punctuation": 206,
+      "diacritic": 2137,
+      "digit": 95,
+      "none": 285,
+      "transposition": 82,
+      "case": 3
     },
     "markup": {
       "spacing": 2359,
       "source-raw": 1774,
-      "punctuation": 1006,
       "spelling": 342,
+      "punctuation": 1006,
       "diacritic": 13,
       "digit": 316,
       "none": 90,
@@ -250,26 +250,26 @@
       "case": 0
     },
     "meta": {
-      "spacing": 19,
-      "source-raw": 167,
+      "spacing": 20,
+      "source-raw": 172,
+      "spelling": 2,
       "punctuation": 11,
-      "spelling": 7,
       "diacritic": 2,
       "digit": 415,
-      "none": 4,
+      "none": 5,
       "transposition": 2,
       "case": 0
     },
     "sense": {
-      "spacing": 3493,
-      "source-raw": 5604,
-      "punctuation": 5439,
-      "spelling": 1646,
-      "diacritic": 637,
-      "digit": 290,
-      "none": 438,
+      "spacing": 3490,
+      "source-raw": 5723,
+      "spelling": 1571,
+      "punctuation": 5447,
+      "diacritic": 630,
+      "digit": 291,
+      "none": 437,
       "transposition": 254,
-      "case": 5
+      "case": 0
     }
   },
   "years": [

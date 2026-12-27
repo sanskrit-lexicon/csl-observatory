@@ -12,7 +12,7 @@
   },
   "dataset_ids": {
     "correction-events": {
-      "id": "csl-obs/correction-events@1.1.0",
+      "id": "csl-obs/correction-events@1.2.0",
       "file": "observatory/site/src/data/correction_events_release.csv",
       "rows": 52498,
       "event_id_scheme": "obst:v1",

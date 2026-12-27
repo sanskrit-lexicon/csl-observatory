@@ -13,9 +13,9 @@ Minimal-pair ranking: does a character-trigram LM (trained on correct forms) ass
 | metric | value |
 |---|---:|
 | train tokens | 14,670 |
-| test pairs | 3,127 |
-| **pairwise accuracy** (chance 0.5) | **0.516** |
-| tie rate | 0.012 |
+| test pairs | 3,123 |
+| **pairwise accuracy** (chance 0.5) | **0.502** |
+| tie rate | 0.011 |
 
 ## 2. Error correction (form layer)
 
@@ -23,10 +23,10 @@ Noisy-channel: pick the edit-1 candidate the character-LM scores highest (Norvig
 
 | metric | value |
 |---|---:|
-| train lexicon | 11,173 forms |
-| test pairs | 3,127 |
-| **accuracy@1** | **0.059** |
-| share of test errors at edit-distance 1 | 0.787 (model's reach) |
+| train lexicon | 11,163 forms |
+| test pairs | 3,123 |
+| **accuracy@1** | **0.068** |
+| share of test errors at edit-distance 1 | 0.783 (model's reach) |
 
 ## 3. Location classification (all derived events)
 
@@ -34,13 +34,16 @@ Predict the microstructure `error_component` from edit-op features (dominant ope
 
 | metric | value |
 |---|---:|
-| train / test | 15,914 / 9,729 |
+| train / test | 19,407 / 9,729 |
 | classes | 6 |
 | **accuracy** | **0.639** |
-| macro-F1 | 0.454 |
-| majority baseline (sense) | 0.402 |
-| ablation: no `error_type_empirical` accuracy | 0.53 |
-| ablation: no `error_type_empirical` macro-F1 | 0.365 |
+| macro-F1 | 0.46 |
+| majority baseline (headword) | 0.056 |
+| best constant answer on the test years (sense) | 0.402 |
+| ablation: no `error_type_empirical` accuracy | 0.511 |
+| ablation: no `error_type_empirical` macro-F1 | 0.354 |
+
+The majority class is taken from the training years. Since release 1.2 it is `headword`, which is rare in the test years, so the honest bar for the classifier is the best constant answer.
 
 *Reference baselines only — the paper compares these against neural sequence models. Object of analysis in scope per `docs/BOUNDARY_RULES.md`.*
 

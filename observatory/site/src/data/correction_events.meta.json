@@ -1,12 +1,13 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-27T07:23:53.098908+00:00",
+  "generatedAt": "2026-12-27T11:11:07.601114+00:00",
   "sourcePath": "../CORRECTIONS/cfr.tsv",
   "recordCount": 24441,
   "assumptions": [
     "cfr.tsv is the L1 correction-form export; 8 tab-separated columns.",
     "Devanagari runs transliterated to IAST by a self-contained map (NFC).",
     "Headwords are read as SLP1 where correction_events_headword_decisions.csv records evidence for it (scripts/headword_spelling.py).",
+    "Old and new words are read as correction_events_word_decisions.csv records; citations and other cells without Sanskrit stay as typed (scripts/word_pair_spelling.py).",
     "NEW-cell inline commentary split heuristically (inferred) when a Latin tail follows \" - \", \"(\", or a double space.",
     "Edit ops computed over NFD via optimal-string-alignment incl. transposition.",
     "Correctors alias-merged via contributors_map.json + form aliases."
@@ -115,64 +116,64 @@
     ],
     "topEditUnits": [
       [
+        "sub:case",
+        14358
+      ],
+      [
         "ins:consonant",
-        8952
-      ],
-      [
-        "ins:diacritic",
-        8849
-      ],
-      [
-        "del:diacritic",
-        6742
+        8424
       ],
       [
         "sub:consonant",
-        6049
-      ],
-      [
-        "del:punctuation",
-        5719
+        6560
       ],
       [
         "del:consonant",
-        5565
+        5511
       ],
       [
-        "sub:case",
-        4944
+        "del:punctuation",
+        5319
       ],
       [
         "ins:vowel",
-        4817
-      ],
-      [
-        "sub:diacritic",
-        4681
+        4775
       ],
       [
         "ins:punctuation",
-        3489
-      ],
-      [
-        "del:vowel",
-        3392
+        3582
       ],
       [
         "sub:punctuation",
-        3174
+        3527
+      ],
+      [
+        "del:vowel",
+        3263
       ],
       [
         "sub:vowel",
-        2757
+        3112
       ],
       [
         "del:whitespace",
-        2620
+        2697
       ],
       [
         "ins:whitespace",
-        2608
+        2641
+      ],
+      [
+        "ins:diacritic",
+        2117
+      ],
+      [
+        "sub:diacritic",
+        1662
+      ],
+      [
+        "ins:digit",
+        1443
       ]
     ]
   }

@@ -32,9 +32,9 @@ const seqInterpolate = d3.piecewise(d3.interpolateRgb, OBS_SEQ);
 
 ## Character Confusion Matrix
 
-Every substitution edit in the corpus is a `from → to` character pair. This matrix shows the full character-level error space for one encoding regime at a time (IAST Sanskrit spans by default; raw markup/SLP1 edits are separate regimes and are not mixed in). The top 40 characters by total involvement get their own row/column; everything rarer is binned into "·other".
+Every substitution edit in the corpus is a `from → to` character pair. This matrix shows the full character-level error space for one kind of text at a time (Sanskrit words in IAST by default; citations and markup, which are kept as typed, are separate and not mixed in). The top 40 characters by total involvement get their own row/column; everything rarer is binned into "·other".
 
-> **How to read:** Row = the character that was wrong (`from`); column = what it was corrected to (`to`); colour = event count on a log scale, so both the dominant pairs and the long tail stay visible. **Example 1:** A bright cell at row `P`, column `p` means upper-case→lower-case folding of that letter is a dominant correction. **Example 2:** A bright diacritic cell such as `m → ṃ` marks anusvāra repair — a diacritic restoration, not a lexical change.
+> **How to read:** Row = the character that was wrong (`from`); column = what it was corrected to (`to`); colour = event count on a log scale, so both the dominant pairs and the long tail stay visible. **Example 1:** The bright cell at row `b`, column `v` means `b` was often written where the word has `v`. **Example 2:** A bright diacritic cell such as `m → ṃ` marks anusvāra repair — a diacritic restoration, not a lexical change.
 
 ```js
 const editSpace = view(Inputs.select(
@@ -75,13 +75,13 @@ display(Plot.plot({
 }))
 ```
 
-> **Conclusion:** In the IAST space, case folding (`P → p`, 2,945 events) and punctuation swaps dominate the character-level error surface — corrections are typographic, not lexical. This is the OBS-T micro-edit finding (H1) made visible: the corpus's modal correction changes one character's case or diacritic, not a word.
+> **Conclusion:** In Sanskrit words, letters taken for one another lead: `b → v` (494 events), `a → i` (272), `k → t` (255). Consonants make up 53% of these events, diacritics 25%, vowels 17%. In text kept as typed the picture is different: there capitals (`R → r`, `P → p`) and punctuation lead. Until 27-12-2026 this page showed capitals as the main change in Sanskrit words; those events were citations, converted by mistake ([#415](https://github.com/sanskrit-lexicon/csl-observatory/issues/415)).
 
 ## Confusion Asymmetry
 
 Companion to hypothesis H8: are confusions directional? For every unordered character pair with at least 30 total events in the selected edit space, this plots the share of events flowing in the pair's dominant direction against the pair's total volume. Under the null (symmetric noise) shares sit near 0.5; a systematic error source (OCR, case-folding, encoding conversion) pushes shares toward 1. Whiskers are Wilson 95% CIs; emphasized dots are significant after a Benjamini-Hochberg correction (exact two-sided binomial, q < 0.05) across all tested pairs.
 
-> **How to read:** Each dot is one character pair; x = total events (log), y = share in the dominant direction (0.5 = perfectly symmetric, 1.0 = one-way). **Example 1:** A large-volume pair at share ≈ 1.0 with a tight CI is a one-way error channel — e.g. upper case always folding down, never up. **Example 2:** A pair whose CI whisker crosses 0.5 (muted colour) is directionally undecided — its two directions occur at statistically indistinguishable rates.
+> **How to read:** Each dot is one character pair; x = total events (log), y = share in the dominant direction (0.5 = perfectly symmetric, 1.0 = one-way). **Example 1:** A large-volume pair at share ≈ 1.0 with a tight CI is a one-way error channel: one letter is always corrected to the other, never back. **Example 2:** A pair whose CI whisker crosses 0.5 (muted colour) is directionally undecided — its two directions occur at statistically indistinguishable rates.
 
 ```js
 // Exact two-sided binomial test (p = 0.5) + Wilson CI, computed per pair in-page.
@@ -152,7 +152,7 @@ display(Plot.plot({
 }))
 ```
 
-> **Conclusion:** The high-volume confusions sit far above 0.5 with tight CIs: they have a dominant direction, so the error source is systematic — OCR misreads, case-folding, and encoding conversion each push characters one way — rather than symmetric typing noise. That directionality is exploitable: a correction assistant can rank candidate fixes by the known flow direction (H8's practical payoff).
+> **Conclusion:** The high-volume confusions sit far above 0.5 with tight CIs: they have a dominant direction, so the error source is systematic — misread print and typing habits push characters one way, as with `k → t` (94%) and `b → v` (79%) — rather than symmetric typing noise. That directionality is exploitable: a correction assistant can rank candidate fixes by the known flow direction (H8's practical payoff).
 
 ## Corrector Pareto Curve
 
@@ -287,11 +287,11 @@ display(Plot.plot({
 
 ## Trust Block
 
-- Source artifact: `observatory/site/src/data/obs_t_confusion.csv` (5,019 confusion-pair rows), `obs_t_corrector.csv` (60 corrector-span rows), `obs_t_corrector_component.csv` (54 corrector×component rows) — produced by the OBS-T release pipeline ([`scripts/obs_t_release.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/obs_t_release.py)).
-- n: 52,498 released correction events attributed to 208 distinct correctors; per-corrector table covers the top 60 by volume; confusion pairs 5,019.
-- Data date: pipeline run **2026-06-12** (`obs_t_summary.json` `generatedAt`); event spans run 2014-07-17 → 2026-05-30.
+- Source artifact: `observatory/site/src/data/obs_t_confusion.csv` (5,793 confusion-pair rows), `obs_t_corrector.csv` (60 corrector-span rows), `obs_t_corrector_component.csv` (54 corrector×component rows) — produced by the OBS-T release pipeline ([`scripts/obs_t_release.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/obs_t_release.py)).
+- n: 52,498 released correction events attributed to 208 distinct correctors; per-corrector table covers the top 60 by volume; confusion pairs 5,793.
+- Data date: [release 1.2](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/data/publication/e32-correction-events-release-1.2-2026-12-27/README.md) of **27-12-2026**; event spans run 2014-07-17 → 2026-05-30.
 - Evidence: derived — deterministic attribution of each released event to a GitHub login and a microstructure component; no sampling.
-- Limitations: corrector identity is GitHub-login based (one person may hold several logins, shared accounts are invisible); the "unattributed" bucket (18,617 events) bounds every attribution claim; tenure spans measure activity windows, not continuous effort.
+- Limitations: corrector identity is GitHub-login based (one person may hold several logins, shared accounts are invisible); the "unattributed" bucket (15,124 events) bounds every attribution claim; tenure spans measure activity windows, not continuous effort.
 - Validation: `npm run build` (Observable Framework) exits 0; per-corrector event sums reconcile against the 52,498-event total in `obs_t_summary.json`; annotation quality gate κ = 0.906 on the location axis (PR #102).
 - Owner repo: csl-observatory
 - Next use: re-run after each campaign release to extend tenure spans; read together with the Community bus-factor page when weighing two-person-continuity risk.

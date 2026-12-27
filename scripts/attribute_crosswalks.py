@@ -138,8 +138,8 @@ def main():
         r['edit_type'] = edit_type_of(ops, r.get('edit_space', 'iast') or 'iast')
         for o in ops:
             if o['op'] == 'sub' and len(o['from']) == 1 and len(o['to']) == 1:
-                # layer matters: form ops are over IAST (clean Sanskrit), git ops
-                # are over SLP1 source lines (markup/English noise) — keep separable
+                # layer and edit_space matter: Sanskrit letters (iast) and letters of
+                # citations, foreign words or markup (raw) must stay separable
                 confusion[(o['from'], o['to'], o['unit'], r['source_layer'],
                            r.get('edit_space', ''))] += 1
 
@@ -148,7 +148,7 @@ def main():
         w.writeheader()
         w.writerows(rows)
 
-    # confusion matrix (layer-tagged: form = IAST Sanskrit, git = SLP1 source)
+    # confusion matrix (tagged by layer and edit_space)
     with open(OUT_CONF, 'w', encoding='utf-8', newline='') as f:
         w = csv.writer(f)
         w.writerow(['from', 'to', 'unit', 'layer', 'edit_space', 'count'])
@@ -187,7 +187,7 @@ def main():
             'confusionTopForm': [
                 {'from': a, 'to': b, 'unit': u, 'count': n}
                 for (a, b, u, lyr, spc), n in sorted(confusion.items(), key=lambda kv: -kv[1])
-                if lyr == 'form'][:20],
+                if (lyr, spc) == ('form', 'iast')][:20],
         },
     }
     with open(OUT_META, 'w', encoding='utf-8') as f:
@@ -199,7 +199,7 @@ def main():
     print(f'  ocr: {meta["stats"]["ocr"]}')
     print(f'  textcrit: {meta["stats"]["textcrit"]}')
     formconf = [(a + "->" + b, n) for (a, b, u, lyr, spc), n in
-                sorted(confusion.items(), key=lambda kv: -kv[1]) if lyr == 'form'][:12]
+                sorted(confusion.items(), key=lambda kv: -kv[1]) if (lyr, spc) == ('form', 'iast')][:12]
     print(f'  top FORM (IAST) confusions: {formconf}')
 
 
