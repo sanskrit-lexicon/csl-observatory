@@ -74,7 +74,7 @@ people:
     orcid: null
     affiliation: null
     repos_authored: []
-    repos_contributed: ["ACC", "AMAR", "AP", "BEN", "BHS", "BOP", "BOR", "COLOGNE", "CORRECTIONS", "LRV", "MWS", "PUI", "PWG", "PWK", "SHS", "VCP", "VEI", "WIL", "alternateheadwords", "cologne-hugo", "cologne-stardict", "csl-apidev", "csl-app", "csl-corrections", "csl-devanagari", "csl-doc", "csl-homepage", "csl-json", "csl-ldev", "csl-lnum", "csl-lslink", "csl-newsletter", "csl-orig", "csl-pywork", "csl-sqlite", "csl-websanlexicon", "hwnorm1", "hwnorm2", "literarysource", "mw-dev", "sanskrit-lexicon.github.io"]
+    repos_contributed: ["ACC", "AMAR", "AP", "BEN", "BHS", "BOP", "BOR", "COLOGNE", "CORRECTIONS", "LRV", "MWS", "PUI", "PWG", "PWK", "SHS", "VCP", "VEI", "WIL", "alternateheadwords", "cologne-hugo", "cologne-stardict", "csl-apidev", "csl-app", "csl-corrections", "csl-devanagari", "csl-doc", "csl-homepage", "csl-json", "csl-ldev", "csl-lnum", "csl-lslink", "csl-newsletter", "csl-observatory", "csl-orig", "csl-pywork", "csl-sqlite", "csl-websanlexicon", "hwnorm1", "hwnorm2", "literarysource", "mw-dev", "sanskrit-lexicon.github.io"]
     enrichment_status: needs_name_and_orcid
   - login: funderburkjim
     name: null
