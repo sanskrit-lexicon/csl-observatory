@@ -1,6 +1,6 @@
 # Reference output of the dictionary build
 
-_Created: 26-12-2026 · Last updated: 26-12-2026_
+_Created: 26-12-2026 · Last updated: 27-12-2026_
 
 This is item 1.3 of the [code redesign roadmap](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/ROADMAP_CODE_REDESIGN_2027.md). It answers one question: **does a code change alter what the dictionaries show?**
 
@@ -41,10 +41,12 @@ The accepted recording contains these errors. The entries exist, but the page sa
 
 | Dictionary | Entries (SLP1) | Cause |
 |---|---|---|
-| PWG | `kim`, `vart`, perhaps more | In `basicadjust.php` (csl-websanlexicon), the step that removes `<hom>` from `<key2>` searches the whole entry. Long entries exceed PHP's limit for regular expressions, and the text is lost. Stopping the search at `<body>` gives the same result on all 123,366 PWG records. |
-| GRA | `A`, `Bf`, `Sri`, `mahAyia`, `mahAyya`, `pra`, `praBu`, `vfD` | The source has a correction inside a verse link: `{{{697,8->679,8\|\|…}}}`. `make_xml.py` (csl-pywork) pairs the wrong braces, so the link never closes. |
+| PWG<br>GRA | `kim`, `tAra`, `vart`<br>`A`, `aBi`, `pari`, `pra`, `upa` | In `basicadjust.php` (csl-websanlexicon), the step that removes `<hom>` from the head searches the whole entry. Long entries with `<hom>` in their text exceed PHP's limit for regular expressions, and the text is lost. |
+| GRA | `Bf`, `Sri`, `mahAyia`, `mahAyya`, `praBu`, `vfD` | The source has a correction inside a verse link, such as 697,8 changed to 679,8. `make_xml.py` (csl-pywork) pairs the wrong braces, so the link never closes. |
 
-The Grassmann list is complete for entries with corrections. For PWG, only a sample was rendered. The error seen on the live site for `kim` is in [PWG #224](https://github.com/sanskrit-lexicon/PWG/issues/224).
+These lists are complete: on 27-12-2026 every entry heavy enough to reach the limit was rendered, not only the sample. The patches and the checks are in the [correction queue](https://github.com/sanskrit-lexicon/csl-corrections/blob/main/batch_pending/repo_housekeeping/display_blank_entries_pwg_gra/readme.txt). The error seen on the live site for `kim` is in [PWG #224](https://github.com/sanskrit-lexicon/PWG/issues/224).
+
+When the fixes are accepted, add `tAra`, `aBi`, `pari` and `upa` to `ALWAYS` in `reference_output.py`, so that these entries stay in the sample.
 
 ## Limits
 
