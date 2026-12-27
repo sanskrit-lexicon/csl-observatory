@@ -38,8 +38,8 @@ Current headline results are generated, not hand-maintained; see
 and the post-review delta tracker in
 [`docs/archive/OBS_T_FIX_PLAN_2026-06-12.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/archive/OBS_T_FIX_PLAN_2026-06-12.md).
 The paper claim is now narrower than the Phase-8 draft: micro-edit dominance is
-strongest in the headword location (88%) and much weaker in the sense location (38%,
-release 1.2); markup, citation, and grammar
+strongest in the headword location (89%) and much weaker in the sense location (38%,
+release 1.3); markup, citation, and grammar
 are reported separately. H2 p-values are descriptive, with Cramer's V and
 commit/campaign-block sensitivity checks carrying the interpretation. H3 trends
 use multiple-comparison handling.
@@ -189,6 +189,13 @@ that is followed by Latin/explanatory text; the leading run is the correction, t
 remainder is `inline_comment`. Conservative — when ambiguous, keep the whole cell
 as `new_raw` and flag a warning. This heuristic is `inferred` and review-sampled.
 
+**Corrected 27-12-2026, release 1.3.** Each cell was split on its own, so dictionary text
+was cut off as if it were a remark, and 415 corrections disappeared
+([#421](https://github.com/sanskrit-lexicon/csl-observatory/issues/421)). The two
+cells are now read together. If both go on behind the split, that is dictionary text and
+stays. If only one does, it is a remark, with a few listed exceptions. The rules are in
+[`form_cell_text.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/form_cell_text.py).
+
 ### 5.3 Script detection + transliteration to IAST
 The cfr cells are **mixed-encoding across dictionaries** (a finding in itself): some
 dicts (e.g. APES) use Devanagari, most Sanskrit is typed in **SLP1**, the spelling of the
@@ -201,7 +208,8 @@ the two spellings share most letters. That misread 14,750 headwords
 words of 6,644 rows ([#415](https://github.com/sanskrit-lexicon/csl-observatory/issues/415), release 1.2), and
 changed citations as if they were Sanskrit. A cell is now read as SLP1 or Harvard-Kyoto only on
 recorded evidence, both cells of a row are read the same way, and everything else stays as
-typed with `edit_space` = `slp1_raw` or `markup_raw`. The rules are in
+typed with `edit_space` = `slp1_raw` or `markup_raw`. Since release 1.3 two separate vowels
+are written `aï` and `aü`, so that `titaü` differs from `titau`. The rules are in
 [`headword_spelling.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/headword_spelling.py) and
 [`word_pair_spelling.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/word_pair_spelling.py).
 Output normalized to Unicode **NFC**.

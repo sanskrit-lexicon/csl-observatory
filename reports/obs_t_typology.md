@@ -15,7 +15,7 @@ Complements [`obs_q_correction_sustainability.md`](https://github.com/sanskrit-l
 | Correction events | **52,498** (2014-03-18–2026-05-30) |
 | Dictionaries | 43 |
 | Correctors | 208 |
-| Evidence: derived / inferred | 37,374 / 15,124 (**71.2% derived**) |
+| Evidence: derived / inferred | 37,372 / 15,126 (**71.2% derived**) |
 | Form-era correction latency (median / p90 / max) | 12 / 73 / 447 days |
 
 ## 1. Axis A — location (microstructure component)
@@ -29,7 +29,7 @@ Where in the entry each correction lands. Git layer is attributed positionally f
 | markup | 5,902 | 15.8% |
 | citation | 3,406 | 9.1% |
 | meta | 629 | 1.7% |
-| grammar | 299 | 0.8% |
+| grammar | 297 | 0.8% |
 
 The largest derived location is **sense (definition)**. Headword, markup, and citation form the next tier, so location claims should be read from the derived table rather than collapsed into a meaning-bearing vs markup contrast.
 
@@ -39,15 +39,15 @@ What kind of change each correction is (from the edit-op trace, all events). `ed
 
 | Edit type | Events | Share |
 |---|---:|---:|
-| source-raw | 15,837 | 30.2% |
-| spacing | 10,266 | 19.6% |
-| punctuation | 9,558 | 18.2% |
-| spelling | 9,063 | 17.3% |
-| diacritic | 3,043 | 5.8% |
-| digit | 2,869 | 5.5% |
-| none | 1,298 | 2.5% |
-| transposition | 549 | 1.0% |
-| case | 15 | 0.0% |
+| source-raw | 15,749 | 30.0% |
+| spacing | 11,201 | 21.3% |
+| spelling | 9,074 | 17.3% |
+| punctuation | 9,049 | 17.2% |
+| diacritic | 3,126 | 6.0% |
+| digit | 2,834 | 5.4% |
+| none | 884 | 1.7% |
+| transposition | 564 | 1.1% |
+| case | 17 | 0.0% |
 
 ## 3. Diachronic profile
 
@@ -76,25 +76,25 @@ Events per 1,000 entries (`<L>` count), dictionaries with ≥30 events — a siz
 
 The same events under three secondary frames (derived from the edit-op trace).
 
-**OCR / digitization:** substitution 16,437, insertion 13,393, deletion 10,555, segmentation 10,289, unknown 1,298, transposition 526
+**OCR / digitization:** substitution 16,292, insertion 13,460, segmentation 11,238, deletion 10,097, unknown 884, transposition 527
 
-**Textual criticism (Katre):** addition 19,129, substitution 16,974, omission 13,759, unknown 1,298, metathesis 549, haplography 521, dittography 268
+**Textual criticism (Katre):** addition 19,199, substitution 17,005, omission 14,056, unknown 884, metathesis 564, haplography 521, dittography 269
 
 **Top Sanskrit consonant confusions** (form layer, IAST — the clean phoneme-confusion signal):
 
 | from → to | count |
 |---|---:|
-| b → v | 339 |
+| b → v | 340 |
 | k → t | 255 |
 | v → b | 123 |
 | n → m | 102 |
-| g → d | 99 |
+| g → d | 101 |
 | m → s | 90 |
-| h → m | 81 |
-| d → g | 78 |
+| h → m | 82 |
+| d → g | 79 |
 | v → h | 65 |
 | t → r | 57 |
-| r → n | 51 |
+| r → n | 54 |
 | n → r | 46 |
 
 The `b → v` confusion leads — a classic Sanskrit orthographic merger — alongside retroflex/diacritic repairs.

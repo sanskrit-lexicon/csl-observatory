@@ -154,7 +154,9 @@ def lcode_id(raw):
 
 
 def norm(s):
-    return unicodedata.normalize('NFC', s.strip().lower())
+    """The word as it is compared: vowels in hiatus (`aï`) count as `ai`."""
+    s = unicodedata.normalize('NFC', s.strip().lower())
+    return s.replace('aï', 'ai').replace('aü', 'au')
 
 
 def first_tok(s):

@@ -38,7 +38,8 @@ Evidence for the spelling of one word, in this order:
 A headword that is also the old or new cell takes the reading of the pair.
 
 The decisions are frozen in `correction_events_word_decisions.csv`. Release 1.1 is
-rebuilt from them byte for byte, and `headword_spelling.py` goes on to 1.0.
+rebuilt from them byte for byte, and `headword_spelling.py` goes on to 1.0. Where a
+remark ends was corrected later, in release 1.3 (form_cell_text.py).
 
     python scripts/word_pair_spelling.py --check
     python scripts/word_pair_spelling.py --restore-v1-1 v1.1.csv
@@ -122,7 +123,8 @@ def bare(word):
 
 def cells_of(row):
     _, bce = hs._tools()
-    return tuple(bce.split_new(row[c])[0].strip() for c in ('old_raw', 'new_raw'))
+    return row.get('cells') or tuple(
+        bce.split_new(row[c])[0].strip() for c in ('old_raw', 'new_raw'))
 
 
 # ------------------------------------------------------------------- applying
@@ -213,7 +215,8 @@ def restore_v1_1(rows, decisions):
 
 def v1_1_rows():
     """The rows of release 1.1 and their column names."""
-    rows, fields = hs.read_table(hs.RELEASE)
+    from form_cell_text import v1_2_rows
+    rows, fields = v1_2_rows()
     return restore_v1_1(rows, hs.read_table(DECISIONS)[0]), fields
 
 
@@ -224,11 +227,6 @@ def write_v1_1(path):
     if got != V1_1_SHA256:
         raise SystemExit(f'release 1.1 does not rebuild: {got} != {V1_1_SHA256}')
     return got
-
-
-def reading_lookup():
-    """event_id -> (reading, words), for build_correction_events.py."""
-    return {d['event_id']: (d['reading'], d['words']) for d in hs.read_table(DECISIONS)[0]}
 
 
 # ------------------------------------------------------------------- deciding

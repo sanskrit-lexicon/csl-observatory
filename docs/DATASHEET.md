@@ -10,7 +10,9 @@ resource `observatory/site/src/data/correction_events_release.csv` and its
 derivation. Snapshot: 2026-06-12. Regenerate with the OBS-T pipeline below.
 **Release 1.1 (27-12-2026)** corrects the spelling of 14,750 form-era headwords
 ([#121](https://github.com/sanskrit-lexicon/csl-observatory/issues/121)). **Release 1.2 (27-12-2026)** corrects the
-old and new words of the same rows ([#415](https://github.com/sanskrit-lexicon/csl-observatory/issues/415)); see "Preprocessing".
+old and new words of the same rows ([#415](https://github.com/sanskrit-lexicon/csl-observatory/issues/415)).
+**Release 1.3 (27-12-2026)** restores text that was cut off these words
+([#421](https://github.com/sanskrit-lexicon/csl-observatory/issues/421)); see "Preprocessing".
 **Upgrade note (H6390, 11-10-2026):** the datasheet was extended from skeleton to
 the full two-form statement — every B&F data-statement section is now present,
 with honest N/A where a section does not apply to a corpus of written dictionary
@@ -63,9 +65,9 @@ corrections; no released fact changed.
   identify individuals, and per-person performance analysis is an explicitly
   discouraged use (see Uses).
 - **Version and citation.** Release 1.0 (2026-06-12) stays citable as Zenodo
-  [10.5281/zenodo.22853818](https://doi.org/10.5281/zenodo.22853818). Release 1.2
+  [10.5281/zenodo.22853818](https://doi.org/10.5281/zenodo.22853818). Release 1.3
   (27-12-2026) is this file; until the annual release gives it a DOI, cite it by its
-  SHA-256 in [`e32-correction-events-release-1.2-2026-12-27`](../data/publication/e32-correction-events-release-1.2-2026-12-27/README.md).
+  SHA-256 in [`e32-correction-events-release-1.3-2026-12-27`](../data/publication/e32-correction-events-release-1.3-2026-12-27/README.md).
   The concept DOI 10.5281/zenodo.21346705, quoted earlier, holds only a 133-byte
   pointer instead of the CSV. New releases bump the version and require a regenerated
   release CSV with count-delta inspection before publication (see Maintenance).
@@ -132,11 +134,15 @@ corrections; no released fact changed.
   converted citations and German or English words with them. Release 1.2 gives each form
   row one recorded reading: 6,644 are SLP1, 14,806 stay as typed, 40 are Harvard-Kyoto.
   The reading and its evidence for every row are in `correction_events_word_decisions.csv`.
-  Do not use the letter changes of the form layer in releases 1.0 and 1.1. In 415 form
-  rows the change shows only in `old_raw` and `new_raw`
-  ([#421](https://github.com/sanskrit-lexicon/csl-observatory/issues/421)).
-- **`event_id`** is the same in 1.0, 1.1 and 1.2. It was computed from the words as 1.0 read
-  them, so it cannot be recomputed from the words of 1.2.
+  Do not use the letter changes of the form layer in releases 1.0 and 1.1.
+- **Remarks behind the words.** Releases 1.0 to 1.2 cut each cell off at the first bracket,
+  ` - ` or double space, also where dictionary text followed. This hid the change in 415 form
+  rows. Release 1.3 reads both cells together, cuts only remarks, and writes separate
+  vowels as `aï` and `aü`. The 1,340 rows that differ from 1.2 are in
+  `correction_events_cell_decisions.csv`. In 14 form rows the change still shows only in
+  `old_raw` and `new_raw`.
+- **`event_id`** is the same in 1.0 to 1.3. It was computed from the words as 1.0 read
+  them, so it cannot be recomputed from the words of 1.3.
   It is **not a unique key**: 52,498 rows carry 44,550 different ids, and 1,935 ids
   repeat, one of them 912 times. To compare releases, match rows by position; the
   row order is the same. `release_row` in the decisions files is that position, from 0.

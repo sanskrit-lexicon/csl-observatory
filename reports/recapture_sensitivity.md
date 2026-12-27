@@ -62,9 +62,9 @@ Preregistered pass conditions, 400 replicates per cell, seed 5072, exact multino
 | Control | Dict | CV | k̄ | γ (analytic) | γ (simulated) | Chapman rel. bias | predicted | 95% CI coverage | Verdict |
 |---|---|---:|---:|---:|---:|---:|---:|---:|:--:|
 | A independent-source recovery | mw | — | — | 1.0000 | 1.0035 | -0.8% | — | 94.2% | PASS |
-| A independent-source recovery | cae | — | — | 1.0000 | 1.0022 | -3.6% | — | 92.8% | PASS |
-| A independent-source recovery | pw | — | — | 1.0000 | 1.0021 | -0.4% | — | 94.2% | PASS |
-| A independent-source recovery | ben | — | — | 1.0000 | 1.0058 | -4.5% | — | 90.8% | PASS |
+| A independent-source recovery | cae | — | — | 1.0000 | 0.9931 | -2.7% | — | 92.2% | PASS |
+| A independent-source recovery | pw | — | — | 1.0000 | 1.0040 | -0.6% | — | 95.5% | PASS |
+| A independent-source recovery | ben | — | — | 1.0000 | 0.9858 | -2.8% | — | 91.0% | PASS |
 | A independent-source recovery | bur | — | — | 1.0000 | 0.9991 | -1.2% | — | 95.8% | PASS |
 | B heterogeneous detectability | mw | 0.00 | — | 1.0000 | 1.0035 | -0.8% | -0.0% | 94.2% | PASS |
 | B heterogeneous detectability | mw | 0.25 | — | 1.0625 | 1.0628 | -6.3% | -5.9% | 79.8% | PASS |
@@ -75,33 +75,33 @@ Preregistered pass conditions, 400 replicates per cell, seed 5072, exact multino
 | B heterogeneous detectability | mw | 0.75 | — | 1.5219 | 1.5165 | -34.3% | -34.3% | 0.0% | PASS |
 | B heterogeneous detectability | mw | 1.00 | — | 2.0000 | 2.0081 | -50.3% | -50.0% | 0.0% | PASS |
 | B heterogeneous detectability | mw | 1.00 | — | 1.8123 | 1.8132 | -45.0% | -44.8% | 0.0% | PASS |
-| B heterogeneous detectability | cae | 0.00 | — | 1.0000 | 1.0022 | -3.6% | -0.0% | 92.8% | PASS |
-| B heterogeneous detectability | cae | 0.25 | — | 1.0625 | 1.0911 | -11.2% | -5.9% | 83.5% | FAIL |
-| B heterogeneous detectability | cae | 0.25 | — | 1.0625 | 1.0911 | -11.2% | -5.9% | 83.5% | FAIL |
-| B heterogeneous detectability | cae | 0.50 | — | 1.2500 | 1.2190 | -20.4% | -20.0% | 61.3% | PASS |
-| B heterogeneous detectability | cae | 0.50 | — | 1.2492 | 1.2217 | -20.6% | -19.9% | 61.0% | PASS |
-| B heterogeneous detectability | cae | 0.75 | — | 1.5625 | 1.5379 | -36.4% | -36.0% | 11.5% | PASS |
-| B heterogeneous detectability | cae | 0.75 | — | 1.5219 | 1.5097 | -35.2% | -34.3% | 14.0% | PASS |
-| B heterogeneous detectability | cae | 1.00 | — | 2.0000 | 1.9927 | -50.6% | -50.0% | 0.0% | PASS |
-| B heterogeneous detectability | cae | 1.00 | — | 1.8123 | 1.7857 | -45.1% | -44.8% | 0.8% | PASS |
-| B heterogeneous detectability | pw | 0.00 | — | 1.0000 | 1.0021 | -0.4% | -0.0% | 94.2% | PASS |
-| B heterogeneous detectability | pw | 0.25 | — | 1.0625 | 1.0586 | -5.7% | -5.9% | 67.5% | PASS |
-| B heterogeneous detectability | pw | 0.25 | — | 1.0625 | 1.0586 | -5.7% | -5.9% | 67.5% | PASS |
-| B heterogeneous detectability | pw | 0.50 | — | 1.2500 | 1.2500 | -20.1% | -20.0% | 0.0% | PASS |
-| B heterogeneous detectability | pw | 0.50 | — | 1.2492 | 1.2462 | -19.9% | -19.9% | 0.0% | PASS |
-| B heterogeneous detectability | pw | 0.75 | — | 1.5625 | 1.5612 | -36.0% | -36.0% | 0.0% | PASS |
-| B heterogeneous detectability | pw | 0.75 | — | 1.5219 | 1.5240 | -34.5% | -34.3% | 0.0% | PASS |
-| B heterogeneous detectability | pw | 1.00 | — | 2.0000 | 2.0007 | -50.0% | -50.0% | 0.0% | PASS |
-| B heterogeneous detectability | pw | 1.00 | — | 1.8123 | 1.8126 | -44.9% | -44.8% | 0.0% | PASS |
-| B heterogeneous detectability | ben | 0.00 | — | 1.0000 | 1.0058 | -4.5% | -0.0% | 90.8% | PASS |
-| B heterogeneous detectability | ben | 0.25 | — | 1.0625 | 1.0376 | -7.7% | -5.9% | 86.8% | FAIL |
-| B heterogeneous detectability | ben | 0.25 | — | 1.0625 | 1.0376 | -7.7% | -5.9% | 86.8% | FAIL |
-| B heterogeneous detectability | ben | 0.50 | — | 1.2500 | 1.2504 | -22.7% | -20.0% | 58.8% | PASS |
-| B heterogeneous detectability | ben | 0.50 | — | 1.2492 | 1.2504 | -22.7% | -19.9% | 58.8% | PASS |
-| B heterogeneous detectability | ben | 0.75 | — | 1.5625 | 1.5594 | -37.5% | -36.0% | 17.5% | PASS |
-| B heterogeneous detectability | ben | 0.75 | — | 1.5219 | 1.5159 | -35.7% | -34.3% | 22.0% | PASS |
-| B heterogeneous detectability | ben | 1.00 | — | 2.0000 | 2.0042 | -51.1% | -50.0% | 0.0% | PASS |
-| B heterogeneous detectability | ben | 1.00 | — | 1.8123 | 1.7914 | -45.5% | -44.8% | 3.2% | PASS |
+| B heterogeneous detectability | cae | 0.00 | — | 1.0000 | 0.9931 | -2.7% | -0.0% | 92.2% | PASS |
+| B heterogeneous detectability | cae | 0.25 | — | 1.0625 | 1.0686 | -9.4% | -5.9% | 86.0% | PASS |
+| B heterogeneous detectability | cae | 0.25 | — | 1.0625 | 1.0686 | -9.4% | -5.9% | 86.0% | PASS |
+| B heterogeneous detectability | cae | 0.50 | — | 1.2500 | 1.2592 | -22.8% | -20.0% | 56.5% | PASS |
+| B heterogeneous detectability | cae | 0.50 | — | 1.2492 | 1.2583 | -22.8% | -19.9% | 56.8% | PASS |
+| B heterogeneous detectability | cae | 0.75 | — | 1.5625 | 1.5425 | -36.6% | -36.0% | 10.0% | PASS |
+| B heterogeneous detectability | cae | 0.75 | — | 1.5219 | 1.5392 | -36.4% | -34.3% | 13.2% | PASS |
+| B heterogeneous detectability | cae | 1.00 | — | 2.0000 | 1.9823 | -50.4% | -50.0% | 0.5% | PASS |
+| B heterogeneous detectability | cae | 1.00 | — | 1.8123 | 1.8203 | -46.0% | -44.8% | 1.0% | PASS |
+| B heterogeneous detectability | pw | 0.00 | — | 1.0000 | 1.0040 | -0.6% | -0.0% | 95.5% | PASS |
+| B heterogeneous detectability | pw | 0.25 | — | 1.0625 | 1.0631 | -6.1% | -5.9% | 62.0% | PASS |
+| B heterogeneous detectability | pw | 0.25 | — | 1.0625 | 1.0631 | -6.1% | -5.9% | 62.0% | PASS |
+| B heterogeneous detectability | pw | 0.50 | — | 1.2500 | 1.2453 | -19.8% | -20.0% | 0.0% | PASS |
+| B heterogeneous detectability | pw | 0.50 | — | 1.2492 | 1.2450 | -19.8% | -19.9% | 0.0% | PASS |
+| B heterogeneous detectability | pw | 0.75 | — | 1.5625 | 1.5618 | -36.0% | -36.0% | 0.0% | PASS |
+| B heterogeneous detectability | pw | 0.75 | — | 1.5219 | 1.5227 | -34.4% | -34.3% | 0.0% | PASS |
+| B heterogeneous detectability | pw | 1.00 | — | 2.0000 | 1.9979 | -50.0% | -50.0% | 0.0% | PASS |
+| B heterogeneous detectability | pw | 1.00 | — | 1.8123 | 1.8165 | -45.0% | -44.8% | 0.0% | PASS |
+| B heterogeneous detectability | ben | 0.00 | — | 1.0000 | 0.9858 | -2.8% | -0.0% | 91.0% | PASS |
+| B heterogeneous detectability | ben | 0.25 | — | 1.0625 | 1.0594 | -9.2% | -5.9% | 87.8% | FAIL |
+| B heterogeneous detectability | ben | 0.25 | — | 1.0625 | 1.0594 | -9.2% | -5.9% | 87.8% | FAIL |
+| B heterogeneous detectability | ben | 0.50 | — | 1.2500 | 1.2507 | -22.7% | -20.0% | 58.8% | PASS |
+| B heterogeneous detectability | ben | 0.50 | — | 1.2492 | 1.2478 | -22.6% | -19.9% | 58.8% | PASS |
+| B heterogeneous detectability | ben | 0.75 | — | 1.5625 | 1.5658 | -37.7% | -36.0% | 16.5% | PASS |
+| B heterogeneous detectability | ben | 0.75 | — | 1.5219 | 1.4875 | -34.6% | -34.3% | 21.8% | PASS |
+| B heterogeneous detectability | ben | 1.00 | — | 2.0000 | 1.9847 | -50.6% | -50.0% | 0.0% | PASS |
+| B heterogeneous detectability | ben | 1.00 | — | 1.8123 | 1.7939 | -45.6% | -44.8% | 3.8% | PASS |
 | B heterogeneous detectability | bur | 0.00 | — | 1.0000 | 0.9991 | -1.2% | -0.0% | 95.8% | PASS |
 | B heterogeneous detectability | bur | 0.25 | — | 1.0625 | 1.0657 | -7.3% | -5.9% | 84.2% | PASS |
 | B heterogeneous detectability | bur | 0.25 | — | 1.0625 | 1.0657 | -7.3% | -5.9% | 84.2% | PASS |
@@ -116,16 +116,17 @@ Preregistered pass conditions, 400 replicates per cell, seed 5072, exact multino
 | C sequential removal | mw | — | 2.5 | 0.8926 | 0.8949 | +11.6% | +12.0% | 2.2% | PASS |
 | C sequential removal | mw | — | 4.0 | 0.9802 | 0.9809 | +1.9% | +2.0% | 81.2% | PASS |
 | C sequential removal | cae | — | 1.0 | 0.0000 | n/a | unbounded | unbounded | n/a | PASS |
-| C sequential removal | cae | — | 1.5 | 0.5828 | 0.5768 | +67.7% | +71.6% | 17.5% | PASS |
-| C sequential removal | cae | — | 2.5 | 0.8926 | 0.8982 | +10.6% | +12.0% | 82.8% | PASS |
-| C sequential removal | cae | — | 4.0 | 0.9802 | 0.9787 | +1.9% | +2.0% | 93.8% | PASS |
-| C sequential removal | pw | — | 1.5 | 0.5828 | 0.5812 | +71.6% | +71.6% | 0.0% | PASS |
-| C sequential removal | pw | — | 2.5 | 0.8926 | 0.8933 | +11.9% | +12.0% | 0.0% | PASS |
-| C sequential removal | pw | — | 4.0 | 0.9802 | 0.9808 | +1.9% | +2.0% | 61.3% | PASS |
+| C sequential removal | cae | — | 1.5 | 0.5828 | 0.5814 | +66.5% | +71.6% | 22.0% | PASS |
+| C sequential removal | cae | — | 2.5 | 0.8926 | 0.8948 | +11.0% | +12.0% | 82.5% | PASS |
+| C sequential removal | cae | — | 4.0 | 0.9802 | 0.9837 | +1.4% | +2.0% | 96.8% | PASS |
+| C sequential removal | pw | — | 1.0 | -0.0000 | n/a | unbounded | unbounded | n/a | PASS |
+| C sequential removal | pw | — | 1.5 | 0.5828 | 0.5852 | +70.5% | +71.6% | 0.0% | PASS |
+| C sequential removal | pw | — | 2.5 | 0.8926 | 0.8919 | +12.1% | +12.0% | 0.0% | PASS |
+| C sequential removal | pw | — | 4.0 | 0.9802 | 0.9796 | +2.1% | +2.0% | 57.8% | PASS |
 | C sequential removal | ben | — | 1.0 | 0.0000 | n/a | unbounded | unbounded | n/a | PASS |
-| C sequential removal | ben | — | 1.5 | 0.5828 | 0.5825 | +65.9% | +71.6% | 32.2% | PASS |
-| C sequential removal | ben | — | 2.5 | 0.8926 | 0.8928 | +11.1% | +12.0% | 84.8% | PASS |
-| C sequential removal | ben | — | 4.0 | 0.9802 | 0.9772 | +2.1% | +2.0% | 95.2% | PASS |
+| C sequential removal | ben | — | 1.5 | 0.5828 | 0.5847 | +65.0% | +71.6% | 31.0% | PASS |
+| C sequential removal | ben | — | 2.5 | 0.8926 | 0.8854 | +12.0% | +12.0% | 85.5% | PASS |
+| C sequential removal | ben | — | 4.0 | 0.9802 | 0.9787 | +1.9% | +2.0% | 95.0% | PASS |
 | C sequential removal | bur | — | 1.0 | 0.0000 | n/a | unbounded | unbounded | n/a | PASS |
 | C sequential removal | bur | — | 1.5 | 0.5828 | 0.5809 | +70.2% | +71.6% | 0.0% | PASS |
 | C sequential removal | bur | — | 2.5 | 0.8926 | 0.8905 | +12.0% | +12.0% | 40.5% | PASS |
@@ -135,32 +136,32 @@ Preregistered pass conditions, 400 replicates per cell, seed 5072, exact multino
 | E mechanism composition | mw | 0.50 | 2.5 | 1.0859 | 1.0866 | -8.0% | -7.9% | 12.8% | PASS |
 | E mechanism composition | mw | 1.00 | 2.5 | 1.7853 | 1.7899 | -44.2% | -44.0% | 0.0% | PASS |
 | E mechanism composition | mw | 0.85 | 4.0 | 1.6262 | 1.6259 | -38.5% | -38.5% | 0.0% | PASS |
-| E mechanism composition | cae | 0.50 | 1.5 | 0.7159 | 0.7110 | +37.0% | +39.7% | 67.0% | PASS |
-| E mechanism composition | cae | 0.85 | 1.5 | 0.9898 | 0.9872 | -0.5% | +1.0% | 93.5% | PASS |
-| E mechanism composition | cae | 0.50 | 2.5 | 1.0877 | 1.0811 | -8.0% | -8.1% | 73.2% | PASS |
-| E mechanism composition | cae | 1.00 | 2.5 | 1.7853 | 1.8002 | -44.6% | -44.0% | 0.0% | PASS |
-| E mechanism composition | cae | 0.85 | 4.0 | 1.6388 | 1.6382 | -39.0% | -39.0% | 0.0% | PASS |
-| E mechanism composition | pw | 0.50 | 1.5 | 0.6754 | 0.6776 | +47.2% | +48.1% | 0.0% | PASS |
-| E mechanism composition | pw | 0.85 | 1.5 | 0.9330 | 0.9322 | +7.1% | +7.2% | 72.5% | PASS |
-| E mechanism composition | pw | 0.50 | 2.5 | 1.0128 | 1.0116 | -1.2% | -1.3% | 88.2% | PASS |
-| E mechanism composition | pw | 1.00 | 2.5 | 1.7853 | 1.7829 | -43.9% | -44.0% | 0.0% | PASS |
-| E mechanism composition | pw | 0.85 | 4.0 | 1.4823 | 1.4820 | -32.5% | -32.5% | 0.0% | PASS |
-| E mechanism composition | ben | 0.50 | 1.5 | 0.7213 | 0.7151 | +35.7% | +38.6% | 73.0% | PASS |
-| E mechanism composition | ben | 0.85 | 1.5 | 0.9960 | 0.9742 | +0.4% | +0.4% | 93.0% | PASS |
-| E mechanism composition | ben | 0.50 | 2.5 | 1.0973 | 1.1074 | -10.3% | -8.9% | 66.8% | PASS |
-| E mechanism composition | ben | 1.00 | 2.5 | 1.7853 | 1.7682 | -43.7% | -44.0% | 0.0% | PASS |
-| E mechanism composition | ben | 0.85 | 4.0 | 1.6540 | 1.6477 | -39.4% | -39.5% | 0.0% | PASS |
+| E mechanism composition | cae | 0.50 | 1.5 | 0.7159 | 0.7172 | +35.9% | +39.7% | 67.0% | PASS |
+| E mechanism composition | cae | 0.85 | 1.5 | 0.9898 | 0.9883 | -0.8% | +1.0% | 94.0% | PASS |
+| E mechanism composition | cae | 0.50 | 2.5 | 1.0877 | 1.0782 | -7.8% | -8.1% | 73.8% | PASS |
+| E mechanism composition | cae | 1.00 | 2.5 | 1.7853 | 1.7858 | -44.2% | -44.0% | 0.0% | PASS |
+| E mechanism composition | cae | 0.85 | 4.0 | 1.6388 | 1.6424 | -39.2% | -39.0% | 0.0% | PASS |
+| E mechanism composition | pw | 0.50 | 1.5 | 0.6754 | 0.6791 | +46.9% | +48.1% | 0.0% | PASS |
+| E mechanism composition | pw | 0.85 | 1.5 | 0.9330 | 0.9309 | +7.2% | +7.2% | 68.8% | PASS |
+| E mechanism composition | pw | 0.50 | 2.5 | 1.0128 | 1.0123 | -1.3% | -1.3% | 89.8% | PASS |
+| E mechanism composition | pw | 1.00 | 2.5 | 1.7853 | 1.7856 | -44.0% | -44.0% | 0.0% | PASS |
+| E mechanism composition | pw | 0.85 | 4.0 | 1.4823 | 1.4817 | -32.5% | -32.5% | 0.0% | PASS |
+| E mechanism composition | ben | 0.50 | 1.5 | 0.7213 | 0.7074 | +37.2% | +38.6% | 74.8% | PASS |
+| E mechanism composition | ben | 0.85 | 1.5 | 0.9959 | 0.9841 | -0.7% | +0.4% | 93.2% | PASS |
+| E mechanism composition | ben | 0.50 | 2.5 | 1.0973 | 1.0922 | -9.0% | -8.9% | 72.2% | PASS |
+| E mechanism composition | ben | 1.00 | 2.5 | 1.7853 | 1.7885 | -44.3% | -44.0% | 0.0% | PASS |
+| E mechanism composition | ben | 0.85 | 4.0 | 1.6540 | 1.6475 | -39.4% | -39.5% | 0.0% | PASS |
 | E mechanism composition | bur | 0.50 | 1.5 | 0.7129 | 0.7080 | +39.9% | +40.3% | 5.5% | PASS |
 | E mechanism composition | bur | 0.85 | 1.5 | 0.9862 | 0.9755 | +1.8% | +1.4% | 95.0% | PASS |
 | E mechanism composition | bur | 0.50 | 2.5 | 1.0775 | 1.0703 | -6.8% | -7.2% | 57.2% | PASS |
 | E mechanism composition | bur | 1.00 | 2.5 | 1.7853 | 1.7824 | -44.0% | -44.0% | 0.0% | PASS |
 | E mechanism composition | bur | 0.85 | 4.0 | 1.6148 | 1.6131 | -38.0% | -38.1% | 0.0% | PASS |
 
-**A — independent-source recovery.** When the two sources really are independent the published machinery recovers the truth: median bias -2.10%, nominal-95% coverage 93.5%. The arithmetic is not the problem.
+**A — independent-source recovery.** When the two sources really are independent the published machinery recovers the truth: median bias -1.61%, nominal-95% coverage 93.8%. The arithmetic is not the problem.
 
-**B — heterogeneous detectability.** The analytic identity γ = 1 + CV² is reproduced at every level, and the envelope evaluated at that γ recovers the true N. The interesting column is the last one: at CV = 0.75 the nominal 95% interval covers the truth 0.0% of the time. Already at CV = 0.50 — mild unevenness — coverage is 30.8% and the point estimate is -21% off. **The published CI is a statement about sampling noise only; it carries no information about the assumption that dominates the error.**
+**B — heterogeneous detectability.** The analytic identity γ = 1 + CV² is reproduced at every level, and the envelope evaluated at that γ recovers the true N. The interesting column is the last one: at CV = 0.75 the nominal 95% interval covers the truth 0.0% of the time. Already at CV = 0.50 — mild unevenness — coverage is 29.9% and the point estimate is -21% off. **The published CI is a statement about sampling noise only; it carries no information about the assumption that dominates the error.**
 
-The 4 FAIL rows of control B are all **ben, cae**, and they measure the sample size, not the identity: with at most 26 expected recaptures, Chapman's own +1 terms and the skew of 1/m move the reference value by up to 5.8% and the simulated median by up to 5.3 points more than predicted, past the 5% limit. γ = 1 + CV² itself holds in these rows to machine precision and the simulated γ is within 2.7% of it. The preregistered limit is not widened: the estimate for ben, cae should be read as unreliable; for ben the cap already says so.
+The 2 FAIL rows of control B are all **ben**, and they measure the sample size, not the identity: with at most 23 expected recaptures, Chapman's own +1 terms and the skew of 1/m move the reference value by up to 5.6% and the simulated median by up to 3.3 points more than predicted, past the 5% limit. γ = 1 + CV² itself holds in these rows to machine precision and the simulated γ is within 0.3% of it. The preregistered limit is not widened: the estimate for ben should be read as unreliable; for ben the cap already says so.
 
 **C — sequential removal.** Sized here for the first time. Over the mean-error grid the mechanism gives γ ∈ [0.583, 0.980] — an **upward** bias on N̂ of +2% to +72%, weakening as sites carry more errors, exactly as the mechanism predicts. The corner case is the sharpest statement in this report: if a site carries **exactly one** error, the form era's fix removes the very thing a git-era recapture would need, γ = 0, and the two-era design cannot estimate that dictionary at all — not imprecisely, at all.
 
@@ -185,15 +186,15 @@ N̂ at each grid γ, floored at the observed site count (a population cannot be 
 
 | γ | mw | cae | pw | ben | bur |
 |---:|---:|---:|---:|---:|---:|
-| 0.50 | 25,519 | 15,170 | 18,468 | 11,512 | 6,252 |
-| 0.60 | 30,623 | 18,204 | 22,161 | **13,814** | 7,503 |
-| 0.75 | 38,279 | **22,755** | 27,702 | **17,268** | 9,378 |
-| 0.90 | **45,934** | **27,306** | 33,243 | 20,722 ⚠ | **11,254** |
-| 1.00 ←published | **51,038** | **30,341** | **36,936** | 23,025 ⚠ | **12,505** |
-| 1.10 | **56,142** | **33,375** | 40,630 | 25,327 ⚠ | **13,756** |
-| 1.25 | 63,798 | **37,926** | 46,171 | 28,781 ⚠ | 15,632 |
-| 1.50 | 76,558 | 45,511 ⚠ | 55,405 | 34,538 ⚠ | 18,758 |
-| 2.00 | 102,078 | 60,682 ⚠ | 73,874 | 46,051 ⚠ | 25,011 ⚠ |
+| 0.50 | 25,519 | 15,204 | 18,511 | 11,531 | 6,252 |
+| 0.60 | 30,623 | 18,245 | 22,213 | **13,837** | 7,503 |
+| 0.75 | 38,279 | **22,806** | 27,767 | **17,297** | 9,378 |
+| 0.90 | **45,934** | **27,368** | 33,320 | 20,756 ⚠ | **11,254** |
+| 1.00 ←published | **51,038** | **30,409** | **37,023** | 23,062 ⚠ | **12,505** |
+| 1.10 | **56,142** | **33,450** | 40,725 | 25,369 ⚠ | **13,756** |
+| 1.25 | 63,798 | **38,011** | 46,279 | 28,828 ⚠ | 15,632 |
+| 1.50 | 76,558 | 45,613 ⚠ | 55,535 | 34,594 ⚠ | 18,758 |
+| 2.00 | 102,078 | 60,818 ⚠ | 74,047 | 46,126 ⚠ | 25,011 ⚠ |
 
 **Bold** = still inside that dictionary's published 95% CI. ⚠ = above the dictionary's record count, i.e. the estimate no longer bounds the population below the whole dictionary.
 
@@ -202,9 +203,9 @@ The γ at which each published boundary is crossed:
 | Dict | γ at CI low | γ at CI high | **break γ** (nearest 1) | CI fragile? | γ at record count | γ at observed floor |
 |---|---:|---:|---:|:--:|---:|---:|
 | mw | 0.863 | 1.137 | 1.137 | no | 5.614 | 0.137 |
-| cae | 0.632 | 1.368 | 1.368 | no | 1.321 | 0.084 |
-| pw | 0.914 | 1.086 | 1.086 | **yes** | 4.617 | 0.293 |
-| ben | 0.537 | 0.752 | 1.000 (already outside at γ = 1) | **yes** | 0.752 | 0.052 |
+| cae | 0.632 | 1.368 | 1.368 | no | 1.318 | 0.084 |
+| pw | 0.914 | 1.086 | 1.086 | **yes** | 4.607 | 0.293 |
+| ben | 0.537 | 0.751 | 1.000 (already outside at γ = 1) | **yes** | 0.751 | 0.052 |
 | bur | 0.781 | 1.219 | 1.219 | no | 1.581 | 0.142 |
 
 **Fragile by the preregistered rule — the nearest break to γ = 1 falls inside [0.90, 1.10]: pw, ben.** The rule is applied as written («report the smallest |log γ| at which this happens … fragile if it happens at γ ∈ [0.90, 1.10]»). An earlier draft of this report implemented it as a requirement that *both* boundary crossings lie inside the band — a strictly stronger and more flattering test, which reported no fragile interval at all. That was an undeclared deviation; external review caught it and the literal rule is restored here. For **ben** the break is at γ = 1 itself: the raw envelope already sits outside the published *capped* interval before any dependence is introduced, so the flag records the cap, not a dependence finding — see the reading note below.
@@ -221,14 +222,14 @@ Two questions, and they have different answers. A **corpus-common** γ scales ev
 
 | Adjacent pair | swaps at common γ | real reordering? | swaps at γ-ratio (2nd ÷ 1st) |
 |---|---:|:--:|---:|
-| mw / cae | 0.216 | yes | 1.535 |
+| mw / cae | 0.216 | yes | 1.532 |
 | cae / pw | 1.254 | yes | 1.045 |
-| pw / ben | 0.692 | yes | 1.186 |
-| ben / bur | never (γ > 0) | — | 1.888 |
+| pw / ben | 0.691 | yes | 1.187 |
+| ben / bur | never (γ > 0) | — | 1.890 |
 
 The differential column is also narrower than it looks: each ratio is computed holding the first dictionary at γ = 1, so it answers «how much more dependent would the second have to be than an *independent* first», not «what ratio of two arbitrary γ values reverses the pair».
 
-Pairs that swap **inside** the preregistered γ range: cae / pw (γ = 1.254), pw / ben (γ = 0.692). Those orderings are not safe to quote without the assumption attached.
+Pairs that swap **inside** the preregistered γ range: cae / pw (γ = 1.254), pw / ben (γ = 0.691). Those orderings are not safe to quote without the assumption attached.
 
 ## 6. What the correction histories can actually identify
 
@@ -278,9 +279,9 @@ A further 22 dictionaries sit between m = 1 and the m ≥ 10 floor. For them the
 
 ## 8. The robustness claim
 
-**The published ordering of dictionaries by remaining error sites is NOT robust to the dependence assumption, and the mechanism that breaks it is one the existing report already names.** The pw / ben ordering reverses at a corpus-common γ of 0.692, and control C puts the sequential-removal mechanism at γ = 0.583 when sites average 1.5 errors: the flip point is inside the range a mechanism already conceded in `error_recapture.md` can produce, not out at the edge of a hypothetical grid. On the other side of 1, cae / pw reverses at γ = 1.254, which uneven detectability alone gives at CV = 0.50 (control B). The point estimates and their 95% intervals are separately not robust: a dependence departure of 9% already exhausts that of pw (§4).
+**The published ordering of dictionaries by remaining error sites is NOT robust to the dependence assumption, and the mechanism that breaks it is one the existing report already names.** The pw / ben ordering reverses at a corpus-common γ of 0.691, and control C puts the sequential-removal mechanism at γ = 0.583 when sites average 1.5 errors: the flip point is inside the range a mechanism already conceded in `error_recapture.md` can produce, not out at the edge of a hypothetical grid. On the other side of 1, cae / pw reverses at γ = 1.254, which uneven detectability alone gives at CV = 0.50 (control B). The point estimates and their 95% intervals are separately not robust: a dependence departure of 9% already exhausts that of pw (§4).
 
-**Confidence:** high for the arithmetic — every threshold in §4 and §5 is an exact inversion, not a simulation, and the controls reproduce their analytic predictions to within 5% at 90 of 94 cells; moderate for the practical severity, which depends on the true mean error count per site — a quantity §6 shows these histories cannot pin down; and explicitly NOT extended to closure or linkage error, which §2 puts outside γ altogether.
+**Confidence:** high for the arithmetic — every threshold in §4 and §5 is an exact inversion, not a simulation, and the controls reproduce their analytic predictions to within 5% at 93 of 95 cells; moderate for the practical severity, which depends on the true mean error count per site — a quantity §6 shows these histories cannot pin down; and explicitly NOT extended to closure or linkage error, which §2 puts outside γ altogether.
 
 **This is refuted if** any of the following is shown. The conditions below were rewritten after external review pointed out that the previous set challenged the grid’s *extent* rather than the claim itself — a refutation condition has to bear on the ordering, which is what the claim is about.
 
@@ -332,8 +333,8 @@ Evidence manifest (inputs frozen at run time):
 
 | Input | SHA-256 |
 |---|---|
-| `observatory/site/src/data/correction_events_final.csv` | `c79ca1193107db420a45f404dd05835f5bdfb185e81bd3c408ed7a00d7860dff` |
-| `observatory/site/src/data/error_recapture.csv` | `678cf1862ad4997d495d45e330897f031b365e6916dd756ce7f15861e612458e` |
+| `observatory/site/src/data/correction_events_final.csv` | `723485978af2eb60c243a15e0b4cd96c396985a229ac637346acf679bad5f57a` |
+| `observatory/site/src/data/error_recapture.csv` | `8f592d83da5dfa98e9f9db996c3ad285a01cec98c4624d77876442aecd3a1708` |
 
 Replicates 400, seed 5072, grid frozen in [`recapture_sensitivity_prereg.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/recapture_sensitivity_prereg.md).
 

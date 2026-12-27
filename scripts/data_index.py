@@ -125,6 +125,12 @@ CATALOG: dict[str, Entry] = {
         "How each form-era headword was read in release 1.1: the kept reading, the evidence for it, and what release 1.0 had, so that 1.0 rebuilds byte for byte.",
         "Holds only cells that differ from release 1.0 or were left undecided. Release 1.2 changes 167 of these headwords again; see correction_events_word_decisions.csv.",
     ),
+    "correction_events_cell_decisions.csv": Entry(
+        "obs-t release",
+        "scripts/form_cell_text.py",
+        "The 1,340 rows whose old or new words differ between releases 1.2 and 1.3: what was cut off each cell as a remark, how the rest is read, and the release 1.2 values that cannot be recomputed, so that 1.2 rebuilds byte for byte.",
+        "Overrides correction_events_word_decisions.csv for the same rows. Rows marked hiatus differ only in aï and aü.",
+    ),
     "correction_events_word_decisions.csv": Entry(
         "obs-t release",
         "scripts/word_pair_spelling.py",

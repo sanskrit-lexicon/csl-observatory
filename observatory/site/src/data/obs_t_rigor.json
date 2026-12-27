@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-27T11:30:48.085067+00:00",
+  "generatedAt": "2026-12-27T15:12:01.840488+00:00",
   "h1_micro_edit": {
     "edit_distance": {
       "median": 2,
-      "pct_le2": 0.64,
-      "p90": 19,
-      "max": 508
+      "pct_le2": 0.639,
+      "p90": 20,
+      "max": 816
     },
     "edit_type_share": {
-      "source-raw": 0.302,
-      "spacing": 0.196,
-      "punctuation": 0.182,
+      "source-raw": 0.3,
+      "spacing": 0.213,
       "spelling": 0.173,
-      "diacritic": 0.058,
-      "digit": 0.055,
-      "none": 0.025,
-      "transposition": 0.01,
+      "punctuation": 0.172,
+      "diacritic": 0.06,
+      "digit": 0.054,
+      "none": 0.017,
+      "transposition": 0.011,
       "case": 0.0
     },
     "minor_rate_by_location": {
       "headword": {
         "n": 9295,
-        "minor_rate": 0.882,
+        "minor_rate": 0.889,
         "ci95": [
-          0.875,
-          0.888
+          0.882,
+          0.895
         ]
       },
       "meta": {
         "n": 629,
-        "minor_rate": 0.655,
+        "minor_rate": 0.658,
         "ci95": [
-          0.617,
-          0.691
+          0.62,
+          0.694
         ]
       },
       "sense": {
@@ -44,11 +44,11 @@
         ]
       },
       "grammar": {
-        "n": 299,
-        "minor_rate": 0.1,
+        "n": 297,
+        "minor_rate": 0.111,
         "ci95": [
-          0.071,
-          0.14
+          0.08,
+          0.152
         ]
       },
       "citation": {
@@ -56,7 +56,7 @@
         "minor_rate": 0.227,
         "ci95": [
           0.213,
-          0.241
+          0.242
         ]
       },
       "markup": {
@@ -71,13 +71,13 @@
   },
   "h2_cross_dictionary": {
     "dicts_tested": 15,
-    "chi2": 30053.6,
+    "chi2": 30049.2,
     "dof": 70,
     "p_value_descriptive": 0.0,
     "cramers_v": 0.439,
     "block_bootstrap_v_ci95": [
-      0.408,
-      0.482
+      0.414,
+      0.485
     ]
   },
   "h3_location_trends": {
@@ -114,38 +114,38 @@
       "q_value": 0.036
     },
     "meta": {
-      "tau": 0.282,
-      "p_value": 0.2001,
+      "tau": 0.256,
+      "p_value": 0.2464,
       "direction": "flat",
       "first": 0.002,
       "last": 0.028,
-      "q_value": 0.2401
+      "q_value": 0.2957
     },
     "sense": {
-      "tau": 0.385,
-      "p_value": 0.0769,
+      "tau": 0.359,
+      "p_value": 0.0995,
       "direction": "flat",
       "first": 0.075,
       "last": 0.668,
-      "q_value": 0.1538
+      "q_value": 0.169
     }
   },
   "h3_edittype_trends": {
     "case": {
-      "tau": -0.205,
-      "p_value": 0.3601,
+      "tau": -0.244,
+      "p_value": 0.2721,
       "direction": "flat",
       "first": 0.001,
       "last": 0.0,
-      "q_value": 0.5402
+      "q_value": 0.4082
     },
     "diacritic": {
-      "tau": -0.41,
-      "p_value": 0.0586,
+      "tau": -0.462,
+      "p_value": 0.0327,
       "direction": "flat",
-      "first": 0.139,
+      "first": 0.167,
       "last": 0.045,
-      "q_value": 0.1055
+      "q_value": 0.0794
     },
     "digit": {
       "tau": 0.179,
@@ -156,44 +156,44 @@
       "q_value": 0.5499
     },
     "none": {
-      "tau": -0.128,
-      "p_value": 0.583,
+      "tau": 0.154,
+      "p_value": 0.5022,
       "direction": "flat",
-      "first": 0.045,
+      "first": 0.015,
       "last": 0.019,
-      "q_value": 0.6559
+      "q_value": 0.565
     },
     "punctuation": {
-      "tau": 0.41,
-      "p_value": 0.0586,
+      "tau": 0.436,
+      "p_value": 0.0441,
       "direction": "flat",
-      "first": 0.025,
+      "first": 0.026,
       "last": 0.235,
-      "q_value": 0.1055
+      "q_value": 0.0794
     },
     "source-raw": {
-      "tau": 0.103,
-      "p_value": 0.6693,
+      "tau": 0.128,
+      "p_value": 0.583,
       "direction": "flat",
-      "first": 0.07,
+      "first": 0.068,
       "last": 0.261,
-      "q_value": 0.6693
+      "q_value": 0.583
     },
     "spacing": {
-      "tau": 0.538,
-      "p_value": 0.0124,
+      "tau": 0.487,
+      "p_value": 0.024,
       "direction": "flat",
-      "first": 0.054,
+      "first": 0.056,
       "last": 0.165,
-      "q_value": 0.1055
+      "q_value": 0.0794
     },
     "spelling": {
-      "tau": -0.41,
-      "p_value": 0.0586,
+      "tau": -0.436,
+      "p_value": 0.0441,
       "direction": "flat",
       "first": 0.633,
       "last": 0.178,
-      "q_value": 0.1055
+      "q_value": 0.0794
     },
     "transposition": {
       "tau": -0.487,
@@ -201,7 +201,7 @@
       "direction": "flat",
       "first": 0.03,
       "last": 0.002,
-      "q_value": 0.1055
+      "q_value": 0.0794
     }
   },
   "location_x_edittype": {
@@ -211,31 +211,31 @@
       "spelling": 0,
       "punctuation": 310,
       "diacritic": 5,
-      "digit": 414,
-      "none": 43,
+      "digit": 415,
+      "none": 42,
       "transposition": 5,
       "case": 0
     },
     "grammar": {
-      "spacing": 207,
+      "spacing": 211,
       "source-raw": 68,
       "spelling": 1,
-      "punctuation": 14,
+      "punctuation": 15,
       "diacritic": 1,
       "digit": 0,
-      "none": 8,
+      "none": 1,
       "transposition": 0,
       "case": 0
     },
     "headword": {
-      "spacing": 214,
-      "source-raw": 224,
-      "spelling": 6049,
-      "punctuation": 206,
-      "diacritic": 2137,
-      "digit": 95,
-      "none": 285,
-      "transposition": 82,
+      "spacing": 442,
+      "source-raw": 142,
+      "spelling": 6050,
+      "punctuation": 98,
+      "diacritic": 2204,
+      "digit": 62,
+      "none": 211,
+      "transposition": 83,
       "case": 3
     },
     "markup": {
@@ -250,25 +250,25 @@
       "case": 0
     },
     "meta": {
-      "spacing": 20,
-      "source-raw": 172,
-      "spelling": 2,
+      "spacing": 22,
+      "source-raw": 173,
+      "spelling": 3,
       "punctuation": 11,
-      "diacritic": 2,
+      "diacritic": 1,
       "digit": 415,
-      "none": 5,
+      "none": 2,
       "transposition": 2,
       "case": 0
     },
     "sense": {
-      "spacing": 3490,
+      "spacing": 3507,
       "source-raw": 5723,
-      "spelling": 1571,
-      "punctuation": 5447,
+      "spelling": 1574,
+      "punctuation": 5433,
       "diacritic": 630,
-      "digit": 291,
-      "none": 437,
-      "transposition": 254,
+      "digit": 289,
+      "none": 429,
+      "transposition": 258,
       "case": 0
     }
   },

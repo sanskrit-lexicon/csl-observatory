@@ -145,7 +145,7 @@ error rates — the standing OBS-T caveat carries over.
 
 ### H8 — Character confusions are asymmetric (case/diacritic errors have a dominant direction)
 
-- **Claim.** High-frequency confusion pairs are directional — e.g. `b→v` (494 events in Sanskrit words) is not
+- **Claim.** High-frequency confusion pairs are directional — e.g. `b→v` (495 events in Sanskrit words) is not
   matched by a comparable `v→b` flow (130) — because the error source (OCR, typing, encoding) has
   a preferred direction. (Until release 1.2 the example here was `P→p`; those events are capitals in
   citations, not Sanskrit letters.)
@@ -156,7 +156,7 @@ error rates — the standing OBS-T caveat carries over.
 - **Correction.** **BH across all tested pairs** (the pair list is data-driven, so this is a
   genuine multiple-comparison setting).
 - **Data.** [`observatory/site/src/data/obs_t_confusion.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/obs_t_confusion.csv)
-  (`from,to,unit,layer,edit_space,count`, 5,793 rows), stratified by `edit_space` (`iast` vs raw
+  (`from,to,unit,layer,edit_space,count`, 6,210 rows), stratified by `edit_space` (`iast` vs raw
   spaces analysed separately — mixing them conflates encoding regimes).
 - **Status.** Fully answerable from disk today. No κ gate (`from`/`to` are mechanical).
 
@@ -213,7 +213,7 @@ The OBS-T corpus's "who fixes what, and how letters break" page. Data: all via
 
 | # | Chart | Data file | Mark & encoding | The one finding it makes legible |
 |---|---|---|---|---|
-| V1 | **Confusion-matrix heatmap** | `obs_t_confusion.csv` | `Plot.cell`: x = `from`, y = `to`, fill = log₁₀(`count`) on the `--obs-seq-*` ramp; faceted or toggled by `edit_space` (`iast` default); top-40 characters by marginal count, rest binned to "·other" | In Sanskrit words, consonants taken for one another lead (`b→v` 494, `k→t` 255), then diacritics and vowels; capitals (`R→r`, `P→p`) and punctuation lead only in text kept as typed, such as citations |
+| V1 | **Confusion-matrix heatmap** | `obs_t_confusion.csv` | `Plot.cell`: x = `from`, y = `to`, fill = log₁₀(`count`) on the `--obs-seq-*` ramp; faceted or toggled by `edit_space` (`iast` default); top-40 characters by marginal count, rest binned to "·other" | In Sanskrit words, consonants taken for one another lead (`b→v` 495, `k→t` 255), then diacritics and vowels; capitals (`R→r`, `P→p`) and punctuation lead only in text kept as typed, such as citations |
 | V2 | **Confusion asymmetry** (H8 companion) | `obs_t_confusion.csv` | `Plot.dot` / arrow: for each pair with total ≥ 30, x = total volume (log), y = directional share a→b with Wilson CI whiskers; color `--obs-accent`, BH-significant pairs emphasized | Confusions have a dominant direction — the error source is systematic (OCR/case-folding), not noise |
 | V3 | **Corrector Pareto curve** | `obs_t_corrector.csv` | `Plot.line` cumulative share of `events` over correctors ranked desc. + `Plot.ruleY([0.8])`; companion `Plot.barX` top-10 correctors | 2 of 60 correctors (`funderburkjim` 35,057 + `drdhaval2785` 8,248) carry ~83% of 52k events — the bus-factor finding restated at event level |
 | V4 | **Corrector × component matrix** (H5/H6 companion) | `obs_t_corrector.csv` + a small pre-aggregated `obs_t_corrector_component.csv` (build step adds it to the OBS-T aggregation script) | `Plot.cell`: x = `error_component`, y = top-8 correctors, fill = row-normalized share | Whether specialists exist *within* the corpus (Dhaval on markup vs Jim on sense) or everyone fixes everything |
@@ -309,7 +309,7 @@ extraction pipeline are not guaranteed to reproduce it. Specify:
   [`data/schema/correction-event.schema.json`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/data/schema/correction-event.schema.json),
   plus a `$comment` documenting the hash recipe.
 - **Dataset-level IDs:** every derived release is identified as
-  `csl-obs/<dataset>@<semver>` (e.g. `csl-obs/correction-events@1.2.0`), recorded in
+  `csl-obs/<dataset>@<semver>` (e.g. `csl-obs/correction-events@1.3.0`), recorded in
   [`data/manifest.json`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/data/manifest.json)
   and in the kosha data-hub manifest row when released.
 - **Migration:** one-off script maps current `event_id`s to the new scheme with an old→new

@@ -75,7 +75,7 @@ display(Plot.plot({
 }))
 ```
 
-> **Conclusion:** In Sanskrit words, letters taken for one another lead: `b → v` (494 events), `a → i` (272), `k → t` (255). Consonants make up 53% of these events, diacritics 25%, vowels 17%. In text kept as typed the picture is different: there capitals (`R → r`, `P → p`) and punctuation lead. Until 27-12-2026 this page showed capitals as the main change in Sanskrit words; those events were citations, converted by mistake ([#415](https://github.com/sanskrit-lexicon/csl-observatory/issues/415)).
+> **Conclusion:** In Sanskrit words, letters taken for one another lead: `b → v` (495 events), `a → i` (274), `k → t` (255). Consonants make up 52% of these events, diacritics 24%, vowels 17%. In text kept as typed the picture is different: there capitals (`R → r`, `P → p`) and punctuation lead. Until 27-12-2026 this page showed capitals as the main change in Sanskrit words; those events were citations, converted by mistake ([#415](https://github.com/sanskrit-lexicon/csl-observatory/issues/415)).
 
 ## Confusion Asymmetry
 
@@ -287,11 +287,11 @@ display(Plot.plot({
 
 ## Trust Block
 
-- Source artifact: `observatory/site/src/data/obs_t_confusion.csv` (5,793 confusion-pair rows), `obs_t_corrector.csv` (60 corrector-span rows), `obs_t_corrector_component.csv` (54 corrector×component rows) — produced by the OBS-T release pipeline ([`scripts/obs_t_release.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/obs_t_release.py)).
-- n: 52,498 released correction events attributed to 208 distinct correctors; per-corrector table covers the top 60 by volume; confusion pairs 5,793.
-- Data date: [release 1.2](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/data/publication/e32-correction-events-release-1.2-2026-12-27/README.md) of **27-12-2026**; event spans run 2014-07-17 → 2026-05-30.
+- Source artifact: `observatory/site/src/data/obs_t_confusion.csv` (6,210 confusion-pair rows), `obs_t_corrector.csv` (60 corrector-span rows), `obs_t_corrector_component.csv` (54 corrector×component rows) — produced by the OBS-T release pipeline ([`scripts/obs_t_release.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/obs_t_release.py)).
+- n: 52,498 released correction events attributed to 208 distinct correctors; per-corrector table covers the top 60 by volume; confusion pairs 6,210.
+- Data date: [release 1.3](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/data/publication/e32-correction-events-release-1.3-2026-12-27/README.md) of **27-12-2026**; event spans run 2014-07-17 → 2026-05-30.
 - Evidence: derived — deterministic attribution of each released event to a GitHub login and a microstructure component; no sampling.
-- Limitations: corrector identity is GitHub-login based (one person may hold several logins, shared accounts are invisible); the "unattributed" bucket (15,124 events) bounds every attribution claim; tenure spans measure activity windows, not continuous effort.
+- Limitations: corrector identity is GitHub-login based (one person may hold several logins, shared accounts are invisible); the "unattributed" bucket (15,126 events) bounds every attribution claim; tenure spans measure activity windows, not continuous effort.
 - Validation: `npm run build` (Observable Framework) exits 0; per-corrector event sums reconcile against the 52,498-event total in `obs_t_summary.json`; annotation quality gate κ = 0.906 on the location axis (PR #102).
 - Owner repo: csl-observatory
 - Next use: re-run after each campaign release to extend tenure spans; read together with the Community bus-factor page when weighing two-person-continuity risk.

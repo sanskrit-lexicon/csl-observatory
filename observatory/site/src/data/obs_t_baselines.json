@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-27T11:33:53.071345+00:00",
+  "generatedAt": "2026-12-27T15:14:46.797708+00:00",
   "detection": {
-    "train_tokens": 14670,
-    "test_pairs": 3123,
-    "pairwise_accuracy": 0.502,
-    "tie_rate": 0.011
+    "train_tokens": 14172,
+    "test_pairs": 3034,
+    "pairwise_accuracy": 0.501,
+    "tie_rate": 0.01
   },
   "correction": {
-    "train_lexicon": 11163,
-    "test_pairs": 3123,
-    "accuracy_at_1": 0.068,
-    "dist1_share": 0.783
+    "train_lexicon": 10767,
+    "test_pairs": 3034,
+    "accuracy_at_1": 0.07,
+    "dist1_share": 0.782
   },
   "location_classification": {
-    "train": 19407,
+    "train": 19405,
     "test": 9729,
     "accuracy": 0.639,
-    "macro_f1": 0.46,
+    "macro_f1": 0.459,
     "majority_baseline_accuracy": 0.056,
     "majority_class": "headword",
     "classes": 6
   },
   "location_classification_no_empirical": {
-    "train": 19407,
+    "train": 19405,
     "test": 9729,
-    "accuracy": 0.511,
-    "macro_f1": 0.354,
+    "accuracy": 0.51,
+    "macro_f1": 0.353,
     "majority_baseline_accuracy": 0.056,
     "majority_class": "headword",
     "classes": 6
   },
   "classification": {
-    "train": 19407,
+    "train": 19405,
     "test": 9729,
     "accuracy": 0.639,
-    "macro_f1": 0.46,
+    "macro_f1": 0.459,
     "majority_baseline_accuracy": 0.056,
     "majority_class": "headword",
     "classes": 6

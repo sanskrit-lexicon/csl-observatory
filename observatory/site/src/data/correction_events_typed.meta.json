@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-27T11:45:27.148353+00:00",
+  "generatedAt": "2026-12-27T15:12:33.584869+00:00",
   "sourcePath": "correction_events_all.csv + ../csl-orig (form join)",
   "recordCount": 52498,
   "assumptions": [
@@ -12,8 +12,8 @@
   "warnings": [],
   "stats": {
     "gitAttributed": 28057,
-    "formJoinHits": 9317,
-    "formFallback": 15124,
+    "formJoinHits": 9315,
+    "formFallback": 15126,
     "formJoinRate": 0.381,
     "componentTotals": [
       [
@@ -22,7 +22,7 @@
       ],
       [
         "unattributed",
-        15124
+        15126
       ],
       [
         "headword",
@@ -42,14 +42,14 @@
       ],
       [
         "grammar",
-        299
+        297
       ]
     ],
     "byLayer": {
       "form": [
         [
           "unattributed",
-          15124
+          15126
         ],
         [
           "headword",
@@ -65,7 +65,7 @@
         ],
         [
           "grammar",
-          49
+          47
         ],
         [
           "meta",
@@ -106,15 +106,15 @@
       ],
       [
         "unattributed",
-        14165
+        14164
       ],
       [
         "segment_fuzzy",
-        6639
+        6638
       ],
       [
         "value_headword_unique",
-        1441
+        1440
       ],
       [
         "segment_exact",
@@ -122,14 +122,14 @@
       ],
       [
         "value_headword_weak",
-        959
+        962
       ]
     ],
     "auditSampleRows": 75,
     "auditSamplePool": {
-      "segment_fuzzy": 6639,
-      "value_headword_unique": 1441,
-      "value_headword_weak": 959
+      "segment_fuzzy": 6638,
+      "value_headword_unique": 1440,
+      "value_headword_weak": 962
     }
   }
 }

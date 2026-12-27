@@ -12,10 +12,10 @@ Minimal-pair ranking: does a character-trigram LM (trained on correct forms) ass
 
 | metric | value |
 |---|---:|
-| train tokens | 14,670 |
-| test pairs | 3,123 |
-| **pairwise accuracy** (chance 0.5) | **0.502** |
-| tie rate | 0.011 |
+| train tokens | 14,172 |
+| test pairs | 3,034 |
+| **pairwise accuracy** (chance 0.5) | **0.501** |
+| tie rate | 0.01 |
 
 ## 2. Error correction (form layer)
 
@@ -23,10 +23,10 @@ Noisy-channel: pick the edit-1 candidate the character-LM scores highest (Norvig
 
 | metric | value |
 |---|---:|
-| train lexicon | 11,163 forms |
-| test pairs | 3,123 |
-| **accuracy@1** | **0.068** |
-| share of test errors at edit-distance 1 | 0.783 (model's reach) |
+| train lexicon | 10,767 forms |
+| test pairs | 3,034 |
+| **accuracy@1** | **0.07** |
+| share of test errors at edit-distance 1 | 0.782 (model's reach) |
 
 ## 3. Location classification (all derived events)
 
@@ -34,14 +34,14 @@ Predict the microstructure `error_component` from edit-op features (dominant ope
 
 | metric | value |
 |---|---:|
-| train / test | 19,407 / 9,729 |
+| train / test | 19,405 / 9,729 |
 | classes | 6 |
 | **accuracy** | **0.639** |
-| macro-F1 | 0.46 |
+| macro-F1 | 0.459 |
 | majority baseline (headword) | 0.056 |
 | best constant answer on the test years (sense) | 0.402 |
-| ablation: no `error_type_empirical` accuracy | 0.511 |
-| ablation: no `error_type_empirical` macro-F1 | 0.354 |
+| ablation: no `error_type_empirical` accuracy | 0.51 |
+| ablation: no `error_type_empirical` macro-F1 | 0.353 |
 
 The majority class is taken from the training years. Since release 1.2 it is `headword`, which is rare in the test years, so the honest bar for the classifier is the best constant answer.
 

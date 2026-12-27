@@ -11,11 +11,11 @@ Chapman mark-recapture publishes a point estimate only where the two eras overla
 | Dict | n1 form | n2 git | m | Chapman N | 95% CI | Records | Prevalence N/R |
 |---|---:|---:|---:|---:|---|---:|---:|
 | **bur** | 961 | 883 | 67 | ~12,505 | 9,772–15,238 | 19,776 | 0.632 |
-| **cae** | 2,230 | 339 | 24 | ~30,341 | 19,178–41,503 | 40,069 | 0.757 |
+| **cae** | 2,235 | 339 | 24 | ~30,409 | 19,221–41,597 | 40,069 | 0.759 |
 | **mw** | 1,610 | 5,575 | 175 | ~51,038 | 44,055–58,022 | 286,525 | 0.178 |
-| **pw** | 9,813 | 1,369 | 363 | ~36,936 | 33,750–40,123 | 170,556 | 0.217 |
+| **pw** | 9,836 | 1,369 | 363 | ~37,023 | 33,829–40,217 | 170,556 | 0.217 |
 
-**The ground truth is itself 4 points, and they do not agree with each other.** The prevalence column spans 0.178 to 0.757 — a factor of 4.3. Any candidate that predicts one dictionary from the others is being asked to interpolate inside a spread that wide from 3 observations. This is stated first because it bounds what the rest of this report can possibly conclude.
+**The ground truth is itself 4 points, and they do not agree with each other.** The prevalence column spans 0.178 to 0.759 — a factor of 4.3. Any candidate that predicts one dictionary from the others is being asked to interpolate inside a spread that wide from 3 observations. This is stated first because it bounds what the rest of this report can possibly conclude.
 
 ## Candidates
 
@@ -37,29 +37,29 @@ Each candidate is fitted on the ground-truth dictionaries OTHER than the target 
 | Candidate | Target | Predicted N | Chapman N | Ratio | Inside 95% CI |
 |---|---|---:|---:|---:|:--:|
 | C0 Chapman (control) | bur | 12,505 | ~12,505 | ×1.00 | ✅ |
-| C0 Chapman (control) | cae | 30,341 | ~30,341 | ×1.00 | ✅ |
+| C0 Chapman (control) | cae | 30,409 | ~30,409 | ×1.00 | ✅ |
 | C0 Chapman (control) | mw | 51,038 | ~51,038 | ×1.00 | ✅ |
-| C0 Chapman (control) | pw | 36,936 | ~36,936 | ×1.00 | ✅ |
+| C0 Chapman (control) | pw | 37,023 | ~37,023 | ×1.00 | ✅ |
 | C1 Chao2 (two-era) | bur | 12,688 | ~12,505 | ×1.01 | ✅ |
-| C1 Chao2 (two-era) | cae | 40,069 | ~30,341 | ×1.32 | ✅ |
+| C1 Chao2 (two-era) | cae | 40,069 | ~30,409 | ×1.32 | ✅ |
 | C1 Chao2 (two-era) | mw | 73,749 | ~51,038 | ×1.44 | ❌ |
-| C1 Chao2 (two-era) | pw | 86,114 | ~36,936 | ×2.33 | ❌ |
+| C1 Chao2 (two-era) | pw | 86,468 | ~37,023 | ×2.34 | ❌ |
 | C2 Chao2 (correctors) | bur | 19,776 | ~12,505 | ×1.58 | ❌ |
-| C2 Chao2 (correctors) | cae | — | ~30,341 | — | ❌ |
+| C2 Chao2 (correctors) | cae | — | ~30,409 | — | ❌ |
 | C2 Chao2 (correctors) | mw | 132,292 | ~51,038 | ×2.59 | ❌ |
-| C2 Chao2 (correctors) | pw | 61,330 | ~36,936 | ×1.66 | ❌ |
-| C3a Pooled prevalence | bur | 6,777 | ~12,505 | ×0.54 | ❌ |
-| C3a Pooled prevalence | cae | 14,268 | ~30,341 | ×0.47 | ❌ |
-| C3a Pooled prevalence | mw | 123,828 | ~51,038 | ×2.43 | ❌ |
-| C3a Pooled prevalence | pw | 89,953 | ~36,936 | ×2.44 | ❌ |
+| C2 Chao2 (correctors) | pw | 61,330 | ~37,023 | ×1.66 | ❌ |
+| C3a Pooled prevalence | bur | 6,792 | ~12,505 | ×0.54 | ❌ |
+| C3a Pooled prevalence | cae | 14,294 | ~30,409 | ×0.47 | ❌ |
+| C3a Pooled prevalence | mw | 124,089 | ~51,038 | ×2.43 | ❌ |
+| C3a Pooled prevalence | pw | 90,101 | ~37,023 | ×2.43 | ❌ |
 | C3b EB shrinkage | bur | 12,582 | ~12,505 | ×1.01 | ✅ |
-| C3b EB shrinkage | cae | 30,767 | ~30,341 | ×1.01 | ✅ |
-| C3b EB shrinkage | mw | 51,689 | ~51,038 | ×1.01 | ✅ |
-| C3b EB shrinkage | pw | 37,101 | ~36,936 | ×1.00 | ✅ |
-| C4 Density extrapolation | bur | 7,593 | ~12,505 | ×0.61 | ❌ |
-| C4 Density extrapolation | cae | 13,717 | ~30,341 | ×0.45 | ❌ |
-| C4 Density extrapolation | mw | 153,396 | ~51,038 | ×3.01 | ❌ |
-| C4 Density extrapolation | pw | 89,125 | ~36,936 | ×2.41 | ❌ |
+| C3b EB shrinkage | cae | 30,838 | ~30,409 | ×1.01 | ✅ |
+| C3b EB shrinkage | mw | 51,691 | ~51,038 | ×1.01 | ✅ |
+| C3b EB shrinkage | pw | 37,188 | ~37,023 | ×1.00 | ✅ |
+| C4 Density extrapolation | bur | 7,608 | ~12,505 | ×0.61 | ❌ |
+| C4 Density extrapolation | cae | 13,724 | ~30,409 | ×0.45 | ❌ |
+| C4 Density extrapolation | mw | 153,607 | ~51,038 | ×3.01 | ❌ |
+| C4 Density extrapolation | pw | 89,222 | ~37,023 | ×2.41 | ❌ |
 
 ## Scoring 2 — censoring stress test (E[m] = 5, 400 replicates)
 
@@ -68,29 +68,29 @@ Leave-one-out still hands each candidate a target with a rich sample. The questi
 | Candidate | Target | Median N | Ratio to Chapman | P25–P75 | P75/P25 | Defined in |
 |---|---|---:|---:|---|---:|---:|
 | C0 Chapman (control) | bur | 10,418 | ×0.83 | 8,577–13,468 | 1.6 | 400/400 |
-| C0 Chapman (control) | cae | 27,131 | ×0.89 | 22,294–35,144 | 1.6 | 400/400 |
+| C0 Chapman (control) | cae | 26,508 | ×0.87 | 22,094–33,568 | 1.5 | 400/400 |
 | C0 Chapman (control) | mw | 42,617 | ×0.83 | 34,108–55,278 | 1.6 | 400/400 |
-| C0 Chapman (control) | pw | 31,070 | ×0.84 | 24,848–41,416 | 1.7 | 400/400 |
+| C0 Chapman (control) | pw | 33,169 | ×0.90 | 25,044–42,150 | 1.7 | 400/400 |
 | C1 Chao2 (two-era) | bur | 12,500 | ×1.00 | 9,806–16,577 | 1.7 | 399/400 |
 | C1 Chao2 (two-era) | cae | 40,069 | ×1.32 | 40,069–40,069 | 1.0 | 399/400 |
 | C1 Chao2 (two-era) | mw | 72,963 | ×1.43 | 56,487–96,643 | 1.7 | 397/400 |
-| C1 Chao2 (two-era) | pw | 86,330 | ×2.34 | 66,837–131,252 | 2.0 | 398/400 |
+| C1 Chao2 (two-era) | pw | 90,990 | ×2.46 | 68,000–134,515 | 2.0 | 397/400 |
 | C2 Chao2 (correctors) | bur | 19,776 | ×1.58 | 19,776–19,776 | 1.0 | 400/400 |
 | C2 Chao2 (correctors) | cae | — | — | —–— | — | 0/400 |
 | C2 Chao2 (correctors) | mw | 132,292 | ×2.59 | 132,292–132,292 | 1.0 | 400/400 |
 | C2 Chao2 (correctors) | pw | 61,330 | ×1.66 | 61,330–61,330 | 1.0 | 400/400 |
-| C3a Pooled prevalence | bur | 6,820 | ×0.55 | 6,807–6,834 | 1.0 | 400/400 |
-| C3a Pooled prevalence | cae | 14,394 | ×0.47 | 14,368–14,421 | 1.0 | 400/400 |
-| C3a Pooled prevalence | mw | 123,163 | ×2.41 | 122,778–123,428 | 1.0 | 400/400 |
-| C3a Pooled prevalence | pw | 89,218 | ×2.42 | 88,887–89,649 | 1.0 | 400/400 |
-| C3b EB shrinkage | bur | 11,544 | ×0.92 | 9,503–14,850 | 1.6 | 400/400 |
-| C3b EB shrinkage | cae | 29,265 | ×0.96 | 24,117–37,580 | 1.6 | 400/400 |
-| C3b EB shrinkage | mw | 62,211 | ×1.22 | 49,562–79,139 | 1.6 | 400/400 |
-| C3b EB shrinkage | pw | 42,527 | ×1.15 | 34,026–57,720 | 1.7 | 400/400 |
-| C4 Density extrapolation | bur | 7,593 | ×0.61 | 7,593–7,593 | 1.0 | 400/400 |
-| C4 Density extrapolation | cae | 13,717 | ×0.45 | 13,717–13,717 | 1.0 | 400/400 |
-| C4 Density extrapolation | mw | 153,396 | ×3.01 | 153,396–153,396 | 1.0 | 400/400 |
-| C4 Density extrapolation | pw | 89,125 | ×2.41 | 89,125–89,125 | 1.0 | 400/400 |
+| C3a Pooled prevalence | bur | 6,835 | ×0.55 | 6,822–6,849 | 1.0 | 400/400 |
+| C3a Pooled prevalence | cae | 14,415 | ×0.47 | 14,392–14,445 | 1.0 | 400/400 |
+| C3a Pooled prevalence | mw | 123,421 | ×2.42 | 123,035–123,686 | 1.0 | 400/400 |
+| C3a Pooled prevalence | pw | 89,406 | ×2.41 | 89,071–89,808 | 1.0 | 400/400 |
+| C3b EB shrinkage | bur | 11,550 | ×0.92 | 9,507–14,858 | 1.6 | 400/400 |
+| C3b EB shrinkage | cae | 28,667 | ×0.94 | 23,879–36,040 | 1.5 | 400/400 |
+| C3b EB shrinkage | mw | 62,276 | ×1.22 | 49,606–79,226 | 1.6 | 400/400 |
+| C3b EB shrinkage | pw | 44,933 | ×1.21 | 34,489–58,779 | 1.7 | 400/400 |
+| C4 Density extrapolation | bur | 7,608 | ×0.61 | 7,608–7,608 | 1.0 | 400/400 |
+| C4 Density extrapolation | cae | 13,724 | ×0.45 | 13,724–13,724 | 1.0 | 400/400 |
+| C4 Density extrapolation | mw | 153,607 | ×3.01 | 153,607–153,607 | 1.0 | 400/400 |
+| C4 Density extrapolation | pw | 89,222 | ×2.41 | 89,222–89,222 | 1.0 | 400/400 |
 
 C2 does not read the two-era overlap, so thinning era 2 leaves it unchanged; its row is constant by construction and its spread of 1.0 is not evidence of stability. It is carried through so the comparison is complete.
 
@@ -101,9 +101,9 @@ The rule was fixed in the script docstring before the numbers were read. **QUALI
 | Candidate | Verdict | Why |
 |---|---|---|
 | C0 Chapman (control) | **QUALIFIES** | every target passes CI, factor-2 and spread |
-| C1 Chao2 (two-era) | **DOES NOT QUALIFY** | outside Chapman 95% CI for mw, pw; censored median off by more than 2x for pw x2.34 |
+| C1 Chao2 (two-era) | **DOES NOT QUALIFY** | outside Chapman 95% CI for mw, pw; censored median off by more than 2x for pw x2.46 |
 | C2 Chao2 (correctors) | **DOES NOT QUALIFY** | outside Chapman 95% CI for bur, cae, mw, pw; censored median off by more than 2x for cae undefined; mw x2.59; spread over 3x for cae undefined |
-| C3a Pooled prevalence | **DOES NOT QUALIFY** | outside Chapman 95% CI for bur, cae, mw, pw; censored median off by more than 2x for cae x0.47; mw x2.41; pw x2.42 |
+| C3a Pooled prevalence | **DOES NOT QUALIFY** | outside Chapman 95% CI for bur, cae, mw, pw; censored median off by more than 2x for cae x0.47; mw x2.42; pw x2.41 |
 | C3b EB shrinkage | **QUALIFIES** | every target passes CI, factor-2 and spread |
 | C4 Density extrapolation | **DOES NOT QUALIFY** | outside Chapman 95% CI for bur, cae, mw, pw; censored median off by more than 2x for cae x0.45; mw x3.01; pw x2.41 |
 
@@ -114,44 +114,44 @@ Scoring 2 fixes one rung. The floor of m ≥ 10, though, is a convention that ha
 | E[m] | Target | Median N | Median ÷ Chapman | Mean ÷ Chapman | P25–P75 | P75/P25 |
 |---:|---|---:|---:|---:|---|---:|
 | 1 | bur | 7,292 | ×0.58 | ×0.69 | 5,241–12,417 | 2.4 |
-| 1 | cae | 17,013 | ×0.56 | ×0.67 | 12,555–29,606 | 2.4 |
+| 1 | cae | 16,456 | ×0.54 | ×0.66 | 12,200–30,163 | 2.5 |
 | 1 | mw | 26,783 | ×0.52 | ×0.62 | 18,952–47,879 | 2.5 |
-| 1 | pw | 20,940 | ×0.57 | ×0.68 | 15,366–35,778 | 2.3 |
+| 1 | pw | 19,768 | ×0.53 | ×0.65 | 14,576–35,829 | 2.5 |
 | 2 | bur | 8,972 | ×0.72 | ×0.81 | 6,467–12,755 | 2.0 |
-| 2 | cae | 21,731 | ×0.72 | ×0.80 | 16,205–32,144 | 2.0 |
+| 2 | cae | 22,038 | ×0.72 | ×0.80 | 16,291–31,911 | 2.0 |
 | 2 | mw | 35,584 | ×0.70 | ×0.88 | 27,335–51,624 | 1.9 |
-| 2 | pw | 25,708 | ×0.70 | ×0.86 | 18,603–37,407 | 2.0 |
+| 2 | pw | 25,980 | ×0.70 | ×0.85 | 18,918–37,114 | 2.0 |
 | 5 | bur | 10,418 | ×0.83 | ×0.91 | 8,577–13,468 | 1.6 |
-| 5 | cae | 27,131 | ×0.89 | ×0.94 | 22,294–35,144 | 1.6 |
+| 5 | cae | 26,508 | ×0.87 | ×0.91 | 22,094–33,568 | 1.5 |
 | 5 | mw | 42,617 | ×0.83 | ×0.99 | 34,108–55,278 | 1.6 |
-| 5 | pw | 31,070 | ×0.84 | ×0.97 | 24,848–41,416 | 1.7 |
+| 5 | pw | 33,169 | ×0.90 | ×1.02 | 25,044–42,150 | 1.7 |
 | 9 | bur | 11,801 | ×0.94 | ×1.00 | 10,065–14,227 | 1.4 |
-| 9 | cae | 28,713 | ×0.95 | ×0.97 | 24,200–33,626 | 1.4 |
+| 9 | cae | 28,767 | ×0.95 | ×0.97 | 25,084–34,039 | 1.4 |
 | 9 | mw | 47,106 | ×0.92 | ×0.99 | 39,314–57,132 | 1.5 |
-| 9 | pw | 33,556 | ×0.91 | ×1.01 | 28,410–43,074 | 1.5 |
+| 9 | pw | 33,999 | ×0.92 | ×1.00 | 28,386–42,755 | 1.5 |
 
 **The median shift is a property of the sample size, not of the dictionary.** Read the "Median ÷ Chapman" column down each rung: at every one of the 4 the 4 dictionaries agree to within a few percent, even though their prevalences differ by a factor of 4.3 and their record counts by a factor of 14.
 
 | E[m] | bur | cae | mw | pw | Spread |
 |---:|---:|---:|---:|---:|---:|
-| 1 | ×0.58 | ×0.56 | ×0.52 | ×0.57 | ×1.11 |
-| 2 | ×0.72 | ×0.72 | ×0.70 | ×0.70 | ×1.03 |
-| 5 | ×0.83 | ×0.89 | ×0.83 | ×0.84 | ×1.07 |
-| 9 | ×0.94 | ×0.95 | ×0.92 | ×0.91 | ×1.04 |
+| 1 | ×0.58 | ×0.54 | ×0.52 | ×0.53 | ×1.11 |
+| 2 | ×0.72 | ×0.72 | ×0.70 | ×0.70 | ×1.04 |
+| 5 | ×0.83 | ×0.87 | ×0.83 | ×0.90 | ×1.08 |
+| 9 | ×0.94 | ×0.95 | ×0.92 | ×0.92 | ×1.03 |
 
 That agreement is what makes a correction possible at all. The shift is right-skew in `1/(m+1)`: with m random and small, the median of the estimator sits below its mean, and the mean column shows the same distribution seen from the other side. A floor of m ≥ 10 discards this regime entirely; the alternative is to keep it and correct it, which is what the next section does.
 
 ## Diagnostic — what C3b is actually doing
 
-C3b's posterior mean of φ = 1/ρ is `(a + m_d) / (b + c_d)`. If `a` is small against the dictionary's own `m_d` and `b` small against its `c_d`, then the posterior collapses to `m_d / c_d`, which is Lincoln–Petersen on that dictionary's own overlap — the prior is decoration and no strength is being borrowed at all. The fitted prior is **a = 1.131, b = 0.4432**; the share each ground-truth dictionary takes from the prior rather than from itself:
+C3b's posterior mean of φ = 1/ρ is `(a + m_d) / (b + c_d)`. If `a` is small against the dictionary's own `m_d` and `b` small against its `c_d`, then the posterior collapses to `m_d / c_d`, which is Lincoln–Petersen on that dictionary's own overlap — the prior is decoration and no strength is being borrowed at all. The fitted prior is **a = 1.129, b = 0.4443**; the share each ground-truth dictionary takes from the prior rather than from itself:
 
 | Dict | m | c = n1·n2/R | Prior share of numerator a/(a+m) | Prior share of denominator b/(b+c) |
 |---|---:|---:|---:|---:|
-| ben | 15 | 21.21 | 7.0% | 2.0% |
+| ben | 15 | 21.25 | 7.0% | 2.0% |
 | bur | 67 | 42.91 | 1.7% | 1.0% |
-| cae | 24 | 18.87 | 4.5% | 2.3% |
+| cae | 24 | 18.91 | 4.5% | 2.3% |
 | mw | 175 | 31.33 | 0.6% | 1.4% |
-| pw | 363 | 78.77 | 0.3% | 0.6% |
+| pw | 363 | 78.95 | 0.3% | 0.6% |
 
 **So C3b is Lincoln–Petersen wearing a prior.** At the ground-truth dictionaries the prior supplies under 8% of the numerator and under 3% of the denominator; the estimate is the dictionary's own overlap almost undiluted. Its ✅ in both scorings is therefore the control's result relabelled, not evidence that anything was borrowed — and it inherits the control's dependence on the dictionary having an overlap to read.
 
@@ -159,11 +159,11 @@ The obvious objection is that the prior might matter more where the data is thin
 
 | Dict | m | c = n1·n2/R | Prior share of numerator | Prior share of denominator |
 |---|---:|---:|---:|---:|
-| acc | 1 | 1.54 | 53.1% | 22.3% |
-| bhs | 1 | 0.45 | 53.1% | 49.8% |
-| mci | 1 | 0.36 | 53.1% | 55.2% |
-| mwe | 1 | 0.19 | 53.1% | 70.5% |
-| pe | 1 | 0.19 | 53.1% | 69.9% |
+| acc | 1 | 1.55 | 53.0% | 22.3% |
+| bhs | 1 | 0.46 | 53.0% | 49.0% |
+| mci | 1 | 0.36 | 53.0% | 55.2% |
+| mwe | 1 | 0.19 | 53.0% | 70.6% |
+| pe | 1 | 0.19 | 53.0% | 69.9% |
 
 Even at its most influential the prior contributes at most 53% of the numerator, and it cannot contribute anything at all where m = 0, because a Gamma–Poisson posterior with no observation and a near-flat prior is not an estimate of that dictionary — it is the pooled prevalence, i.e. candidate C3a, which failed.
 
@@ -173,42 +173,42 @@ Because the median shift depends on m and not on the dictionary, it can be measu
 
 | m | Correction factor (pooled median) | 5–95% band | Per-dictionary spread | Replicates |
 |---:|---:|---|---:|---:|
-| 1 | ×0.549 | 0.26–1.15 | ×1.11 | 1,600 |
-| 2 | ×0.705 | 0.36–1.86 | ×1.03 | 1,600 |
-| 3 | ×0.791 | 0.44–1.58 | ×1.07 | 1,600 |
-| 4 | ×0.831 | 0.49–1.58 | ×1.03 | 1,600 |
-| 5 | ×0.851 | 0.51–1.60 | ×1.07 | 1,600 |
-| 6 | ×0.890 | 0.55–1.58 | ×1.03 | 1,600 |
-| 7 | ×0.904 | 0.58–1.53 | ×1.02 | 1,600 |
-| 8 | ×0.913 | 0.60–1.55 | ×1.02 | 1,600 |
-| 9 | ×0.932 | 0.63–1.55 | ×1.04 | 1,600 |
+| 1 | ×0.538 | 0.27–1.15 | ×1.11 | 1,600 |
+| 2 | ×0.709 | 0.37–1.86 | ×1.04 | 1,600 |
+| 3 | ×0.790 | 0.44–1.58 | ×1.05 | 1,600 |
+| 4 | ×0.830 | 0.49–1.68 | ×1.02 | 1,600 |
+| 5 | ×0.858 | 0.52–1.63 | ×1.08 | 1,600 |
+| 6 | ×0.905 | 0.55–1.58 | ×1.03 | 1,600 |
+| 7 | ×0.896 | 0.58–1.58 | ×1.04 | 1,600 |
+| 8 | ×0.925 | 0.61–1.58 | ×1.06 | 1,600 |
+| 9 | ×0.936 | 0.64–1.56 | ×1.03 | 1,600 |
 
 Applied to the 22 dictionaries with 1 ≤ m < 10, which is the widest set the correction can be applied to at all:
 
 | Dict | n1 | n2 | m | Observed sites | Raw Chapman | **Corrected N** | 5–95% band | Records |
 |---|---:|---:|---:|---:|---:|---:|---|---:|
-| ccs | 4,172 | 44 | 5 | 4,211 | 31,296 | **30,010 (capped)** | 19,563–30,010 | 30,010 |
-| wil | 2,130 | 63 | 4 | 2,189 | 27,276 | **32,820** | 17,247–44,577 | 44,577 |
-| pwg | 259 | 1,918 | 3 | 2,174 | 124,734 | **123,366 (capped)** | 78,873–123,366 | 123,366 |
-| ap90 | 341 | 1,468 | 9 | 1,800 | 50,239 | **34,882 (capped)** | 32,314–34,882 | 34,882 |
-| ap | 508 | 1,105 | 8 | 1,605 | 62,549 | **68,476** | 40,284–90,843 | 90,843 |
-| pui | 874 | 204 | 7 | 1,071 | 22,421 | **17,512 (capped)** | 14,670–17,512 | 17,512 |
-| vcp | 745 | 237 | 1 | 981 | 88,773 | **50,135 (capped)** | 50,135–50,135 | 50,135 |
-| shs | 303 | 430 | 2 | 731 | 43,674 | **47,326 (capped)** | 23,506–47,326 | 47,326 |
-| skd | 599 | 124 | 4 | 719 | 14,999 | **18,048** | 9,484–30,320 | 42,531 |
-| yat | 384 | 250 | 3 | 631 | 24,158 | **30,553** | 15,276–45,206 | 45,206 |
-| gra | 384 | 235 | 6 | 613 | 12,979 | **12,785 (capped)** | 8,207–12,785 | 12,785 |
-| acc | 272 | 283 | 1 | 554 | 38,765 | **49,833 (capped)** | 33,563–49,833 | 49,833 |
-| sch | 126 | 405 | 1 | 530 | 25,780 | **29,125 (capped)** | 22,321–29,125 | 29,125 |
-| bhs | 29 | 275 | 1 | 303 | 4,139 | **7,535** | 3,584–15,929 | 17,839 |
-| stc | 101 | 160 | 5 | 256 | 2,736 | **3,215** | 1,710–5,329 | 24,574 |
-| ieg | 79 | 157 | 3 | 233 | 3,159 | **3,995** | 1,998–7,242 | 7,932 |
-| ae | 17 | 196 | 2 | 211 | 1,181 | **1,676** | 636–3,244 | 11,359 |
-| mwe | 76 | 79 | 1 | 154 | 3,079 | **5,606** | 2,666–11,850 | 32,378 |
-| vei | 63 | 89 | 3 | 149 | 1,439 | **1,820** | 910–3,299 | 3,834 |
-| inm | 100 | 43 | 3 | 140 | 1,110 | **1,404** | 702–2,545 | 12,647 |
-| pe | 58 | 29 | 1 | 86 | 884 | **1,609** | 765–3,402 | 8,799 |
-| mci | 17 | 56 | 1 | 72 | 512 | **932** | 443–1,970 | 2,643 |
+| ccs | 4,176 | 44 | 5 | 4,215 | 31,326 | **30,010 (capped)** | 19,195–30,010 | 30,010 |
+| wil | 2,131 | 63 | 4 | 2,190 | 27,289 | **32,874** | 16,262–44,577 | 44,577 |
+| pwg | 262 | 1,918 | 3 | 2,177 | 126,173 | **123,366 (capped)** | 79,783–123,366 | 123,366 |
+| ap90 | 341 | 1,468 | 9 | 1,800 | 50,239 | **34,882 (capped)** | 32,267–34,882 | 34,882 |
+| ap | 508 | 1,105 | 8 | 1,605 | 62,549 | **67,657** | 39,556–90,843 | 90,843 |
+| pui | 875 | 204 | 7 | 1,072 | 22,446 | **17,512 (capped)** | 14,194–17,512 | 17,512 |
+| vcp | 747 | 237 | 1 | 983 | 89,011 | **50,135 (capped)** | 50,135–50,135 | 50,135 |
+| shs | 304 | 430 | 2 | 732 | 43,817 | **47,326 (capped)** | 23,551–47,326 | 47,326 |
+| skd | 599 | 124 | 4 | 719 | 14,999 | **18,069** | 8,938–30,696 | 42,531 |
+| yat | 384 | 250 | 3 | 631 | 24,158 | **30,583** | 15,276–45,206 | 45,206 |
+| gra | 385 | 235 | 6 | 614 | 13,013 | **12,785 (capped)** | 8,228–12,785 | 12,785 |
+| acc | 273 | 283 | 1 | 555 | 38,907 | **49,833 (capped)** | 33,975–49,833 | 49,833 |
+| sch | 126 | 405 | 1 | 530 | 25,780 | **29,125 (capped)** | 22,512–29,125 | 29,125 |
+| bhs | 30 | 275 | 1 | 304 | 4,277 | **7,954** | 3,735–16,068 | 17,839 |
+| stc | 101 | 160 | 5 | 256 | 2,736 | **3,188** | 1,676–5,305 | 24,574 |
+| ieg | 80 | 157 | 3 | 234 | 3,198 | **4,049** | 2,023–7,237 | 7,932 |
+| ae | 17 | 196 | 2 | 211 | 1,181 | **1,665** | 635–3,220 | 11,359 |
+| mwe | 76 | 79 | 1 | 154 | 3,079 | **5,726** | 2,689–11,567 | 32,378 |
+| vei | 64 | 89 | 3 | 150 | 1,462 | **1,850** | 924–3,307 | 3,834 |
+| inm | 101 | 43 | 3 | 141 | 1,121 | **1,419** | 709–2,537 | 12,647 |
+| pe | 58 | 29 | 1 | 86 | 884 | **1,644** | 772–3,321 | 8,799 |
+| mci | 17 | 56 | 1 | 72 | 512 | **952** | 447–1,923 | 2,643 |
 
 **Applied to is not the same as reached, and the difference matters more than the correction does.** 9 of the 22 rows are **capped**: their raw Chapman already exceeded the dictionary's own record count, and dividing by a factor below 1 pushes them further above it. For those 9 — `ccs`, `pwg`, `ap90`, `pui`, `vcp`, `shs`, `gra`, `acc`, `sch` — the correction changes nothing that was not already known, and the honest reading is the one the main report gives a capped row: **treat the dictionary as unproofread**, not as carrying a number. Several (`vcp`) saturate at the cap at both ends of the band, which is that statement in its strongest form.
 
@@ -216,19 +216,19 @@ Applied to the 22 dictionaries with 1 ≤ m < 10, which is the widest set the co
 
 | Dict | m | Corrected N | 5–95% band | Observed sites | Remaining (corrected − observed) |
 |---|---:|---:|---|---:|---:|
-| **wil** | 4 | 32,820 | 17,247–44,577 | 2,189 | 30,631 |
-| **ap** | 8 | 68,476 | 40,284–90,843 | 1,605 | 66,871 |
-| **skd** | 4 | 18,048 | 9,484–30,320 | 719 | 17,329 |
-| **yat** | 3 | 30,553 | 15,276–45,206 | 631 | 29,922 |
-| **bhs** | 1 | 7,535 | 3,584–15,929 | 303 | 7,232 |
-| **stc** | 5 | 3,215 | 1,710–5,329 | 256 | 2,959 |
-| **ieg** | 3 | 3,995 | 1,998–7,242 | 233 | 3,762 |
-| **ae** | 2 | 1,676 | 636–3,244 | 211 | 1,465 |
-| **mwe** | 1 | 5,606 | 2,666–11,850 | 154 | 5,452 |
-| **vei** | 3 | 1,820 | 910–3,299 | 149 | 1,671 |
-| **inm** | 3 | 1,404 | 702–2,545 | 140 | 1,264 |
-| **pe** | 1 | 1,609 | 765–3,402 | 86 | 1,523 |
-| **mci** | 1 | 932 | 443–1,970 | 72 | 860 |
+| **wil** | 4 | 32,874 | 16,262–44,577 | 2,190 | 30,684 |
+| **ap** | 8 | 67,657 | 39,556–90,843 | 1,605 | 66,052 |
+| **skd** | 4 | 18,069 | 8,938–30,696 | 719 | 17,350 |
+| **yat** | 3 | 30,583 | 15,276–45,206 | 631 | 29,952 |
+| **bhs** | 1 | 7,954 | 3,735–16,068 | 304 | 7,650 |
+| **stc** | 5 | 3,188 | 1,676–5,305 | 256 | 2,932 |
+| **ieg** | 3 | 4,049 | 2,023–7,237 | 234 | 3,815 |
+| **ae** | 2 | 1,665 | 635–3,220 | 211 | 1,454 |
+| **mwe** | 1 | 5,726 | 2,689–11,567 | 154 | 5,572 |
+| **vei** | 3 | 1,850 | 924–3,307 | 150 | 1,700 |
+| **inm** | 3 | 1,419 | 709–2,537 | 141 | 1,278 |
+| **pe** | 1 | 1,644 | 772–3,321 | 86 | 1,558 |
+| **mci** | 1 | 952 | 447–1,923 | 72 | 880 |
 
 The bands are wide, and they are meant to be: at m = 1 the 5–95% band spans a factor of 5.1, which is the honest width of what one recapture can tell you. A band that wide still beats the status quo, where these dictionaries carry no upper estimate at all and campaign planning fills the silence with an assumption.
 
@@ -236,7 +236,7 @@ The bands are wide, and they are meant to be: at m = 1 the 5–95% band spans a 
 
 The answer splits by which question is being asked, and the split is the result.
 
-**1. Is there an estimator that borrows strength across dictionaries and reaches the ones with no usable overlap? No — and this is a refusal, not a deferral.** Both candidates that genuinely pool (C3a, C4) miss the known answers badly: C3a lands at ×0.47 to ×2.44 of Chapman, C4 at ×0.45 to ×3.01. The reason is visible in the first table of this report and is not fixable by a better fitting routine — error-site prevalence across the 4 dictionaries where we know the truth spans a factor of 4.3, so "dictionaries are exchangeable" is false, and every pooled estimator is built on it. C1 and C2 fail too, on their own terms (C1 ×1.01–×2.33; C2 ×1.58–×2.59).
+**1. Is there an estimator that borrows strength across dictionaries and reaches the ones with no usable overlap? No — and this is a refusal, not a deferral.** Both candidates that genuinely pool (C3a, C4) miss the known answers badly: C3a lands at ×0.47 to ×2.43 of Chapman, C4 at ×0.45 to ×3.01. The reason is visible in the first table of this report and is not fixable by a better fitting routine — error-site prevalence across the 4 dictionaries where we know the truth spans a factor of 4.3, so "dictionaries are exchangeable" is false, and every pooled estimator is built on it. C1 and C2 fail too, on their own terms (C1 ×1.01–×2.34; C2 ×1.58–×2.59).
 
 **C3b's ✅ does not survive inspection and must not be published as a success.** The diagnostic above shows its prior contributes only a few percent of the estimate at every ground-truth dictionary: it is Lincoln–Petersen on the dictionary's own overlap, so it needs exactly the overlap the below-floor dictionaries lack. It passed the pre-registered rule; the rule was not written to catch an estimator that qualifies by not being an estimator of the pooled kind at all. Recording that is the point of running a diagnostic rather than a scoreboard.
 

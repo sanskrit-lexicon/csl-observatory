@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-27T11:11:07.601114+00:00",
+  "generatedAt": "2026-12-27T15:01:00.093034+00:00",
   "sourcePath": "../CORRECTIONS/cfr.tsv",
   "recordCount": 24441,
   "assumptions": [
@@ -8,7 +8,7 @@
     "Devanagari runs transliterated to IAST by a self-contained map (NFC).",
     "Headwords are read as SLP1 where correction_events_headword_decisions.csv records evidence for it (scripts/headword_spelling.py).",
     "Old and new words are read as correction_events_word_decisions.csv records; citations and other cells without Sanskrit stay as typed (scripts/word_pair_spelling.py).",
-    "NEW-cell inline commentary split heuristically (inferred) when a Latin tail follows \" - \", \"(\", or a double space.",
+    "A remark behind the correction is cut off both cells; correction_events_cell_decisions.csv records where such a tail is dictionary text and stays (scripts/form_cell_text.py).",
     "Edit ops computed over NFD via optimal-string-alignment incl. transposition.",
     "Correctors alias-merged via contributors_map.json + form aliases."
   ],
@@ -75,11 +75,11 @@
     "empiricalClusters": [
       [
         "typo",
-        18517
+        18519
       ],
       [
         "ocr-print",
-        1794
+        1789
       ],
       [
         "capitalization",
@@ -87,7 +87,7 @@
       ],
       [
         "iast-diacritic",
-        884
+        883
       ],
       [
         "markup",
@@ -103,7 +103,7 @@
       ],
       [
         "other",
-        171
+        172
       ],
       [
         "variant",
@@ -111,69 +111,69 @@
       ],
       [
         "unspecified",
-        4
+        7
       ]
     ],
     "topEditUnits": [
       [
         "sub:case",
-        14358
-      ],
-      [
-        "ins:consonant",
-        8424
-      ],
-      [
-        "sub:consonant",
-        6560
-      ],
-      [
-        "del:consonant",
-        5511
+        14380
       ],
       [
         "del:punctuation",
-        5319
+        11793
+      ],
+      [
+        "ins:consonant",
+        9130
+      ],
+      [
+        "sub:consonant",
+        7092
+      ],
+      [
+        "del:consonant",
+        6221
       ],
       [
         "ins:vowel",
-        4775
-      ],
-      [
-        "ins:punctuation",
-        3582
-      ],
-      [
-        "sub:punctuation",
-        3527
-      ],
-      [
-        "del:vowel",
-        3263
-      ],
-      [
-        "sub:vowel",
-        3112
+        5216
       ],
       [
         "del:whitespace",
-        2697
+        4322
+      ],
+      [
+        "sub:punctuation",
+        4263
+      ],
+      [
+        "del:vowel",
+        4085
+      ],
+      [
+        "ins:punctuation",
+        3634
+      ],
+      [
+        "sub:vowel",
+        3199
       ],
       [
         "ins:whitespace",
-        2641
+        2950
       ],
       [
         "ins:diacritic",
-        2117
+        2200
+      ],
+      [
+        "sub:digit",
+        1819
       ],
       [
         "sub:diacritic",
-        1662
-      ],
-      [
-        "ins:digit",
-        1443
+        1729
       ]
     ]
   }

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-27T11:30:21.973442+00:00",
+  "generatedAt": "2026-12-27T15:11:36.198867+00:00",
   "events": 52498,
   "dateRange": [
     "2014-03-18",
     "2026-05-30"
   ],
   "evidence": {
-    "inferred": 15124,
-    "derived": 37374
+    "inferred": 15126,
+    "derived": 37372
   },
   "derivedPct": 71.2,
   "components": [
@@ -17,7 +17,7 @@
     ],
     [
       "unattributed",
-      15124
+      15126
     ],
     [
       "headword",
@@ -37,7 +37,7 @@
     ],
     [
       "grammar",
-      299
+      297
     ]
   ],
   "locationDerived": [
@@ -63,52 +63,52 @@
     ],
     [
       "grammar",
-      299
+      297
     ]
   ],
   "editType": [
     [
       "source-raw",
-      15837
+      15749
     ],
     [
       "spacing",
-      10266
-    ],
-    [
-      "punctuation",
-      9558
+      11201
     ],
     [
       "spelling",
-      9063
+      9074
+    ],
+    [
+      "punctuation",
+      9049
     ],
     [
       "diacritic",
-      3043
+      3126
     ],
     [
       "digit",
-      2869
+      2834
     ],
     [
       "none",
-      1298
+      884
     ],
     [
       "transposition",
-      549
+      564
     ],
     [
       "case",
-      15
+      17
     ]
   ],
   "componentsByLayer": {
     "form": [
       [
         "unattributed",
-        15124
+        15126
       ],
       [
         "headword",
@@ -124,7 +124,7 @@
       ],
       [
         "grammar",
-        49
+        47
       ],
       [
         "meta",
@@ -161,49 +161,49 @@
   "ocr": [
     [
       "substitution",
-      16437
+      16292
     ],
     [
       "insertion",
-      13393
-    ],
-    [
-      "deletion",
-      10555
+      13460
     ],
     [
       "segmentation",
-      10289
+      11238
+    ],
+    [
+      "deletion",
+      10097
     ],
     [
       "unknown",
-      1298
+      884
     ],
     [
       "transposition",
-      526
+      527
     ]
   ],
   "textcrit": [
     [
       "addition",
-      19129
+      19199
     ],
     [
       "substitution",
-      16974
+      17005
     ],
     [
       "omission",
-      13759
+      14056
     ],
     [
       "unknown",
-      1298
+      884
     ],
     [
       "metathesis",
-      549
+      564
     ],
     [
       "haplography",
@@ -211,64 +211,64 @@
     ],
     [
       "dittography",
-      268
+      269
     ]
   ],
   "errantTop": [
     [
       "M:PUNCTUATION",
-      6612
+      6596
     ],
     [
       "M:CONSONANT",
-      6254
-    ],
-    [
-      "R:CASE",
-      5632
+      6266
     ],
     [
       "U:PUNCTUATION",
-      5614
+      5674
+    ],
+    [
+      "R:CASE",
+      5639
     ],
     [
       "R:CONSONANT",
-      5213
+      5235
     ],
     [
       "U:CONSONANT",
-      4417
+      4382
     ],
     [
       "M:DIACRITIC",
-      2545
+      2616
     ],
     [
       "R:VOWEL",
-      2033
+      2041
     ],
     [
       "R:PUNCTUATION",
-      1900
-    ],
-    [
-      "M:VOWEL",
-      1481
+      1865
     ],
     [
       "U:WHITESPACE",
-      1385
+      1658
+    ],
+    [
+      "M:VOWEL",
+      1478
     ],
     [
       "M:DIGIT",
-      1305
+      1307
     ]
   ],
   "topFormConsonantConfusions": [
     {
       "from": "b",
       "to": "v",
-      "count": 339
+      "count": 340
     },
     {
       "from": "k",
@@ -288,7 +288,7 @@
     {
       "from": "g",
       "to": "d",
-      "count": 99
+      "count": 101
     },
     {
       "from": "m",
@@ -298,12 +298,12 @@
     {
       "from": "h",
       "to": "m",
-      "count": 81
+      "count": 82
     },
     {
       "from": "d",
       "to": "g",
-      "count": 78
+      "count": 79
     },
     {
       "from": "v",
@@ -318,7 +318,7 @@
     {
       "from": "r",
       "to": "n",
-      "count": 51
+      "count": 54
     },
     {
       "from": "n",
@@ -336,8 +336,8 @@
       "count": 38
     },
     {
-      "from": "r",
-      "to": "t",
+      "from": "c",
+      "to": "j",
       "count": 36
     }
   ],
