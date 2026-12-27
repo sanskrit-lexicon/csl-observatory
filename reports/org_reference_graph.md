@@ -1,4 +1,4 @@
-_Generated from `data/issues.json` + `data/commits.json` (snapshot 2026-11-21)_
+_Generated from `data/issues.json` + `data/commits.json` (snapshot 2026-12-27)_
 
 # Cross-Repo Reference Graph (Part 4.5)
 
@@ -9,21 +9,21 @@ Cross-repository `org/repo#N` and GitHub issue/PR URL mentions extracted from co
 | Metric | Value |
 |---|---:|
 | Connected repositories | 47 |
-| Bridge repositories (in > 0 and out > 0) | 13 |
-| Total graph nodes (repos + issues/PRs + commits) | 1536 |
-| Cross-repo reference edges | 989 |
-| From commit messages | 971 |
-| From issue/PR titles | 18 |
-| Mention form: full GitHub URL | 953 |
-| Mention form: `repo#N` / `sanskrit-lexicon/repo#N` | 36 |
+| Bridge repositories (in > 0 and out > 0) | 12 |
+| Total graph nodes (repos + issues/PRs + commits) | 1550 |
+| Cross-repo reference edges | 1002 |
+| From commit messages | 982 |
+| From issue/PR titles | 20 |
+| Mention form: full GitHub URL | 962 |
+| Mention form: `repo#N` / `sanskrit-lexicon/repo#N` | 40 |
 
 ## Top Repositories by Cross-Repo Degree
 
 | Repository | In-degree (cited) | Out-degree (citing) | Total |
 |---|---:|---:|---:|
-| `csl-orig` | 21 | 900 | 921 |
-| `csl-corrections` | 300 | 19 | 319 |
-| `MWS` | 109 | 2 | 111 |
+| `csl-orig` | 22 | 900 | 922 |
+| `csl-corrections` | 309 | 19 | 328 |
+| `MWS` | 109 | 4 | 113 |
 | `PWG` | 109 | 1 | 110 |
 | `PWK` | 68 | 1 | 69 |
 | `BEN` | 63 | 0 | 63 |
@@ -32,10 +32,10 @@ Cross-repository `org/repo#N` and GitHub issue/PR URL mentions extracted from co
 | `COLOGNE` | 37 | 0 | 37 |
 | `AP90` | 34 | 0 | 34 |
 | `csl-apidev` | 5 | 23 | 28 |
+| `CORRECTIONS` | 9 | 11 | 20 |
 | `csl-pywork` | 3 | 13 | 16 |
 | `MD` | 15 | 0 | 15 |
 | `INM` | 14 | 0 | 14 |
-| `BUR` | 10 | 0 | 10 |
 
 ## Top Cross-Repo Reference Pairs
 
@@ -55,7 +55,7 @@ Cross-repository `org/repo#N` and GitHub issue/PR URL mentions extracted from co
 | `csl-apidev` | `COLOGNE` | 11 |
 | `csl-corrections` | `csl-orig` | 11 |
 | `csl-orig` | `BUR` | 10 |
-| `csl-orig` | `csl-ldev` | 8 |
+| `CORRECTIONS` | `csl-corrections` | 9 |
 
 ## Artifacts
 

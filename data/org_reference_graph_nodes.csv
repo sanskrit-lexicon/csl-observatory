@@ -9,8 +9,8 @@ repo:BHS,repo,BHS,,,5,0
 repo:BOP,repo,BOP,,,8,0
 repo:BUR,repo,BUR,,,10,0
 repo:COLOGNE,repo,COLOGNE,,,37,0
-repo:CORRECTIONS,repo,CORRECTIONS,,,9,1
-repo:FRI,repo,FRI,,,1,0
+repo:CORRECTIONS,repo,CORRECTIONS,,,9,11
+repo:FRI,repo,FRI,,,5,0
 repo:GRA,repo,GRA,,,6,0
 repo:GreekInSanskrit,repo,GreekInSanskrit,,,6,0
 repo:IEG,repo,IEG,,,5,0
@@ -18,21 +18,21 @@ repo:INM,repo,INM,,,14,0
 repo:LRV,repo,LRV,,,3,0
 repo:MD,repo,MD,,,15,0
 repo:MW72,repo,MW72,,,1,0
-repo:MWS,repo,MWS,,,109,2
+repo:MWS,repo,MWS,,,109,4
 repo:PD,repo,PD,,,2,0
 repo:PUI,repo,PUI,,,2,0
 repo:PWG,repo,PWG,,,109,1
 repo:PWK,repo,PWK,,,68,1
 repo:SCH,repo,SCH,,,5,0
-repo:SKD,repo,SKD,,,5,0
-repo:VCP,repo,VCP,,,5,1
+repo:SKD,repo,SKD,,,4,0
+repo:VCP,repo,VCP,,,5,0
 repo:WIL,repo,WIL,,,3,0
 repo:alternateheadwords,repo,alternateheadwords,,,3,1
 repo:cologne-stardict,repo,cologne-stardict,,,0,2
 repo:csl-apidev,repo,csl-apidev,,,5,23
 repo:csl-app,repo,csl-app,,,1,1
 repo:csl-atlas,repo,csl-atlas,,,1,0
-repo:csl-corrections,repo,csl-corrections,,,300,19
+repo:csl-corrections,repo,csl-corrections,,,309,19
 repo:csl-devanagari,repo,csl-devanagari,,,48,11
 repo:csl-guides,repo,csl-guides,,,0,1
 repo:csl-inflect,repo,csl-inflect,,,0,1
@@ -40,16 +40,26 @@ repo:csl-json,repo,csl-json,,,2,0
 repo:csl-kale,repo,csl-kale,,,0,1
 repo:csl-ldev,repo,csl-ldev,,,9,0
 repo:csl-observatory,repo,csl-observatory,,,0,1
-repo:csl-orig,repo,csl-orig,,,21,900
+repo:csl-orig,repo,csl-orig,,,22,900
 repo:csl-pywork,repo,csl-pywork,,,3,13
 repo:csl-westergaard,repo,csl-westergaard,,,0,1
 repo:csl-whitroot,repo,csl-whitroot,,,0,2
-repo:hwnorm1,repo,hwnorm1,,,2,4
+repo:hwnorm1,repo,hwnorm1,,,2,6
 repo:sanskrit-lexicon.github.io,repo,sanskrit-lexicon.github.io,,,0,2
 commit:CORRECTIONS@3409026,commit,CORRECTIONS,3409026,"ap90 english word corrections, take 2. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/48",0,1
+commit:CORRECTIONS@4e87d3a,commit,CORRECTIONS,4e87d3a,vei_error.txt processed. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/67,0,1
+commit:CORRECTIONS@55a06dd,commit,CORRECTIONS,55a06dd,Post yat english word corrections; Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/73,0,1
+commit:CORRECTIONS@57f5098,commit,CORRECTIONS,57f5098,post ben english word corrections. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/79,0,1
+commit:CORRECTIONS@9088393,commit,CORRECTIONS,9088393,snp_error -- corrections finished by Sampada. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/63,0,1
+commit:CORRECTIONS@9414548,commit,CORRECTIONS,9414548,gst_error.txt corrections finished. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/50,0,1
+commit:CORRECTIONS@b2cb9df,commit,CORRECTIONS,b2cb9df,docs(sanhw1): H9340 triage v3 — retract V1 uppercase-OCR claim; 4 non-SLP1 <k1> keys (FRI#29) (#463),0,1
+commit:CORRECTIONS@b4c1d89,commit,CORRECTIONS,b4c1d89,pgn corrections finished. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/62,0,1
+commit:CORRECTIONS@bcc8544,commit,CORRECTIONS,bcc8544,mw72_error.txt finished; Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/60,0,1
+commit:CORRECTIONS@e9329da,commit,CORRECTIONS,e9329da,Corrections made to shs. ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/64. Sampada did the work.,0,1
 commit:MWS@2cae180,commit,MWS,2cae180,docs: mark SPEC-4 W4 integration done in ROADMAP.md (csl-atlas#231) (#233),0,1
+commit:MWS@8ecdc7c,commit,MWS,8ecdc7c,Code for improvement in markup indirect Panini links. Ref https://github.com/sanskrit-lexicon/csl-orig/issues/519,0,1
+commit:MWS@bb02f30,commit,MWS,bb02f30,mw english_corrections error file. Refer https://github.com/sanskrit-lexicon/csl-corrections/issues/30,0,1
 commit:MWS@f42644a,commit,MWS,f42644a,init https://github.com/sanskrit-lexicon/CORRECTIONS/issues/362,0,1
-commit:VCP@ec31001,commit,VCP,ec31001,Revision of verbs01. Ref: https://github.com/sanskrit-lexicon/SKD/issues/9#issuecomment-627054909,0,1
 commit:alternateheadwords@af3014a,commit,alternateheadwords,af3014a,PWG regen after closing https://github.com/sanskrit-lexicon/csl-orig/issues/632,0,1
 commit:cologne-stardict@449bc76,commit,cologne-stardict,449bc76,YAT regen after https://github.com/sanskrit-lexicon/csl-orig/issues/1239,0,1
 commit:cologne-stardict@ed5a3ed,commit,cologne-stardict,ed5a3ed,VCP regen after https://github.com/sanskrit-lexicon/csl-orig/issues/1240,0,1
@@ -1009,6 +1019,7 @@ commit:csl-whitroot@8cc498b,commit,csl-whitroot,8cc498b,list of roots with upasa
 commit:hwnorm1@00164cc,commit,hwnorm1,00164cc,Revise normalized headwords after many new 'alternate' headwords for pw. Ref: https://github.com/sanskrit-lexicon/PWK/i…,0,1
 commit:hwnorm1@77b7249,commit,hwnorm1,77b7249,change mw headwor suzupsa to suzupsu. Ref: https://github.com/sanskrit-lexicon/MWS/issues/161,0,1
 commit:hwnorm1@806a1ac,commit,hwnorm1,806a1ac,Include FRI dictionary to hwnorm1c Ref: https://github.com/sanskrit-lexicon/csl-apidev/issues/42,0,1
+commit:hwnorm1@c2f834b,commit,hwnorm1,c2f834b,docs(agenda): sixth pass — ZR53 executed (FRI#29); queue re-ranked (#52),0,1
 commit:hwnorm1@e084e88,commit,hwnorm1,e084e88,Append pwkvn to pk. Ref: https://github.com/sanskrit-lexicon/PWK/issues/104,0,1
 commit:sanskrit-lexicon.github.io@90aa476,commit,sanskrit-lexicon.github.io,90aa476,PW IAST corrections. ref: https://github.com/sanskrit-lexicon/CORRECTIONS/issues/419,0,1
 commit:sanskrit-lexicon.github.io@e27e5ef,commit,sanskrit-lexicon.github.io,e27e5ef,verbs1_merge1_1vmw.html. Refer https://github.com/sanskrit-lexicon/MWS/issues/75,0,1
@@ -1106,7 +1117,9 @@ issue:COLOGNE#453,issue,COLOGNE,453,Web App for CDSL,1,0
 issue:CORRECTIONS#362,issue,CORRECTIONS,362,Etymology coding in MW,3,0
 issue:CORRECTIONS#419,issue,CORRECTIONS,419,PW IAST corrections,1,0
 issue:CORRECTIONS#434,issue,CORRECTIONS,434,AP90 - Compounds stated twice,1,0
+issue:CORRECTIONS#463,pr,CORRECTIONS,463,docs(sanhw1): H9340 triage v3 — retract V1 uppercase-OCR claim; 4 non-SLP1 <k1> keys (FRI#29),0,1
 issue:CORRECTIONS#92,issue,CORRECTIONS,92,Missing data in INM,4,0
+issue:FRI#29,issue,FRI,29,"[bug] 4 non-SLP1 <k1> headword keys in fri.txt (Aptor.., cOs., IV, SEla,SElI)",4,0
 issue:FRI#8,issue,FRI,8,Latin to Cyrillic strings.,1,0
 issue:GRA#15,issue,GRA,15,"pate 570,1—3",1,0
 issue:GRA#16,issue,GRA,16,enthālten -> enthälten,1,0
@@ -1276,7 +1289,6 @@ issue:SCH#7,issue,SCH,7,greek text,1,0
 issue:SCH#8,issue,SCH,8,ls markup,2,0
 issue:SKD#14,issue,SKD,14,High-resolution scans used by Thomas Malten for digitization,3,0
 issue:SKD#15,issue,SKD,15,Metaline <pc> not containing the column data,1,0
-issue:SKD#9,issue,SKD,9,vcp-skd comparison,1,0
 issue:VCP#16,issue,VCP,16,Correction of {??} missing text in vcp.txt,1,0
 issue:VCP#20,issue,VCP,20,pUrbb vs. pUrvv,1,0
 issue:VCP#28,issue,VCP,28,pending 'rbb' in vcp.txt,3,0
@@ -1414,7 +1426,7 @@ issue:csl-corrections#292,issue,csl-corrections,292,Daily Corrections - 2026-07-
 issue:csl-corrections#294,issue,csl-corrections,294,Daily Corrections - 2026-07-08,1,0
 issue:csl-corrections#295,issue,csl-corrections,295,Daily Corrections - 2026-07-09,1,0
 issue:csl-corrections#298,issue,csl-corrections,298,Daily Corrections - 2026-07-10,1,0
-issue:csl-corrections#30,issue,csl-corrections,30,MW english errors,1,0
+issue:csl-corrections#30,issue,csl-corrections,30,MW english errors,2,0
 issue:csl-corrections#300,issue,csl-corrections,300,Daily Corrections - 2026-07-11,1,0
 issue:csl-corrections#301,issue,csl-corrections,301,Daily Corrections - 2026-07-12,1,0
 issue:csl-corrections#303,issue,csl-corrections,303,Daily Corrections - 2026-07-14,1,0
@@ -1453,7 +1465,7 @@ issue:csl-corrections#42,issue,csl-corrections,42,AE English Corrections,1,0
 issue:csl-corrections#44,issue,csl-corrections,44,PUI space in footnote,1,0
 issue:csl-corrections#48,issue,csl-corrections,48,"ap90 english word corrections, take 2",2,0
 issue:csl-corrections#49,issue,csl-corrections,49,acc english errors,1,0
-issue:csl-corrections#50,issue,csl-corrections,50,gst english corrections,1,0
+issue:csl-corrections#50,issue,csl-corrections,50,gst english corrections,2,0
 issue:csl-corrections#51,issue,csl-corrections,51,"IEG, English word corrections",1,0
 issue:csl-corrections#52,issue,csl-corrections,52,LAN English word corrections,1,0
 issue:csl-corrections#53,issue,csl-corrections,53,BOR English word corrections,1,0
@@ -1461,22 +1473,22 @@ issue:csl-corrections#56,issue,csl-corrections,56,INM English word corrections.,
 issue:csl-corrections#57,issue,csl-corrections,57,MCI English word errors,1,0
 issue:csl-corrections#58,issue,csl-corrections,58,cátuḥcṛṅga -> cátuḥçṛṅga GRA,1,0
 issue:csl-corrections#59,issue,csl-corrections,59,"MD English error, 2nd pass",1,0
-issue:csl-corrections#60,issue,csl-corrections,60,mw72 english word error,1,0
+issue:csl-corrections#60,issue,csl-corrections,60,mw72 english word error,2,0
 issue:csl-corrections#61,issue,csl-corrections,61,mwe english word error,1,0
-issue:csl-corrections#62,issue,csl-corrections,62,PGN English word corrections,1,0
-issue:csl-corrections#63,issue,csl-corrections,63,SNP English word corrections,1,0
-issue:csl-corrections#64,issue,csl-corrections,64,SHS English word errors,1,0
+issue:csl-corrections#62,issue,csl-corrections,62,PGN English word corrections,2,0
+issue:csl-corrections#63,issue,csl-corrections,63,SNP English word corrections,2,0
+issue:csl-corrections#64,issue,csl-corrections,64,SHS English word errors,2,0
 issue:csl-corrections#66,issue,csl-corrections,66,WIL English word corrections,1,0
-issue:csl-corrections#67,issue,csl-corrections,67,VEI english word corrections,2,0
+issue:csl-corrections#67,issue,csl-corrections,67,VEI english word corrections,3,0
 issue:csl-corrections#68,issue,csl-corrections,68,GiMR:YAT,1,0
 issue:csl-corrections#70,issue,csl-corrections,70,budDism v/s buddhism,1,0
 issue:csl-corrections#71,issue,csl-corrections,71,औ in Lanman - question,1,0
-issue:csl-corrections#73,issue,csl-corrections,73,YAT English word corrections,1,0
+issue:csl-corrections#73,issue,csl-corrections,73,YAT English word corrections,2,0
 issue:csl-corrections#74,issue,csl-corrections,74,metr. abbreviation in MW,1,0
 issue:csl-corrections#75,issue,csl-corrections,75,"comma, period etc outside Devanagari scope",12,0
 issue:csl-corrections#76,issue,csl-corrections,76,YAT ?? case,1,0
 issue:csl-corrections#77,issue,csl-corrections,77,ACC Devanagari scoping issues,2,0
-issue:csl-corrections#79,issue,csl-corrections,79,BEN English word corrections,1,0
+issue:csl-corrections#79,issue,csl-corrections,79,BEN English word corrections,2,0
 issue:csl-corrections#80,issue,csl-corrections,80,BHS English word corrections,1,0
 issue:csl-corrections#87,issue,csl-corrections,87,How can we use the printchange files?,2,0
 issue:csl-corrections#89,issue,csl-corrections,89,Some user corrections skipped entering the cdsl texts,1,0
@@ -1523,6 +1535,7 @@ issue:csl-orig#2863,pr,csl-orig,2863,"ap90: move parens outside SLP1 markup (AP9
 issue:csl-orig#2866,pr,csl-orig,2866,fix(inm): restore truncated headword (COLOGNE#179),0,1
 issue:csl-orig#2881,issue,csl-orig,2881,[feature] single interface for online requests,2,0
 issue:csl-orig#435,pr,csl-orig,435,https://github.com/sanskrit-lexicon/csl-corrections/issues/35 closed,0,1
+issue:csl-orig#519,issue,csl-orig,519,MW: Panini references,1,0
 issue:csl-orig#612,issue,csl-orig,612,INM a print error?,1,0
 issue:csl-orig#632,issue,csl-orig,632,PWG prefix data issues,1,0
 issue:csl-orig#799,issue,csl-orig,799,bur:12994,1,0
@@ -1535,3 +1548,4 @@ issue:csl-westergaard#10,issue,csl-westergaard,10,XSS: disp/main.js renders raw 
 issue:csl-whitroot#9,issue,csl-whitroot,9,XSS: disp/main.js renders raw XHR response into innerHTML (pattern fix: csl-apidev#171),0,1
 issue:hwnorm1#18,issue,hwnorm1,18,a blank headword in LAN in sanhw1.txt,1,0
 issue:hwnorm1#21,issue,hwnorm1,21,"Completing the paper's §TODO conventions — takārānta (validated vs your महत् split), sakārānta, rephānta: computed per-…",1,0
+issue:hwnorm1#52,pr,hwnorm1,52,docs(agenda): sixth pass — ZR53 executed (FRI#29); queue re-ranked,0,1

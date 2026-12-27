@@ -6,7 +6,7 @@
 _Created: 07-05-2026 · Last updated: 07-12-2026_
 
 > **Live observatory for 13 years of Cologne Digital Sanskrit Lexicon (CDSL).**
-> Tracking 89 repos, 11,811 issues+PRs, 15,156 commits, and 66 contributors since 2014 — snapshot csl-obs/org-live@1.0.0, as of 2026-11-21.
+> Tracking 89 repos, 12,957 issues+PRs, 15,932 commits, and 69 contributors since 2014 — snapshot csl-obs/org-live@1.0.0, as of 2026-12-27.
 
 ## What this is
 
@@ -113,14 +113,14 @@ Reusable [Claude Code](https://claude.com/claude-code) skills for security and m
 
 Install: `git clone` that repo, then `cp .claude/commands/*.md ~/.claude/commands/` (or symlink). These complement the issue-taxonomy [runbooks](https://github.com/sanskrit-lexicon/csl-observatory/tree/main/runbook) above.
 
-## Headline numbers (snapshot csl-obs/org-live@1.0.0, as of 2026-11-21)
+## Headline numbers (snapshot csl-obs/org-live@1.0.0, as of 2026-12-27)
 
 | Metric | Value |
 |---|---|
 | Repos tracked | 89 |
-| Issues + PRs (lifetime) | 11,811 |
-| Commits since 2014 | 15,156 |
-| Distinct human contributors | 66 |
+| Issues + PRs (lifetime) | 12,957 |
+| Commits since 2014 | 15,932 |
+| Distinct human contributors | 69 |
 | Contribution concentration | core trio = 98.6%; 62/77 repos bus factor 1 |
 | Most active repo | `csl-orig` (the git-based correction workflow) |
 | Peak commit year | 2026 (2,519 commits) |
