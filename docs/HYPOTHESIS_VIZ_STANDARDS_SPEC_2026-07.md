@@ -108,7 +108,7 @@ error rates — the standing OBS-T caveat carries over.
 - **Correction.** BH across the 8 components for the per-component CI exclusion tests.
 - **Data.** `correction_events_release.csv` (`error_component` × `corrector`), aggregate check
   against `obs_t_corrector.csv` (`corrector,name,events,top_component,first,last`).
-- **Status.** Answerable from disk, **but κ-gated**: `error_component` labels are 64.3%
+- **Status.** Answerable from disk, **but κ-gated**: `error_component` labels are 64.5%
   `derived` / rest `inferred`, and the gold pass showed derived-vs-inferred accuracy 0.486 vs
   0.061 under the *old* taxonomy. Run on `evidence_level == "derived"` rows only until the κ gate
   (below) clears; report both strata.
@@ -308,7 +308,7 @@ extraction pipeline are not guaranteed to reproduce it. Specify:
   [`data/schema/correction-event.schema.json`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/data/schema/correction-event.schema.json),
   plus a `$comment` documenting the hash recipe.
 - **Dataset-level IDs:** every derived release is identified as
-  `csl-obs/<dataset>@<semver>` (e.g. `csl-obs/correction-events@1.0.0`), recorded in
+  `csl-obs/<dataset>@<semver>` (e.g. `csl-obs/correction-events@1.1.0`), recorded in
   [`data/manifest.json`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/data/manifest.json)
   and in the kosha data-hub manifest row when released.
 - **Migration:** one-off script maps current `event_id`s to the new scheme with an old→new

@@ -1,4 +1,4 @@
-_Created: 11-06-2026 · Last updated: 05-09-2026_
+_Created: 11-06-2026 · Last updated: 27-12-2026_
 
 # Statistical rigor — two-axis typology (OBS-T)
 
@@ -24,18 +24,18 @@ There is no "content rewrite" edit-type category in the automatic trace. The str
 
 | location | n | minor-edit rate (95% CI) |
 |---|---:|---|
-| sense | 17,778 | 38.2% [37.5%, 39.0%] |
+| sense | 17,806 | 38.3% [37.5%, 39.0%] |
 | markup | 5,902 | 5.2% [4.6%, 5.7%] |
-| headword | 5,823 | 85.6% [84.7%, 86.5%] |
-| citation | 3,335 | 25.0% [23.6%, 26.5%] |
-| meta | 624 | 66.2% [62.4%, 69.8%] |
-| grammar | 293 | 13.3% [9.9%, 17.7%] |
+| headword | 5,841 | 85.5% [84.6%, 86.4%] |
+| citation | 3,408 | 26.6% [25.1%, 28.1%] |
+| meta | 627 | 66.3% [62.6%, 69.9%] |
+| grammar | 297 | 13.5% [10.0%, 17.8%] |
 
 Thus **headword** corrections are overwhelmingly small form fixes. Sense is the largest location, but its edit-type mix is more varied; other locations are also mixed.
 
 ## H2 — the LOCATION profile differs by dictionary (derived labels)
 
-Descriptive chi-square for location × dictionary (top 15, derived only): χ² = 26192.5, dof = 70; row-level p-values are not treated as inferential because events cluster by commit/campaign. Effect size: **Cramér's V = 0.432**, commit-block bootstrap 95% CI [0.407, 0.482]. Dictionaries differ in *where* their errors sit, not only how many.
+Descriptive chi-square for location × dictionary (top 15, derived only): χ² = 26170.6, dof = 70; row-level p-values are not treated as inferential because events cluster by commit/campaign. Effect size: **Cramér's V = 0.431**, commit-block bootstrap 95% CI [0.408, 0.481]. Dictionaries differ in *where* their errors sit, not only how many.
 
 ## H3 — diachronic trends
 
@@ -43,11 +43,11 @@ Location (derived) — Mann-Kendall on yearly share:
 
 | location | τ | p | q (BH) | trend | first→last |
 |---|---:|---:|---:|---|---|
-| headword | -0.462 | 0.0327 | 0.0981 | flat | 0.88→0.10 |
-| grammar | -0.09 | 0.7143 | 0.7143 | flat | 0.00→0.01 |
+| headword | -0.487 | 0.024 | 0.072 | flat | 0.88→0.10 |
+| grammar | -0.09 | 0.7143 | 0.7143 | flat | 0.01→0.01 |
 | meta | 0.282 | 0.2001 | 0.2401 | flat | 0.00→0.03 |
-| sense | 0.333 | 0.1272 | 0.1908 | flat | 0.11→0.67 |
-| citation | 0.346 | 0.1127 | 0.1908 | flat | 0.00→0.02 |
+| citation | 0.321 | 0.1431 | 0.2147 | flat | 0.00→0.02 |
+| sense | 0.359 | 0.0995 | 0.199 | flat | 0.12→0.67 |
 | markup | 0.564 | 0.0087 | 0.0522 | flat | 0.00→0.17 |
 
 Edit-type (all):
@@ -68,12 +68,12 @@ Edit-type (all):
 
 | location \\ type | spacing | source-raw | punctuation | spelling | diacritic | digit | none | transposition | case |
 |---|---|---|---|---|---|---|---|---|---|
-| sense | 3488 | 5604 | 5430 | 1637 | 637 | 288 | 435 | 254 | 5 |
+| sense | 3493 | 5604 | 5439 | 1646 | 637 | 290 | 438 | 254 | 5 |
 | markup | 2359 | 1774 | 1006 | 342 | 13 | 316 | 90 | 2 | 0 |
-| headword | 230 | 1 | 129 | 3836 | 1221 | 116 | 169 | 66 | 55 |
-| citation | 2238 | 249 | 310 | 71 | 5 | 413 | 43 | 5 | 1 |
-| meta | 18 | 167 | 10 | 6 | 2 | 415 | 4 | 2 | 0 |
-| grammar | 204 | 57 | 14 | 11 | 1 | 0 | 6 | 0 | 0 |
+| headword | 234 | 1 | 135 | 3834 | 1223 | 120 | 168 | 67 | 59 |
+| citation | 2248 | 249 | 310 | 133 | 5 | 414 | 43 | 5 | 1 |
+| meta | 19 | 167 | 11 | 7 | 2 | 415 | 4 | 2 | 0 |
+| grammar | 207 | 57 | 14 | 12 | 1 | 0 | 6 | 0 | 0 |
 
 *Caveat: shares are over corrected events (curatorial attention), not the raw error rate. Object of analysis in scope per `docs/BOUNDARY_RULES.md`.*
 

@@ -61,7 +61,7 @@ labels were read on 16-11-2026; the linked reports hold the current ones.
 | Issue-taxonomy adoption | [`taxonomy_adoption.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/taxonomy_adoption.md) | 85% typed, 63% fully conformant; 92% peak in 2025; 1,232 issues (21%) carry a stray label |
 | Velocity & health timeline | [`velocity_timeline.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/velocity_timeline.md) | 14,623 commits; peak 13 authors/yr (2026); backlog 1,743 (2025) → 776 (2026) |
 | Contributor identity | [`contributor_identity.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/contributor_identity.md) | 1/16 authors have a registered ORCID |
-| **Error typology (OBS-T)** | [`obs_t_typology.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/obs_t_typology.md) | 52,498 corrections, two axes — location (sense 52.7% · markup 17.5% · headword 17.3%) × edit-type (median edit distance 2; 63% ≤2 chars); cross-dict V=0.432 |
+| **Error typology (OBS-T)** | [`obs_t_typology.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/obs_t_typology.md) | 52,498 corrections, two axes — location (sense 52.6% · markup 17.4% · headword 17.2%) × edit-type (median edit distance 2; 63% ≤2 chars); cross-dict V=0.431 |
 
 Actionable follow-ups are filed on the [Tooling Roadmap](https://github.com/orgs/sanskrit-lexicon/projects/9)
 as issues #15–#21 (Actions), with the findings themselves as #22–#25 (Findings).

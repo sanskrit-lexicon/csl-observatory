@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-06-12T10:03:27.612804+00:00",
+  "generatedAt": "2026-12-27T07:33:10.471172+00:00",
   "detection": {
     "train_tokens": 14670,
     "test_pairs": 3127,
@@ -13,28 +13,28 @@
     "dist1_share": 0.787
   },
   "location_classification": {
-    "train": 15788,
+    "train": 15914,
     "test": 9729,
-    "accuracy": 0.638,
-    "macro_f1": 0.453,
+    "accuracy": 0.639,
+    "macro_f1": 0.454,
     "majority_baseline_accuracy": 0.402,
     "majority_class": "sense",
     "classes": 6
   },
   "location_classification_no_empirical": {
-    "train": 15788,
+    "train": 15914,
     "test": 9729,
-    "accuracy": 0.531,
+    "accuracy": 0.53,
     "macro_f1": 0.365,
     "majority_baseline_accuracy": 0.402,
     "majority_class": "sense",
     "classes": 6
   },
   "classification": {
-    "train": 15788,
+    "train": 15914,
     "test": 9729,
-    "accuracy": 0.638,
-    "macro_f1": 0.453,
+    "accuracy": 0.639,
+    "macro_f1": 0.454,
     "majority_baseline_accuracy": 0.402,
     "majority_class": "sense",
     "classes": 6

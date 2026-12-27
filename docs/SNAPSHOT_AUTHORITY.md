@@ -36,7 +36,7 @@ the number and the presence of the snapshot ID on the surface that quotes it.
 | `README.md` "Headline numbers" table | live-API pipeline | same | `csl-obs/org-live@1.0.0` |
 | `README.md` "Findings" table (report headlines) | offline transform | `data/manifest.json` → `transformed_at` | `csl-obs/org@1.0.0` |
 | `STATUS.md` headline numbers table + "Current status" line | live-API pipeline | `snapshot_date` | `csl-obs/org-live@1.0.0` |
-| `STATUS.md` OBS-T correction-corpus row | offline transform | `manifest.transformed_at` | `csl-obs/org@1.0.0` (dataset `csl-obs/correction-events@1.0.0`) |
+| `STATUS.md` OBS-T correction-corpus row | offline transform | `manifest.transformed_at` | `csl-obs/org@1.0.0` (dataset `csl-obs/correction-events@1.1.0`) |
 | `reports/dashboard.md` | live-API pipeline | `snapshot_date` | `csl-obs/org-live@1.0.0` |
 | `reports/velocity_timeline.md` | offline transform | `manifest.transformed_at` | `csl-obs/org@1.0.0` |
 | `reports/taxonomy_adoption.md` | offline transform | `manifest.transformed_at` | `csl-obs/org@1.0.0` |

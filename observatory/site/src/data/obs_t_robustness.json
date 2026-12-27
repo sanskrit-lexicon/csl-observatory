@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-06-12T10:03:44.098178+00:00",
+  "generatedAt": "2026-12-27T07:33:57.490792+00:00",
   "h2_location": {
     "base": {
-      "cramers_v": 0.432,
+      "cramers_v": 0.431,
       "p": 0.0
     },
     "bootstrap_v_ci95": [
-      0.407,
-      0.482
+      0.408,
+      0.481
     ],
-    "minus_pw": 0.451,
-    "minus_pw_v": 0.451,
+    "minus_pw": 0.45,
+    "minus_pw_v": 0.45,
     "git_only_v": 0.353
   },
   "h1_minor_edit": {
@@ -34,11 +34,11 @@
     ]
   },
   "location_mix_derived": {
-    "sense": 0.5267,
-    "markup": 0.1748,
-    "headword": 0.1725,
-    "citation": 0.0988,
+    "sense": 0.5255,
+    "markup": 0.1742,
+    "headword": 0.1724,
+    "citation": 0.1006,
     "meta": 0.0185,
-    "grammar": 0.0087
+    "grammar": 0.0088
   }
 }

@@ -15,7 +15,7 @@ Companion to
   linkage ladder (deterministic rungs first) plus an embedding/LLM matcher
   rung, each rung carrying a measured false-match rate — the repo methodology
   already documented in the alignment plan, including the rejection of
-  edit-distance-1 (70–98% false links).
+  edit-distance-1 (81–99% false links).
 - Measurement sample: consented rows plus hand-checked pairs only. The
   9 unidentifiable logins and every empty-consent row are exclusion criteria
   for measurement claims, not edge cases to be guessed through.

@@ -1,6 +1,14 @@
 # e32-correction-events-release-2026-10-10 — the E32 public release of the CDSL correction-event corpus
 
-_Created: 10-10-2026 · Last updated: 10-10-2026_
+_Created: 10-10-2026 · Last updated: 27-12-2026_
+
+> **This is release 1.0. The current data is [release 1.1](../e32-correction-events-release-1.1-2026-12-27/README.md)** (27-12-2026),
+> which corrects the spelling of 14,750 headwords ([#121](https://github.com/sanskrit-lexicon/csl-observatory/issues/121)).
+> Release 1.0 stays citable: [10.5281/zenodo.22853818](https://doi.org/10.5281/zenodo.22853818).
+> To get its exact bytes from this repository, run
+> `python scripts/headword_spelling.py --restore-v1-0 v1.0.csv`.
+> The checks below pass at commit `90d68c14`, not on the current files. The concept DOI
+> 10.5281/zenodo.21346705 quoted below holds only a 133-byte pointer instead of the CSV.
 
 The versioned, digest-pinned public release of **E32** — the correction-event
 corpus of the Cologne Digital Sanskrit Lexicon (CDSL) — cut for the ISCLS-9

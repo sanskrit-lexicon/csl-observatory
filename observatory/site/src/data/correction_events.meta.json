@@ -1,11 +1,12 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-06-12T09:48:05.001720+00:00",
+  "generatedAt": "2026-12-27T07:23:53.098908+00:00",
   "sourcePath": "../CORRECTIONS/cfr.tsv",
   "recordCount": 24441,
   "assumptions": [
     "cfr.tsv is the L1 correction-form export; 8 tab-separated columns.",
     "Devanagari runs transliterated to IAST by a self-contained map (NFC).",
+    "Headwords are read as SLP1 where correction_events_headword_decisions.csv records evidence for it (scripts/headword_spelling.py).",
     "NEW-cell inline commentary split heuristically (inferred) when a Latin tail follows \" - \", \"(\", or a double space.",
     "Edit ops computed over NFD via optimal-string-alignment incl. transposition.",
     "Correctors alias-merged via contributors_map.json + form aliases."

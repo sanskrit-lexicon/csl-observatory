@@ -1,15 +1,18 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-06-12T10:02:10.164698+00:00",
+  "datasetVersion": "1.1.0",
+  "generatedAt": "2026-12-27T09:57:26.694902+00:00",
   "sourcePath": "correction_events_final.csv",
   "recordCount": 52498,
   "assumptions": [
     "Temporal split: test = year >= 2025, dev = 2023-2024, train = earlier (incl. the 2014-2019 form era).",
     "Train/test are time-disjoint so evaluation does not leak future edits.",
-    "Released identities use public canonical aliases or stable pseudonyms; raw form-submit email addresses are not released."
+    "Released identities use public canonical aliases or stable pseudonyms; raw form-submit email addresses are not released.",
+    "Form-era headwords are read as SLP1 where correction_events_headword_decisions.csv records evidence for it. Version 1.0.0 read them as Harvard-Kyoto; scripts/headword_spelling.py rebuilds it."
   ],
   "warnings": [
-    "The form era (2014-2019) falls entirely in train; test is git-era only. Layer-specific baselines (form-only detection/correction) therefore use their own within-form temporal split (see obs_t_baselines.py)."
+    "The form era (2014-2019) falls entirely in train; test is git-era only. Layer-specific baselines (form-only detection/correction) therefore use their own within-form temporal split (see obs_t_baselines.py).",
+    "old_iast, new_iast and edit_ops of the form era still read SLP1 cells as Harvard-Kyoto. Do not draw conclusions about letter confusions from them."
   ],
   "stats": {
     "split": [

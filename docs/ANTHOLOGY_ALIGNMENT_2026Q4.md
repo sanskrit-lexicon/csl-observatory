@@ -155,7 +155,7 @@ referential structure, which is the observatory's own territory.
 **7. LLM record linkage.** Nine unidentified logins and empty consent values
 hold A14/A15 at 4/5. The repo already has the right methodology — a linkage
 ladder with a measured false-match rate per level, and a documented rejection of
-edit-distance-1 at 70–98% false links. Adding an embedding/LLM matcher with the
+edit-distance-1 at 81–99% false links. Adding an embedding/LLM matcher with the
 same measurement discipline fixes a real data gap and yields a small methods
 result; it is blocked on the human consent/ORCID fill, not on technique.
 

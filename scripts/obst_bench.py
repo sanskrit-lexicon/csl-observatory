@@ -48,21 +48,20 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import obs_t_baselines as otb  # noqa: E402  (path insert above)
+from headword_spelling import V1_0_SHA256, v1_0_table  # noqa: E402
 
 csv.field_size_limit(10_000_000)
 
 VERSION = 'v1'
 SEED = 'obst-bench-v1'
-SRC_CSV = os.path.join(ROOT, 'observatory', 'site', 'src', 'data',
-                       'correction_events_release.csv')
 BENCH = os.path.join(ROOT, 'obst-bench', VERSION)
 SITE_JSON = os.path.join(ROOT, 'observatory', 'site', 'src', 'data',
                          'obst_bench_v1.json')
 
-# Full SHA-256 of the E32 release of record (10-10-2026). The benchmark is a
-# view over exactly these bytes; a different digest means the working CSV has
-# moved on and the split must not silently follow it.
-E32_PIN = 'a27fec9e6a5b0a4d641d8c95078823c8606f8d5c31a85b88e5196a50abccfaaf'
+# The benchmark is a view over exactly the bytes of E32 release 1.0 (10-10-2026).
+# The working CSV is at 1.1 (issue #121), so 1.0 is rebuilt from it and refused
+# unless the digest is this one.
+E32_PIN = V1_0_SHA256
 
 DET_COLS = ['pair_id', 'event_id', 'date', 'form_a', 'form_b']
 # Test inputs carry no event_id: it is a foreign key into the public E32
@@ -75,14 +74,6 @@ TASKS = ('detection', 'location')
 
 class BenchError(SystemExit):
     """A scoring/verification failure (exit code 1, message on stderr)."""
-
-
-def sha256_file(path):
-    h = hashlib.sha256()
-    with open(path, 'rb') as f:
-        for chunk in iter(lambda: f.read(1 << 20), b''):
-            h.update(chunk)
-    return h.hexdigest()
 
 
 def true_digest(path):
@@ -109,7 +100,7 @@ def read_tsv(path):
 
 # ------------------------------------------------------------------ split view
 def load_release():
-    with open(SRC_CSV, encoding='utf-8') as f:
+    with v1_0_table() as path, open(path, encoding='utf-8') as f:
         return list(csv.DictReader(f))
 
 
@@ -153,11 +144,6 @@ def pair_fields(rid, r):
 def build(out_dir=None):
     bench = out_dir or BENCH
     rows = load_release()
-    got = sha256_file(SRC_CSV)
-    if got != E32_PIN:
-        raise BenchError(f'source release digest mismatch: {got} != {E32_PIN} '
-                         f'— the working CSV moved; cut a new benchmark version '
-                         f'instead of re-freezing v1')
     files, counts = {}, {}
 
     # ---- detection: chronological 70/15/15 over the form layer (the published
@@ -522,11 +508,9 @@ def cmd_check(args):
             print(f'FAIL digest {rel}: {got[:12]} != {meta["sha256"][:12]}')
         else:
             print(f'OK digest {rel} {got[:12]}')
-    got_src = sha256_file(SRC_CSV)
-    if got_src != committed['source_release']['sha256']:
+    if committed['source_release']['sha256'] != E32_PIN:
         ok = False
-        print(f'FAIL source release digest {got_src[:12]} — the working CSV '
-              f'moved since the freeze; cut a new benchmark version')
+        print('FAIL SPLITS.json names another source release')
     else:
         print('OK source release digest (E32 pin)')
 

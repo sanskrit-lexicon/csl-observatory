@@ -134,7 +134,8 @@ def clean(s):
 # in IAST at all**. A headword cell containing one is therefore not "close to" the
 # right string — it is provably a cell the cfr export left in (or partly in) SLP1,
 # and transcoding it is a decoding step with no similarity judgement anywhere in
-# it. 3,905 form-era headwords are in this state; the residue is the same partial
+# it. 43 form-era headwords are in this state (over 4,000 in release 1.0, before
+# scripts/headword_spelling.py); the residue is the same partial
 # transcode that produced the documented `R`=ṇ trap (SHARED_CODE.md §12).
 _IMPOSSIBLE_IN_IAST = set('fFqQwWxXzZ')
 
@@ -344,7 +345,7 @@ class Attestation:
 # directly: the corrected value IS the record's headword, so the form-era cell
 # (which carries the *old, wrong* spelling) and the git-era cell (which carries
 # the current, right one) name the same record. `error_component` is already
-# derived and evidence-graded in the corpus, and all 4,929 form-era `headword`
+# derived and evidence-graded in the corpus, and all 4,947 form-era `headword`
 # events carry `evidence_level = derived`, so this alias uses a documented column
 # rather than a similarity judgement. Values from events attributed to any other
 # component are NOT usable this way: a corrected word inside a gloss is very

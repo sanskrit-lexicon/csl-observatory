@@ -291,7 +291,7 @@ display(Plot.plot({
 - n: 52,498 released correction events attributed to 208 distinct correctors; per-corrector table covers the top 60 by volume; confusion pairs 5,019.
 - Data date: pipeline run **2026-06-12** (`obs_t_summary.json` `generatedAt`); event spans run 2014-07-17 → 2026-05-30.
 - Evidence: derived — deterministic attribution of each released event to a GitHub login and a microstructure component; no sampling.
-- Limitations: corrector identity is GitHub-login based (one person may hold several logins, shared accounts are invisible); the "unattributed" bucket (18,743 events) bounds every attribution claim; tenure spans measure activity windows, not continuous effort.
+- Limitations: corrector identity is GitHub-login based (one person may hold several logins, shared accounts are invisible); the "unattributed" bucket (18,617 events) bounds every attribution claim; tenure spans measure activity windows, not continuous effort.
 - Validation: `npm run build` (Observable Framework) exits 0; per-corrector event sums reconcile against the 52,498-event total in `obs_t_summary.json`; annotation quality gate κ = 0.906 on the location axis (PR #102).
 - Owner repo: csl-observatory
 - Next use: re-run after each campaign release to extend tenure spans; read together with the Community bus-factor page when weighing two-person-continuity risk.

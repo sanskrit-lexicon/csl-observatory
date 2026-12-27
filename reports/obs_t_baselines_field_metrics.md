@@ -1,4 +1,4 @@
-_Created: 11-10-2026 · Last updated: 11-10-2026_
+_Created: 11-10-2026 · Last updated: 27-12-2026_
 
 # Field-standard metrics for the OBS-T baselines (H6388)
 
@@ -24,8 +24,8 @@ The pairwise ranking of `obs_t_baselines.md` viewed as a binary flagging task ov
 
 | metric | value | denominator |
 |---|---:|---|
-| Krippendorff α (nominal, gold vs model) | 0.464 | all test rows, gold label vs model prediction (n=9,729) |
-| Cohen κ (gold vs model) | 0.473 | all test rows, gold label vs model prediction (n=9,729) |
+| Krippendorff α (nominal, gold vs model) | 0.465 | all test rows, gold label vs model prediction (n=9,729) |
+| Cohen κ (gold vs model) | 0.474 | all test rows, gold label vs model prediction (n=9,729) |
 
 Accuracy, macro-F1, majority baseline and ablations are unchanged in [`obs_t_baselines.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/obs_t_baselines.md) (accuracy 0.638, macro-F1 0.453, majority 0.402).
 
@@ -35,8 +35,8 @@ Accuracy, macro-F1, majority baseline and ablations are unchanged in [`obs_t_bas
 |---|---:|---:|
 | detection pairwise accuracy | 0.516 | 0.515 |
 | correction accuracy@1 | 0.059 | 0.058 |
-| location accuracy | 0.638 | 0.638 |
-| location macro-F1 | 0.453 | 0.453 |
+| location accuracy | 0.638 | 0.639 |
+| location macro-F1 | 0.453 | 0.454 |
 | location majority baseline | 0.402 | 0.402 |
 
 _the H1494 event-ID re-keying (27-07-2026) perturbed the (date, event_id) tie-order of the chronological split; the form-layer anchors moved by one unit in the third decimal and reproduce with the UNCHANGED pre-H6388 script — a pre-existing staleness this regeneration surfaced, not a metric change. The E32-pinned canonical obs_t_baselines.json is untouched by this unit; re-cut the release to adopt the recomputed anchors._

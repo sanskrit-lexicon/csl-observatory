@@ -51,7 +51,7 @@ evidence; Move 4's human-gated adjudication budget, which is a human step.
   honestly, or when a lint site cannot migrate without behaviour change.
 - Ambiguity policy: measurement discipline follows the repo's own ladder
   precedent (per-level false-match rates; the documented rejection of
-  edit-distance-1 at 70–98% false links stands). Ambiguities resolve toward
+  edit-distance-1 at 81–99% false links stands). Ambiguities resolve toward
   the O-F1 ruling: instrument yes, production no.
 - Every wave lands by PR to `sanskrit-lexicon/csl-observatory` with the repo
   test suite green; a human merges (PR-only repo).

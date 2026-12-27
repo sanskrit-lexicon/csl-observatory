@@ -119,6 +119,12 @@ CATALOG: dict[str, Entry] = {
         "Metadata sidecar for git-derived OBS-T correction events.",
         "Sidecar reports reconstruction scope and hunk accounting for the generated git projection (regenerate with scripts/materialize_correction_events.py).",
     ),
+    "correction_events_headword_decisions.csv": Entry(
+        "obs-t release",
+        "scripts/headword_spelling.py",
+        "How each form-era headword was read in release 1.1: the kept reading, the evidence for it, and what release 1.0 had, so that 1.0 rebuilds byte for byte.",
+        "Holds only cells that differ from release 1.0 or were left undecided; valid for release 1.1 only.",
+    ),
     "correction_events_release.csv": Entry(
         "obs-t release",
         "scripts/obs_t_release.py",
