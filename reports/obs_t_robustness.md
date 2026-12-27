@@ -23,6 +23,44 @@ Minor-edit rate = a small surface edit (edit_type spelling/diacritic/case/spacin
 | form | 53.2% [52.6%, 53.8%] | 24,441 |
 | git | 30.9% [30.4%, 31.4%] | 28,057 |
 
+## H3 — no trend holds inside one source
+
+The form covers 2014–2019 and the git history 2019–2026. The form never yields the location `markup`, and its located rows are mostly headwords. A trend over all twelve years therefore mixes a change in the corrections with the change of source. Same test as in `obs_t_rigor.md`, for each source alone:
+
+| source | axis | category | τ | p | q (BH) | first→last |
+|---|---|---|---:|---:|---:|---|
+| form | location | headword | -0.6 | 0.1329 | 0.2215 | 0.92→0.36 |
+| form | location | citation | 0.0 | 1.0 | 1.0 | 0.00→0.00 |
+| form | location | grammar | 0.467 | 0.2597 | 0.3246 | 0.00→0.01 |
+| form | location | sense | 0.6 | 0.1329 | 0.2215 | 0.07→0.56 |
+| form | location | meta | 0.733 | 0.0603 | 0.2215 | 0.00→0.07 |
+| form | edit type | diacritic | -0.333 | 0.4524 | 0.6786 | 0.17→0.07 |
+| form | edit type | spelling | -0.333 | 0.4524 | 0.6786 | 0.63→0.23 |
+| form | edit type | source-raw | -0.067 | 1.0 | 1.0 | 0.07→0.19 |
+| form | edit type | digit | 0.067 | 1.0 | 1.0 | 0.00→0.01 |
+| form | edit type | transposition | 0.2 | 0.7071 | 0.9091 | 0.03→0.03 |
+| form | edit type | case | 0.467 | 0.2597 | 0.5843 | 0.00→0.01 |
+| form | edit type | none | 0.467 | 0.2597 | 0.5843 | 0.01→0.05 |
+| form | edit type | punctuation | 0.467 | 0.2597 | 0.5843 | 0.03→0.13 |
+| form | edit type | spacing | 0.733 | 0.0603 | 0.5427 | 0.06→0.28 |
+| git | location | sense | -0.286 | 0.3865 | 0.5797 | 0.19→0.67 |
+| git | location | markup | 0.143 | 0.7105 | 0.7105 | 0.72→0.17 |
+| git | location | meta | 0.143 | 0.7105 | 0.7105 | 0.02→0.03 |
+| git | location | headword | 0.286 | 0.3865 | 0.5797 | 0.07→0.10 |
+| git | location | citation | 0.571 | 0.0635 | 0.1905 | 0.00→0.02 |
+| git | location | grammar | 0.607 | 0.0478 | 0.1905 | 0.00→0.01 |
+| git | edit type | source-raw | -0.429 | 0.1735 | 0.5205 | 0.25→0.26 |
+| git | edit type | transposition | -0.286 | 0.3865 | 0.6869 | 0.00→0.00 |
+| git | edit type | punctuation | -0.214 | 0.5362 | 0.6894 | 0.30→0.23 |
+| git | edit type | digit | 0.0 | 1.0 | 1.0 | 0.10→0.10 |
+| git | edit type | spacing | 0.0 | 1.0 | 1.0 | 0.30→0.17 |
+| git | edit type | case | 0.25 | 0.4579 | 0.6869 | 0.00→0.00 |
+| git | edit type | none | 0.357 | 0.2655 | 0.5974 | 0.00→0.02 |
+| git | edit type | spelling | 0.571 | 0.0635 | 0.2858 | 0.05→0.18 |
+| git | edit type | diacritic | 0.643 | 0.0354 | 0.2858 | 0.00→0.04 |
+
+The smallest q is 0.1905. No trend is significant inside one source, so the trends over all years must not be read as a change in what volunteers correct.
+
 ## Location mix (derived) — the clean microstructure typology
 
 | location | share |

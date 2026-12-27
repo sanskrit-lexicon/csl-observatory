@@ -54,6 +54,6 @@ Where the two signals overlap they agree only **0.1%** of the time — and that 
 | orthography | meta | 31 |
 | citation | headword | 5 |
 
-*Silver standard; the human gold sample (`validation/gold_sample.csv`) remains the definitive check. In scope per `docs/BOUNDARY_RULES.md`.*
+*Silver standard. The labels of `validation/gold_sample.csv` were made by models and are not checked by people. In scope per `docs/BOUNDARY_RULES.md`.*
 
 _Dr. Mārcis Gasūns_

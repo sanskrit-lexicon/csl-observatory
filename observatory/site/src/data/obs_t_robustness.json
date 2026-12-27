@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:12:30.588025+00:00",
+  "generatedAt": "2026-12-27T15:50:17.886048+00:00",
   "h2_location": {
     "base": {
       "cramers_v": 0.439,
@@ -32,6 +32,280 @@
       0.3145,
       28057
     ]
+  },
+  "h3_within_layer": {
+    "form": {
+      "location": {
+        "years": [
+          "2014",
+          "2019"
+        ],
+        "n": 9315,
+        "trends": {
+          "citation": {
+            "tau": 0.0,
+            "p_value": 1.0,
+            "first": 0.0,
+            "last": 0.0,
+            "q_value": 1.0,
+            "direction": "flat"
+          },
+          "grammar": {
+            "tau": 0.467,
+            "p_value": 0.2597,
+            "first": 0.003,
+            "last": 0.014,
+            "q_value": 0.3246,
+            "direction": "flat"
+          },
+          "headword": {
+            "tau": -0.6,
+            "p_value": 0.1329,
+            "first": 0.92,
+            "last": 0.356,
+            "q_value": 0.2215,
+            "direction": "flat"
+          },
+          "meta": {
+            "tau": 0.733,
+            "p_value": 0.0603,
+            "first": 0.002,
+            "last": 0.068,
+            "q_value": 0.2215,
+            "direction": "flat"
+          },
+          "sense": {
+            "tau": 0.6,
+            "p_value": 0.1329,
+            "first": 0.075,
+            "last": 0.562,
+            "q_value": 0.2215,
+            "direction": "flat"
+          }
+        }
+      },
+      "edit_type": {
+        "years": [
+          "2014",
+          "2019"
+        ],
+        "n": 24441,
+        "trends": {
+          "case": {
+            "tau": 0.467,
+            "p_value": 0.2597,
+            "first": 0.001,
+            "last": 0.015,
+            "q_value": 0.5843,
+            "direction": "flat"
+          },
+          "diacritic": {
+            "tau": -0.333,
+            "p_value": 0.4524,
+            "first": 0.167,
+            "last": 0.075,
+            "q_value": 0.6786,
+            "direction": "flat"
+          },
+          "digit": {
+            "tau": 0.067,
+            "p_value": 1.0,
+            "first": 0.003,
+            "last": 0.007,
+            "q_value": 1.0,
+            "direction": "flat"
+          },
+          "none": {
+            "tau": 0.467,
+            "p_value": 0.2597,
+            "first": 0.015,
+            "last": 0.052,
+            "q_value": 0.5843,
+            "direction": "flat"
+          },
+          "punctuation": {
+            "tau": 0.467,
+            "p_value": 0.2597,
+            "first": 0.026,
+            "last": 0.127,
+            "q_value": 0.5843,
+            "direction": "flat"
+          },
+          "source-raw": {
+            "tau": -0.067,
+            "p_value": 1.0,
+            "first": 0.068,
+            "last": 0.187,
+            "q_value": 1.0,
+            "direction": "flat"
+          },
+          "spacing": {
+            "tau": 0.733,
+            "p_value": 0.0603,
+            "first": 0.056,
+            "last": 0.276,
+            "q_value": 0.5427,
+            "direction": "flat"
+          },
+          "spelling": {
+            "tau": -0.333,
+            "p_value": 0.4524,
+            "first": 0.633,
+            "last": 0.231,
+            "q_value": 0.6786,
+            "direction": "flat"
+          },
+          "transposition": {
+            "tau": 0.2,
+            "p_value": 0.7071,
+            "first": 0.03,
+            "last": 0.03,
+            "q_value": 0.9091,
+            "direction": "flat"
+          }
+        }
+      }
+    },
+    "git": {
+      "location": {
+        "years": [
+          "2019",
+          "2026"
+        ],
+        "n": 28057,
+        "trends": {
+          "citation": {
+            "tau": 0.571,
+            "p_value": 0.0635,
+            "first": 0.0,
+            "last": 0.022,
+            "q_value": 0.1905,
+            "direction": "flat"
+          },
+          "grammar": {
+            "tau": 0.607,
+            "p_value": 0.0478,
+            "first": 0.0,
+            "last": 0.015,
+            "q_value": 0.1905,
+            "direction": "flat"
+          },
+          "headword": {
+            "tau": 0.286,
+            "p_value": 0.3865,
+            "first": 0.07,
+            "last": 0.1,
+            "q_value": 0.5797,
+            "direction": "flat"
+          },
+          "markup": {
+            "tau": 0.143,
+            "p_value": 0.7105,
+            "first": 0.719,
+            "last": 0.167,
+            "q_value": 0.7105,
+            "direction": "flat"
+          },
+          "meta": {
+            "tau": 0.143,
+            "p_value": 0.7105,
+            "first": 0.018,
+            "last": 0.028,
+            "q_value": 0.7105,
+            "direction": "flat"
+          },
+          "sense": {
+            "tau": -0.286,
+            "p_value": 0.3865,
+            "first": 0.193,
+            "last": 0.668,
+            "q_value": 0.5797,
+            "direction": "flat"
+          }
+        }
+      },
+      "edit_type": {
+        "years": [
+          "2019",
+          "2026"
+        ],
+        "n": 28057,
+        "trends": {
+          "case": {
+            "tau": 0.25,
+            "p_value": 0.4579,
+            "first": 0.0,
+            "last": 0.0,
+            "q_value": 0.6869,
+            "direction": "flat"
+          },
+          "diacritic": {
+            "tau": 0.643,
+            "p_value": 0.0354,
+            "first": 0.0,
+            "last": 0.045,
+            "q_value": 0.2858,
+            "direction": "flat"
+          },
+          "digit": {
+            "tau": 0.0,
+            "p_value": 1.0,
+            "first": 0.105,
+            "last": 0.095,
+            "q_value": 1.0,
+            "direction": "flat"
+          },
+          "none": {
+            "tau": 0.357,
+            "p_value": 0.2655,
+            "first": 0.0,
+            "last": 0.019,
+            "q_value": 0.5974,
+            "direction": "flat"
+          },
+          "punctuation": {
+            "tau": -0.214,
+            "p_value": 0.5362,
+            "first": 0.298,
+            "last": 0.235,
+            "q_value": 0.6894,
+            "direction": "flat"
+          },
+          "source-raw": {
+            "tau": -0.429,
+            "p_value": 0.1735,
+            "first": 0.246,
+            "last": 0.261,
+            "q_value": 0.5205,
+            "direction": "flat"
+          },
+          "spacing": {
+            "tau": 0.0,
+            "p_value": 1.0,
+            "first": 0.298,
+            "last": 0.165,
+            "q_value": 1.0,
+            "direction": "flat"
+          },
+          "spelling": {
+            "tau": 0.571,
+            "p_value": 0.0635,
+            "first": 0.053,
+            "last": 0.178,
+            "q_value": 0.2858,
+            "direction": "flat"
+          },
+          "transposition": {
+            "tau": -0.286,
+            "p_value": 0.3865,
+            "first": 0.0,
+            "last": 0.002,
+            "q_value": 0.6869,
+            "direction": "flat"
+          }
+        }
+      }
+    }
   },
   "location_mix_derived": {
     "sense": 0.4774,

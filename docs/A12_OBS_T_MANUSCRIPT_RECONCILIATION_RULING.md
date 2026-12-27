@@ -1,6 +1,12 @@
 # A12 (OBS-T) manuscript reconciliation — editorial ruling
 
-_Created: 28-07-2026 · Last updated: 28-07-2026_
+_Created: 28-07-2026 · Last updated: 27-12-2026_
+
+> **27-12-2026.** The number table below is that of data release 1.0, whose form-era words were
+> misread. The paper now carries the figures of release 1.3, and
+> [`tests/test_error_typology_paper.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/tests/test_error_typology_paper.py)
+> compares them with the reports. The choice of manuscript stands. The open wording question on
+> §4.3/§4.6 is settled by the decision of 26-12-2026: nobody labels the samples.
 
 Executed under handoff
 [H1759](https://github.com/gasyoun/Uprava/blob/main/handoffs/archive/H1759-Fable_csl-observatory_a12-obs-t-manuscript-reconciliation_27.07.26.md)

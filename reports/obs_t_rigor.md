@@ -39,6 +39,8 @@ Descriptive chi-square for location × dictionary (top 15, derived only): χ² =
 
 ## H3 — diachronic trends
 
+The years join two sources: the correction form until 2019 and the git history since. A trend here can come from that change of source; `obs_t_robustness.md` tests each source alone, and none holds there.
+
 Location (derived) — Mann-Kendall on yearly share:
 
 | location | τ | p | q (BH) | trend | first→last |

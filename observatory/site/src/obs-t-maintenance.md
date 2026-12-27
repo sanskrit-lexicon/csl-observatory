@@ -1,4 +1,4 @@
-_Created: 17-06-2026 · Last updated: 05-09-2026_
+_Created: 17-06-2026 · Last updated: 27-12-2026_
 
 ---
 title: OBS-T maintenance
@@ -134,9 +134,9 @@ display(Plot.plot({
 
 ## Correction Component Monthly Trend
 
-Monthly event counts for selected error components, plotted as lines from 2014 to the present. This shows whether the balance of correction types has shifted over time — for example, whether headword errors peaked early and sense errors grew later, or whether the component mix has remained stable throughout the corpus's history. Use the checkbox selector to compare any subset of components.
+Monthly event counts for selected error components, plotted as lines from 2014 to the present. The data comes from a correction form until July 2019 and from the git history from November 2019, so compare months only within one of the two periods. Use the checkbox selector to compare any subset of components.
 
-> **How to read:** Each line is one selected component; x = month, y = event count. **Example 1:** A headword line that is high in 2014–2018 and then falls after 2019 means headword errors were caught in the early campaigns and the remaining corpus is cleaner on that dimension. **Example 2:** A sense line that grows after 2020 means meaning-level errors — harder to catch and requiring deeper lexicographic knowledge — are being addressed in the later, more expert-driven correction phase.
+> **How to read:** Each line is one selected component; x = month, y = event count. **Example 1:** The headword line is high until 2019 and low afterwards. This comes from the change of source, not from cleaner headwords: most form rows that can be located are headword corrections. **Example 2:** A single high month, such as a peak in sense, can be a single correction campaign.
 
 ```js
 const components = Array.from(new Set(monthly.map(d => d.component))).sort();
@@ -165,7 +165,7 @@ display(Plot.plot({
 }))
 ```
 
-> **Conclusion:** Monthly component trends are the OBS-T operational health signal: if all components are flat near zero in recent months, correction activity has slowed; if they are active, the corpus is still being refined. A crossing of two component lines — e.g. sense overtaking headword — marks a phase transition in the project's correction focus and should be noted in the OBS-T paper's temporal-analysis section.
+> **Conclusion:** Monthly component trends are the OBS-T operational health signal: if all components are flat near zero in recent months, correction activity has slowed; if they are active, the corpus is still being refined. Sense overtaking headword in 2019 is the change of source and not a change in what is corrected; no trend holds inside either source ([check](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/obs_t_robustness.md)).
 
 [Back to overview](/)
 

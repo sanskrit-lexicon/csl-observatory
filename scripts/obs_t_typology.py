@@ -240,7 +240,8 @@ def write_report(s, dict_rows, corr_rows, form_cons):
       'spacing, source-raw, …). The largest derived location is **sense**; headword, '
       'markup, and citation form the next tier. Minor-edit rates vary sharply by '
       'location, so surface-edit claims are reported by location rather than '
-      'asserted globally. The location profile differs by dictionary and shifts over time.')
+      'asserted globally. The location profile differs by dictionary. It also '
+      'differs between the form years and the git years, but shows no trend inside either.')
     A('')
     A('Complements [`obs_q_correction_sustainability.md`](obs_q_correction_sustainability.md) '
       '(who corrects, how fast) by measuring **what** was wrong and **where** in the entry. '

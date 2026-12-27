@@ -299,6 +299,10 @@ def main():
     A('')
     A('## H3 — diachronic trends')
     A('')
+    A('The years join two sources: the correction form until 2019 and the git history '
+      'since. A trend here can come from that change of source; `obs_t_robustness.md` '
+      'tests each source alone, and none holds there.')
+    A('')
     A('Location (derived) — Mann-Kendall on yearly share:')
     A('')
     A('| location | τ | p | q (BH) | trend | first→last |')

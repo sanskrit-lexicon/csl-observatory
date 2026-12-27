@@ -34,7 +34,7 @@ OUT_JSON = os.path.join(DATA, 'obs_t_robustness.json')
 csv.field_size_limit(10_000_000)
 
 sys.path.insert(0, HERE)
-from obs_t_rigor import chi2_independence, wilson, MINOR_TYPES  # noqa
+from obs_t_rigor import bh_adjust, chi2_independence, mann_kendall, wilson, MINOR_TYPES  # noqa
 
 B = 300
 
@@ -79,6 +79,20 @@ def minor_rate(rows):
     return round(p, 4), round(lo, 4), round(hi, 4), len(rows)
 
 
+def trends_within(rows, key):
+    """Mann-Kendall on the yearly shares of one source layer, BH-adjusted."""
+    total = Counter(r['date'][:4] for r in rows)
+    hits = Counter((r['date'][:4], r[key]) for r in rows)
+    years = sorted(total)
+    out = {}
+    for c in sorted({r[key] for r in rows}):
+        share = [hits[(y, c)] / total[y] for y in years]
+        tau, _, p = mann_kendall(share)
+        out[c] = {'tau': tau, 'p_value': p, 'first': round(share[0], 3),
+                  'last': round(share[-1], 3)}
+    return {'years': [years[0], years[-1]], 'n': len(rows), 'trends': bh_adjust(out)}
+
+
 def main():
     with open(IN_CSV, encoding='utf-8') as f:
         rows = list(csv.DictReader(f))
@@ -102,6 +116,14 @@ def main():
     loc_mix = Counter(r['error_component'] for r in derived)
     tl = sum(loc_mix.values())
 
+    # H3 inside each source: the form years end where the git years begin, so a
+    # trend over all years can be nothing but the change of source.
+    h3 = {layer: {'location': trends_within([r for r in derived if r['source_layer'] == layer],
+                                            'error_component'),
+                  'edit_type': trends_within([r for r in rows if r['source_layer'] == layer],
+                                             'edit_type')}
+          for layer in ('form', 'git')}
+
     out = {
         'generatedAt': datetime.now(timezone.utc).isoformat(),
         'h2_location': {
@@ -111,6 +133,7 @@ def main():
             'git_only_v': gitv[3],
         },
         'h1_minor_edit': {'all': h1_all, 'form': h1_form, 'git': h1_git},
+        'h3_within_layer': h3,
         'location_mix_derived': {k: round(v / tl, 4) for k, v in loc_mix.most_common()},
     }
     with open(OUT_JSON, 'w', encoding='utf-8') as f:
@@ -143,6 +166,28 @@ def main():
     A('|---|---|---:|')
     for name, d in (('all', h1_all), ('form', h1_form), ('git', h1_git)):
         A(f'| {name} | {d[0]:.1%} [{d[1]:.1%}, {d[2]:.1%}] | {d[3]:,} |')
+    A('')
+    A('## H3 — no trend holds inside one source')
+    A('')
+    A('The form covers 2014–2019 and the git history 2019–2026. The form never '
+      'yields the location `markup`, and its located rows are mostly headwords. A '
+      'trend over all twelve years therefore mixes a change in the corrections with '
+      'the change of source. Same test as in `obs_t_rigor.md`, for each source alone:')
+    A('')
+    A('| source | axis | category | τ | p | q (BH) | first→last |')
+    A('|---|---|---|---:|---:|---:|---|')
+    for layer in ('form', 'git'):
+        for axis, name in (('location', 'location'), ('edit_type', 'edit type')):
+            for c, d in sorted(h3[layer][axis]['trends'].items(), key=lambda kv: kv[1]['tau']):
+                A(f'| {layer} | {name} | {c} | {d["tau"]} | {d["p_value"]} | '
+                  f'{d["q_value"]} | {d["first"]:.2f}→{d["last"]:.2f} |')
+    lowest = min(d['q_value'] for la in h3.values() for ax in la.values()
+                 for d in ax['trends'].values())
+    A('')
+    A(f'The smallest q is {lowest}. '
+      + ('No trend is significant inside one source, so the trends over all years '
+         'must not be read as a change in what volunteers correct.'
+         if lowest >= 0.05 else 'At least one trend also holds inside one source.'))
     A('')
     A('## Location mix (derived) — the clean microstructure typology')
     A('')
