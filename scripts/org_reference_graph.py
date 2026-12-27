@@ -30,6 +30,7 @@ REPORTS_DIR = ROOT / "reports"
 ISSUES_JSON = DATA_DIR / "issues.json"
 COMMITS_JSON = DATA_DIR / "commits.json"
 MANIFEST_JSON = DATA_DIR / "manifest.json"
+SUMMARY_JSON = DATA_DIR / "summary.json"
 
 OUT_NODES = DATA_DIR / "org_reference_graph_nodes.csv"
 OUT_EDGES = DATA_DIR / "org_reference_graph_edges.csv"
@@ -372,11 +373,20 @@ def render_report(
 
 
 def _snapshot_date() -> str:
-    if MANIFEST_JSON.exists():
-        data = json.loads(MANIFEST_JSON.read_text(encoding="utf-8"))
+    """Date of the live snapshot: that pipeline writes both JSON inputs, not manifest.json's."""
+    if SUMMARY_JSON.exists():
+        data = json.loads(SUMMARY_JSON.read_text(encoding="utf-8"))
         if data.get("snapshot_date"):
             return str(data["snapshot_date"])
     return "unknown"
+
+
+def _register_counts(nodes: int, edges: int) -> None:
+    """Keep the dataset's registration in manifest.json in step with its CSVs."""
+    manifest = json.loads(MANIFEST_JSON.read_text(encoding="utf-8"))
+    manifest["dataset_ids"]["org-reference-graph"].update(nodes=nodes, edges=edges)
+    # Same layout as observatory/transform.py, which owns the rest of the file.
+    MANIFEST_JSON.write_text(json.dumps(manifest, indent=2), encoding="utf-8", newline="\n")
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -432,6 +442,7 @@ def main(argv: list[str] | None = None) -> int:
         encoding="utf-8",
         newline="\n",
     )
+    _register_counts(len(nodes), len(edges))
     print(f"wrote {len(nodes)} nodes, {len(edges)} edges, and {OUT_REPORT.relative_to(ROOT)}")
     return 0
 

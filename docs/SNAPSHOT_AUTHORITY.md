@@ -45,7 +45,7 @@ the number and the presence of the snapshot ID on the surface that quotes it.
 | `reports/repo_health.md`, `reports/contributor_identity.md`, other `reports/*.md` | offline transform | `manifest.transformed_at` | `csl-obs/org@1.0.0` |
 | `docs/OBSERVATORY_ROADMAP.md` — completion log rows | historical pin | dated in the pin | `csl-obs/org@hist-2026-06-17`, `hist-2026-07-18`, `hist-2026-07-03` |
 | `docs/OBSERVATORY_ROADMAP.md` — any new row | offline transform | `manifest.transformed_at` | `csl-obs/org@1.0.0` |
-| `docs/ANTHOLOGY_ALIGNMENT_2026Q4.md` | both, quoted side by side and labelled inline | as stated per number | `csl-obs/org-live@1.0.0` + `csl-obs/org@1.0.0` |
+| `docs/ANTHOLOGY_ALIGNMENT_2026Q4.md` | both, quoted side by side and labelled inline; the pull-request count by author is pinned to its day | as stated per number | `csl-obs/org-live@1.0.0` + `csl-obs/org@1.0.0` + `csl-obs/org@hist-2026-11-16` |
 | `article/*.md` | offline transform | `manifest.transformed_at` | `csl-obs/org@1.0.0` (currently quotes no headline number; the guard is live) |
 | `observatory/site/` pages | whatever the page's own data import says — see the page | — | `csl-obs/org@1.0.0` |
 
@@ -65,7 +65,7 @@ Rule of thumb:
 ```bash
 python scripts/headline_claims.py                     # print snapshot census + verdict
 python scripts/update_headline_numbers.py --check     # the command CI runs
-python scripts/update_headline_numbers.py             # rewrite README/STATUS (refresh pipeline)
+python scripts/update_headline_numbers.py             # rewrite every registered quote (both refresh pipelines)
 ```
 
 `--check` exits 0 on a clean tree and 1 on any of:
@@ -74,8 +74,9 @@ python scripts/update_headline_numbers.py             # rewrite README/STATUS (r
   the claim id, the file and line, the quoted value and the snapshot's value);
 - a registered claim whose pattern matches nothing (the surface was rewritten and
   the claim rotted);
-- a headline number on a swept surface with **no** registry claim — this is how a
-  hand-typed number gets reintroduced; and
+- a headline number on a swept surface with **no** registry claim, where the line or
+  its table header names what is counted (issues, PRs, commits, contributors, repos) —
+  this is how a hand-typed number gets reintroduced; and
 - an allowlist entry that no longer excuses anything (stale exemption).
 
 CI: `.github/workflows/headline-claims.yml` runs it on every push and pull

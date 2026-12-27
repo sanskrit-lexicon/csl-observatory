@@ -1,4 +1,4 @@
-_Generated from `data/issues.json` + `data/commits.json` (snapshot 2026-11)_
+_Generated from `data/issues.json` + `data/commits.json` (snapshot 2026-11-21)_
 
 # Cross-Repo Reference Graph (Part 4.5)
 

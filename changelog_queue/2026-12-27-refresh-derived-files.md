@@ -1,0 +1,2 @@
+- **fix(refresh): files derived from the weekly data move with it**
+  The refresh now rewrites every registered number in the documents, offline totals included, and rebuilds the identity report, the reference graph and the data catalog; both refreshes had been refused over these. The number gate no longer objects to an unrelated figure that happens to equal a new total. The count of repositories that depend on one person is corrected from 63 to 62 of 77.

@@ -129,6 +129,32 @@ def test_refresh_workflows_land_through_the_script(name):
 NOW = datetime(2026, 12, 27, tzinfo=timezone.utc)
 
 
+@pytest.mark.parametrize("name, scripts", [
+    ("refresh-observatory.yml", ["identity_linkage.py", "data_index.py", "update_headline_numbers.py --check"]),
+    ("refresh.yml", ["org_reference_graph.py", "data_index.py", "update_headline_numbers.py --check"]),
+])
+def test_refresh_rebuilds_what_the_checks_compare_with_the_data(name, scripts):
+    """On 27-12-2026 both refreshes were refused over files derived from the data but not rebuilt."""
+    text = (WORKFLOWS / name).read_text(encoding="utf-8")
+    before_commit = text[:text.index("git commit -m")]
+    for script in scripts:
+        assert f"python scripts/{script}" in before_commit
+    for path in ("observatory/site/src/data", "docs/ANTHOLOGY_ALIGNMENT_2026Q4.md"):
+        assert path in before_commit[before_commit.index("git add"):]
+    assert "refresh left unshipped tracked changes" in before_commit
+
+
+def test_reference_graph_registers_its_counts(tmp_path, monkeypatch):
+    import org_reference_graph as graph
+    manifest = tmp_path / "manifest.json"
+    manifest.write_text(json.dumps({"files": {}, "dataset_ids": {
+        "org-reference-graph": {"id": "x", "nodes": 1, "edges": 1}}}), encoding="utf-8")
+    monkeypatch.setattr(graph, "MANIFEST_JSON", manifest)
+    graph._register_counts(7, 5)
+    assert json.loads(manifest.read_text(encoding="utf-8"))["dataset_ids"]["org-reference-graph"] == {
+        "id": "x", "nodes": 7, "edges": 5}
+
+
 def write_stamps(root, manifest, summary):
     (root / "data").mkdir()
     (root / "data/manifest.json").write_text(json.dumps(manifest), encoding="utf-8")

@@ -44,26 +44,20 @@
       "id": "readme.findings.bus_factor_denominator",
       "file": "README.md",
       "snapshot": "csl-obs/org@1.0.0",
-      "pattern": "\\d+/(?P<repos>[\\d]+) repos have bus factor 1",
+      "pattern": "(?P<repo_bus_factor_1>\\d+)/(?P<repos>[\\d]+) repos have bus factor 1",
       "note": "Findings table summarises the OFFLINE reports — its denominator is the 77-repo snapshot, not the 86 of the summary line above."
     },
     {
       "id": "readme.findings.repo_health_denominator",
       "file": "README.md",
       "snapshot": "csl-obs/org@1.0.0",
-      "pattern": "(?P<repo_no_license>\\d+)/(?P<repos>\\d+) repos with no license.*?(?P<repo_clean>\\d+)/(?P<repos2>\\d+) fully clean",
-      "expected": {
-        "repos": 77,
-        "repos2": 77,
-        "repo_no_license": 6,
-        "repo_clean": 68
-      }
+      "pattern": "(?P<repo_no_license>\\d+)/(?P<repos>\\d+) repos with no license.*?(?P<repo_clean>\\d+)/(?P<repos2>\\d+) fully clean"
     },
     {
       "id": "readme.findings.velocity_commits",
       "file": "README.md",
       "snapshot": "csl-obs/org@1.0.0",
-      "pattern": "(?P<commits>[\\d,]+) commits; peak \\d+ authors/yr"
+      "pattern": "(?P<commits>[\\d,]+) commits; peak (?P<authors>\\d+) authors/yr \\((?P<authors_year>\\d{4})\\); backlog (?P<backlog_peak>[\\d,]+) \\((?P<backlog_peak_year>\\d{4})\\) → (?P<backlog_now>[\\d,]+) \\((?P<backlog_now_year>\\d{4})\\)"
     },
     {
       "id": "readme.findings.obst_events",
@@ -267,8 +261,13 @@
     {
       "id": "alignment.pr_vintage",
       "file": "docs/ANTHOLOGY_ALIGNMENT_2026Q4.md",
-      "snapshot": "csl-obs/org@1.0.0",
-      "pattern": "holds (?P<prs>[\\d,]+) PRs, "
+      "snapshot": "csl-obs/org@hist-2026-11-16",
+      "pattern": "held (?P<prs>[\\d,]+) PRs, ",
+      "expected": {
+        "prs": 1841
+      },
+      "label_required": true,
+      "note": "Dated sentence: the figures beside this total (1,805 in 2026, by author) belong to the same day, so it stays on that vintage."
     },
     {
       "id": "divergence.live_row",
@@ -292,36 +291,25 @@
       "id": "synthesis.bus_factor",
       "file": "reports/synthesis.md",
       "pattern": "\\*\\*(?P<repo_bus_factor_1>\\d+)/(?P<repos>\\d+) repos have bus factor 1\\*\\*",
-      "snapshot": "csl-obs/org@1.0.0",
-      "expected": {
-        "repo_bus_factor_1": 63
-      }
+      "snapshot": "csl-obs/org@1.0.0"
     },
     {
       "id": "synthesis.velocity",
       "file": "reports/synthesis.md",
-      "pattern": "(?P<commits>[\\d,]+) commits / (?P<issues>[\\d,]+) issues",
+      "pattern": "(?P<commits>[\\d,]+) commits / (?P<issues>[\\d,]+) issues; peak year drew only \\*\\*(?P<authors>\\d+) distinct authors\\*\\*.*?backlog peaked (?P<backlog_peak>[\\d,]+) \\((?P<backlog_peak_year>\\d{4})\\) → (?P<backlog_now>[\\d,]+) \\((?P<backlog_now_year>\\d{4})\\)",
       "snapshot": "csl-obs/org@1.0.0"
     },
     {
       "id": "reports_index.bus_factor",
       "file": "reports/README.md",
       "pattern": "(?P<repo_bus_factor_1>\\d+)/(?P<repos>\\d+) repos have bus factor 1",
-      "snapshot": "csl-obs/org@1.0.0",
-      "expected": {
-        "repo_bus_factor_1": 63
-      }
+      "snapshot": "csl-obs/org@1.0.0"
     },
     {
       "id": "reports_index.repo_health",
       "file": "reports/README.md",
       "pattern": "(?P<repo_no_license>\\d+)/(?P<repos>\\d+) repos unlicensed; (?P<legacy_master>\\d+)/(?P<repos2>\\d+) default",
-      "snapshot": "csl-obs/org@1.0.0",
-      "expected": {
-        "repo_no_license": 6,
-        "legacy_master": 1,
-        "repos2": 77
-      }
+      "snapshot": "csl-obs/org@1.0.0"
     },
     {
       "id": "external_reach.vintage",
@@ -346,10 +334,7 @@
       "id": "readme.findings.bus_factor_ratio",
       "file": "README.md",
       "snapshot": "csl-obs/org@1.0.0",
-      "pattern": "(?P<repo_bus_factor_1>\\d+)/(?P<repos>\\d+) repos bus factor 1",
-      "expected": {
-        "repo_bus_factor_1": 63
-      }
+      "pattern": "(?P<repo_bus_factor_1>\\d+)/(?P<repos>\\d+) repos bus factor 1"
     },
     {
       "id": "article.a15.bus_factor_vintage",
@@ -365,10 +350,7 @@
       "id": "reports_index.velocity",
       "file": "reports/README.md",
       "snapshot": "csl-obs/org@1.0.0",
-      "pattern": "(?P<commits>[\\d,]+) commits over 13 yrs; peak (?P<authors>\\d+) distinct authors/yr",
-      "expected": {
-        "authors": 12
-      }
+      "pattern": "(?P<commits>[\\d,]+) commits over 13 yrs; peak (?P<authors>\\d+) distinct authors/yr; backlog (?P<backlog_peak>[\\d,]+) \\((?P<backlog_peak_year>\\d{4})\\) → (?P<backlog_now>[\\d,]+) \\((?P<backlog_now_year>\\d{4})\\)"
     },
     {
       "id": "issuelabel.vintage",

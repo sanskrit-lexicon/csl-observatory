@@ -133,7 +133,9 @@ def test_derived_delta_line_token_collision_is_not_uncovered(mutate):
     (the allowlist route flip-flops: on a collision-free week the entry
     excuses nothing and stale-allowlist fires)."""
     offline_prs = f"{hc.snapshots(ROOT)[hc.OFFLINE_ID].values['prs']:,}"
-    old = '**Delta** (live − offline): 12 repositories'
+    snaps = hc.snapshots(ROOT)
+    gap = snaps[hc.LIVE_ID].values['repos'] - snaps[hc.OFFLINE_ID].values['repos']
+    old = f'**Delta** (live − offline): {gap} repositories'
     new = f'**Delta** (live − offline): {offline_prs} repositories'
     assert old in (ROOT / 'reports/snapshot_divergence.md').read_text(encoding='utf-8')
     mutate('reports/snapshot_divergence.md', old, new)
@@ -146,12 +148,38 @@ def test_uncovered_token_outside_the_delta_line_still_fires(mutate):
     token on an UNLABELED line of the same file must still be refused — the
     exemption is keyed to the generator's line prefix, not to the file."""
     offline_prs = f"{hc.snapshots(ROOT)[hc.OFFLINE_ID].values['prs']:,}"
-    old = '**Delta** (live − offline): 12 repositories'
+    snaps = hc.snapshots(ROOT)
+    gap = snaps[hc.LIVE_ID].values['repos'] - snaps[hc.OFFLINE_ID].values['repos']
+    old = f'**Delta** (live − offline): {gap} repositories'
     new = f'Delta-ish prose: {offline_prs} repositories'
     mutate('reports/snapshot_divergence.md', old, new)
     findings = hc.check(ROOT)
     assert any(f.claim_id == 'uncovered-number'
                and f.file == 'reports/snapshot_divergence.md' for f in findings), findings
+
+
+def test_unrelated_number_equal_to_a_total_is_not_uncovered(mutate):
+    """A measurement that happens to equal this week's total quotes nothing.
+
+    Before 27-12-2026 the guard matched bare digits, so roughly one weekly refresh
+    in three would have been refused over a number that had stood there for months.
+    """
+    commits = f"{hc.snapshots(ROOT)[hc.LIVE_ID].values['commits']:,}"
+    anchor = '## Why they differ'
+    mutate('reports/snapshot_divergence.md', anchor, f'The corpus has {commits} tokens.\n\n{anchor}')
+    assert hc.check(ROOT) == []
+
+
+@pytest.mark.parametrize('added', [
+    'The organisation has {n} commits.',
+    '| Commits | Year |\n|---|---|\n| {n} | all |',
+])
+def test_same_number_named_as_a_total_still_fires(mutate, added):
+    """Negative control: say what is counted, in the line or the table header, and it is a quote."""
+    commits = f"{hc.snapshots(ROOT)[hc.LIVE_ID].values['commits']:,}"
+    anchor = '## Why they differ'
+    mutate('reports/snapshot_divergence.md', anchor, added.format(n=commits) + f'\n\n{anchor}')
+    assert any(f.claim_id == 'uncovered-number' for f in hc.check(ROOT))
 
 
 def test_missing_claim_pattern_is_refused(mutate):

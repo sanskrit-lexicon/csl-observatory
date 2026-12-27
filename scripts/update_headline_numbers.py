@@ -15,8 +15,9 @@ Writes: README.md (the "Tracking ..." summary line + headline table), STATUS.md
 (the headline numbers table + "Current status (YYYY-MM-DD)" heading). Both carry the
 snapshot ID and as-of date, so a reader can tell which of the repo's two
 snapshots a number came from. Beyond README/STATUS, every OTHER registered
-live-snapshot claim (docs/ANTHOLOGY_ALIGNMENT_2026Q4.md,
-reports/snapshot_divergence.md) is re-quoted in place by requote_live_claims()
+claim on a current snapshot, live or offline (docs/ANTHOLOGY_ALIGNMENT_2026Q4.md,
+reports/README.md, reports/synthesis.md, reports/snapshot_divergence.md), is
+re-quoted in place by requote_claims()
 — the write half used to stop at README/STATUS, so those surfaces needed a
 hand-sync PR after every live refresh (#310, 51b13b7), whose own commits then
 moved the live counts again and re-reddened the gate (H7879).
@@ -106,9 +107,9 @@ def write():
     )
     # README's own "Headline numbers" table duplicates four of STATUS.md's
     # rows (plus several report-sourced rows this script cannot derive from
-    # summary.json alone — bus-factor, most-active-repo, peak years, dominant
-    # work type — those come from the separate refresh-observatory.yml
-    # pipeline's reports and are left untouched here).
+    # summary.json alone — most-active-repo, peak years, dominant work type —
+    # which are left untouched here; the bus-factor ratio is a registered
+    # claim and is re-quoted by requote_claims() below).
     readme = re.sub(
         r'## Headline numbers \([^)]*\)',
         heading,
@@ -180,24 +181,30 @@ def write():
     )
     status_path.write_text(status, encoding='utf-8')
 
-    requoted = requote_live_claims()
+    requoted = requote_claims()
     if requoted:
-        print('requoted live claims on: ' + ', '.join(requoted))
+        print('requoted claims on: ' + ', '.join(requoted))
 
     print(f'repos={repos} issues_prs={issues_prs} commits={commits} '
           f'contributors={contributors} obst_events={obst_events} obst_dicts={obst_dicts} '
           f'snapshot={snapshot_date} label={prov}')
 
 
-def requote_live_claims(root: Path = ROOT, claims=None, snaps=None) -> list[str]:
-    """Re-quote every registered LIVE-snapshot claim's numbers on its surface.
+def _quoted(metric: str, value: int) -> str:
+    return str(value) if metric.endswith('_year') else f'{value:,}'
 
-    The check half (headline_claims.check) verifies claims across 17 surfaces;
-    this is its write twin: for each claim owned by csl-obs/org-live@1.0.0,
-    every match's named-group numbers are replaced with the derived live
-    values, and a bare ISO date inside the match span follows the live
-    as-of (snapshot_divergence.md's "As of" column). Pinned-only claims
-    (no group derivable from the live snapshot, e.g. hand-written prose
+
+def requote_claims(root: Path = ROOT, claims=None, snaps=None) -> list[str]:
+    """Re-quote every registered claim on a CURRENT snapshot, on its surface.
+
+    The check half (headline_claims.check) verifies claims across 18 surfaces;
+    this is its write twin: every match's named-group numbers are replaced with
+    the values of the snapshot that owns the claim (live or offline), and a bare
+    ISO date inside the match span follows that snapshot's as-of
+    (snapshot_divergence.md's "As of" column). Offline claims were skipped until
+    27-12-2026, so every weekly offline refresh needed a person to retype them.
+    Historical pins (csl-obs/org@hist-*) are never rewritten. Pinned-only claims
+    (no group derivable from the snapshot, e.g. hand-written prose
     counts) are deliberately left alone — the gate verifies them against
     their pins, but a pin is registry truth, not something to rewrite prose
     toward. reports/snapshot_divergence.md's delta line is a derived
@@ -212,8 +219,9 @@ def requote_live_claims(root: Path = ROOT, claims=None, snaps=None) -> list[str]
     changed: list[str] = []
 
     for claim in (claims if claims is not None else hc.load_claims(root)):
-        if claim.snapshot != hc.LIVE_ID:
-            continue
+        owner = snaps.get(claim.snapshot)
+        if owner is None:
+            continue  # a historical vintage
         path = root / claim.file
         if not path.exists():
             continue
@@ -227,21 +235,21 @@ def requote_live_claims(root: Path = ROOT, claims=None, snaps=None) -> list[str]
             edits: list[tuple[int, int, str]] = []
             for m in regex.finditer(line):
                 for metric, raw in m.groupdict().items():
-                    if raw is None or metric not in live.values:
+                    if raw is None or metric not in owner.values:
                         continue  # pinned-only metrics are not rewritten
-                    expected = live.values[metric]
+                    expected = owner.values[metric]
                     if hc._as_int(raw) != expected:
                         s, e = m.span(metric)
-                        edits.append((s, e, f'{expected:,}'))
-                # The live as-of rides along: an ISO date inside the match
-                # span (divergence.live_row's second column) moves with the
+                        edits.append((s, e, _quoted(metric, expected)))
+                # The as-of rides along: an ISO date inside the match
+                # span (the divergence rows' second column) moves with the
                 # snapshot it labels. Dates are context, never claim groups —
                 # _as_int cannot parse them — so this is span-local, not
                 # metric-driven.
                 for dm in re.finditer(r'\d{4}-\d{2}-\d{2}', m.group(0)):
-                    if dm.group(0) != live.as_of:
+                    if dm.group(0) != owner.as_of:
                         edits.append((m.start() + dm.start(), m.start() + dm.end(),
-                                      live.as_of))
+                                      owner.as_of))
             if edits:
                 out = line
                 for s, e, rep in sorted(edits, key=lambda t: t[0], reverse=True):

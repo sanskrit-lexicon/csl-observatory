@@ -73,6 +73,12 @@ jobs:
           python scripts/retry_via_clone.py
           python scripts/compute_metrics.py
           python scripts/render_reports.py
+          # Built from data/issues.json and data/commits.json; the smoke check
+          # rebuilds it and compares, so it must move with them. The catalog
+          # then records the new sizes and row counts.
+          python scripts/org_reference_graph.py
+          python scripts/data_index.py
+          python scripts/data_index.py --check
           python scripts/update_headline_numbers.py
           # H7122: the numbers just written must re-derive from their snapshots
           # before anything is committed. A red step here blocks the refresh commit.
@@ -100,11 +106,12 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # docs/ANTHOLOGY_ALIGNMENT_2026Q4.md is requoted by
-          # update_headline_numbers.py's requote_live_claims() (H7879): the
+          # update_headline_numbers.py's requote_claims() (H7879): the
           # 2026-11-18 snapshot PR #335 omitted it from this list, so the PR
           # carried a stale live row past the in-run --check (which sees the
           # runner's working tree) and reddened the PR-side headline gate.
-          git add data reports README.md STATUS.md docs/ANTHOLOGY_ALIGNMENT_2026Q4.md
+          git add data observatory/site/src/data reports README.md STATUS.md \
+            docs/ANTHOLOGY_ALIGNMENT_2026Q4.md
           # Fail loudly if the pipeline dirtied any OTHER tracked file: a
           # requoted surface that ships outside this list is exactly the #335
           # red-merge failure mode, and silence here means a stale surface on

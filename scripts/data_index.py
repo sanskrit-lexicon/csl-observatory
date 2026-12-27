@@ -296,7 +296,7 @@ CATALOG: dict[str, Entry] = {
         "scripts/org_reference_graph.py",
         "Part 4.5 directed cross-repo issue/PR reference edges (org/repo#N and GitHub URL mentions) "
         "between distinct sanskrit-lexicon repositories.",
-        "Commit messages supply the majority of edges (971/989); <ls> tags are stripped before "
+        "Commit messages supply nearly all edges; <ls> tags are stripped before "
         "matching so lexical citations never appear as GitHub references.",
     ),
     "obs_q_annual.csv": Entry(
