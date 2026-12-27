@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-27T07:27:24.594106+00:00",
+  "generatedAt": "2026-12-27T11:45:27.148353+00:00",
   "sourcePath": "correction_events_all.csv + ../csl-orig (form join)",
   "recordCount": 52498,
   "assumptions": [
@@ -12,64 +12,64 @@
   "warnings": [],
   "stats": {
     "gitAttributed": 28057,
-    "formJoinHits": 5824,
-    "formFallback": 18617,
-    "formJoinRate": 0.238,
+    "formJoinHits": 9317,
+    "formFallback": 15124,
+    "formJoinRate": 0.381,
     "componentTotals": [
       [
-        "unattributed",
-        18617
+        "sense",
+        17843
       ],
       [
-        "sense",
-        17806
+        "unattributed",
+        15124
+      ],
+      [
+        "headword",
+        9295
       ],
       [
         "markup",
         5902
       ],
       [
-        "headword",
-        5841
-      ],
-      [
         "citation",
-        3408
+        3406
       ],
       [
         "meta",
-        627
+        629
       ],
       [
         "grammar",
-        297
+        299
       ]
     ],
     "byLayer": {
       "form": [
         [
           "unattributed",
-          18617
+          15124
         ],
         [
           "headword",
-          4947
+          8401
         ],
         [
           "sense",
-          619
+          656
         ],
         [
           "citation",
-          177
+          175
         ],
         [
           "grammar",
-          47
+          49
         ],
         [
           "meta",
-          34
+          36
         ]
       ],
       "git": [
@@ -106,30 +106,30 @@
       ],
       [
         "unattributed",
-        17346
-      ],
-      [
-        "value_headword_unique",
-        2541
+        14165
       ],
       [
         "segment_fuzzy",
-        2309
+        6639
       ],
       [
-        "value_headword_weak",
-        1271
+        "value_headword_unique",
+        1441
       ],
       [
         "segment_exact",
-        974
+        1237
+      ],
+      [
+        "value_headword_weak",
+        959
       ]
     ],
     "auditSampleRows": 75,
     "auditSamplePool": {
-      "segment_fuzzy": 2309,
-      "value_headword_unique": 2541,
-      "value_headword_weak": 1271
+      "segment_fuzzy": 6639,
+      "value_headword_unique": 1441,
+      "value_headword_weak": 959
     }
   }
 }

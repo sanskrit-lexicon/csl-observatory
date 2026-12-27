@@ -38,7 +38,8 @@ Current headline results are generated, not hand-maintained; see
 and the post-review delta tracker in
 [`docs/archive/OBS_T_FIX_PLAN_2026-06-12.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/archive/OBS_T_FIX_PLAN_2026-06-12.md).
 The paper claim is now narrower than the Phase-8 draft: micro-edit dominance is
-strongest overall and in sense/headword locations; markup, citation, and grammar
+strongest in the headword location (88%) and much weaker in the sense location (38%,
+release 1.2); markup, citation, and grammar
 are reported separately. H2 p-values are descriptive, with Cramer's V and
 commit/campaign-block sensitivity checks carrying the interpretation. H3 trends
 use multiple-comparison handling.
@@ -157,7 +158,7 @@ sibling for the schema/envelope). One row = one correction event.
 | `edit_ops` | json | derived | alignment trace over NFD chars (§5.4) |
 | `edit_distance` | int | derived | Damerau–Levenshtein over NFD |
 | `edit_space` | enum | derived | `iast` \| `slp1_raw` \| `markup_raw` |
-| `script_old` / `script_new` | enum | derived | `deva` \| `iast` \| `latin` \| `mixed` |
+| `script_old` / `script_new` | enum | derived | `deva` \| `iast` \| `slp1` \| `hk` \| `latin` \| `mixed` \| `other` |
 | `comment_raw` | str | L1 | the form's free-text type comment |
 | `error_type_empirical` | str | derived | normalized empirical cluster label (§6.2), diagnostic only |
 | `error_component` | enum | derived | microstructure component (§6.1) — the canon |
@@ -190,14 +191,20 @@ as `new_raw` and flag a warning. This heuristic is `inferred` and review-sampled
 
 ### 5.3 Script detection + transliteration to IAST
 The cfr cells are **mixed-encoding across dictionaries** (a finding in itself): some
-dicts (e.g. APES) use Devanagari, others (e.g. PW, the largest) use **Harvard-Kyoto**
-(`bharahezaravRtti` = bharaheśaravṛtti; HK `z`=ś, `S`=ṣ, `R`=ṛ, `T`=ṭ). Two
-self-contained transliterators (stdlib only): Devanagari→IAST (inherent-`a`, virāma,
-vowel-sign handling) and HK→IAST (greedy longest-match). `normalize_to_iast` routes
-Devanagari runs to the first and HK-looking roman tokens (internal capital, or HK `z`)
-to the second; plain Latin/English is left alone. `csl-orig` source files, by
-contrast, are **SLP1** — so the form-layer join transliterates both sides to a common
-IAST. Output normalized to Unicode **NFC**.
+dicts (e.g. APES) use Devanagari, most Sanskrit is typed in **SLP1**, the spelling of the
+`csl-orig` source files, and a few rows of 2014 are in **Harvard-Kyoto**. Many cells are
+not Sanskrit at all: citations, abbreviations, German or English.
+
+**Corrected 27-12-2026.** The first design took all roman cells for Harvard-Kyoto, because
+the two spellings share most letters. That misread 14,750 headwords
+([#121](https://github.com/sanskrit-lexicon/csl-observatory/issues/121), release 1.1) and the old and new
+words of 6,644 rows ([#415](https://github.com/sanskrit-lexicon/csl-observatory/issues/415), release 1.2), and
+changed citations as if they were Sanskrit. A cell is now read as SLP1 or Harvard-Kyoto only on
+recorded evidence, both cells of a row are read the same way, and everything else stays as
+typed with `edit_space` = `slp1_raw` or `markup_raw`. The rules are in
+[`headword_spelling.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/headword_spelling.py) and
+[`word_pair_spelling.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/word_pair_spelling.py).
+Output normalized to Unicode **NFC**.
 
 ### 5.4 Edit-operation trace
 Compute over **NFD** (so a diacritic is its own combining char and therefore its

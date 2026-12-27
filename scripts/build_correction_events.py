@@ -50,6 +50,7 @@ OUT_SCHEMA = os.path.join(SCHEMA_DIR, 'correction-event.schema.json')
 
 sys.path.insert(0, HERE)
 from headword_spelling import headword_lookup  # noqa: E402
+from word_pair_spelling import apply_reading, headword_of, reading_lookup  # noqa: E402
 
 SCHEMA_VERSION = '1.0.0'
 csv.field_size_limit(10_000_000)
@@ -426,8 +427,9 @@ def read_form_rows(cfr):
     """Events of the form export in table order, plus warnings and line counts.
 
     `headword_raw` is the cell as typed. It is SLP1, not Harvard-Kyoto, so the
-    `headword_iast` given here is the reading of release v1.0; main() replaces it
-    with the decision frozen by headword_spelling.py (issue #121)."""
+    headword, old and new words given here are the readings of release v1.0, on which
+    the event ids stand; main() replaces them with the decisions frozen by
+    headword_spelling.py (issue #121) and word_pair_spelling.py (issue #415)."""
     resolve, realname = load_resolver()
     rows, warnings = [], []
     n_in = n_bad = 0
@@ -494,10 +496,13 @@ def main():
     os.makedirs(DATA, exist_ok=True)
     os.makedirs(SCHEMA_DIR, exist_ok=True)
     rows, warnings, n_in, n_bad = read_form_rows(CFR)
-    decided = headword_lookup()
+    headwords, readings = headword_lookup(), reading_lookup()
     for r in rows:
-        key = r['event_id'], r.pop('headword_raw')
-        r['headword_iast'] = decided.get(key, r['headword_iast'])
+        typed = r.pop('headword_raw')
+        head = headwords.get((r['event_id'], typed), r['headword_iast'])
+        reading, words = readings[r['event_id']]
+        r['headword_iast'] = headword_of(head, typed, r, reading)
+        apply_reading(r, reading, words)
 
     fields = ['event_id', 'date', 'source_layer', 'dict', 'lcode', 'headword_iast',
               'old_iast', 'new_iast', 'old_raw', 'new_raw', 'inline_comment',
@@ -506,7 +511,8 @@ def main():
               'corrector', 'corrector_name', 'latency_days',
               'evidence_level']
     with open(OUT_CSV, 'w', encoding='utf-8', newline='') as f:
-        w = csv.DictWriter(f, fieldnames=fields)
+        # apply_reading also sets the type columns, which attribute_crosswalks.py adds.
+        w = csv.DictWriter(f, fieldnames=fields, extrasaction='ignore')
         w.writeheader()
         w.writerows(rows)
 
@@ -528,6 +534,9 @@ def main():
             'Devanagari runs transliterated to IAST by a self-contained map (NFC).',
             'Headwords are read as SLP1 where correction_events_headword_decisions.csv '
             'records evidence for it (scripts/headword_spelling.py).',
+            'Old and new words are read as correction_events_word_decisions.csv records; '
+            'citations and other cells without Sanskrit stay as typed '
+            '(scripts/word_pair_spelling.py).',
             'NEW-cell inline commentary split heuristically (inferred) when a Latin '
             'tail follows " - ", "(", or a double space.',
             'Edit ops computed over NFD via optimal-string-alignment incl. transposition.',
@@ -547,6 +556,7 @@ def main():
         json.dump(meta, f, ensure_ascii=False, indent=2)
 
     # ---- JSON Schema (written once / overwritten) ----
+    SCRIPTS = ['deva', 'iast', 'slp1', 'hk', 'latin', 'mixed', 'other']
     schema = {
         '$schema': 'https://json-schema.org/draft/2020-12/schema',
         '$id': 'correction-event.schema.json',
@@ -564,7 +574,8 @@ def main():
                             're-runs (same evidence -> same id); the v1 segment versions the '
                             'recipe. NOT guaranteed globally unique: rows that share every '
                             'tuple field collapse to the same id by design (headword_iast is '
-                            'deliberately excluded from the tuple). See '
+                            'deliberately excluded from the tuple). Form-layer ids stand on '
+                            'the words as release 1.0 read them. See '
                             'scripts/migrate_event_ids_v1.py and '
                             'observatory/site/src/data/event_id_crosswalk_v1.csv for the '
                             'old->new mapping.',
@@ -584,9 +595,9 @@ def main():
             'edit_ops': {'type': 'string', 'description': 'JSON array of typed ops'},
             'edit_distance': {'type': 'integer'},
             'edit_space': {'enum': ['iast', 'slp1_raw', 'markup_raw'],
-                           'description': 'character space used for edit_ops'},
-            'script_old': {'enum': ['deva', 'iast', 'hk', 'latin', 'mixed', 'other']},
-            'script_new': {'enum': ['deva', 'iast', 'hk', 'latin', 'mixed', 'other']},
+                           'description': 'character space of old_iast, new_iast and '
+                                          'edit_ops; raw = as in old_raw and new_raw'},
+            'script_old': {'enum': SCRIPTS}, 'script_new': {'enum': SCRIPTS},
             'comment_raw': {'type': 'string'},
             'error_type_empirical': {'type': 'string'},
             'corrector': {'type': 'string'}, 'corrector_name': {'type': 'string'},

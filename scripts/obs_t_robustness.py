@@ -135,7 +135,9 @@ def main():
     A('')
     A('Minor-edit rate = a small surface edit (edit_type spelling/diacritic/case/'
       'spacing/punctuation/digit and edit distance <= 3). Raw source/markup edits '
-      'are retained in the table but are not counted as Sanskrit micro-edits.')
+      'are retained in the table but are not counted as Sanskrit micro-edits. Since '
+      'release 1.2 this holds for the correction form too: its citations and remarks '
+      'are raw text. Before that they were counted, and the form rate was 78.6%.')
     A('')
     A('| subset | minor-edit rate (95% CI) | n |')
     A('|---|---|---:|')

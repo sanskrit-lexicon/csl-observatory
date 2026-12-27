@@ -16,7 +16,7 @@ An **independent second design** — correctors within one era as the capture oc
 
 ## Site linkage: how the two eras are joined, and at what error rate
 
-The eras do not spell headwords alike. Form-era cells are hand-typed web-form submissions carrying ASCII fallbacks (`nyancana` for `nyañcana`), homonym digits, pitch accents, and — in 43 cells — raw SLP1 residue (`prakfti`, `āQaka`); git-era cells come from the machine-clean `<k1>` field. Release 1.0 had over 4,000 such cells and more than 10,000 further headwords read in the wrong spelling; release 1.1 reads the column as SLP1 ([#121](https://github.com/sanskrit-lexicon/csl-observatory/issues/121)), which is why the recapture counts are higher than before. Joining them by exact string misses true recaptures, and every missed recapture pushes N upward. But a key that merges *distinct lemmas* pushes N down instead, and Sanskrit headword lists are dense with minimal pairs (`kara`/`kāra`, `kṛṣ`/`tṛṣ`). The linkage level is therefore chosen on measured evidence, not taste; the ladder lives in `scripts/headword_linkage.py`.
+The eras do not spell headwords alike. Form-era cells are hand-typed web-form submissions carrying ASCII fallbacks (`nyancana` for `nyañcana`), homonym digits, pitch accents, and — in 40 cells — raw SLP1 residue (`prakfti`, `āQaka`); git-era cells come from the machine-clean `<k1>` field. Release 1.0 had over 4,000 such cells and more than 10,000 further headwords read in the wrong spelling; release 1.1 reads the column as SLP1 ([#121](https://github.com/sanskrit-lexicon/csl-observatory/issues/121)). Release 1.2 reads the corrected words the same way ([#415](https://github.com/sanskrit-lexicon/csl-observatory/issues/415)), so more events are recognised as corrections of the headword itself. Both raise the recapture counts. Joining the eras by exact string misses true recaptures, and every missed recapture pushes N upward. But a key that merges *distinct lemmas* pushes N down instead, and Sanskrit headword lists are dense with minimal pairs (`kara`/`kāra`, `kṛṣ`/`tṛṣ`). The linkage level is therefore chosen on measured evidence, not taste; the ladder lives in `scripts/headword_linkage.py`.
 
 Two independent measurements of what each level costs, both offline against the dictionaries' own `<k1>` inventories: the **collision rate** (share of the dictionary's own records whose key is shared with another record — an upper bound on ambiguity), and **measured false matches** (matched pairs in which both strings are real, distinct headwords of that dictionary, so the link joined two different records).
 
@@ -28,83 +28,83 @@ Two independent measurements of what each level costs, both offline against the 
 | `form_key` | repair + anusvāra/homorganic nasal fold, final visarga, pitch accent (vowel length kept) | 0.31% / 0.25% | 361 / 164 / 54 | 0 / 1 / 0 |
 | `norm` | repair + drop every combining mark (ā->a, ś->s, ṭ->t) | 11.28% / 9.84% | 378 / 194 / 65 | 37 / 58 / 8 |
 | `ed1` | any single substitution/insertion/deletion | n/a (pairwise) | 901 / 401 / 170 | 810 / 546 / 216 |
-| **`form_key+alias`** (operating) | + headword-component alias | as `form_key` | **361 / 167 / 63** | — |
+| **`form_key+alias`** (operating) | + headword-component alias | as `form_key` | **363 / 175 / 67** | — |
 
 **The edit-distance-1 join is unusable here, and that is a result, not a shrug.** Porting the `deletes1`/`within1` machinery that `attribute_components.py` uses against csl-orig produces mostly false links between real, distinct headwords (810 of pw's, 546 of mw's): `nāman`/`yāman`, `kṛṣ`/`tṛṣ`, `nīla`/`nīca` are all one edit apart and all different words. An estimator whose N is driven by m cannot consume that. `norm`, which drops every combining mark, is rejected on the same evidence one step earlier: it makes roughly one record in nine ambiguous against the dictionary's own inventory.
 
-`repair` is not fuzzy matching at all: `f`, `q`, `w`, `x` and `z` cannot occur in IAST, so a cell containing one is provably still in SLP1 and is decoded, not guessed (`prakfti` -> `prakṛti`, `āQaka` -> `āḍhaka`). `form_key` then folds anusvāra and homorganic nasals while **keeping vowel length and retroflexion**, which is what separates it from `norm`. The alias layer adds the corrected value of form-era events whose correction was attributed to the headword itself (all 4,947 carry `evidence_level = derived`): there the corrected string *is* the record's headword.
+`repair` is not fuzzy matching at all: `f`, `q`, `w`, `x` and `z` cannot occur in IAST, so a cell containing one is provably still in SLP1 and is decoded, not guessed (`prakfti` -> `prakṛti`, `āQaka` -> `āḍhaka`). `form_key` then folds anusvāra and homorganic nasals while **keeping vowel length and retroflexion**, which is what separates it from `norm`. The alias layer adds the corrected value of form-era events whose correction was attributed to the headword itself (all 8,401 carry `evidence_level = derived`): there the corrected string *is* the record's headword.
 
 Effect on the published figures — the same estimator, exact vs linked join:
 
 | Dict | m (exact) | m (linked) | N (exact join) | N (linked join) |
 |---|---:|---:|---:|---:|
-| pw | 361 | 361 | ~36,633 | ~36,951 |
-| mw | 155 | 167 | ~44,325 | ~48,026 |
-| cae | 2 | 19 | below threshold | ~31,109 |
-| bur | 54 | 63 | ~11,009 | ~11,974 |
-| ben | 11 | 12 | ~17,310 | ~17,310 (capped) |
+| pw | 361 | 363 | ~36,633 | ~36,936 |
+| mw | 155 | 175 | ~44,325 | ~51,038 |
+| cae | 2 | 24 | below threshold | ~30,341 |
+| bur | 54 | 67 | ~11,009 | ~12,505 |
+| ben | 11 | 15 | ~17,310 | ~17,310 (capped) |
 
 ## Headline
 
 | Metric | Value |
 |---|---:|
 | Correction events analysed | 52,498 |
-| Distinct error sites observed (all 43 dicts) | 43,891 |
+| Distinct error sites observed (all 43 dicts) | 46,738 |
 | Dictionaries with enough overlap to estimate (m >= 10) | 5 |
-| Estimated error-site population (those dicts) | **~145,370** |
-| Sites already corrected there | 22,611 |
-| **Estimated error sites still uncorrected there** | **~122,759** |
+| Estimated error-site population (those dicts) | **~148,130** |
+| Sites already corrected there | 23,348 |
+| **Estimated error sites still uncorrected there** | **~124,782** |
 
 ## Per-dictionary estimates
 
 | Dict | Records | Form sites n1 | Git sites n2 | Recaptures m | Observed | N (Chapman) | 95% CI | Chao (heterogeneity scenario) | Remaining |
 |---|---:|---:|---:|---:|---:|---:|---|---:|---:|
-| **pw** | 170,556 | 9,763 | 1,369 | 361 | 10,771 | ~36,951 | 33,751-40,151 | 160,865 | **~26,180** |
-| **mw** | 286,525 | 1,446 | 5,575 | 167 | 6,854 | ~48,026 | 41,321-54,730 | 140,734 | **~41,172** |
-| **cae** | 40,069 | 1,829 | 339 | 19 | 2,149 | ~31,109 | 18,271-43,947 | 40,069 | **~28,960** |
-| **bur** | 19,776 | 866 | 883 | 63 | 1,686 | ~11,974 | 9,276-14,673 | 19,776 | **~10,288** |
-| **ben** | 17,310 | 563 | 600 | 12 | 1,151 | ~17,310 (capped) | 12,720-17,310 | 17,310 | **~16,159** |
+| **pw** | 170,556 | 9,813 | 1,369 | 363 | 10,819 | ~36,936 | 33,750-40,123 | 161,408 | **~26,117** |
+| **mw** | 286,525 | 1,610 | 5,575 | 175 | 7,010 | ~51,038 | 44,055-58,022 | 140,488 | **~44,028** |
+| **cae** | 40,069 | 2,230 | 339 | 24 | 2,545 | ~30,341 | 19,178-41,503 | 40,069 | **~27,796** |
+| **bur** | 19,776 | 961 | 883 | 67 | 1,777 | ~12,505 | 9,772-15,238 | 19,776 | **~10,728** |
+| **ben** | 17,310 | 612 | 600 | 15 | 1,197 | ~17,310 (capped) | 12,368-17,310 | 17,310 | **~16,113** |
 
 Estimates are capped at the dictionary's physical record count, now derived for all 44 `csl-orig` v02 dictionaries by `scripts/headword_linkage.py` (`dict_record_counts.csv`) rather than for three by hand. A raw estimate that EXCEEDS the cap (ben) means the recapture rate is too low to bound the population below the whole dictionary — read a capped row as "this dictionary should be treated as unproofread", not as a precise count.
 
-**bur** was such a row while the eras were joined by exact string on the release 1.0 headwords. With the headwords read correctly the exact join gives 54 recaptures and the linkage 63 (N ~11,974 against 19,776 records): the old ceiling came from the spelling and the join, not from the dictionary.
+**bur** was such a row while the eras were joined by exact string on the release 1.0 headwords. With the headwords read correctly the exact join gives 54 recaptures and the linkage 67 (N ~12,505 against 19,776 records): the old ceiling came from the spelling and the join, not from the dictionary.
 
 Dictionaries below the overlap threshold (lower bound = observed sites only):
 
 | Dict | n1 | n2 | m | Observed (lower bound on N) |
 |---|---:|---:|---:|---:|
-| ccs | 3,441 | 44 | 2 | 3,483 |
-| pwg | 197 | 1,918 | 1 | 2,114 |
-| ap90 | 306 | 1,468 | 6 | 1,768 |
-| wil | 1,687 | 63 | 0 | 1,750 |
-| ap | 481 | 1,105 | 5 | 1,581 |
+| ccs | 4,172 | 44 | 5 | 4,211 |
+| wil | 2,130 | 63 | 4 | 2,189 |
+| pwg | 259 | 1,918 | 3 | 2,174 |
+| ap90 | 341 | 1,468 | 9 | 1,800 |
+| ap | 508 | 1,105 | 8 | 1,605 |
 | pd | 1,372 | 0 | 0 | 1,372 |
-| pui | 771 | 204 | 4 | 971 |
-| md | 14 | 940 | 0 | 954 |
-| vcp | 576 | 237 | 0 | 813 |
-| shs | 228 | 430 | 0 | 658 |
-| skd | 501 | 124 | 2 | 623 |
-| gra | 355 | 235 | 6 | 584 |
-| yat | 288 | 250 | 0 | 538 |
-| sch | 94 | 405 | 0 | 499 |
-| acc | 178 | 283 | 0 | 461 |
-| bhs | 27 | 275 | 1 | 301 |
-| bop | 38 | 237 | 0 | 275 |
+| pui | 874 | 204 | 7 | 1,071 |
+| vcp | 745 | 237 | 1 | 981 |
+| md | 21 | 940 | 0 | 961 |
+| shs | 303 | 430 | 2 | 731 |
+| skd | 599 | 124 | 4 | 719 |
+| yat | 384 | 250 | 3 | 631 |
+| gra | 384 | 235 | 6 | 613 |
+| acc | 272 | 283 | 1 | 554 |
+| sch | 126 | 405 | 1 | 530 |
+| bhs | 29 | 275 | 1 | 303 |
+| bop | 56 | 237 | 0 | 293 |
+| mw72 | 202 | 72 | 0 | 274 |
+| stc | 101 | 160 | 5 | 256 |
+| bor | 10 | 243 | 0 | 253 |
 | lrv | 0 | 253 | 0 | 253 |
-| bor | 9 | 243 | 0 | 252 |
-| stc | 91 | 160 | 5 | 246 |
-| mw72 | 166 | 72 | 0 | 238 |
+| ieg | 79 | 157 | 3 | 233 |
 | ae | 17 | 196 | 2 | 211 |
-| ieg | 50 | 157 | 0 | 207 |
 | lan | 0 | 174 | 0 | 174 |
-| mwe | 75 | 79 | 1 | 153 |
-| vei | 56 | 89 | 2 | 143 |
-| inm | 81 | 43 | 3 | 121 |
-| gst | 10 | 86 | 0 | 96 |
+| mwe | 76 | 79 | 1 | 154 |
+| vei | 63 | 89 | 3 | 149 |
+| inm | 100 | 43 | 3 | 140 |
+| gst | 13 | 86 | 0 | 99 |
+| pe | 58 | 29 | 1 | 86 |
 | fri | 0 | 86 | 0 | 86 |
 | pwkvn | 0 | 77 | 0 | 77 |
-| pe | 44 | 29 | 1 | 72 |
-| mci | 15 | 56 | 0 | 71 |
+| mci | 17 | 56 | 1 | 72 |
 | pwg2013 | 48 | 0 | 0 | 48 |
 | apes | 33 | 0 | 0 | 33 |
 | krm | 11 | 17 | 0 | 28 |
@@ -115,44 +115,44 @@ Dictionaries below the overlap threshold (lower bound = observed sites only):
 
 That threshold has been tested against this corpus rather than assumed, by thinning the 4 dictionaries with an uncapped estimate until their recaptures fall below it and asking what the estimator then does: [`error_recapture_lowm.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/error_recapture_lowm.md) (`scripts/lowm_estimators.py`). Three results bear on how the table above should be read.
 
-1. **No estimator that borrows strength across dictionaries reproduces the known answers.** Pooled-prevalence and correction-density extrapolation — the two candidates that are defined where m = 0 — land between x0.42 and x3.18 of Chapman on bur, cae, mw, pw, because error-site prevalence across them spans a factor of 4.6 and exchangeability across dictionaries is therefore false. Chao2 over the two eras and Chao2 over correctors fail their own scorings (between x1.01 and x2.32, and between x1.65 and x2.75). **For the dictionaries with m = 0 the observed count in the table above is not a placeholder awaiting a better formula — it is the answer, as a lower bound.**
-2. **The floor is a precision convention, not an identifiability boundary.** Below it Chapman is median-shifted by a factor that depends on the sample size and barely on the dictionary (x0.53 at m = 1, x0.70 at m = 2, x0.88 at m = 5). Dividing that measured shift out yields corrected estimates with 5-95% bands for the dictionaries that have at least one recapture.
-3. **That correction reaches 8 of them** — `skd`, `bhs`, `stc`, `ae`, `mwe`, `vei`, `inm`, `pe` — in [`error_recapture_calibrated.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/error_recapture_calibrated.csv). 6 more (`ccs`, `pwg`, `ap90`, `ap`, `pui`, `gra`) have their corrected estimate capped at their own record count, which carries the same reading as a capped row above: treat the dictionary as unproofread, not as carrying a number.
+1. **No estimator that borrows strength across dictionaries reproduces the known answers.** Pooled-prevalence and correction-density extrapolation — the two candidates that are defined where m = 0 — land between x0.45 and x3.01 of Chapman on bur, cae, mw, pw, because error-site prevalence across them spans a factor of 4.3 and exchangeability across dictionaries is therefore false. Chao2 over the two eras and Chao2 over correctors fail their own scorings (between x1.01 and x2.33, and between x1.58 and x2.59). **For the dictionaries with m = 0 the observed count in the table above is not a placeholder awaiting a better formula — it is the answer, as a lower bound.**
+2. **The floor is a precision convention, not an identifiability boundary.** Below it Chapman is median-shifted by a factor that depends on the sample size and barely on the dictionary (x0.55 at m = 1, x0.70 at m = 2, x0.85 at m = 5). Dividing that measured shift out yields corrected estimates with 5-95% bands for the dictionaries that have at least one recapture.
+3. **That correction reaches 13 of them** — `wil`, `ap`, `skd`, `yat`, `bhs`, `stc`, `ieg`, `ae`, `mwe`, `vei`, `inm`, `pe`, `mci` — in [`error_recapture_calibrated.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/error_recapture_calibrated.csv). 9 more (`ccs`, `pwg`, `ap90`, `pui`, `vcp`, `shs`, `gra`, `acc`, `sch`) have their corrected estimate capped at their own record count, which carries the same reading as a capped row above: treat the dictionary as unproofread, not as carrying a number.
 
 ## Sensitivity
 
-**(a) Site key with the error component.** Including `error_component` in the site key collapses recaptures (e.g. mw m 167 -> 52, pw m 361 -> 14) — but this reflects missing data, not substance: 76% of form-era events are component-unattributed (`evidence_level = inferred`), so component keys mismatch mechanically. The headword-level key is the honest unit.
+**(a) Site key with the error component.** Including `error_component` in the site key collapses recaptures (e.g. mw m 175 -> 56, pw m 363 -> 14) — but this reflects missing data, not substance: 62% of form-era events are component-unattributed (`evidence_level = inferred`), so component keys mismatch mechanically. The headword-level key is the honest unit.
 
 **(b) Campaign exclusion.** Dropping the 11,101 events that fall on documented campaign days for their dictionary (obs_t_campaigns.csv) moves the estimable dictionaries to:
 
 | Dict | N (all events) | N (campaigns excluded) |
 |---|---:|---:|
-| pw | ~36,951 | ~41,599 |
-| mw | ~48,026 | ~43,514 |
-| cae | ~31,109 | ~20,926 |
-| bur | ~11,974 | ~4,691 |
+| pw | ~36,936 | ~41,638 |
+| mw | ~51,038 | ~46,174 |
+| cae | ~30,341 | ~21,079 |
+| bur | ~12,505 | ~5,167 |
 | ben | ~17,310 | ~17,310 |
 
 **(c) Heterogeneous catchability.** Chapman assumes every site is equally catchable; in reality correctors specialise, so the two eras oversample the same prominent entries and Chapman UNDERESTIMATES. The Chao column is the standard estimate under that heterogeneity scenario (Chao 1987): read Chapman and Chao as the two ends of the plausible range, not as point-and-floor. Both are capped at the record count; for pw and mw the heterogeneity scenario saturates near the whole dictionary — consistent with OCR-derived text where most long entries harbour at least one defect.
 
 ## Reading
 
-- The two eras overlap remarkably little: of 43,891 observed error sites org-wide, only a few hundred were touched in both eras. Under mark-recapture logic, low overlap between two substantial samples means the underlying population is LARGE: what has been corrected so far is a minority of what exists.
-- **pw**: ~36,951 error-prone records estimated = ~22% of its 170,556 records; 10,771 corrected so far = **~29% of the estimated work done**, ~26,180 records still awaiting a first correction (Chapman scenario; under heterogeneity the remaining share is larger).
-- **mw**: ~48,026 error-prone records estimated = ~17% of its 286,525 records; 6,854 corrected so far = **~14% of the estimated work done**, ~41,172 records still awaiting a first correction (Chapman scenario; under heterogeneity the remaining share is larger).
-- **cae**: ~31,109 error-prone records estimated = ~78% of its 40,069 records; 2,149 corrected so far = **~7% of the estimated work done**, ~28,960 records still awaiting a first correction (Chapman scenario; under heterogeneity the remaining share is larger).
-- **bur**: ~11,974 error-prone records estimated = ~61% of its 19,776 records; 1,686 corrected so far = **~14% of the estimated work done**, ~10,288 records still awaiting a first correction (Chapman scenario; under heterogeneity the remaining share is larger).
-- **ben**: ~17,310 error-prone records estimated (estimate capped at the full dictionary) = ~100% of its 17,310 records; 1,151 corrected so far = **~7% of the estimated work done**, ~16,159 records still awaiting a first correction (Chapman scenario; under heterogeneity the remaining share is larger).
+- The two eras overlap remarkably little: of 46,738 observed error sites org-wide, only a few hundred were touched in both eras. Under mark-recapture logic, low overlap between two substantial samples means the underlying population is LARGE: what has been corrected so far is a minority of what exists.
+- **pw**: ~36,936 error-prone records estimated = ~22% of its 170,556 records; 10,819 corrected so far = **~29% of the estimated work done**, ~26,117 records still awaiting a first correction (Chapman scenario; under heterogeneity the remaining share is larger).
+- **mw**: ~51,038 error-prone records estimated = ~18% of its 286,525 records; 7,010 corrected so far = **~14% of the estimated work done**, ~44,028 records still awaiting a first correction (Chapman scenario; under heterogeneity the remaining share is larger).
+- **cae**: ~30,341 error-prone records estimated = ~76% of its 40,069 records; 2,545 corrected so far = **~8% of the estimated work done**, ~27,796 records still awaiting a first correction (Chapman scenario; under heterogeneity the remaining share is larger).
+- **bur**: ~12,505 error-prone records estimated = ~63% of its 19,776 records; 1,777 corrected so far = **~14% of the estimated work done**, ~10,728 records still awaiting a first correction (Chapman scenario; under heterogeneity the remaining share is larger).
+- **ben**: ~17,310 error-prone records estimated (estimate capped at the full dictionary) = ~100% of its 17,310 records; 1,197 corrected so far = **~7% of the estimated work done**, ~16,113 records still awaiting a first correction (Chapman scenario; under heterogeneity the remaining share is larger).
 - Most dictionaries cannot be estimated yet — their two-era overlap is below threshold. That is itself a finding: correction effort has been so concentrated (and era-partitioned) that for most dictionaries we cannot even bound the remaining work from correction history alone.
 
 **Cross-check against the within-era design.** [`corrector_recapture.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/corrector_recapture.md) estimates the same quantity from correctors-as-occasions inside a single era, which does not inherit the sequential-occasion bias:
 
 | Dict | Era | N (two-era, whole dictionary) | N (Chao2 over that era's correctors) |
 |---|---|---:|---:|
-| mw | git | ~48,026 | ~132,292 |
-| pw | form | ~36,951 | ~61,330 |
-| mw | form | ~48,026 | ~31,545 |
-| bur | git | ~11,974 | ~19,776 |
+| mw | git | ~51,038 | ~132,292 |
+| pw | form | ~36,936 | ~61,330 |
+| mw | form | ~51,038 | ~31,545 |
+| bur | git | ~12,505 | ~19,776 |
 
 The within-era estimates cover only the sites visible to that era's correctors, so they are not expected to match; agreement of order of magnitude is the check that passes here, and where the within-era figure runs HIGHER (mw) the sequential-occasion bias is not the dominant term.
 

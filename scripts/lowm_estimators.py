@@ -839,8 +839,8 @@ def eb_section(ebw):
       'almost undiluted. Its ✅ in both scorings is therefore the control\'s result '
       'relabelled, not evidence that anything was borrowed — and it inherits the '
       'control\'s dependence on the dictionary having an overlap to read.'
-      % (100 * max(r['prior_share_num'] for r in ebw['rows']),
-         100 * max(r['prior_share_den'] for r in ebw['rows'])))
+      % (math.ceil(100 * max(r['prior_share_num'] for r in ebw['rows'])),
+         math.ceil(100 * max(r['prior_share_den'] for r in ebw['rows']))))
     A('')
     if ebw['low']:
         A('The obvious objection is that the prior might matter more where the data '

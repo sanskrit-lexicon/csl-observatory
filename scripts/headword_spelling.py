@@ -22,7 +22,9 @@ Harvard-Kyoto, so no cell is converted without evidence. In order:
 
 The decisions are frozen in `correction_events_headword_decisions.csv`, so a
 rebuild does not depend on the state of csl-orig. The file also keeps the v1.0
-values, and `--restore-v1-0` rebuilds the v1.0 table from them byte for byte.
+values, and `--restore-v1-0` rebuilds the v1.0 table from them byte for byte. The
+old and new words were corrected later, in version 1.2 (word_pair_spelling.py), so
+the way back to 1.0 goes through 1.1.
 
     python scripts/headword_spelling.py --check
     python scripts/headword_spelling.py --restore-v1-0 v1.0.csv
@@ -207,7 +209,8 @@ def restore_v1_0(rows, decisions):
 
 def write_v1_0(path):
     """Rebuild version 1.0 at `path` and refuse anything but its exact bytes."""
-    rows, fields = read_table(RELEASE)
+    from word_pair_spelling import v1_1_rows
+    rows, fields = v1_1_rows()
     write_table(path, restore_v1_0(rows, load_decisions()), fields)
     got = sha256(path)
     if got != V1_0_SHA256:

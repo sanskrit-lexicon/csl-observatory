@@ -1,15 +1,17 @@
 {
-  "generatedAt": "2026-06-12T10:03:45.353199+00:00",
+  "generatedAt": "2026-12-27T11:31:20.420042+00:00",
   "reference": "indic_transliteration (sanscript)",
   "slp1": {
     "n": 4000,
     "agree": 4000,
+    "skipped": 0,
     "rate": 1.0,
     "sample_diffs": []
   },
   "hk": {
     "n": 4000,
     "agree": 3822,
+    "skipped": 0,
     "rate": 0.9555,
     "sample_diffs": [
       {
@@ -107,6 +109,7 @@
   "devanagari": {
     "n": 780,
     "agree": 768,
+    "skipped": 0,
     "rate": 0.9846,
     "sample_diffs": [
       {

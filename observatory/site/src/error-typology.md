@@ -11,8 +11,8 @@ toc: true
 
 What kinds of errors are corrected in the Cologne Digital Sanskrit Lexicon, where
 in the entry they occur, and how the profile changes over twelve years. Each of
-the **52,498** released correction events (2014–2026, 43 dictionaries) is normalized to IAST
-and attributed to the dictionary *microstructure component* it repairs. See the
+the **52,498** released correction events (2014–2026, 43 dictionaries) has its Sanskrit normalized to IAST
+and is attributed to the dictionary *microstructure component* it repairs. See the
 finding [`reports/obs_t_typology.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/obs_t_typology.md)
 and the [design spec](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/ERROR_TYPOLOGY_DESIGN.md).
 
@@ -76,8 +76,9 @@ meaning-bearing fields.
 
 ### Axis B — edit-type (all events)
 
-What kind of change. Every category is a surface micro-edit; there is no
-"content rewrite" type — even corrections to definitions are small form fixes.
+What kind of change. `source-raw` is a change in text kept as typed: citations,
+markup, source lines. The other kinds are changes in the words. Almost two thirds of all
+corrections change two characters or fewer.
 
 ```js
 const etTotals = (summary.editType ?? []).map(([type, count]) => ({type, count}));
@@ -170,11 +171,12 @@ Plot.plot({
 
 ## Character confusion — the clean Sanskrit signal
 
-Single-character substitutions in the form layer (IAST), restricted to consonants:
-the genuine phoneme-confusion signal, led by the classic **b ↔ v** merger.
+Single-character substitutions in the Sanskrit words of the form layer, restricted to
+consonants: the genuine phoneme-confusion signal, led by the classic **b ↔ v** merger.
+Citations and other text kept as typed are left out.
 
 ```js
-const cons = confus.filter(d => d.layer === "form" && d.unit === "consonant")
+const cons = confus.filter(d => d.layer === "form" && d.edit_space === "iast" && d.unit === "consonant")
   .sort((a, b) => b.count - a.count).slice(0, 25);
 ```
 
@@ -281,16 +283,16 @@ Plot.plot({
 })
 ```
 
-> **Conclusion:** The two correction eras overlap so little that, under mark–recapture logic, the corrected record set must be a minority of the error population: roughly **7–29% of the estimated correction work is done** in the five estimable dictionaries (pw, mw, bur, cae, ben), with the heterogeneity scenario implying even less. For the other 38 dictionaries the overlap is too thin to estimate at all — itself evidence of how era-partitioned and concentrated correction effort has been. That thinness is a fact about the eras, not about the join: the measured linkage recovers real recaptures the exact-string join was dropping (cae 2 → 19, which lifts it over the estimability threshold) and still lifts only that one dictionary. These figures are lower than those shown before 27-12-2026, because 14,750 headwords had been read in the wrong spelling ([#121](https://github.com/sanskrit-lexicon/csl-observatory/issues/121)), which hid real overlap.
+> **Conclusion:** The two correction eras overlap so little that, under mark–recapture logic, the corrected record set must be a minority of the error population: roughly **7–29% of the estimated correction work is done** in the five estimable dictionaries (pw, mw, bur, cae, ben), with the heterogeneity scenario implying even less. For the other 38 dictionaries the overlap is too thin to estimate at all — itself evidence of how era-partitioned and concentrated correction effort has been. That thinness is a fact about the eras, not about the join: the measured linkage recovers real recaptures the exact-string join was dropping (cae 2 → 24, which lifts it over the estimability threshold) and still lifts only that one dictionary. These figures are lower than those shown before 27-12-2026, because 14,750 headwords had been read in the wrong spelling ([#121](https://github.com/sanskrit-lexicon/csl-observatory/issues/121)), which hid real overlap.
 
 ## Trust Block
 
-- Source artifact: `observatory/site/src/data/obs_t_summary.json` + `obs_t_timeline.csv` (77 rows), `obs_t_timeline_monthly.csv` (504 rows), `obs_t_dict.csv` (43 rows), `obs_t_confusion.csv` (5,019 rows), `obs_t_crosswalk.csv` (84 rows), `obs_t_baselines.json`, `error_recapture.csv` (42 rows) — produced by the OBS-T release pipeline ([`scripts/obs_t_release.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/obs_t_release.py)); recapture panel by [`scripts/error_recapture.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/error_recapture.py).
+- Source artifact: `observatory/site/src/data/obs_t_summary.json` + `obs_t_timeline.csv` (77 rows), `obs_t_timeline_monthly.csv` (508 rows), `obs_t_dict.csv` (43 rows), `obs_t_confusion.csv` (5,793 rows), `obs_t_crosswalk.csv` (84 rows), `obs_t_baselines.json`, `error_recapture.csv` (42 rows) — produced by the OBS-T release pipeline ([`scripts/obs_t_release.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/obs_t_release.py)); recapture panel by [`scripts/error_recapture.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/error_recapture.py).
 - n: **52,498** released correction events, 43 dictionaries, 2014–2026; double-annotated sample κ = 0.906 [0.872–0.938] on the location axis (PR #102).
-- Data date: pipeline run **2026-06-12** (`obs_t_summary.json` `generatedAt`); events span 2014-03-18 → 2026-05-30.
+- Data date: [release 1.2](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/data/publication/e32-correction-events-release-1.2-2026-12-27/README.md) of **27-12-2026**; events span 2014-03-18 → 2026-05-30.
 - Evidence: derived (deterministic normalization and attribution of every released correction event to a microstructure component); the recapture chapter is inferred/model-based (two-era Chapman estimator) and reported with CIs.
 - Limitations: covers only released, git-visible corrections — the estimated remaining-error population is model output, not a count; 38 of 43 dictionaries fall below the recapture estimability threshold; inter-annotator agreement was measured on a sample, not the full corpus.
-- Validation: `npm run build` (Observable Framework) exits 0; gold-roundtrip check `scripts/obs_t_gold_roundtrip_check.py` guards the annotation corpus; the totals card (52,498 events / 43 dictionaries / 208 correctors / 64.5% derived) is rendered live from `obs_t_summary.json`.
+- Validation: `npm run build` (Observable Framework) exits 0; gold-roundtrip check `scripts/obs_t_gold_roundtrip_check.py` guards the annotation corpus; the totals card (52,498 events / 43 dictionaries / 208 correctors / 71.2% derived) is rendered live from `obs_t_summary.json`.
 - Owner repo: csl-observatory
 - Next use: re-run `scripts/obs_t_release.py` after each correction campaign to extend the timeline; sample the remaining-error estimates against fresh manual review before treating any single dictionary's CI as actionable.
 

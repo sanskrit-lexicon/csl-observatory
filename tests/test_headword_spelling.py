@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import headword_spelling as hs  # noqa: E402
+import word_pair_spelling as wps  # noqa: E402
 from headword_sequence import SoundSequence  # noqa: E402
 
 RELEASE = Path(hs.RELEASE)
@@ -94,7 +95,7 @@ def test_write_v1_0_refuses_wrong_bytes(tmp_path, monkeypatch):
     release, decisions = tmp_path / "release.csv", tmp_path / "decisions.csv"
     hs.write_table(release, rows, list(rows[0]))
     hs.write_table(decisions, [{**dict.fromkeys(hs.FIELDS, ""), **decision}], hs.FIELDS)
-    monkeypatch.setattr(hs, "RELEASE", str(release))
+    monkeypatch.setattr(wps, "v1_1_rows", lambda: hs.read_table(release))
     monkeypatch.setattr(hs, "load_decisions", lambda: hs.read_table(decisions)[0])
     with pytest.raises(SystemExit, match="does not rebuild"):
         hs.write_v1_0(tmp_path / "v1.0.csv")
@@ -110,7 +111,7 @@ def test_decisions_table():
 
 
 def test_publication_folder_names_this_release():
-    folder = ROOT / "data/publication/e32-correction-events-release-1.1-2026-12-27"
+    folder = ROOT / "data/publication/e32-correction-events-release-1.2-2026-12-27"
     sums = dict(reversed(line.split("  ")) for line in (folder / "SHA256SUMS").read_text().splitlines())
     release = "observatory/site/src/data/correction_events_release.csv"
     if IS_POINTER:

@@ -10,7 +10,7 @@ adjudication can answer that question with a stated denominator.
 Design is frozen BEFORE labeling:
 
   * source: the SHA-256-pinned E32 release 1.0, no live API, no re-cut; the
-    working CSV is at 1.1, so 1.0 is rebuilt from it (`headword_spelling.py`);
+    working CSV is newer, so 1.0 is rebuilt from it (`headword_spelling.py`);
   * seed: 20261118, one stdlib ``random.Random`` in sorted-key order;
   * strata: the OBS-T location axis (``error_component``), proportional to
     corpus share with a floor of 20 per stratum, so rare locations are not

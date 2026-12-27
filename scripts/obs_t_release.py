@@ -32,8 +32,8 @@ OUT_CSV = os.path.join(DATA, 'correction_events_release.csv')
 OUT_META = os.path.join(DATA, 'correction_events_release.meta.json')
 csv.field_size_limit(10_000_000)
 
-# The version of the data. `event_id` values are the same in 1.0.0 and 1.1.0.
-DATASET_VERSION = '1.1.0'
+# The version of the data. `event_id` values are the same in all 1.x releases.
+DATASET_VERSION = '1.2.0'
 
 TEST_FROM = 2025
 DEV_FROM = 2023
@@ -82,13 +82,15 @@ def main():
             'Form-era headwords are read as SLP1 where '
             'correction_events_headword_decisions.csv records evidence for it. Version '
             '1.0.0 read them as Harvard-Kyoto; scripts/headword_spelling.py rebuilds it.',
+            'Form-era old and new words have the reading recorded in '
+            'correction_events_word_decisions.csv; citations and other cells without '
+            'Sanskrit stay as typed (edit_space slp1_raw or markup_raw). Version 1.1.0 '
+            'read them all as Harvard-Kyoto; scripts/word_pair_spelling.py rebuilds it.',
         ],
         'warnings': [
             'The form era (2014-2019) falls entirely in train; test is git-era only. '
             'Layer-specific baselines (form-only detection/correction) therefore use '
-            'their own within-form temporal split (see obs_t_baselines.py).',
-            'old_iast, new_iast and edit_ops of the form era still read SLP1 cells as '
-            'Harvard-Kyoto. Do not draw conclusions about letter confusions from them.'],
+            'their own within-form temporal split (see obs_t_baselines.py).'],
         'stats': {'split': counts.most_common(),
                   'splitByLayer': sorted(by_layer.items())},
     }

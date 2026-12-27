@@ -153,11 +153,12 @@ def main():
       'throughout: release 1.0 misread 14,750 of 24,441 form-era headwords, and '
       'release 1.1 corrects them '
       '([#121](https://github.com/sanskrit-lexicon/csl-observatory/issues/121), '
-      '`scripts/headword_spelling.py`). The old and new cells have the same fault '
-      'and are **not** corrected yet: of 7,730 single-word pairs that read as SLP1, '
-      '5,799 are misread. The *encoding-level* confusion signal of the form era '
-      'should not be quoted until they are. The location typology barely moves '
-      '(Cramér’s V 0.432 → 0.431). SLP1 and Devanagari agree '
+      '`scripts/headword_spelling.py`). The old and new cells had the same fault. '
+      'Release 1.2 reads each of them on evidence '
+      '([#415](https://github.com/sanskrit-lexicon/csl-observatory/issues/415), '
+      '`scripts/word_pair_spelling.py`): 6,644 pairs are SLP1 and only 40 are '
+      'Harvard-Kyoto. Letter confusions of the form era can be quoted again from '
+      'the rows with `edit_space = iast`. SLP1 and Devanagari agree '
       'with the reference at ~100%.')
     A('')
     A('*Validation artifact; the pipeline itself remains stdlib-only '

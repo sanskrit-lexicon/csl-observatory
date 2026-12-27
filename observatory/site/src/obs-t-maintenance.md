@@ -55,9 +55,9 @@ display(Plot.plot({
 
 ## Edit-Space X Unit Mix
 
-A heatmap of how often each edit unit type (letter, diacritic, digit, punctuation, etc.) appears in each edit space (the number of changed character positions). Edit space 1 means a single character was swapped; edit space 2 means two positions changed; and so on. This is the quantitative foundation of the OBS-T micro-edit finding: most corrections change very few characters.
+A heatmap of how often each edit unit type (letter, diacritic, digit, punctuation, etc.) appears in each edit space, the kind of text in which the change was made: `iast` is a Sanskrit word, `slp1_raw` is text kept as typed (citations, source lines), `markup_raw` is text with markup.
 
-> **How to read:** Row = edit unit type; column = edit space (number of changed positions); colour = count of substitution events. **Example 1:** A bright cell at (letter, 1) means the most common single-position change is one letter for another — the classic OCR error or typo pattern. **Example 2:** A bright cell at (punctuation, 2) indicates that many two-position changes involve punctuation — consistent with spacing and punctuation normalisation accounting for a large share of corrections.
+> **How to read:** Row = edit unit type; column = edit space (kind of text); colour = count of substitution events. **Example 1:** The bright cell at (`case`, `slp1_raw`) means that capitals change mostly in citations and source lines. **Example 2:** The cell at (`consonant`, `iast`) counts consonants taken for one another in Sanskrit words.
 
 ```js
 const unitSpace = Array.from(d3.rollup(confus, v => d3.sum(v, d => d.count), d => d.unit, d => d.edit_space), ([unit, inner]) =>
@@ -79,7 +79,7 @@ display(Plot.plot({
 }))
 ```
 
-> **Conclusion:** The edit-space matrix quantifies the micro-edit dominance claim from OBS-T H1. If the brightest cells cluster at edit-space 1 and 2, most corrections are minimal — one or two character substitutions — which is the core empirical finding supporting the paper's framing of dictionary correction as a high-frequency micro-task.
+> **Conclusion:** What changes depends on the kind of text. In Sanskrit words, over half of the single-character changes are consonants and almost none are capitals. In text kept as typed, capitals are the largest group. So letter confusions must be counted in the `iast` column only.
 
 ## Campaign Magnitude Timeline
 

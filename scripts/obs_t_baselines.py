@@ -399,7 +399,10 @@ def classify(rows, include_empirical=True):
               'macro_f1': round(sum(f1s) / len(f1s), 3) if f1s else 0,
               'majority_baseline_accuracy': round(maj_correct / len(test), 3),
               'majority_class': maj, 'classes': len(labels)}
-    field = {'krippendorff_alpha_nominal': round(alpha, 3) if alpha is not None else None,
+    top_test, top_n = Counter(y for _, y in test).most_common(1)[0]
+    field = {'best_constant_class': top_test,
+             'best_constant_accuracy': round(top_n / len(test), 3),
+             'krippendorff_alpha_nominal': round(alpha, 3) if alpha is not None else None,
              'krippendorff_alpha_pairable_values': len(test),
              'cohen_kappa': round(kappa, 3) if kappa is not None else None,
              'agreement_denominator': (f'all test rows, gold label vs model '
@@ -564,11 +567,17 @@ def main():
         A(f'| **accuracy** | **{cls["accuracy"]}** |')
         A(f'| macro-F1 | {cls["macro_f1"]} |')
         A(f'| majority baseline ({cls["majority_class"]}) | {cls["majority_baseline_accuracy"]} |')
+        A(f'| best constant answer on the test years ({cls_field["best_constant_class"]}) | '
+          f'{cls_field["best_constant_accuracy"]} |')
         if 'accuracy' in cls_no_emp:
             A(f'| ablation: no `error_type_empirical` accuracy | {cls_no_emp["accuracy"]} |')
             A(f'| ablation: no `error_type_empirical` macro-F1 | {cls_no_emp["macro_f1"]} |')
     else:
         A(f'_{cls.get("note","n/a")}_')
+    A('')
+    A('The majority class is taken from the training years. Since release 1.2 it is '
+      '`headword`, which is rare in the test years, so the honest bar for the '
+      'classifier is the best constant answer.')
     A('')
     A('*Reference baselines only — the paper compares these against neural '
       'sequence models. Object of analysis in scope per `docs/BOUNDARY_RULES.md`.*')
@@ -613,7 +622,13 @@ def main():
                                     'change. The E32-pinned canonical '
                                     'obs_t_baselines.json is untouched by this '
                                     'unit; re-cut the release to adopt the '
-                                    'recomputed anchors.')}}
+                                    'recomputed anchors. Release 1.2 (27-12-2026) then '
+                                    'corrected the form-era words, which moves every '
+                                    'anchor. The most common class of the training '
+                                    'years is now headword, not sense, so the '
+                                    'majority baseline falls to about 0.06; compare '
+                                    'the classifier with always answering sense '
+                                    '(0.40) instead.')}}
     with open(OUT_JSON_FIELD, 'w', encoding='utf-8') as f:
         json.dump(out_field, f, ensure_ascii=False, indent=2)
 
@@ -667,7 +682,8 @@ def main():
         B('')
         B('Accuracy, macro-F1, majority baseline and ablations are unchanged in '
           '[`obs_t_baselines.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/obs_t_baselines.md) '
-          '(accuracy 0.638, macro-F1 0.453, majority 0.402).')
+          f'(accuracy {cls["accuracy"]}, macro-F1 {cls["macro_f1"]}, '
+          f'majority {cls["majority_baseline_accuracy"]}).')
         B('')
     B('## 3. Anchors: release of record vs current recomputation')
     B('')
@@ -686,8 +702,9 @@ def main():
     B('_Provenance: executor tier OxAlpha (opencode, '
       '`z-ai-coding-plan/glm-5.3-flash`); deterministic stdlib recomputation — '
       'no batch is model-generated or model-judged. Recomputed form-layer '
-      'anchors: 0.515 pairwise / 0.058 acc@1 (train lexicon 11,171; dist-1 '
-      'share 0.785). Selftest: `python scripts/obs_t_baselines.py --selftest`._')
+      f'anchors: {det["pairwise_accuracy"]} pairwise / {cor["accuracy_at_1"]} acc@1 '
+      f'(train lexicon {cor["train_lexicon"]:,}; dist-1 share {cor["dist1_share"]}). '
+      'Selftest: `python scripts/obs_t_baselines.py --selftest`._')
     with open(OUT_MD_FIELD, 'w', encoding='utf-8', newline='\n') as f:
         f.write('\n'.join(M) + '\n')
 

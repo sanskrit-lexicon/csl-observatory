@@ -2,6 +2,9 @@
 
 _Created: 27-12-2026 · Last updated: 27-12-2026_
 
+> **The current data is [release 1.2](../e32-correction-events-release-1.2-2026-12-27/README.md)**,
+> of the same day. It also corrects the old and new words.
+
 52,498 corrections to 43 Cologne Sanskrit dictionaries, 2014–2026. This release
 replaces [release 1.0](../e32-correction-events-release-2026-10-10/README.md). It
 corrects how the headwords of the web-form years (2014–2019) were read
@@ -58,20 +61,20 @@ Each reading and its evidence are in
 - **Where in the entry errors sit: almost the same.** Cramér's V goes from 0.432 to
   0.431 ([report](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/obs_t_rigor.md)).
 
-## What is still wrong
+## What is still wrong in 1.1
 
-`old_iast`, `new_iast` and `edit_ops` of the web-form years have the same fault. Of
-7,730 single-word pairs that read as SLP1, 5,799 are misread. Do not draw
-conclusions about letter confusions from these columns. `old_raw` and `new_raw`
-hold the text as typed.
+`old_iast`, `new_iast` and `edit_ops` of the web-form years have the same fault. Do
+not draw conclusions about letter confusions from them. Release 1.2 corrects them
+([#415](https://github.com/sanskrit-lexicon/csl-observatory/issues/415)).
 
 ## Check it, or go back to 1.0
 
-From the root of the repository, with Git LFS:
+The repository now holds release 1.2. `SHA256SUMS` in this folder describes the files
+as they were at commit `24e5795c`. From the root of the repository, with Git LFS:
 
 ```bash
-sha256sum -c data/publication/e32-correction-events-release-1.1-2026-12-27/SHA256SUMS
-python scripts/headword_spelling.py --check                    # 1.0 rebuilds from 1.1
+python scripts/word_pair_spelling.py --restore-v1-1 v1.1.csv   # the exact bytes of 1.1
+python scripts/headword_spelling.py --check                    # 1.0 rebuilds from it
 python scripts/headword_spelling.py --restore-v1-0 v1.0.csv    # its exact bytes
 ```
 
@@ -84,8 +87,7 @@ file keeps the pseudonyms of release 1.0.
 
 ## Citation and licence
 
-- **Release 1.1** has no DOI yet; it gets one with the annual release of April 2027.
-  Until then cite this folder and the SHA-256 of the CSV.
+- **Release 1.1** has no DOI and will not get one. Cite release 1.2 instead.
 - **Release 1.0** stays citable:
   [10.5281/zenodo.22853818](https://doi.org/10.5281/zenodo.22853818).
 - Data: CC BY 4.0 ([`DATA_LICENSE.md`](../../../DATA_LICENSE.md)). Code: GPL-3.0.

@@ -177,7 +177,7 @@ def main():
     if os.path.exists(CONF_CSV):
         with open(CONF_CSV, encoding='utf-8') as f:
             for row in csv.DictReader(f):
-                if row['layer'] == 'form' and row['unit'] == 'consonant':
+                if (row['layer'], row['edit_space'], row['unit']) == ('form', 'iast', 'consonant'):
                     form_cons.append((row['from'], row['to'], int(row['count'])))
         form_cons.sort(key=lambda t: -t[2])
 
@@ -237,8 +237,8 @@ def write_report(s, dict_rows, corr_rows, form_cons):
       'correction is described on two orthogonal axes: a **location** — which '
       'microstructure component it repairs (headword, sense, citation, markup, …) — '
       'and an **edit-type** — what kind of change it is (spelling, diacritic, case, '
-      'spacing, source-raw, …). The largest derived location is **sense**; markup, '
-      'headword, and citation form the next tier. Minor-edit rates vary sharply by '
+      'spacing, source-raw, …). The largest derived location is **sense**; headword, '
+      'markup, and citation form the next tier. Minor-edit rates vary sharply by '
       'location, so surface-edit claims are reported by location rather than '
       'asserted globally. The location profile differs by dictionary and shifts over time.')
     A('')
@@ -275,7 +275,7 @@ def write_report(s, dict_rows, corr_rows, form_cons):
     for comp, n in derloc:
         A(f'| {comp} | {n:,} | {100*n/dtot:.1f}% |')
     A('')
-    A('The largest derived location is **sense (definition)**. Markup, headword, '
+    A('The largest derived location is **sense (definition)**. Headword, markup, '
       'and citation form the next tier, so location claims should be read from the '
       'derived table rather than collapsed into a meaning-bearing vs markup contrast.')
     A('')
@@ -284,6 +284,8 @@ def write_report(s, dict_rows, corr_rows, form_cons):
     A('What kind of change each correction is (from the edit-op trace, all events). '
       '`edit_space` separates IAST Sanskrit spans from raw SLP1/source and markup '
       'edits; raw source edits are not counted as Sanskrit case/spelling changes. '
+      'Since release 1.2 this holds for the correction form too: a capital letter '
+      'changed in a citation or an abbreviation is `source-raw`, not `case`. '
       'There is no automatic "content rewrite" category.')
     A('')
     et = s.get('editType', [])
@@ -345,10 +347,10 @@ def write_report(s, dict_rows, corr_rows, form_cons):
       f'Digital Sanskrit Lexicon ({s["dictionaries"]} dictionaries) and a two-axis typology of the '
       'errors they repair. Unifying a 2014–2019 correction-form archive with the '
       '2019–2026 source git history, we normalize Sanskrit spans to IAST (handling '
-      'the form\'s mixed Devanagari/Harvard-Kyoto encoding) while retaining raw '
+      'the form\'s mix of Devanagari, SLP1 and Harvard-Kyoto) while retaining raw '
       'source strings for audit, and describe each event by its '
       '**location** in the dictionary microstructure and its **edit type**. '
-      'The largest derived location is sense, followed by markup, headword, and '
+      'The largest derived location is sense, followed by headword, markup, and '
       'citation; minor-edit rates vary sharply by location; the location profile '
       'differs markedly by dictionary; and a stable '
       'character-confusion signal (led by b/v in the form layer) emerges. We release the corpus with '
