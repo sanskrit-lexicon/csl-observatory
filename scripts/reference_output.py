@@ -150,8 +150,9 @@ def snapshot_one(code: str, build: Path, out: Path, php: str) -> dict:
     databases: dict[str, dict] = {}
     for db in sorted((web / "sqlite").glob("*.sqlite")):
         databases |= database_tables(db)
-    files = [f"{p.relative_to(web).as_posix()}\t{sha(text_bytes(p))}"
-             for p in sorted(web.rglob("*")) if p.is_file() and p.suffix != ".sqlite"]
+    files = sorted(
+        f"{p.relative_to(web).as_posix()}\t{sha(text_bytes(p))}"
+        for p in web.rglob("*") if p.is_file() and p.suffix != ".sqlite")
     write_lines(out / f"{code}.files.gz", files)
     pages = render(web, sample_keys(code, records), php)
     page_lines = [json.dumps(p, ensure_ascii=False, sort_keys=True) for p in pages]
@@ -264,7 +265,13 @@ def compare(args: argparse.Namespace) -> int:
         if tables:
             problems.append(f"{code} database tables differ: {', '.join(tables)}")
         if d["web_files"] != e["web_files"]:
-            problems.append(f"{code} web files: {explain(code, 'files', old, new, args.limit)}")
+            # The per-file hashes decide, not the listing order: an order-only
+            # shuffle (same files, same content) is not a change in what the
+            # dictionaries show, so it must not redden the compare (nightly
+            # 27-12: stc flapped on exactly this).
+            why = explain(code, "files", old, new, args.limit)
+            if why != "same content in a different order":
+                problems.append(f"{code} web files: {why}")
         if d["pages"] != e["pages"]:
             problems.append(f"{code} rendered pages: {explain(code, 'pages', old, new, args.limit)}")
     for p in problems:
