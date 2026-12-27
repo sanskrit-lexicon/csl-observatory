@@ -44,7 +44,7 @@ proposals set with this plan**; the December review can change them.
 | Measure | Now | End 2027 | End 2029 | End 2031 | Source |
 |---|---:|---:|---:|---:|---|
 | Age of the data on `main` | 40 days (26-12-2026) | ≤ 14 days | ≤ 14 days | ≤ 14 days | [`data/manifest.json`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/data/manifest.json) |
-| Dated organisation snapshots kept | 9 | ≥ 50 | ≥ 150 | ≥ 250 | [`data/snapshots/`](https://github.com/sanskrit-lexicon/csl-observatory/tree/main/data/snapshots) |
+| Dated organisation snapshots kept | 14 (27-12-2026) | ≥ 50 | ≥ 150 | ≥ 250 | [`data/snapshots/`](https://github.com/sanskrit-lexicon/csl-observatory/tree/main/data/snapshots) |
 | Contributors whose name, ORCID and consent status is settled | 1 of 16 | 16 of 16 | all | all | [`contributor_identity.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/contributor_identity.md) |
 | Core repositories (9) with a second person who has done a release or refresh | not recorded | recorded for all 9 | ≥ 4 | ≥ 7 | [`BUS_FACTOR_ACTION_PLAN.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/BUS_FACTOR_ACTION_PLAN.md) |
 | Open issues nobody has ever answered | 230 | ≤ 100 | ≤ 50 | ≤ 50 | [`issue_lifecycle.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/issue_lifecycle.md) |
@@ -68,24 +68,30 @@ follows once that has a baseline.
 
 | ID | Task | Owner | Done when |
 |---|---|---|---|
-| **27.1** | **Get the weekly data onto `main` again.** Do this first. See the note below. | Agent | The refresh lands three Mondays in a row with no one touching it, and a check turns red when the data on `main` is more than 14 days old. |
-| 27.2 | Decide how much history to keep. Nine snapshots take 54 MB, about 6 MB each; one a week to the end of 2031 would add roughly 1.5 GB to every clone. Proposed: the small `summary.json` every week, the full files once a month. | Agent | The rule is written down and the refresh workflow follows it. |
+| **27.1** | **Get the weekly data onto `main` again.** **Repaired 27-12-2026**; open until three Mondays are proven. See the note below. | Agent | The refresh lands three Mondays in a row with no one touching it, and a check turns red when the data on `main` is more than 14 days old. |
+| 27.2 | Decide how much history to keep. A full snapshot is now about 10 MB on disk, so one a week to the end of 2031 is roughly 2.6 GB in every checkout. The download stays small: git stores a further week in about 0.04 MB. Proposed: the small `summary.json` every week, the full files once a month. | Agent | The rule is written down and the refresh workflow follows it. |
 | 27.3 | Settle contributor identity. One reply with ORCID and consent has been waiting on [#306](https://github.com/sanskrit-lexicon/csl-observatory/issues/306) since 11 November; the 8 December reply date has passed. | MG + agent | Each of the 16 people is recorded as confirmed, declined or not reached, and [#1](https://github.com/sanskrit-lexicon/csl-observatory/issues/1), [#20](https://github.com/sanskrit-lexicon/csl-observatory/issues/20) and #306 are closed. |
 | 27.4 | Fix the transliteration fault that let 113 mis-transcoded headwords into the correction data ([#121](https://github.com/sanskrit-lexicon/csl-observatory/issues/121)). Must finish before 27.9, so that reviewers get the corrected data. | Agent | The corrected data is a new version and the old one stays citable. |
 | 27.5 | Settle what belongs here. **Done 26-12-2026:** the corpus and dictionary-structure pages already published stay, and no new ones are added. The metre study ([#304](https://github.com/sanskrit-lexicon/csl-observatory/issues/304)) was finished in November and stays too; further work on metre goes to [`VisualDCS`](https://github.com/gasyoun/VisualDCS). | MG | The exception is written into the [boundary rules](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/BOUNDARY_RULES.md). |
 | 27.6 | Move the site build off Node 20, whose support ended in April 2026, and the one workflow still on Python 3.11 (support ends October 2027). | Agent | All workflows run on supported versions. |
 
-**Note on 27.1.** The Monday refresh runs, but its results do not arrive. The two
-pull requests that carry the data,
-[#345](https://github.com/sanskrit-lexicon/csl-observatory/pull/345) and
-[#346](https://github.com/sanskrit-lexicon/csl-observatory/pull/346), have been
-open since 23 November. `main` requires three checks, and none has started on
-either one. The likely cause is that the workflows open the pull requests with
-GitHub's built-in token, and GitHub does not start checks for those. Each run
-also overwrites the one before, so #346 now holds only the snapshot of 23
-December: the weeks between 21 November and that date are lost. The next snapshot
-to land will be the tenth, the minimum for the trend test registered in
-[`obs_phase3_rigor.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/obs_phase3_rigor.md).
+**Note on 27.1.** From 23 November to 27 December the Monday refresh ran green, but
+its two pull requests ([#345](https://github.com/sanskrit-lexicon/csl-observatory/pull/345), [#346](https://github.com/sanskrit-lexicon/csl-observatory/pull/346)) never merged.
+GitHub holds the checks of a pull request opened by a workflow until a person
+approves them, and nobody did. Since 27 December:
+
+- the refresh starts the three required checks itself and waits for the merge; if
+  the data does not reach `main`, the run is red
+  ([`land_refresh_pr.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/land_refresh_pr.py));
+- [`data-freshness.yml`](https://github.com/sanskrit-lexicon/csl-observatory/actions/workflows/data-freshness.yml)
+  is red every day that the data on `main` is more than 14 days old;
+- a snapshot that did not land is carried into the next one, not overwritten. The
+  five overwritten since 23 November were recovered.
+
+The three Mondays to prove it are 28 December, 4 January and 11 January. With 14
+snapshots, the trend test registered in
+[`obs_phase3_rigor.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/obs_phase3_rigor.md)
+has passed its minimum of 10 and can be run.
 
 ### April to June
 

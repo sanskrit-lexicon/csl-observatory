@@ -30,6 +30,8 @@ jobs:
   fetch-and-build:
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    outputs:
+      sha: ${{ steps.push.outputs.sha }}
     steps:
       # lfs: true is load-bearing, not a convenience. This job runs
       # scripts/data_index.py, which sizes and row-counts every public data
@@ -42,6 +44,9 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           lfs: true
+          # The branch tip, not the commit of the trigger: this run may have
+          # queued behind the other pipeline, which has moved main since.
+          ref: ${{ github.ref_name }}
 
       - name: Set up Python
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
@@ -133,8 +138,7 @@ jobs:
           python scripts/update_headline_numbers.py
 
       - name: Commit data refresh (PR — main is protected)
-        env:
-          GH_TOKEN: ${{ github.token }}
+        id: push
         run: |
           git config user.name "csl-observatory-bot"
           git config user.email "actions@github.com"
@@ -145,20 +149,13 @@ jobs:
           if git diff --staged --quiet; then
             echo "No data/report changes to commit."
           else
-            git commit -m "data: monthly refresh ($(date -u +%Y-%m-%d))"
+            git commit -m "data: weekly refresh ($(date -u +%Y-%m-%d))"
             # main is protected (GH006 on the 26-10-2026 run): ship the
-            # refresh through a bot-owned branch; the PR auto-merges once
-            # required checks pass. The Pages deploy below runs from the
-            # local build, so it is unaffected by merge timing.
-            BRANCH="bot/observatory-data-refresh"
-            git push -f origin "HEAD:$BRANCH"
-            gh pr create --head "$BRANCH" --base main \
-              --title "data: monthly refresh ($(date -u +%Y-%m-%d))" \
-              --body "Automated monthly data refresh. Auto-merges when required checks pass." 2>/dev/null || true
-            gh pr merge "$BRANCH" --squash --auto
-            # No force-merge fallback: main requires headline-claims + smoke
-            # + paper-priv-guard (YJG, MG 21-11-2026) — a red or check-pending
-            # snapshot PR must never merge; if --auto errors, fail loudly.
+            # refresh through a bot-owned branch; the `land` job below opens
+            # the PR and gets it merged. The Pages deploy runs from the local
+            # build, so it is unaffected by merge timing.
+            git push -f origin "HEAD:bot/observatory-data-refresh"
+            echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Build site
@@ -170,6 +167,30 @@ jobs:
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         with:
           path: observatory/site/dist
+
+  land:
+    # Opens the pull request, starts the required checks and waits for the
+    # merge. A refresh that does not reach main turns this run red. The
+    # workflow's concurrency group stays held until then, so the other pipeline
+    # starts from the merged state.
+    needs: fetch-and-build
+    if: needs.fetch-and-build.outputs.sha != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write  # start the required checks by workflow_dispatch
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Land the refresh on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ needs.fetch-and-build.outputs.sha }}
+        run: |
+          python3 scripts/land_refresh_pr.py --branch bot/observatory-data-refresh --sha "$SHA" \
+            --title "data: weekly refresh ($(date -u +%Y-%m-%d))" \
+            --body "Automated weekly data refresh (refresh-observatory.yml). Auto-merges when the required checks pass."
 
   deploy:
     needs: fetch-and-build
