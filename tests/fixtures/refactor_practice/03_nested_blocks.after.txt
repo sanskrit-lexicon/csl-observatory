@@ -1,0 +1,18 @@
+"""Nested blocks: every split body statement must stay under its own header."""
+
+TRACE = []
+
+
+def classify(values):
+    for v in values:
+        if v % 2 == 0:
+            kind = "even"
+            TRACE.append((v, kind))
+        else:
+            kind = "odd"
+            TRACE.append((v, kind))
+    return len(TRACE)
+
+
+n = classify([1, 2, 3, 4])
+TRACE.append(("n", n))

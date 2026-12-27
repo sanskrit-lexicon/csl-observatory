@@ -1,0 +1,17 @@
+"""Semicolon suites: 3+ statements, a dangling ';', a one-line body, a multi-line operand."""
+
+TRACE = []
+a = 1
+b = 2
+c = 3
+total = a + b
+total += c
+TRACE.append(total)
+if total == 6:
+    kind = "six"
+    TRACE.append(kind)
+done = True
+TRACE.append(done)
+pair = (a,
+        b)
+TRACE.append(pair)

@@ -1,0 +1,7 @@
+# Comments: '#' ends the logical line; '; ' after it is prose, not a separator.
+TRACE = []
+
+a = 1; b = 2  # trailing note; belongs to b only
+TRACE.append((a, b))  # observe; with a semicolon in the comment
+# a whole-line comment; with a semicolon
+c = a + b; TRACE.append(c)  # sum; and record

@@ -1,0 +1,23 @@
+"""Strings: a ';' or ':' inside a literal is data, not a statement separator."""
+
+S = "a;b: c"
+TRACE = []
+x = 1; y = 2
+TRACE.append((x, y, S))
+
+
+def join(parts):
+    "docstring; with: punctuation"
+    return "; ".join(parts)
+
+
+def label(ok):
+    return f"ok={ok}; done" if ok else "no; done"
+
+
+out = join(["p", "q"]); TRACE.append(out)
+TRACE.append(label(x < y))
+EXAMPLE = """
+if x: a; b
+"""
+TRACE.append(len(EXAMPLE))
