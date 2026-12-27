@@ -1,4 +1,4 @@
-_Created: 11-06-2026 · Last updated: 05-09-2026_
+_Created: 11-06-2026 · Last updated: 27-12-2026_
 
 ---
 title: Error typology
@@ -10,7 +10,7 @@ toc: true
 <link rel="stylesheet" href="./palette.css">
 
 What kinds of errors are corrected in the Cologne Digital Sanskrit Lexicon, where
-in the entry they occur, and how the profile changes over twelve years. Each of
+in the entry they occur, and what the record shows year by year. Each of
 the **52,498** released correction events (2014–2026, 43 dictionaries) has its Sanskrit normalized to IAST
 and is attributed to the dictionary *microstructure component* it repairs. See the
 finding [`reports/obs_t_typology.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/obs_t_typology.md)
@@ -98,8 +98,11 @@ Plot.plot({
 
 ## Twelve-year timelapse — location over time
 
-Monthly correction volume, coloured by the location repaired. The form era and the
-git era meet at mid-2019 into one continuous record.
+Monthly correction volume, coloured by the location repaired. The data has two sources:
+a correction form until July 2019 and the git history from November 2019. The change of
+colours in 2019 comes from the change of source, because the form cannot show a markup
+location and its located rows are mostly headwords. No trend holds inside either source
+([check](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/obs_t_robustness.md)).
 
 ```js
 const monthlyDated = monthly.map(d => ({...d, date: new Date(d.ym + "-01")}));

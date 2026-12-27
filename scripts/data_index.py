@@ -417,7 +417,7 @@ CATALOG: dict[str, Entry] = {
         "obs-t analysis",
         "scripts/obs_t_silver.py",
         "OBS-T silver-validation summary.",
-        "Silver validation is automated and does not replace the human-gated gold/error samples.",
+        "Silver validation compares two automatic labels; no person has checked them.",
     ),
     "obs_t_summary.json": Entry(
         "obs-t analysis",

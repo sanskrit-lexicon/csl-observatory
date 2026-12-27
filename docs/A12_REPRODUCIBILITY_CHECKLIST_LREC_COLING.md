@@ -1,6 +1,6 @@
 # A12 — LREC-COLING Reproducibility Checklist + venue Scopus-record verdict
 
-_Created: 11-10-2026 · Last updated: 11-10-2026_
+_Created: 11-10-2026 · Last updated: 27-12-2026_
 
 **Scope.** Companion artifact for the A12 manuscript
 [`paper-obs-t-error-typology.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/paper-obs-t-error-typology.md)
@@ -18,9 +18,9 @@ NO/PARTIAL rows are commitments for the submission pass, not claimed green.
 
 | # | Item | Verdict | Evidence |
 |---|---|---|---|
-| A1 | All theoretical claims and results have verifiable sources | **YES** | Every headline number re-verified against the released 52,498-event snapshot (18-row verification table, H1759 reconciliation ruling doc); snapshot archived at DOI [10.5281/zenodo.21346705](https://doi.org/10.5281/zenodo.21346705) |
-| A2 | Limitations / error analysis are discussed | **YES** | §Limitations states sites-vs-defects scope, `unattributed` label semantics, cross-model (not human) agreement status for κ 0.906; §4.3/§4.6 carry the H1272-accurate phrasing |
-| A3 | Paper states the corpus release with a citable identifier | **YES** | Zenodo concept DOI minted 16-08-2026, resolved 24-08-2026 |
+| A1 | All theoretical claims and results have verifiable sources | **YES** | The paper quotes data release 1.3; [`tests/test_error_typology_paper.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/tests/test_error_typology_paper.py) checks its tables and main figures against the reports on every change |
+| A2 | Limitations / error analysis are discussed | **YES** | §Limitations states sites-vs-defects scope, `unattributed` label semantics, cross-model (not human) agreement status for κ 0.906, no human check of any label, and the change of source in 2019 |
+| A3 | Paper states the corpus release with a citable identifier | **PARTIAL** | Release 1.3 is named by its SHA-256; its DOI comes with the annual release of April 2027. Release 1.0 has [10.5281/zenodo.22853818](https://doi.org/10.5281/zenodo.22853818) |
 
 ### B. Datasets
 
@@ -36,19 +36,19 @@ NO/PARTIAL rows are commitments for the submission pass, not claimed green.
 |---|---|---|---|
 | C1 | Code available for all experiments | **YES** | All generators committed: `scripts/build_correction_events.py`, `reconstruct_git_events.py`, `attribute_components.py`, `attribute_crosswalks.py`, `obs_t_release.py`, `obs_t_typology.py`, `obs_t_baselines.py`, `obs_t_rigor.py`, `obs_t_robustness.py`, `obs_t_gold.py` |
 | C2 | Dependencies specified; environment reproducible | **YES** | Stdlib-only Python, documented in `docs/REVIEWER_REPRODUCIBILITY.md` (no package versions to pin) |
-| C3 | Randomness controlled and reported | **PARTIAL → YES at submission** | Annotation sheets use pre-registered seed 20260721 (`scripts/obs_t_second_sheet.py`); paper text must name the seed and state all other steps are deterministic — one-line edit queued for the submission pass |
+| C3 | Randomness controlled and reported | **YES** | Annotation sheets use pre-registered seed 20260721 (`scripts/obs_t_second_sheet.py`); §4.6 names it and says that every other random step has a fixed seed |
 | C4 | Hardware/software requirements stated | **YES** (trivially) | CPU-only stdlib Python; stated in reviewer reproducibility guide |
 | C5 | Statistical measures reported with uncertainty | **YES** | κ = 0.906 [0.872–0.938] with CI (n = 390, location axis, blind cross-model double annotation, H1385/PR #102); χ²/τ values explicit in abstract |
-| C6 | Human-gated validation separated from the automated pipeline | **YES** | `obs_t_gold.py --make/--score` and `obs_t_errorsample.py --make/--score` documented as intentionally manual (`docs/DATASHEET.md`, `docs/REVIEWER_REPRODUCIBILITY.md`) |
+| C6 | Label validation separated from the automated pipeline | **YES** | `obs_t_gold.py --make/--score` and `obs_t_errorsample.py --make/--score` documented as intentionally manual (`docs/DATASHEET.md`, `docs/REVIEWER_REPRODUCIBILITY.md`) |
 
 ### D. Open items before submission (not checklist-failable, tracked in the A12 row)
 
-1. Genuine byline confirmation; expert review of the ~66 encoding↔orthography
-   borderline rows in `validation/gold_sample.csv`; MG read-and-sign
-   ([`SIGNOFF_A12_author_pass.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/SIGNOFF_A12_author_pass.md)).
-2. C3 one-liner (name seed 20260721 + determinism statement) folded into the
-   manuscript at the submission pass.
-3. Final submission wording of §4.6 (`@DECIDE` open since H1759).
+1. Byline confirmation and MG read-and-sign.
+2. The DOI of the data release the paper quotes (April 2027).
+
+Closed on 27-12-2026: the seed statement (C3) is in §4.6; §4.6 now says that no person
+has checked the labels; the expert review of the borderline rows was dropped by the
+decision of 26-12-2026.
 
 ## Part 2 — Venue Scopus-record verdict (MG-ruled pre-submission check, 29-07-2026)
 

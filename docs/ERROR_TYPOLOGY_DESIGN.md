@@ -1,4 +1,4 @@
-_Created: 11-06-2026 · Last updated: 05-09-2026_
+_Created: 11-06-2026 · Last updated: 27-12-2026_
 
 # Error typology of digital Sanskrit dictionaries — design spec
 
@@ -42,7 +42,9 @@ strongest in the headword location (89%) and much weaker in the sense location (
 release 1.3); markup, citation, and grammar
 are reported separately. H2 p-values are descriptive, with Cramer's V and
 commit/campaign-block sensitivity checks carrying the interpretation. H3 trends
-use multiple-comparison handling.
+use multiple-comparison handling; since 27-12-2026 they are also tested inside each
+source, where none holds: the twelve-year shift from headword to markup coincides with
+the change from form to git in 2019.
 
 Pipeline (all stdlib, offline; reproduce in order):
 [`build_correction_events`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/build_correction_events.py) →
@@ -61,10 +63,10 @@ validation-only: [`obs_t_translit_check`](https://github.com/sanskrit-lexicon/cs
 [`obs_t_issuelabel`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/obs_t_issuelabel.py),
 [`obs_t_silver`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/obs_t_silver.py).
 
-Open: human expert review of the encoding ↔ orthography boundary rows
-([`validation/gold_sample.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/validation/gold_sample.csv),
-[`validation/error_sample.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/validation/error_sample.csv));
-the second-annotator κ gate was cleared 21-07-2026 by a blind cross-model double
+No person labels or checks the samples (decision of 26-12-2026;
+[`validation/gold_sample.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/validation/gold_sample.csv),
+[`validation/error_sample.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/validation/error_sample.csv) stay frozen and public).
+The second-annotator κ gate was cleared 21-07-2026 by a blind cross-model double
 annotation (κ = 0.906 [0.872–0.938] on the location axis — cross-model, not
 human-validated; see
 [`validation/component_kappa_stats.json`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/validation/component_kappa_stats.json)).

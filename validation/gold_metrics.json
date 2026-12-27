@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-11-09T20:24:03.698980+00:00",
+  "generatedAt": "2026-12-27T15:50:52.219564+00:00",
   "provenance": {
     "scoredBy": "scripts/obs_t_gold.py --score (deterministic stdlib)",
     "handoff": "H7947 (re-base; previous scoring H6388)",
     "executor_tier": "OxAlpha (Crouton Alpha Free, opencode-go/crouton-alpha-free)"
   },
   "annotated": 390,
-  "accuracy": 0.359,
+  "accuracy": 0.418,
   "accuracyByEvidence": {
-    "derived": 0.717,
-    "inferred": 0.016,
+    "derived": 0.744,
+    "inferred": 0.019,
     "?": 0.0
   },
   "countsByEvidence": {
-    "derived": 191,
-    "inferred": 186,
+    "derived": 215,
+    "inferred": 162,
     "?": 13
   },
   "eventIdJoin": {
@@ -44,25 +44,25 @@
       0.263,
       0.413
     ],
-    "unattributed": [
-      0.016,
-      0.75,
-      0.032
+    "headword": [
+      0.913,
+      0.393,
+      0.549
     ],
     "sense": [
-      0.6,
+      0.61,
       0.632,
-      0.615
+      0.621
+    ],
+    "unattributed": [
+      0.019,
+      0.75,
+      0.036
     ],
     "grammar": [
       0.933,
       0.778,
       0.848
-    ],
-    "headword": [
-      0.905,
-      0.178,
-      0.297
     ],
     "markup": [
       0.08,
@@ -95,12 +95,12 @@
     {
       "auto": "unattributed",
       "gold": "headword",
-      "n": 74
+      "n": 52
     },
     {
       "auto": "unattributed",
       "gold": "markup",
-      "n": 17
+      "n": 16
     },
     {
       "auto": "sense",
@@ -113,24 +113,24 @@
       "n": 9
     },
     {
-      "auto": "unattributed",
-      "gold": "sense",
-      "n": 8
-    },
-    {
       "auto": "?",
       "gold": "meta",
       "n": 8
     },
     {
-      "auto": "sense",
-      "gold": "headword",
-      "n": 7
-    },
-    {
       "auto": "markup",
       "gold": "sense",
       "n": 7
+    },
+    {
+      "auto": "unattributed",
+      "gold": "sense",
+      "n": 7
+    },
+    {
+      "auto": "sense",
+      "gold": "headword",
+      "n": 6
     },
     {
       "auto": "markup",

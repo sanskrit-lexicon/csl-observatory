@@ -131,8 +131,8 @@ def main():
         for d in out['top_disagreements']:
             A(f'| {d["heuristic"]} | {d["silver"]} | {d["n"]} |')
         A('')
-    A('*Silver standard; the human gold sample (`validation/gold_sample.csv`) '
-      'remains the definitive check. In scope per `docs/BOUNDARY_RULES.md`.*')
+    A('*Silver standard. The labels of `validation/gold_sample.csv` were made by '
+      'models and are not checked by people. In scope per `docs/BOUNDARY_RULES.md`.*')
     with open(OUT_MD, 'w', encoding='utf-8', newline='\n') as f:
         f.write('\n'.join(L) + '\n')
 

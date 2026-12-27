@@ -1,4 +1,4 @@
-_Created: 07-05-2026 · Last updated: 05-09-2026_
+_Created: 07-05-2026 · Last updated: 27-12-2026_
 
 # Status
 
@@ -37,11 +37,10 @@ These are computed from the committed snapshot; the dashboard and
   [Tooling Roadmap project #9](https://github.com/orgs/sanskrit-lexicon/projects/9)
   (most need a maintainer decision or credential — see
   [`docs/DECISIONS_NEEDED.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/DECISIONS_NEEDED.md)).
-- **OBS-T paper** awaits human gold-sample annotation + a second annotator
-  (for an inter-annotator κ) before submission; tooling is ready in
-  [`scripts/obs_t_gold.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/obs_t_gold.py) and
-  [`validation/`](validation/).
-- **Citability**: Zenodo DOI ✅ minted ([10.5281/zenodo.21346705](https://doi.org/10.5281/zenodo.21346705), in CITATION.cff + README). Remaining: register contributor ORCIDs.
+- **OBS-T paper** carries the figures of data release 1.3 and awaits MG's
+  read-and-sign. Its sample labels were made by models; no person checks them
+  (decision of 26-12-2026), and the paper says so.
+- **Citability**: the correction data has a DOI for release 1.0 ([10.5281/zenodo.22853818](https://doi.org/10.5281/zenodo.22853818)); release 1.3 gets one in April 2027. Remaining: register contributor ORCIDs.
 
 ---
 
