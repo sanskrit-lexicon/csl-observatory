@@ -6,16 +6,22 @@ The refresh workflows push their commit to a bot branch. GitHub parks every
 `action_required` until a person approves it, so those pull requests waited
 for weeks while the refresh runs stayed green (#345, #346).
 
-`workflow_dispatch` is the documented exception: the built-in token may start
-it. This script therefore
+The built-in token may start the same checks by `workflow_dispatch`, but GitHub
+never counts such a check for a pull request, even when it is green. What does
+count is a commit status, and GitHub documents it as the way to report a result
+with the built-in token. This script therefore
 
 1. opens the pull request, or updates the title of the one already open;
 2. turns on auto-merge, so `main`'s own rules still decide;
 3. starts the required checks on the branch by `workflow_dispatch`;
-4. waits, and exits 1 unless the pull request is really merged.
+4. reports each result on the commit under the name `main` requires;
+5. waits, and exits 1 unless the pull request is really merged.
 
-It never merges past a rule: no `--admin`, and a red check stops the landing.
-Needs `contents`, `pull-requests` and `actions` write permission.
+A status says "success" only when the check it names ran on this very commit,
+after this landing began, and succeeded. There is no `--admin`, and a red check
+stops the landing. Needs `contents`, `pull-requests`, `actions` and `statuses`
+write permission.
+https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/collaborating-on-repositories-with-code-quality-features/troubleshooting-required-status-checks
 """
 from __future__ import annotations
 
@@ -27,8 +33,13 @@ import time
 
 from _common import force_utf8_stdio, gh, gh_cli_retry
 
-# The workflows behind the three checks that `main` requires.
-REQUIRED_WORKFLOWS = ("paper-priv-guard.yml", "headline-claims.yml", "smoke-tests.yml")
+# The checks that `main` requires, by the workflow that runs each. The name is
+# the workflow's only job, so the result of the run is the result of the check.
+REQUIRED_CHECKS = {
+    "paper-priv-guard.yml": "paper-priv-guard",
+    "headline-claims.yml": "headline-claims",
+    "smoke-tests.yml": "smoke",
+}
 
 
 class LandingError(RuntimeError):
@@ -56,22 +67,43 @@ def open_or_update_pr(repo: str, branch: str, title: str, body: str) -> int:
     return int(url.strip().rsplit("/", 1)[-1])
 
 
-def failed_checks(runs: list[dict]) -> list[str]:
-    """Finished runs that did not pass, looking only at the newest run of each workflow."""
+def list_runs(repo: str, sha: str):
+    return gh_cli_retry(["api", f"repos/{repo}/actions/runs?head_sha={sha}"
+                                "&event=workflow_dispatch&per_page=100"])
+
+
+def finished_checks(runs: list[dict], branch: str, sha: str, after: int) -> dict[str, dict]:
+    """The newest run of each required check on this commit, if it has finished.
+
+    Runs up to id `after` existed before this landing and are ignored, so an old
+    red run cannot stop a retry and an old green one cannot stand in for a new run.
+    """
     newest: dict[str, dict] = {}
     for run in runs:
-        seen = newest.get(run["name"])
-        if seen is None or run["id"] > seen["id"]:
-            newest[run["name"]] = run
-    return sorted(f"{name}: {run['conclusion']} {run['html_url']}"
-                  for name, run in newest.items()
-                  if run["status"] == "completed" and run["conclusion"] != "success")
+        check = REQUIRED_CHECKS.get(run["path"].rsplit("/", 1)[-1])
+        if (check and run["id"] > after and run["event"] == "workflow_dispatch"
+                and run["head_branch"] == branch and run["head_sha"] == sha
+                and run["id"] > newest.get(check, {"id": 0})["id"]):
+            newest[check] = run
+    return {check: run for check, run in newest.items() if run["status"] == "completed"}
 
 
-def wait_for_merge(repo: str, number: int, sha: str, timeout: float, poll: float,
-                   clock=time.monotonic, sleep=time.sleep) -> None:
-    deadline = clock() + timeout
+def report_status(repo: str, sha: str, check: str, run: dict) -> None:
+    """Put the result of one finished run on the commit, where `main`'s rules read it."""
+    state = "success" if run["conclusion"] == "success" else "failure"
+    must(gh("api", "-X", "POST", f"repos/{repo}/statuses/{sha}",
+            "-f", f"state={state}", "-f", f"context={check}",
+            "-f", f"target_url={run['html_url']}",
+            "-f", f"description=Started by the data refresh: {run['conclusion']}"),
+         f"report {check}")
+    print(f"{check}: {run['conclusion']} {run['html_url']}", flush=True)
+
+
+def wait_for_merge(repo: str, number: int, branch: str, sha: str, after: int,
+                   timeout: float, poll: float) -> None:
+    deadline = time.monotonic() + timeout
     state: dict = {}
+    reported: set[str] = set()
     while True:
         seen = gh_cli_retry(["pr", "view", str(number), "-R", repo,
                              "--json", "state,headRefOid,mergeStateStatus"])
@@ -81,27 +113,34 @@ def wait_for_merge(repo: str, number: int, sha: str, timeout: float, poll: float
                 return
             if state["state"] == "CLOSED":
                 raise LandingError(f"#{number} was closed without merging")
-        runs = gh_cli_retry(["api", f"repos/{repo}/actions/runs?head_sha={sha}"
-                                    "&event=workflow_dispatch&per_page=50"])
-        if runs.returncode == 0:
-            red = failed_checks(json.loads(runs.stdout)["workflow_runs"])
+        listed = list_runs(repo, sha)
+        if listed.returncode == 0:
+            finished = finished_checks(json.loads(listed.stdout)["workflow_runs"],
+                                       branch, sha, after)
+            for check in sorted(finished.keys() - reported):
+                report_status(repo, sha, check, finished[check])
+                reported.add(check)
+            red = [f"{check}: {run['conclusion']} {run['html_url']}"
+                   for check, run in sorted(finished.items()) if run["conclusion"] != "success"]
             if red:
                 raise LandingError(f"#{number} has a red check: " + "; ".join(red))
-        if clock() >= deadline:
+        if time.monotonic() >= deadline:
             raise LandingError(f"#{number} is not merged after {timeout / 60:.0f} minutes "
                                f"(state: {state.get('mergeStateStatus', 'unknown')})")
-        sleep(poll)
+        time.sleep(poll)
 
 
 def land(repo: str, branch: str, sha: str, title: str, body: str,
          timeout: float, poll: float) -> int:
     number = open_or_update_pr(repo, branch, title, body)
     print(f"pull request #{number} for {branch} at {sha[:10]}", flush=True)
+    earlier = json.loads(must(list_runs(repo, sha), "list earlier runs"))["workflow_runs"]
+    after = max((run["id"] for run in earlier), default=0)
     must(gh("pr", "merge", str(number), "-R", repo, "--squash", "--auto"), "turn on auto-merge")
-    for workflow in REQUIRED_WORKFLOWS:
+    for workflow in REQUIRED_CHECKS:
         must(gh("workflow", "run", workflow, "-R", repo, "--ref", branch), f"start {workflow}")
         print(f"started {workflow}", flush=True)
-    wait_for_merge(repo, number, sha, timeout, poll)
+    wait_for_merge(repo, number, branch, sha, after, timeout, poll)
     print(f"#{number} is merged")
     return number
 

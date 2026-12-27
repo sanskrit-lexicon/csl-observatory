@@ -46,8 +46,8 @@ jobs:
               git diff --name-only "$BASE_SHA" "HEAD" >> /tmp/changed.txt || true
             fi
           elif [ "$EVENT" = "workflow_dispatch" ]; then
-            # The whole difference to main, not only the last commit: a green
-            # run here satisfies the required check of a pull request.
+            # The whole difference to main, not only the last commit: the data
+            # refresh reports this result as the required check of its pull request.
             git fetch --no-tags --depth=1 origin main
             git diff --name-only FETCH_HEAD HEAD >> /tmp/changed.txt
           else

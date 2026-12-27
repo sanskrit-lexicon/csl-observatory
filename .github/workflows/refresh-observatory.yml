@@ -183,8 +183,8 @@ jobs:
           path: observatory/site/dist
 
   land:
-    # Opens the pull request, starts the required checks and waits for the
-    # merge. A refresh that does not reach main turns this run red. The
+    # Opens the pull request, starts the required checks, reports their
+    # results on the commit and waits for the merge. A refresh that does not reach main turns this run red. The
     # workflow's concurrency group stays held until then, so the other pipeline
     # starts from the merged state.
     needs: fetch-and-build
@@ -195,6 +195,7 @@ jobs:
       contents: write
       pull-requests: write
       actions: write  # start the required checks by workflow_dispatch
+      statuses: write  # report their results, which GitHub does not count by itself
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - name: Land the refresh on main

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 from datetime import datetime, timezone
 from types import SimpleNamespace
 
@@ -26,8 +27,9 @@ def result(stdout="", code=0, stderr=""):
 class FakeGitHub:
     """Answers the calls of land_refresh_pr and records them."""
 
-    def __init__(self, open_prs=(), states=("MERGED",), runs=(), refuse=None):
+    def __init__(self, open_prs=(), states=("MERGED",), runs=(), earlier=(), refuse=None):
         self.open_prs, self.states, self.runs = list(open_prs), list(states), list(runs)
+        self.earlier = list(earlier)
         self.refuse = refuse
         self.calls = []
 
@@ -45,7 +47,8 @@ class FakeGitHub:
             return result(json.dumps({"state": state, "headRefOid": SHA,
                                       "mergeStateStatus": "BLOCKED"}))
         if args[0] == "api" and "actions/runs" in args[1]:
-            return result(json.dumps({"workflow_runs": self.runs}))
+            return result(json.dumps(
+                {"workflow_runs": self.earlier + (self.runs if self.started() else [])}))
         return result()
 
     def install(self, monkeypatch, module):
@@ -57,10 +60,22 @@ class FakeGitHub:
     def started(self):
         return [c[2] for c in self.calls if c[:2] == ["workflow", "run"]]
 
+    def statuses(self):
+        """What was reported on the commit: {check: state}."""
+        posts = [c for c in self.calls if c[:4] == ["api", "-X", "POST", f"repos/{REPO}/statuses/{SHA}"]]
+        fields = [dict(v.split("=", 1) for v in c[4:] if v != "-f") for c in posts]
+        assert len({f["context"] for f in fields}) == len(fields), "a check was reported twice"
+        return {f["context"]: f["state"] for f in fields}
 
-def run_row(name, conclusion, run_id=1, status="completed"):
-    return {"id": run_id, "name": name, "status": status, "conclusion": conclusion,
-            "html_url": f"https://x/{run_id}"}
+
+def run_row(workflow, conclusion, run_id=1, status="completed", **other):
+    return {"id": run_id, "path": f".github/workflows/{workflow}.yml", "status": status,
+            "conclusion": conclusion, "html_url": f"https://x/{run_id}", "head_sha": SHA,
+            "head_branch": "bot/x", "event": "workflow_dispatch", **other}
+
+
+ALL_GREEN = [run_row("paper-priv-guard", "success", 11), run_row("headline-claims", "success", 12),
+             run_row("smoke-tests", "success", 13)]
 
 
 def land(module, timeout=0):
@@ -70,7 +85,7 @@ def land(module, timeout=0):
 def test_new_pull_request_starts_all_required_checks(landing, monkeypatch):
     fake = FakeGitHub().install(monkeypatch, landing)
     assert land(landing) == 7
-    assert fake.started() == list(landing.REQUIRED_WORKFLOWS)
+    assert fake.started() == list(landing.REQUIRED_CHECKS)
     assert not any("--admin" in call for call in fake.calls)
 
 
@@ -89,9 +104,10 @@ def test_waits_until_merged(landing, monkeypatch):
 @pytest.mark.parametrize("fake, message", [
     (FakeGitHub(states=["OPEN"]), "not merged"),
     (FakeGitHub(states=["CLOSED"]), "closed without merging"),
-    (FakeGitHub(states=["OPEN"], runs=[run_row("smoke", "failure")]), "red check"),
+    (FakeGitHub(states=["OPEN"], runs=[run_row("smoke-tests", "failure")]), "red check"),
     (FakeGitHub(refuse="smoke-tests.yml"), "start smoke-tests.yml"),
     (FakeGitHub(refuse="--auto"), "auto-merge"),
+    (FakeGitHub(states=["OPEN"], runs=ALL_GREEN, refuse="context=smoke"), "report smoke"),
 ])
 def test_every_way_not_to_land_is_an_error(landing, monkeypatch, fake, message):
     fake.install(monkeypatch, landing)
@@ -107,22 +123,70 @@ def test_main_exits_1_when_not_landed(landing, monkeypatch, capsys):
     assert "::error::" in capsys.readouterr().out
 
 
+def test_green_checks_are_reported_under_the_required_names(landing, monkeypatch):
+    """GitHub does not count a check started by workflow_dispatch; #345 stayed blocked with three green ones."""
+    fake = FakeGitHub(states=["OPEN", "OPEN", "MERGED"], runs=ALL_GREEN).install(monkeypatch, landing)
+    land(landing, timeout=60)
+    assert fake.statuses() == {"paper-priv-guard": "success", "headline-claims": "success",
+                               "smoke": "success"}
+
+
+@pytest.mark.parametrize("conclusion", ["failure", "cancelled", "skipped", "timed_out",
+                                        "action_required", "neutral", "stale", None])
+def test_only_success_is_reported_as_success(landing, monkeypatch, conclusion):
+    fake = FakeGitHub(states=["OPEN"], runs=[*ALL_GREEN[:2], run_row("smoke-tests", conclusion, 13)])
+    fake.install(monkeypatch, landing)
+    with pytest.raises(landing.LandingError, match="red check"):
+        land(landing)
+    assert fake.statuses()["smoke"] == "failure"
+
+
+@pytest.mark.parametrize("other", [
+    {"head_sha": "b" * 40}, {"head_branch": "main"}, {"event": "pull_request"},
+    {"path": ".github/workflows/other.yml"}, {"status": "in_progress"},
+])
+def test_a_run_that_is_not_this_check_on_this_commit_is_not_reported(landing, monkeypatch, other):
+    fake = FakeGitHub(states=["OPEN"], runs=[{**run_row("smoke-tests", "success", 13), **other}])
+    fake.install(monkeypatch, landing)
+    with pytest.raises(landing.LandingError, match="not merged"):
+        land(landing)
+    assert fake.statuses() == {}
+
+
+@pytest.mark.parametrize("old", ["success", "failure"])
+def test_runs_from_before_this_landing_are_ignored(landing, monkeypatch, old):
+    fake = FakeGitHub(states=["OPEN"], earlier=[run_row("smoke-tests", old, 5)])
+    fake.install(monkeypatch, landing)
+    with pytest.raises(landing.LandingError, match="not merged"):
+        land(landing)
+    assert fake.statuses() == {}
+
+
 def test_only_the_newest_run_of_a_check_counts(landing):
-    runs = [run_row("smoke", "success", 2), run_row("smoke", "failure", 1),
-            run_row("claims", None, 3, status="in_progress")]
-    assert landing.failed_checks(runs) == []
+    runs = [run_row("smoke-tests", "success", 2), run_row("smoke-tests", "failure", 1),
+            run_row("headline-claims", "success", 3),
+            run_row("headline-claims", None, 4, status="in_progress")]
+    finished = landing.finished_checks(runs, "bot/x", SHA, 0)
+    assert {check: run["id"] for check, run in finished.items()} == {"smoke": 2}
 
 
 def test_required_workflows_can_be_started_by_the_bot(landing):
-    for name in landing.REQUIRED_WORKFLOWS:
-        assert "\n  workflow_dispatch:" in (WORKFLOWS / name).read_text(encoding="utf-8"), name
+    """One job per workflow, named as the check: then the run's result is the check's result."""
+    for name, check in landing.REQUIRED_CHECKS.items():
+        text = (WORKFLOWS / name).read_text(encoding="utf-8")
+        assert "\n  workflow_dispatch:" in text, name
+        jobs = re.findall(r"^  ([\w-]+):$", text[text.index("\njobs:\n"):], re.M)
+        assert jobs == [check], name
+        assert "continue-on-error" not in text, name
 
 
 @pytest.mark.parametrize("name", ["refresh.yml", "refresh-observatory.yml"])
 def test_refresh_workflows_land_through_the_script(name):
     text = (WORKFLOWS / name).read_text(encoding="utf-8")
     assert "scripts/land_refresh_pr.py" in text
-    assert "actions: write" in text
+    landing_job = text[text.index("\n  land:\n"):]
+    assert "actions: write" in landing_job
+    assert text.count("statuses: write") == landing_job.count("statuses: write") == 1
     assert "|| true" not in text
 
 
