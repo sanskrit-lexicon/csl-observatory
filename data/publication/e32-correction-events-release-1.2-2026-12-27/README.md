@@ -22,7 +22,7 @@ Every one of the 24,441 form rows now has one recorded reading, used for both ce
 
 | Reading | Rows | What the table holds |
 |---|---:|---|
-| `as_typed` | 14,806 | citations, abbreviations, remarks, German and English: the cells exactly as typed |
+| `as_typed` | 14,806 | citations, abbreviations, remarks, German and English: as typed, without a remark at the end |
 | `slp1` | 6,644 | Sanskrit typed in SLP1. All of these were wrong in 1.1 |
 | `either` | 2,342 | the word is the same in both spellings |
 | `devanagari` | 249 | typed in Devanagari |
@@ -102,6 +102,11 @@ Sanskrit letters, use only the rows with `edit_space` = `iast`.**
   position, counted from 0.
 - `event_id` was computed from the words as release 1.0 read them. It is kept so
   that old references stay valid, and cannot be recomputed from the words of 1.2.
+- 415 form rows show the same old and new word although the typed cells differ
+  ([#421](https://github.com/sanskrit-lexicon/csl-observatory/issues/421)). In 338 the
+  change was cut off together with a remark at the end of the cell, as in 1.0 and 1.1.
+  In 77 IAST writes both spellings alike: `titO > titau`. Use `old_raw` and `new_raw`
+  for these rows.
 - 367 headwords have no evidence for either spelling and are as in 1.0.
 
 ## Check it, or go back
