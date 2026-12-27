@@ -1,0 +1,1 @@
+- **Known display errors corrected:** 14 entries of PWG and GRA are blank, not 10. GRA `A` and `pra` fail because of the website code, not because of their corrections. `docs/REFERENCE_OUTPUT.md` now gives the full list and links the queued patches.
