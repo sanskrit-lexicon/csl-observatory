@@ -18,7 +18,7 @@
    "records": 13568,
    "web_files": {
     "count": 123,
-    "sha256": "20aa7d01c16b12b64b82b123da7fd454062641f1a60983c984eae51621707a2b"
+    "sha256": "7c692363a967f93ecf309648324fdf29657f9018c3db5e3e649beae586465c67"
    },
    "xml": "214a375b3ea237ae1577b19c8dcf680f0e19b151b4a50e7f42b56d2df2365565"
   },
@@ -40,7 +40,7 @@
    "records": 49833,
    "web_files": {
     "count": 123,
-    "sha256": "a60bc8e5c79f16ed09bba9f158bb17902aa12faea5a5c2f781ad52f376d5050e"
+    "sha256": "4178afc206f22a17c39f3f79cde6630d07b61effdc9846759a20ea5d73a89f4e"
    },
    "xml": "1e3ca7deda0763091747dfab84f3028d6a7c229631c38121fafa670e8c863ef6"
   },
@@ -62,7 +62,7 @@
    "records": 1513,
    "web_files": {
     "count": 123,
-    "sha256": "dc8c2e3e0a5600ac12b2e19a141db8d05116ed822254fd5c4ab0c404cd0b0145"
+    "sha256": "3d95822770a09a30ff21f0e1d86b69372598c36cbf8ca6cdd2ecd756a92442d7"
    },
    "xml": "4e14e2743d7ea252741a4a302c4041bb9dca471c61bdd41ec7fc7b68423888eb"
   },
@@ -84,7 +84,7 @@
    "records": 638,
    "web_files": {
     "count": 123,
-    "sha256": "201e2be806d20f522feb14ea3ad2932e3d4cee6e839a0a5343b4f89a58ace712"
+    "sha256": "23dd18844047316f71d73b4bf2451d7b9e81dd1403bf8d960d01e8bc74e7b09e"
    },
    "xml": "169b8d8349735d88cd1a6b82032c6ef1548fd027de423113db08a0910ddcb090"
   },
@@ -114,7 +114,7 @@
    "records": 11359,
    "web_files": {
     "count": 123,
-    "sha256": "12be172908b5247ba5c2e6abd3ff5e455591b92db523cd41c44c08815292ac77"
+    "sha256": "ff1414a031c295ded47bab97016b4dce6e44d5c3c7a63b5a798c170fa3759f55"
    },
    "xml": "fefdd08fd88c5f79bca10f8736a0a7fdb31a5e69c0f7eeab38223c1a9055c617"
   },
@@ -144,7 +144,7 @@
    "records": 90856,
    "web_files": {
     "count": 123,
-    "sha256": "89eeb0223e221292cd693d7627a23b5399c0c89304f03b21dff8f19bc6026124"
+    "sha256": "0446e6befcde0ddfd9e5f943305259f96686d9c0fde266cfeda2526d32c177e5"
    },
    "xml": "96bb1416684c32fbfa1e6fef9210caee1040fe18ce5b710ff4289352e78a86e5"
   },
@@ -174,7 +174,7 @@
    "records": 34882,
    "web_files": {
     "count": 123,
-    "sha256": "36f0a1dc65dc3a32a1791a82606cb559fc00ea7ad7ccd43e2fc1ba4c5c797910"
+    "sha256": "49c46ab30f58a582674456b42c1c70f4f08aabb8b385323d9e682bc897017e83"
    },
    "xml": "7b340a14b493b89dc4f19e2db56d3fefd011a08cc430eaeb1bec2f8e1a754c5d"
   },
@@ -196,7 +196,7 @@
    "records": 7907,
    "web_files": {
     "count": 123,
-    "sha256": "7d09bc6dae1466cdcf22cb3ec1ecda2213982409974fb8423570d2210ce7d673"
+    "sha256": "45453ba958bd7ba14898800492dc2a57b66648ab26bf98ac621cdb0d857f3304"
    },
    "xml": "886c0bce7cd8abb2027ff122bec6f03f1dc331eec123e279d120ee7a36b8a794"
   },
@@ -226,7 +226,7 @@
    "records": 25062,
    "web_files": {
     "count": 124,
-    "sha256": "3b6b8a259fb10104fa296abdb27de8671d65ce2779837a34a8b292e63e1102be"
+    "sha256": "a7847c751b1795167ca6b9b2451165c9fcab8d8572779cda847642b9432febfd"
    },
    "xml": "695c3568b9275eb6cb3b05dd37430c0aad643ab4e124f455199e4241de4a0b44"
   },
@@ -256,7 +256,7 @@
    "records": 17839,
    "web_files": {
     "count": 123,
-    "sha256": "9aea65267d91bc24f4c2bde016474f4452cd6473155b894a30207b854f91b558"
+    "sha256": "83c3b6b318254a9ad095ec80ff46fb3cf983b5257c9a2ba9797e6ad308abd11f"
    },
    "xml": "54bd1a120ad15a74a2009b52e48124bf262e452e82a5280e26ea394776ace916"
   },
@@ -278,7 +278,7 @@
    "records": 8961,
    "web_files": {
     "count": 123,
-    "sha256": "e1e76250d35194a2f630fb5f12d2efdff6e463c64bb9f648373af4915752db38"
+    "sha256": "4e782687b48c287a402fb80c2677e4b70c3f1e709f16813b6e3d0032b237a4f1"
    },
    "xml": "a481aa3d16e9165ff545f8c8dc54e219379ef7ad91fad47568f86a37eeb6a816"
   },
@@ -300,7 +300,7 @@
    "records": 24609,
    "web_files": {
     "count": 123,
-    "sha256": "575ce730f5846503bd11cbb1c6deb43e956075a7ec1e748b1e9204c3061574cc"
+    "sha256": "9fb3e83fd024d42b91574a864bb22970d9c91e57cca9674f01de8beb2375214e"
    },
    "xml": "53c567fe874b925177c00b98608592d8f181787fab27d1cf5a87870ee154b07e"
   },
@@ -326,7 +326,7 @@
    "records": 19776,
    "web_files": {
     "count": 123,
-    "sha256": "5027776ea7290ac1f8f18acc48b520e653740056d7c7cf28fd38557d04772a42"
+    "sha256": "1af08c404271feabbc1fc3a67ac10c1387ebb99ec69e2f071a2f06d558aaf27a"
    },
    "xml": "1e2c2a5876784e0b28b2a83b7246ce435b413592ac96d2fe8749abe0bfe51085"
   },
@@ -352,7 +352,7 @@
    "records": 40069,
    "web_files": {
     "count": 123,
-    "sha256": "e6040b0e613b4d7b2c30d9d16bdf1d85cac2a5f7d6b13d855c73a4881450ec5b"
+    "sha256": "2ab331f52554890ad62ef7b6d95fdf5a0086b690f4ddd1fb81cfe2d619595dd9"
    },
    "xml": "bc32f520906ead69e0c0058f378f093370889a3f0525dd66db7f608faacb211a"
   },
@@ -374,7 +374,7 @@
    "records": 30010,
    "web_files": {
     "count": 123,
-    "sha256": "1be79048ac4b9e868db400470310a6dd3002ade738e223efa3264e05dd4956a8"
+    "sha256": "b837df8591facb4ce578aa0af12f325e942754105de5841e386d18eaa5548d66"
    },
    "xml": "d76b2fc6c3185fdf57aa374709b95e66c7d0ff3aa019572d62df700c8157a1b4"
   },
@@ -396,7 +396,7 @@
    "records": 8155,
    "web_files": {
     "count": 123,
-    "sha256": "17d6fea4a4a89a32ce821001e3f525c3a4969f1812510e1fe912ed5f050f6c08"
+    "sha256": "b34bd42364df20f2a55b09304cba3769259db1ed5d709721c9882b725c4e3235"
    },
    "xml": "4df775db24d14f393260f84ddd0719eba1a78807e4666badc1bdec779cae1aa1"
   },
@@ -404,7 +404,7 @@
    "databases": {
     "gra.sqlite:gra": {
      "rows": 12785,
-     "sha256": "afffdff99504db4cc2624ecf4ef43bce5e9398718cd98ef155f3b44c28a3811e"
+     "sha256": "5d4b63a7674f2d8a8ac572215b00e456a36fa03f0c906cc0246fad7ea1feb527"
     },
     "graab.sqlite:graab": {
      "rows": 311,
@@ -417,19 +417,18 @@
    },
    "headwords": "df99c4d4f4e452139362028f9f6c8600d7f331b279c10a928663c20533471822",
    "pages": {
-    "count": 258,
-    "sha256": "4a8c8ec9078aed9127f5a1d291c738d1847ff41c4ed4d66d51caa804cbef9712",
+    "count": 264,
+    "sha256": "c51ae0cd7ca3eb80db6797f7add3b62b453529ce0a66e1fdd30c2e27e0c9de04",
     "status": {
-     "error": 8,
-     "ok": 250
+     "ok": 264
     }
    },
    "records": 12785,
    "web_files": {
     "count": 123,
-    "sha256": "08a7199e610feee650fac116f43912a24a99c9499e2606667f8472ef9c964b30"
+    "sha256": "5b08efa525f796b610e84a311f5cb32e76783cea2094be486b6eb886ec19d70c"
    },
-   "xml": "9b3a6e3e7b29818c621124591c0ae754f19c35a2755a81700710bbe5ef82d075"
+   "xml": "569ded32013cd672e5098465bac9f3aaa2fc3bb4314d70980beea825c0074268"
   },
   "gst": {
    "databases": {
@@ -449,7 +448,7 @@
    "records": 6780,
    "web_files": {
     "count": 123,
-    "sha256": "e48e0192e2236763291fc5d7b4d18e8aef2bb722445c77e956e59ab59bdb54e8"
+    "sha256": "fff69d77405f7064641e14b0dba6aaf3aaae2de8db22a107d1199d8f3b76584a"
    },
    "xml": "06d75587c144604242bab15612e5dfdf4fe19e36be97675b04a24a5c4ca94b2c"
   },
@@ -471,7 +470,7 @@
    "records": 7932,
    "web_files": {
     "count": 123,
-    "sha256": "6f6fb72e15456943e624f12b3944b059ea70f974af54ef3eafa7c9d32cc4d26a"
+    "sha256": "834d442326750f66333761ec0b3321dfbe92a2c8840d0db15d24abc7450627c6"
    },
    "xml": "8812e8a5bac90b5dbaadfb7c4ea9625e301a635ad92aca399f6c5d5ba79635a7"
   },
@@ -493,7 +492,7 @@
    "records": 12647,
    "web_files": {
     "count": 123,
-    "sha256": "01ded08c5f818aaec59c09ccb6f06334fa73dd1355bb53ba1daaeec5225ae7d8"
+    "sha256": "c1963fc669d58e73a13a93784d8df995a5045cb5d881b87c97806f557425e01d"
    },
    "xml": "42fa9d4769a6019f7bcbdffe36ee5cb198673084c0059ecfe753c523e3aa3555"
   },
@@ -515,7 +514,7 @@
    "records": 2061,
    "web_files": {
     "count": 123,
-    "sha256": "71a99923b642fb43a019856397dbe759307a6f948bedcc096f0f7d74ff9d011c"
+    "sha256": "57088ff0d70e54d40248565e22bde5ad010ee90e21a78cae2617efc1f972e308"
    },
    "xml": "4c138198e665c30ce2d8f45a5d0abf20f3ec533ab0eea9f42ffa97c74e002d5c"
   },
@@ -541,7 +540,7 @@
    "records": 4944,
    "web_files": {
     "count": 123,
-    "sha256": "b2a243e1c51450bb1d4967dbaa9bb5c77a275bbd8b59971e1f04aed2fa6b0f5c"
+    "sha256": "f3d47ed3815a7c7f84bfbd6e81f926b14ab3b9300abbdf38e97ab5a917fdc6bd"
    },
    "xml": "5fb5d14cc175ae5a35d340a40ae47113c9ecda99b03872e2ba2cf74e0e5d4c3a"
   },
@@ -563,7 +562,7 @@
    "records": 53440,
    "web_files": {
     "count": 123,
-    "sha256": "391ebd23710c35faf02416b552a14d9b7480f653394c86912020745ce5fee297"
+    "sha256": "fa6cd7b9b9fba44f028daea3eb53a859fbd6080eb57a8c101c2f35070dbbe8f1"
    },
    "xml": "ead8fbc796bfb5131d095f6479c2c143e6b38add76bf2a5eba6da049c616e2f0"
   },
@@ -585,7 +584,7 @@
    "records": 2643,
    "web_files": {
     "count": 123,
-    "sha256": "605dd2418e423c493d631063411d67af918b0a20010707d484c9340470846e18"
+    "sha256": "f7d3cadbd1ae7b64fad4c2e044c7864995f361439ef5adc4872cc8f369c3c7c0"
    },
    "xml": "e5cb67f512475fb4fc07e403a0575f4b5c688fb346904a23f13adc0f4acfa058"
   },
@@ -611,7 +610,7 @@
    "records": 20749,
    "web_files": {
     "count": 123,
-    "sha256": "0a15c37712e5c0b76d8f2c22f54ee208263bc02f771c361de14a077d357d8530"
+    "sha256": "9905e662cbf942a4ea5c373fd3c53497e306e05f53c118a9512c0a71c06829d7"
    },
    "xml": "4df0a1ed416b60379f2d288b585a7486b7a6d8597be1f9f7e935b6cefcb66074"
   },
@@ -653,7 +652,7 @@
    "records": 286525,
    "web_files": {
     "count": 125,
-    "sha256": "d29234d3eafd25b0f9b9e59a9f99de4b32c420101da1e53ae554c26698b0e43e"
+    "sha256": "1fea07503a202162dc010df47fa28b5f70509b49a47bc396c8bdee9d0ea4fee5"
    },
    "xml": "cba808f55caddeac72855f539ca6d812b234433644a76a2ca4d901af429be207"
   },
@@ -675,7 +674,7 @@
    "records": 55390,
    "web_files": {
     "count": 123,
-    "sha256": "f00b23241a2578c647b4fcf894dc0e6d69b9286f0451f3f99ff5e1d99e171067"
+    "sha256": "50e831a0db0d10e4c89bb3d577969024e82506d9660bb243a3eb54e48e244de0"
    },
    "xml": "69f1d60128ae20fac45a0e95514bf9e1d565d203d6d529b715a5b5b7f8bda1a9"
   },
@@ -697,7 +696,7 @@
    "records": 32378,
    "web_files": {
     "count": 123,
-    "sha256": "fe383c3288b0de5822050e0e39dfa54c00c317fc93dcf2435130cb36b71a41c6"
+    "sha256": "2a13576dacc8f023b309ae1d93ccd3a8c0fb90e39a60f79525d635cb89a2e921"
    },
    "xml": "5eb088c8426cc002852235aa822fc60f7637e11f6f4606cf5df80d238200f901"
   },
@@ -719,7 +718,7 @@
    "records": 2412,
    "web_files": {
     "count": 123,
-    "sha256": "6c546fc66fc30f6b519f0621a82c41f8cd63e9c50ceaa063f06900f1277308d6"
+    "sha256": "d846fe8e524d6ab37acd5ad93df988884507ec23ffd73ee127b715484773b701"
    },
    "xml": "d7078066b169eedbfbd79eb8c9a414a00a52b210fe77d0439851598175556024"
   },
@@ -741,7 +740,7 @@
    "records": 2479,
    "web_files": {
     "count": 123,
-    "sha256": "827387ad52a6737d8f8c0ba843dc432050e4406e5d56fd98926c4b7681f347aa"
+    "sha256": "4e5c087cb6d94551a8d494424db4fa078b0326b96db71f9c3f25208b381a2399"
    },
    "xml": "23d6e7d61dfb5ce8d65de64e8e7400a5fd75ecd8c179cd7608dc7039aab33df9"
   },
@@ -763,7 +762,7 @@
    "records": 8799,
    "web_files": {
     "count": 123,
-    "sha256": "f544a2893653a4c397f02a3f5fb3ef7a74a7ab34783725640b93d3d48f9ee9b9"
+    "sha256": "228cf7450614fa3239f964839f6ff48989699a47a16664e02b5df3025bb13a0f"
    },
    "xml": "3925d6b8d87c84e4afa77b928699b4aea82e1a65b5b09e1e019c7a38771ea8c5"
   },
@@ -785,7 +784,7 @@
    "records": 485,
    "web_files": {
     "count": 124,
-    "sha256": "7bb6937a1b3d2421767b3ecd2e5f02ac56ecddce06b0a04b8527ce90ed7bd0f7"
+    "sha256": "e2dab0c43336bcb554eb7bfa7a8dbe631d67c09b862016796c3327f1f74b668c"
    },
    "xml": "339244db6356a60bbd42cd726c1e178b3d1c402b255343a87d6537106010556a"
   },
@@ -807,7 +806,7 @@
    "records": 17512,
    "web_files": {
     "count": 123,
-    "sha256": "1d6182262c1f6b37a4b3e1c531c65784e006144747ee488fa7ea0fba47258d57"
+    "sha256": "19ffdd046a7993fbbdc2e6f163d904c6d728f59fc87e2114afbf296bc72e54a1"
    },
    "xml": "fb23a66cd925f7f0d2cb787e50529f7cb3ef2cb87ee1f347d0e7eb21776f52c5"
   },
@@ -837,7 +836,7 @@
    "records": 170556,
    "web_files": {
     "count": 125,
-    "sha256": "2d03cbf4ce193ecf370172b517da928a25405f7ea036e3143d5b7929dce55e3e"
+    "sha256": "3ea6072b53db63ab38b0662361879f7944c87d82664e60ff2963cfaa5a77fdde"
    },
    "xml": "faa6f672971369fb097161a1c556eca4d6c4309e38bf245ea367542aa7dbab7b"
   },
@@ -858,17 +857,16 @@
    },
    "headwords": "fa31efde589e2112bdbe62edb0e79879955f345cf1b4ccdb10e9c27d8854176a",
    "pages": {
-    "count": 320,
-    "sha256": "387b1bd2ca334e0c55b69015e3b1bdc737804323a67f745f8ce978582969df1c",
+    "count": 322,
+    "sha256": "e2a05584fda960037a0e1da3adc8c978c9a451635d0584c409d8549bf54552ed",
     "status": {
-     "error": 4,
-     "ok": 316
+     "ok": 322
     }
    },
    "records": 123366,
    "web_files": {
     "count": 125,
-    "sha256": "3d5263a1ea47767118990427f87cf77c53804d213e04f81b6206d87804aaebbd"
+    "sha256": "f31f91caf4ffea7814f428941e1370da0006c05b1a3db694722e2e03b99055e1"
    },
    "xml": "0debf9a1ffcd1a4009c80a394c9861d271105652292bfeaa35dbc1a790b9b149"
   },
@@ -898,7 +896,7 @@
    "records": 24976,
    "web_files": {
     "count": 125,
-    "sha256": "84e21d6037b2d66495ebe603616f73819fc2cee51e4c749ed5767467e32032ae"
+    "sha256": "686a8124cf292cba9a6564e0507288e76fece89449c04baf7f92a3f084b268bd"
    },
    "xml": "d237dfdaf890d3c7442cc05ca6edc1320044fdab55ac394488c20c1cd2589607"
   },
@@ -924,7 +922,7 @@
    "records": 29125,
    "web_files": {
     "count": 123,
-    "sha256": "fe2745a9322c67867ab6ac81ed474c2962d9f61e4931c20db3c44c1e102d5c97"
+    "sha256": "a11590e949c1e84d17928c5d0edf79144df5c7653d294dba1a17f1de6d06fa9d"
    },
    "xml": "80af1e178eda11e59a6d30c9116d64f576c82e85e0030e6f358588e07e251140"
   },
@@ -946,7 +944,7 @@
    "records": 47326,
    "web_files": {
     "count": 123,
-    "sha256": "11262e77565a558f79aea6b3503108016c453cd5258f61f0c53232097c70ff80"
+    "sha256": "6541a13bd12ab30365078151a70632c2b6c6d0f02651ca1ce57d957893509c3d"
    },
    "xml": "50a6c185ac942f10d9d2717e9d20757c3a1fddbbb9a519764a606f52b2bd8277"
   },
@@ -968,7 +966,7 @@
    "records": 42531,
    "web_files": {
     "count": 134,
-    "sha256": "2ee1645c5f16ba454363d84a33465a85ba2bb5fc3ec98dd6e6141ce92dc88059"
+    "sha256": "d7aeb2a5a4e7284ae3f685851103e6a715c8037cde124191d9738414b42f8cb1"
    },
    "xml": "c67239594c2d774f88a3b2a38960ff0972596b2e29fd4f89158b2fd842a95f88"
   },
@@ -990,7 +988,7 @@
    "records": 453,
    "web_files": {
     "count": 123,
-    "sha256": "4c092b836a5b9d72562da980c022adf871df79f36b06891fe1a2cf5b572d0547"
+    "sha256": "9acada3bf8a8f67740b562162d21d64929776b7863f20d6d51aced2becc44f32"
    },
    "xml": "d8e68ff0605efcc212d45010b9f5185b6ea02ae90e070c19195022663c8ab0b6"
   },
@@ -1016,7 +1014,7 @@
    "records": 24574,
    "web_files": {
     "count": 127,
-    "sha256": "0d5408e39f838d3a87e9358bac8731b6c8fc852bd4d4b64e56e53d4d0c17e72b"
+    "sha256": "b44e52ea6327a311f245638c024f689ad1c3a0adbcad2cd30762282072e0ffb5"
    },
    "xml": "c5d1edd9351d502320f6a79556281d602cb7ebbd763c773be1d35ea3cb2b6f0b"
   },
@@ -1038,7 +1036,7 @@
    "records": 50135,
    "web_files": {
     "count": 195,
-    "sha256": "8c3ed129219940c99277809696bd32a0248a2b30e6fd06fb466972e66c10fbfa"
+    "sha256": "c2893a58afbe2b73614fc8e2ba676f2a1fb9e72a34c50fb4685d2ab03443a632"
    },
    "xml": "5f0a8f5442d49c5fc64a7872df93a4e5ad2276c090875dd5284cce8ecd27963d"
   },
@@ -1060,7 +1058,7 @@
    "records": 3834,
    "web_files": {
     "count": 123,
-    "sha256": "31c78223195954784ae2243e778d0ae3ab6d3b71dc222ab4b067083a7e0ffc83"
+    "sha256": "e481eb66da01378945e14475ce5335dbdad934ed5707941e798a00213264f85d"
    },
    "xml": "92cdc3545db2e454d78edd1570333a028c641a23e1fb07ad6d342573610bba9a"
   },
@@ -1082,7 +1080,7 @@
    "records": 44577,
    "web_files": {
     "count": 124,
-    "sha256": "f163bbd685ff4c18cd5e8d3a1a7d3e43811362cfd44ee6eee7dc168f695a9891"
+    "sha256": "564cf20192add684112e115950f8bb0374358927ca1f5d913d5aeb5c7c5532c0"
    },
    "xml": "ab1b354d9f3c432d696d30e1eba05d84a4b08c5460bb93505a1628f07a30ed38"
   },
@@ -1104,7 +1102,7 @@
    "records": 45206,
    "web_files": {
     "count": 123,
-    "sha256": "ca6674e36db650299369d321804a296ffa19932c46d6beb6d7cf7e315ae4c078"
+    "sha256": "b02bf9e89899cfb9e5b22cb3974450031c416e5baeee6cf44ac9e05084811078"
    },
    "xml": "9cddff4399f9c65837da12e4a6f31d23d33f943ceea341b190dbfe5fdbb5ec5f"
   }
@@ -1112,7 +1110,7 @@
  "format": 1,
  "sources": {
   "csl-orig": "6fc1ae9665faeac7297a693c717f944a2e98217d",
-  "csl-pywork": "e640b5614003a16527d6d3cb7ac6613b134ec469",
-  "csl-websanlexicon": "d08bc642e9e5416f9fd6f3b10f6779ef76bd7bd0"
+  "csl-pywork": "ad5c3f80a97a8d1894a3e9686ada0b0fac282a85",
+  "csl-websanlexicon": "fa75d0f2e4d56187a8b032e2401a746a8727c755"
  }
 }

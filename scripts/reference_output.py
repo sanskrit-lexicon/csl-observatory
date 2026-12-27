@@ -39,7 +39,11 @@ ATTR_RE = re.compile(r"([\w:.-]+)=")
 VIEWS = (("roman", "yes"), ("deva", "no"))
 RANDOM_KEYS, LONGEST_KEYS, KEYS_PER_TAG = 100, 10, 2
 # Entries that have failed on the live site stay in the sample for good.
-ALWAYS = {"pwg": ["kim", "vart"], "skd": ["agniH"], "gra": ["A", "Bf", "pra", "vfD"]}
+ALWAYS = {
+    "pwg": ["kim", "vart", "tAra"],
+    "skd": ["agniH"],
+    "gra": ["A", "Bf", "pra", "vfD", "aBi", "pari", "upa"],
+}
 # The builder writes the day of the build into download.html.
 BUILD_DATE_RE = re.compile(rb"(Last modified: )\d\d/\d\d/\d{4}")
 TEXT_SUFFIXES = {".php", ".js", ".css", ".html", ".htm", ".txt", ".xml", ".json", ".sh", ".py", ""}
