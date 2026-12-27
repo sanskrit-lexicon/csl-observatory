@@ -92,6 +92,18 @@ def slp1_to_iast(tok):
     return unicodedata.normalize('NFC', SU.from_slp1(pre))
 
 
+# IAST writes two vowels in hiatus like the diphthong: `titau` and `titO` are both
+# `titau`. A diaeresis on the second vowel keeps them apart: `titaü`.
+_HIATUS_RE = re.compile(r'(a[/\\^]*)([iu])')
+_SLP1_SPAN_RE = re.compile(
+    r'(?<=\{#).*?(?=#\})|(?<=<s>).*?(?=</s>)|(?:(?<=<k1>)|(?<=<k2>)|(?<=<k>))[^<]*')
+
+
+def mark_hiatus(slp1):
+    """SLP1 text with `ï` and `ü` for a vowel after `a`. The length stays the same."""
+    return _HIATUS_RE.sub(lambda m: m[1] + {'i': 'ï', 'u': 'ü'}[m[2]], slp1)
+
+
 _L_RE = re.compile(r'<L>(\S+?)<')
 _K1_RE = re.compile(r'<k1>([^<]*)')
 _BRACE_RE = re.compile(r'\{#(.*?)#\}')
@@ -138,12 +150,19 @@ def sanskrit_span_at(line, pos):
     return None
 
 
-def git_edit_payload(old_line, new_line):
-    """Choose the character space for git edit ops and display fields."""
+def git_edit_payload(old_line, new_line, hiatus=True):
+    """Choose the character space for git edit ops and display fields.
+
+    Without `hiatus` the words are those of releases 1.0 to 1.2, on which the event
+    ids stand."""
     pos = changed_pos(old_line, new_line)
     old_span = sanskrit_span_at(old_line, pos) if old_line else None
     new_span = sanskrit_span_at(new_line, pos) if new_line else None
     if old_span is not None or new_span is not None:
+        if hiatus:
+            old_span, new_span = (
+                sanskrit_span_at(_SLP1_SPAN_RE.sub(lambda m: mark_hiatus(m[0]), line), pos)
+                for line in (old_line, new_line))
         old_iast = slp1_to_iast(old_span or '')
         new_iast = slp1_to_iast(new_span or '')
         if len(old_iast) + len(new_iast) <= MAX_DP:
@@ -333,7 +352,10 @@ def main():
                 pass  # keep pure ins/del-of-blank? skip whitespace-only noise
             old_iast, new_iast, ops, dist, edit_space = git_edit_payload(old_line, new_line)
             ops_json = json.dumps(ops, ensure_ascii=False)
-            eid = event_id_v1('git', cur_dict, source_path, sha, date, old_iast, new_iast)
+            id_words = (git_edit_payload(old_line, new_line, hiatus=False)[:2]
+                        if re.search('a[ïü]', old_iast + ' ' + new_iast)
+                        else (old_iast, new_iast))
+            eid = event_id_v1('git', cur_dict, source_path, sha, date, *id_words)
             events_by_kind[change_kind] += 1
             rows.append({
                 'event_id': eid, 'date': date, 'source_layer': 'git',

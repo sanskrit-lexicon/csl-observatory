@@ -49,8 +49,9 @@ SCHEMA_DIR = os.path.join(ROOT, 'data', 'schema')
 OUT_SCHEMA = os.path.join(SCHEMA_DIR, 'correction-event.schema.json')
 
 sys.path.insert(0, HERE)
+from form_cell_text import apply_form, decided_text  # noqa: E402
 from headword_spelling import headword_lookup  # noqa: E402
-from word_pair_spelling import apply_reading, headword_of, reading_lookup  # noqa: E402
+from word_pair_spelling import headword_of  # noqa: E402
 
 SCHEMA_VERSION = '1.0.0'
 csv.field_size_limit(10_000_000)
@@ -429,7 +430,8 @@ def read_form_rows(cfr):
     `headword_raw` is the cell as typed. It is SLP1, not Harvard-Kyoto, so the
     headword, old and new words given here are the readings of release v1.0, on which
     the event ids stand; main() replaces them with the decisions frozen by
-    headword_spelling.py (issue #121) and word_pair_spelling.py (issue #415)."""
+    headword_spelling.py (issue #121), word_pair_spelling.py (issue #415) and
+    form_cell_text.py (issue #421)."""
     resolve, realname = load_resolver()
     rows, warnings = [], []
     n_in = n_bad = 0
@@ -496,13 +498,13 @@ def main():
     os.makedirs(DATA, exist_ok=True)
     os.makedirs(SCHEMA_DIR, exist_ok=True)
     rows, warnings, n_in, n_bad = read_form_rows(CFR)
-    headwords, readings = headword_lookup(), reading_lookup()
+    headwords = headword_lookup()
     for r in rows:
         typed = r.pop('headword_raw')
         head = headwords.get((r['event_id'], typed), r['headword_iast'])
-        reading, words = readings[r['event_id']]
+        remarks, reading, words = decided_text(r)
         r['headword_iast'] = headword_of(head, typed, r, reading)
-        apply_reading(r, reading, words)
+        apply_form(r, remarks, reading, words)
 
     fields = ['event_id', 'date', 'source_layer', 'dict', 'lcode', 'headword_iast',
               'old_iast', 'new_iast', 'old_raw', 'new_raw', 'inline_comment',
@@ -511,7 +513,7 @@ def main():
               'corrector', 'corrector_name', 'latency_days',
               'evidence_level']
     with open(OUT_CSV, 'w', encoding='utf-8', newline='') as f:
-        # apply_reading also sets the type columns, which attribute_crosswalks.py adds.
+        # apply_form also sets the type columns, which attribute_crosswalks.py adds.
         w = csv.DictWriter(f, fieldnames=fields, extrasaction='ignore')
         w.writeheader()
         w.writerows(rows)
@@ -537,8 +539,9 @@ def main():
             'Old and new words are read as correction_events_word_decisions.csv records; '
             'citations and other cells without Sanskrit stay as typed '
             '(scripts/word_pair_spelling.py).',
-            'NEW-cell inline commentary split heuristically (inferred) when a Latin '
-            'tail follows " - ", "(", or a double space.',
+            'A remark behind the correction is cut off both cells; '
+            'correction_events_cell_decisions.csv records where such a tail is '
+            'dictionary text and stays (scripts/form_cell_text.py).',
             'Edit ops computed over NFD via optimal-string-alignment incl. transposition.',
             'Correctors alias-merged via contributors_map.json + form aliases.',
         ],

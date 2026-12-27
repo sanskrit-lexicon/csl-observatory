@@ -111,7 +111,7 @@ def test_decisions_table():
 
 
 def test_publication_folder_names_this_release():
-    folder = ROOT / "data/publication/e32-correction-events-release-1.2-2026-12-27"
+    folder = ROOT / "data/publication/e32-correction-events-release-1.3-2026-12-27"
     sums = dict(reversed(line.split("  ")) for line in (folder / "SHA256SUMS").read_text().splitlines())
     release = "observatory/site/src/data/correction_events_release.csv"
     if IS_POINTER:

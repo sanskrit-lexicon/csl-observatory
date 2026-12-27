@@ -14,7 +14,7 @@ Null (independence / size-proportional allocation) is **rejected** at alpha=0.05
 
 ## H5 — edit-type profiles are corrector-invariant
 
-Top-k correctors (>= 500 events): dhaval_ejf, drdhaval2785, funderburkjim (3 of 60 logins), restricted to rows with `edit_type != 'none'` (n = 48,515). Corrector x edit_type: chi2 = 10275.6, dof = 14; row-level p-values are not treated as inferential (events cluster by commit/campaign). Effect size: **Cramer's V = 0.325**, commit-block bootstrap 95% CI [0.294, 0.371] (the H2 idiom: resample commits, not events, since a single campaign commit can contribute thousands of same-type events).
+Top-k correctors (>= 500 events): dhaval_ejf, drdhaval2785, funderburkjim (3 of 60 logins), restricted to rows with `edit_type != 'none'` (n = 48,830). Corrector x edit_type: chi2 = 9895.5, dof = 14; row-level p-values are not treated as inferential (events cluster by commit/campaign). Effect size: **Cramer's V = 0.318**, commit-block bootstrap 95% CI [0.285, 0.364] (the H2 idiom: resample commits, not events, since a single campaign commit can contribute thousands of same-type events).
 
 The CI sits in a low-to-moderate V range, which is more mixed than the claim that edit-type mix reflects the material, not the person — but a non-zero V means correctors are not perfectly interchangeable.
 
@@ -31,19 +31,19 @@ The CI sits in a low-to-moderate V range, which is more mixed than the claim tha
 | markup | 5,902 | 99.9% | [99.7%, 100.0%] | 0.638 | 0.0 | 0.0 |
 | citation | 3,406 | 99.3% | [98.8%, 99.7%] | 0.884 | 0.0 | 0.0 |
 | meta | 629 | 96.2% | [92.3%, 98.0%] | 0.869 | 0.0 | 0.0 |
-| grammar | 299 | 85.3% | [54.9%, 94.9%] | 0.801 | 0.3467 | 0.3467 |
+| grammar | 297 | 85.2% | [57.4%, 95.6%] | 0.8 | 0.3933 | 0.3933 |
 
 ### all events
 
 | component | n | top-2 share | 95% CI | Gini | p(share<0.80) | q (BH) |
 |---|---:|---:|---|---:|---:|---:|
 | sense | 17,843 | 97.2% | [96.2%, 97.8%] | 0.974 | 0.0 | 0.0 |
-| unattributed | 15,124 | 90.2% | [87.0%, 92.1%] | 0.969 | 0.0 | 0.0 |
+| unattributed | 15,126 | 90.2% | [87.1%, 92.1%] | 0.969 | 0.0 | 0.0 |
 | headword | 9,295 | 85.9% | [85.2%, 86.8%] | 0.953 | 0.0 | 0.0 |
 | markup | 5,902 | 99.9% | [99.7%, 100.0%] | 0.638 | 0.0 | 0.0 |
 | citation | 3,406 | 99.3% | [98.8%, 99.7%] | 0.884 | 0.0 | 0.0 |
 | meta | 629 | 96.2% | [92.3%, 98.0%] | 0.869 | 0.0 | 0.0 |
-| grammar | 299 | 85.3% | [54.9%, 94.9%] | 0.801 | 0.3467 | 0.3467 |
+| grammar | 297 | 85.2% | [57.4%, 95.6%] | 0.8 | 0.3933 | 0.3933 |
 
 BH correction applied across components within each stratum (bootstrap-percentile one-sided p-value for the null top-2 share < 0.80).
 
@@ -61,52 +61,52 @@ BH correction applied across components within each stratum (bootstrap-percentil
 
 ## H8 — character confusions are asymmetric (dominant direction)
 
-198 unordered confusion pairs with total >= 30 events, tested with an exact two-sided binomial (H0: direction is symmetric, p=0.5), effect size the directional share with a Wilson 95% CI, **BH-adjusted across all tested pairs** (the pair list is data-driven, a genuine multiple-comparison setting), stratified by `edit_space` (mixing iast/raw would conflate encoding regimes).
+214 unordered confusion pairs with total >= 30 events, tested with an exact two-sided binomial (H0: direction is symmetric, p=0.5), effect size the directional share with a Wilson 95% CI, **BH-adjusted across all tested pairs** (the pair list is data-driven, a genuine multiple-comparison setting), stratified by `edit_space` (mixing iast/raw would conflate encoding regimes).
 
 | edit_space | pair (dominant direction) | total | share | 95% CI | p | q (BH) | sig (q<0.05) |
 |---|---|---:|---:|---|---:|---:|:---:|
-| slp1_raw | R->r | 4,096 | 78.2% | [76.9%, 79.4%] | <0.001 | <0.001 | yes |
-| slp1_raw | P->p | 3,258 | 89.9% | [88.8%, 90.9%] | <0.001 | <0.001 | yes |
-| slp1_raw | a->A | 2,177 | 87.5% | [86.1%, 88.8%] | <0.001 | <0.001 | yes |
-| slp1_raw | .->, | 1,024 | 96.6% | [95.3%, 97.5%] | <0.001 | <0.001 | yes |
+| slp1_raw | R->r | 4,092 | 78.2% | [76.9%, 79.4%] | <0.001 | <0.001 | yes |
+| slp1_raw | P->p | 3,256 | 89.8% | [88.7%, 90.8%] | <0.001 | <0.001 | yes |
+| slp1_raw | a->A | 2,179 | 87.4% | [86.0%, 88.8%] | <0.001 | <0.001 | yes |
+| slp1_raw | .->, | 1,028 | 96.3% | [95.0%, 97.3%] | <0.001 | <0.001 | yes |
 | slp1_raw | T->t | 660 | 68.3% | [64.7%, 71.8%] | <0.001 | <0.001 | yes |
-| iast | b->v | 624 | 79.2% | [75.8%, 82.2%] | <0.001 | <0.001 | yes |
-| slp1_raw | h->H | 471 | 78.8% | [74.9%, 82.2%] | <0.001 | <0.001 | yes |
-| slp1_raw | ¯->. | 467 | 96.8% | [94.8%, 98.0%] | <0.001 | <0.001 | yes |
-| slp1_raw | n->N | 401 | 91.3% | [88.1%, 93.7%] | <0.001 | <0.001 | yes |
+| iast | b->v | 625 | 79.2% | [75.8%, 82.2%] | <0.001 | <0.001 | yes |
+| slp1_raw | ¯->. | 480 | 96.7% | [94.7%, 97.9%] | <0.001 | <0.001 | yes |
+| slp1_raw | h->H | 465 | 80.2% | [76.4%, 83.6%] | <0.001 | <0.001 | yes |
+| slp1_raw | n->N | 407 | 90.2% | [86.9%, 92.7%] | <0.001 | <0.001 | yes |
 | markup_raw | b->v | 401 | 99.8% | [98.6%, 100.0%] | <0.001 | <0.001 | yes |
-| slp1_raw | d->D | 384 | 57.6% | [52.6%, 62.4%] | 0.003574 | 0.0055 | yes |
-| slp1_raw | g->G | 373 | 86.9% | [83.1%, 89.9%] | <0.001 | <0.001 | yes |
-| slp1_raw | v->V | 366 | 95.9% | [93.3%, 97.5%] | <0.001 | <0.001 | yes |
-| slp1_raw | 2->² | 340 | 100.0% | [98.9%, 100.0%] | <0.001 | <0.001 | yes |
-| iast | a->i | 339 | 80.2% | [75.7%, 84.1%] | <0.001 | <0.001 | yes |
-| slp1_raw | i->I | 325 | 62.2% | [56.8%, 67.3%] | <0.001 | <0.001 | yes |
+| markup_raw | }->¦ | 400 | 100.0% | [99.0%, 100.0%] | <0.001 | <0.001 | yes |
+| slp1_raw | d->D | 386 | 57.3% | [52.3%, 62.1%] | 0.005054 | 0.0077 | yes |
+| slp1_raw | g->G | 375 | 86.7% | [82.9%, 89.7%] | <0.001 | <0.001 | yes |
+| slp1_raw | v->V | 368 | 95.9% | [93.4%, 97.5%] | <0.001 | <0.001 | yes |
+| slp1_raw | 2->² | 341 | 100.0% | [98.9%, 100.0%] | <0.001 | <0.001 | yes |
+| iast | a->i | 341 | 80.4% | [75.8%, 84.2%] | <0.001 | <0.001 | yes |
+| slp1_raw | i->I | 327 | 62.4% | [57.0%, 67.5%] | <0.001 | <0.001 | yes |
 | markup_raw | e->o | 307 | 85.0% | [80.6%, 88.6%] | <0.001 | <0.001 | yes |
-| slp1_raw | E->e | 297 | 74.4% | [69.2%, 79.0%] | <0.001 | <0.001 | yes |
+| slp1_raw | E->e | 299 | 74.6% | [69.4%, 79.2%] | <0.001 | <0.001 | yes |
 | markup_raw | .->, | 280 | 90.0% | [85.9%, 93.0%] | <0.001 | <0.001 | yes |
 | markup_raw | s->m | 274 | 88.0% | [83.6%, 91.3%] | <0.001 | <0.001 | yes |
-| iast | k->t | 270 | 94.4% | [91.0%, 96.6%] | <0.001 | <0.001 | yes |
-| markup_raw | e->c | 264 | 59.1% | [53.1%, 64.9%] | 0.003738 | 0.0056 | yes |
+| iast | k->t | 271 | 94.1% | [90.6%, 96.3%] | <0.001 | <0.001 | yes |
+| markup_raw | e->c | 264 | 59.1% | [53.1%, 64.9%] | 0.003738 | 0.0058 | yes |
+| iast | g->d | 241 | 58.5% | [52.2%, 64.5%] | 0.009832 | 0.0146 | yes |
 | markup_raw |  ->- | 238 | 82.8% | [77.5%, 87.0%] | <0.001 | <0.001 | yes |
-| iast | g->d | 238 | 58.4% | [52.1%, 64.5%] | 0.011315 | 0.0165 | yes |
-| slp1_raw | c->C | 231 | 81.4% | [75.9%, 85.9%] | <0.001 | <0.001 | yes |
-| slp1_raw | *->e | 227 | 100.0% | [98.3%, 100.0%] | <0.001 | <0.001 | yes |
-| slp1_raw | *->c | 226 | 100.0% | [98.3%, 100.0%] | <0.001 | <0.001 | yes |
-| slp1_raw | O->g | 226 | 100.0% | [98.3%, 100.0%] | <0.001 | <0.001 | yes |
+| slp1_raw | c->C | 237 | 79.7% | [74.2%, 84.4%] | <0.001 | <0.001 | yes |
 | markup_raw | ;->} | 224 | 50.0% | [43.5%, 56.5%] | 1.0 | 1.0 | no |
 | markup_raw | 2->3 | 223 | 69.1% | [62.7%, 74.8%] | <0.001 | <0.001 | yes |
-| markup_raw | )-># | 222 | 50.0% | [43.5%, 56.5%] | 1.0 | 1.0 | no |
+| markup_raw | #->) | 223 | 50.2% | [43.7%, 56.7%] | 1.0 | 1.0 | no |
 | slp1_raw | j->J | 210 | 97.1% | [93.9%, 98.7%] | <0.001 | <0.001 | yes |
+| slp1_raw |  ->a | 209 | 92.8% | [88.5%, 95.6%] | <0.001 | <0.001 | yes |
 | markup_raw | h->̣ | 205 | 85.4% | [79.9%, 89.6%] | <0.001 | <0.001 | yes |
+| iast | ̣->a | 204 | 64.2% | [57.4%, 70.5%] | <0.001 | <0.001 | yes |
 | slp1_raw | k->K | 199 | 91.0% | [86.2%, 94.2%] | <0.001 | <0.001 | yes |
-| slp1_raw | A->h | 198 | 99.5% | [97.2%, 99.9%] | <0.001 | <0.001 | yes |
-| slp1_raw | T->n | 197 | 99.5% | [97.2%, 99.9%] | <0.001 | <0.001 | yes |
 | markup_raw | s->a | 197 | 88.3% | [83.1%, 92.1%] | <0.001 | <0.001 | yes |
-| slp1_raw | U->a | 195 | 99.5% | [97.2%, 99.9%] | <0.001 | <0.001 | yes |
-| iast | ̣->a | 191 | 68.1% | [61.2%, 74.3%] | <0.001 | <0.001 | yes |
-| iast | o->̄ | 187 | 50.8% | [43.7%, 57.9%] | 0.883771 | 0.9668 | no |
+| iast | o->̄ | 187 | 51.3% | [44.2%, 58.4%] | 0.769989 | 0.8494 | no |
+| iast | a->u | 182 | 71.4% | [64.5%, 77.5%] | <0.001 | <0.001 | yes |
+| iast | n->̣ | 179 | 97.2% | [93.6%, 98.8%] | <0.001 | <0.001 | yes |
+| slp1_raw | l->L | 175 | 57.7% | [50.3%, 64.8%] | 0.049055 | 0.064 | no |
+| markup_raw | i->m | 171 | 97.7% | [94.1%, 99.1%] | <0.001 | <0.001 | yes |
 
-149 of 198 tested pairs remain significant after BH correction — confusions are directional, consistent with a systematic error source (OCR/case-folding) rather than symmetric noise. Table capped at the top 40 pairs by volume; the full set is in the companion JSON.
+161 of 214 tested pairs remain significant after BH correction — confusions are directional, consistent with a systematic error source (OCR/case-folding) rather than symmetric noise. Table capped at the top 40 pairs by volume; the full set is in the companion JSON.
 
 ## H9
 

@@ -79,12 +79,21 @@ _RAW_UNIT2TYPE = {'whitespace': 'spacing', 'punctuation': 'punctuation',
                   'digit': 'digit'}
 
 
+MARKUP_SIGNS = set('{}#%<>@')
+
+
+def has_transposition(ops):
+    """True if two neighbours changed places. Markup signs do not count: `}#` for
+    `#}` is one accident among the many edits of a line whose markup was redone."""
+    return any(o['op'] == 'transpose' and not set(o['from']) <= MARKUP_SIGNS for o in ops)
+
+
 def edit_type_of(ops, edit_space='iast'):
     """Primary edit TYPE from the dominant op/unit (spelling / diacritic / case /
     spacing / punctuation / transposition). The axis the corpus was missing."""
     if not ops:
         return 'none'
-    if any(o['op'] == 'transpose' for o in ops):
+    if has_transposition(ops):
         return 'transposition'
     if any(o['unit'] == 'whitespace' for o in ops):
         return 'spacing'
@@ -103,7 +112,7 @@ def classify(ops, old, new):
         else f'R:TRANSP-{unit.upper()}'
     units = {o['unit'] for o in ops}
     haswsp = 'whitespace' in units
-    hastr = any(o['op'] == 'transpose' for o in ops)
+    hastr = has_transposition(ops)
     if haswsp:
         ocr = 'segmentation'
     elif hastr:

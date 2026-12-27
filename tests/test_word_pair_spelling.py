@@ -13,6 +13,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
+import form_cell_text as ft  # noqa: E402
 import headword_spelling as hs  # noqa: E402
 import word_pair_spelling as wp  # noqa: E402
 
@@ -124,7 +125,7 @@ def test_decisions_table():
 @pytest.mark.skipif(IS_POINTER, reason="the release is a Git LFS pointer in this checkout")
 def test_release_1_1_rebuilds_and_cells_left_as_typed_equal_the_typed_cells(tmp_path):
     assert wp.write_v1_1(tmp_path / "v1.1.csv") == wp.V1_1_SHA256
-    now, _ = hs.read_table(hs.RELEASE)
+    now, _ = ft.v1_2_rows()
     before, _ = hs.read_table(tmp_path / "v1.1.csv")
     assert [r["event_id"] for r in now] == [r["event_id"] for r in before]
     assert all(a == b for a, b in zip(now, before, strict=True) if a["source_layer"] == "git")

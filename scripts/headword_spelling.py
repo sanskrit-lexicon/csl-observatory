@@ -71,7 +71,8 @@ csv.field_size_limit(10_000_000)
 
 def _tools():
     """The decoders, imported late: they need the sibling sanskrit-util package."""
-    sys.path.insert(0, HERE)
+    if HERE not in sys.path:
+        sys.path.insert(0, HERE)
     import attribute_components as ac
     import build_correction_events as bce
     return ac, bce

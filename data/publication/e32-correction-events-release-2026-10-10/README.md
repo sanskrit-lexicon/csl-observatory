@@ -2,7 +2,7 @@
 
 _Created: 10-10-2026 · Last updated: 27-12-2026_
 
-> **This is release 1.0. The current data is [release 1.2](../e32-correction-events-release-1.2-2026-12-27/README.md)** (27-12-2026).
+> **This is release 1.0. The current data is [release 1.3](../e32-correction-events-release-1.3-2026-12-27/README.md)** (27-12-2026).
 > It corrects the spelling of 14,750 headwords ([#121](https://github.com/sanskrit-lexicon/csl-observatory/issues/121)) and of the old and new words ([#415](https://github.com/sanskrit-lexicon/csl-observatory/issues/415)).
 > Release 1.0 stays citable: [10.5281/zenodo.22853818](https://doi.org/10.5281/zenodo.22853818).
 > To get its exact bytes from this repository, run

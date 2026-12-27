@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-27T11:31:17.455053+00:00",
+  "generatedAt": "2026-12-27T15:12:34.481185+00:00",
   "silver_truth": "form events with a successful csl-orig headword join (derived)",
-  "testable_overlap": 9249,
+  "testable_overlap": 9243,
   "heuristic_agreement": 0.001,
   "per_cluster": {
     "typo": {
       "agree": 0,
-      "n": 7790,
+      "n": 7789,
       "rate": 0.0
     },
     "ocr-print": {
       "agree": 0,
-      "n": 1096,
+      "n": 1091,
       "rate": 0.0
     },
     "markup": {
@@ -40,11 +40,11 @@
       "rate": 0.0
     }
   },
-  "inferred_total": 15124,
+  "inferred_total": 15126,
   "inferred_cluster_mix": [
     [
       "typo",
-      10727
+      10730
     ],
     [
       "capitalization",
@@ -52,7 +52,7 @@
     ],
     [
       "iast-diacritic",
-      814
+      813
     ],
     [
       "ocr-print",
@@ -72,7 +72,7 @@
     ],
     [
       "other",
-      105
+      102
     ],
     [
       "variant",
@@ -80,19 +80,19 @@
     ],
     [
       "unspecified",
-      2
+      5
     ]
   ],
   "top_disagreements": [
     {
       "heuristic": "orthography",
       "silver": "headword",
-      "n": 8100
+      "n": 8099
     },
     {
       "heuristic": "orthography",
       "silver": "sense",
-      "n": 551
+      "n": 548
     },
     {
       "heuristic": "orthography",
@@ -122,7 +122,7 @@
     {
       "heuristic": "orthography",
       "silver": "grammar",
-      "n": 43
+      "n": 41
     },
     {
       "heuristic": "orthography",

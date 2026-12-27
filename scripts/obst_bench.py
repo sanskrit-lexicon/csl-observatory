@@ -59,7 +59,7 @@ SITE_JSON = os.path.join(ROOT, 'observatory', 'site', 'src', 'data',
                          'obst_bench_v1.json')
 
 # The benchmark is a view over exactly the bytes of E32 release 1.0 (10-10-2026).
-# The working CSV is newer (issues #121, #415), so 1.0 is rebuilt from it and refused
+# The working CSV is newer (issues #121, #415, #421), so 1.0 is rebuilt from it and refused
 # unless the digest is this one.
 E32_PIN = V1_0_SHA256
 

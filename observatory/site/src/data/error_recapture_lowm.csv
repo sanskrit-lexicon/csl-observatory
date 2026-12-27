@@ -2,48 +2,48 @@ candidate,target,scoring,estimate,chapman,ratio,ci_low,ci_high,in_ci,p25,p75,iq_
 C0 Chapman (control),bur,loo,12505,12505,1.0,9772,15238,1,,,,,QUALIFIES
 C1 Chao2 (two-era),bur,loo,12688,12505,1.015,9772,15238,1,,,,,DOES NOT QUALIFY
 C2 Chao2 (correctors),bur,loo,19776,12505,1.581,9772,15238,0,,,,,DOES NOT QUALIFY
-C3a Pooled prevalence,bur,loo,6777,12505,0.542,9772,15238,0,,,,,DOES NOT QUALIFY
+C3a Pooled prevalence,bur,loo,6792,12505,0.543,9772,15238,0,,,,,DOES NOT QUALIFY
 C3b EB shrinkage,bur,loo,12582,12505,1.006,9772,15238,1,,,,,QUALIFIES
-C4 Density extrapolation,bur,loo,7593,12505,0.607,9772,15238,0,,,,,DOES NOT QUALIFY
-C0 Chapman (control),cae,loo,30341,30341,1.0,19178,41503,1,,,,,QUALIFIES
-C1 Chao2 (two-era),cae,loo,40069,30341,1.321,19178,41503,1,,,,,DOES NOT QUALIFY
-C2 Chao2 (correctors),cae,loo,,30341,,19178,41503,0,,,,,DOES NOT QUALIFY
-C3a Pooled prevalence,cae,loo,14268,30341,0.47,19178,41503,0,,,,,DOES NOT QUALIFY
-C3b EB shrinkage,cae,loo,30767,30341,1.014,19178,41503,1,,,,,QUALIFIES
-C4 Density extrapolation,cae,loo,13717,30341,0.452,19178,41503,0,,,,,DOES NOT QUALIFY
+C4 Density extrapolation,bur,loo,7608,12505,0.608,9772,15238,0,,,,,DOES NOT QUALIFY
+C0 Chapman (control),cae,loo,30409,30409,1.0,19221,41597,1,,,,,QUALIFIES
+C1 Chao2 (two-era),cae,loo,40069,30409,1.318,19221,41597,1,,,,,DOES NOT QUALIFY
+C2 Chao2 (correctors),cae,loo,,30409,,19221,41597,0,,,,,DOES NOT QUALIFY
+C3a Pooled prevalence,cae,loo,14294,30409,0.47,19221,41597,0,,,,,DOES NOT QUALIFY
+C3b EB shrinkage,cae,loo,30838,30409,1.014,19221,41597,1,,,,,QUALIFIES
+C4 Density extrapolation,cae,loo,13724,30409,0.451,19221,41597,0,,,,,DOES NOT QUALIFY
 C0 Chapman (control),mw,loo,51038,51038,1.0,44055,58022,1,,,,,QUALIFIES
 C1 Chao2 (two-era),mw,loo,73749,51038,1.445,44055,58022,0,,,,,DOES NOT QUALIFY
 C2 Chao2 (correctors),mw,loo,132292,51038,2.592,44055,58022,0,,,,,DOES NOT QUALIFY
-C3a Pooled prevalence,mw,loo,123828,51038,2.426,44055,58022,0,,,,,DOES NOT QUALIFY
-C3b EB shrinkage,mw,loo,51689,51038,1.013,44055,58022,1,,,,,QUALIFIES
-C4 Density extrapolation,mw,loo,153396,51038,3.006,44055,58022,0,,,,,DOES NOT QUALIFY
-C0 Chapman (control),pw,loo,36936,36936,1.0,33750,40123,1,,,,,QUALIFIES
-C1 Chao2 (two-era),pw,loo,86114,36936,2.331,33750,40123,0,,,,,DOES NOT QUALIFY
-C2 Chao2 (correctors),pw,loo,61330,36936,1.66,33750,40123,0,,,,,DOES NOT QUALIFY
-C3a Pooled prevalence,pw,loo,89953,36936,2.435,33750,40123,0,,,,,DOES NOT QUALIFY
-C3b EB shrinkage,pw,loo,37101,36936,1.004,33750,40123,1,,,,,QUALIFIES
-C4 Density extrapolation,pw,loo,89125,36936,2.413,33750,40123,0,,,,,DOES NOT QUALIFY
+C3a Pooled prevalence,mw,loo,124089,51038,2.431,44055,58022,0,,,,,DOES NOT QUALIFY
+C3b EB shrinkage,mw,loo,51691,51038,1.013,44055,58022,1,,,,,QUALIFIES
+C4 Density extrapolation,mw,loo,153607,51038,3.01,44055,58022,0,,,,,DOES NOT QUALIFY
+C0 Chapman (control),pw,loo,37023,37023,1.0,33829,40217,1,,,,,QUALIFIES
+C1 Chao2 (two-era),pw,loo,86468,37023,2.336,33829,40217,0,,,,,DOES NOT QUALIFY
+C2 Chao2 (correctors),pw,loo,61330,37023,1.657,33829,40217,0,,,,,DOES NOT QUALIFY
+C3a Pooled prevalence,pw,loo,90101,37023,2.434,33829,40217,0,,,,,DOES NOT QUALIFY
+C3b EB shrinkage,pw,loo,37188,37023,1.004,33829,40217,1,,,,,QUALIFIES
+C4 Density extrapolation,pw,loo,89222,37023,2.41,33829,40217,0,,,,,DOES NOT QUALIFY
 C0 Chapman (control),bur,censored,10418,12505,0.833,,,,8577,13468,1.57,400,QUALIFIES
 C1 Chao2 (two-era),bur,censored,12500,12505,1.0,,,,9806,16577,1.69,399,DOES NOT QUALIFY
 C2 Chao2 (correctors),bur,censored,19776,12505,1.581,,,,19776,19776,1.0,400,DOES NOT QUALIFY
-C3a Pooled prevalence,bur,censored,6820,12505,0.545,,,,6807,6834,1.0,400,DOES NOT QUALIFY
-C3b EB shrinkage,bur,censored,11544,12505,0.923,,,,9503,14850,1.56,400,QUALIFIES
-C4 Density extrapolation,bur,censored,7593,12505,0.607,,,,7593,7593,1.0,400,DOES NOT QUALIFY
-C0 Chapman (control),cae,censored,27131,30341,0.894,,,,22294,35144,1.58,400,QUALIFIES
-C1 Chao2 (two-era),cae,censored,40069,30341,1.321,,,,40069,40069,1.0,399,DOES NOT QUALIFY
-C2 Chao2 (correctors),cae,censored,,30341,,,,,,,,0,DOES NOT QUALIFY
-C3a Pooled prevalence,cae,censored,14394,30341,0.474,,,,14368,14421,1.0,400,DOES NOT QUALIFY
-C3b EB shrinkage,cae,censored,29265,30341,0.965,,,,24117,37580,1.56,400,QUALIFIES
-C4 Density extrapolation,cae,censored,13717,30341,0.452,,,,13717,13717,1.0,400,DOES NOT QUALIFY
+C3a Pooled prevalence,bur,censored,6835,12505,0.547,,,,6822,6849,1.0,400,DOES NOT QUALIFY
+C3b EB shrinkage,bur,censored,11550,12505,0.924,,,,9507,14858,1.56,400,QUALIFIES
+C4 Density extrapolation,bur,censored,7608,12505,0.608,,,,7608,7608,1.0,400,DOES NOT QUALIFY
+C0 Chapman (control),cae,censored,26508,30409,0.872,,,,22094,33568,1.52,400,QUALIFIES
+C1 Chao2 (two-era),cae,censored,40069,30409,1.318,,,,40069,40069,1.0,399,DOES NOT QUALIFY
+C2 Chao2 (correctors),cae,censored,,30409,,,,,,,,0,DOES NOT QUALIFY
+C3a Pooled prevalence,cae,censored,14415,30409,0.474,,,,14392,14445,1.0,400,DOES NOT QUALIFY
+C3b EB shrinkage,cae,censored,28667,30409,0.943,,,,23879,36040,1.51,400,QUALIFIES
+C4 Density extrapolation,cae,censored,13724,30409,0.451,,,,13724,13724,1.0,400,DOES NOT QUALIFY
 C0 Chapman (control),mw,censored,42617,51038,0.835,,,,34108,55278,1.62,400,QUALIFIES
 C1 Chao2 (two-era),mw,censored,72963,51038,1.43,,,,56487,96643,1.71,397,DOES NOT QUALIFY
 C2 Chao2 (correctors),mw,censored,132292,51038,2.592,,,,132292,132292,1.0,400,DOES NOT QUALIFY
-C3a Pooled prevalence,mw,censored,123163,51038,2.413,,,,122778,123428,1.01,400,DOES NOT QUALIFY
-C3b EB shrinkage,mw,censored,62211,51038,1.219,,,,49562,79139,1.6,400,QUALIFIES
-C4 Density extrapolation,mw,censored,153396,51038,3.006,,,,153396,153396,1.0,400,DOES NOT QUALIFY
-C0 Chapman (control),pw,censored,31070,36936,0.841,,,,24848,41416,1.67,400,QUALIFIES
-C1 Chao2 (two-era),pw,censored,86330,36936,2.337,,,,66837,131252,1.96,398,DOES NOT QUALIFY
-C2 Chao2 (correctors),pw,censored,61330,36936,1.66,,,,61330,61330,1.0,400,DOES NOT QUALIFY
-C3a Pooled prevalence,pw,censored,89218,36936,2.415,,,,88887,89649,1.01,400,DOES NOT QUALIFY
-C3b EB shrinkage,pw,censored,42527,36936,1.151,,,,34026,57720,1.7,400,QUALIFIES
-C4 Density extrapolation,pw,censored,89125,36936,2.413,,,,89125,89125,1.0,400,DOES NOT QUALIFY
+C3a Pooled prevalence,mw,censored,123421,51038,2.418,,,,123035,123686,1.01,400,DOES NOT QUALIFY
+C3b EB shrinkage,mw,censored,62276,51038,1.22,,,,49606,79226,1.6,400,QUALIFIES
+C4 Density extrapolation,mw,censored,153607,51038,3.01,,,,153607,153607,1.0,400,DOES NOT QUALIFY
+C0 Chapman (control),pw,censored,33169,37023,0.896,,,,25044,42150,1.68,400,QUALIFIES
+C1 Chao2 (two-era),pw,censored,90990,37023,2.458,,,,68000,134515,1.98,397,DOES NOT QUALIFY
+C2 Chao2 (correctors),pw,censored,61330,37023,1.657,,,,61330,61330,1.0,400,DOES NOT QUALIFY
+C3a Pooled prevalence,pw,censored,89406,37023,2.415,,,,89071,89808,1.01,400,DOES NOT QUALIFY
+C3b EB shrinkage,pw,censored,44933,37023,1.214,,,,34489,58779,1.7,400,QUALIFIES
+C4 Density extrapolation,pw,censored,89222,37023,2.41,,,,89222,89222,1.0,400,DOES NOT QUALIFY

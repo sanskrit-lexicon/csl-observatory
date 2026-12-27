@@ -2,6 +2,9 @@
 
 _Created: 27-12-2026 · Last updated: 27-12-2026_
 
+> **The current data is [release 1.3](../e32-correction-events-release-1.3-2026-12-27/README.md)**,
+> of the same day. It also restores text that was cut off the old and new words.
+
 52,498 corrections to 43 Cologne Sanskrit dictionaries, 2014–2026. This release
 replaces [release 1.1](../e32-correction-events-release-1.1-2026-12-27/README.md). It
 corrects how the old and new words of the web-form years (2014–2019) were read
@@ -106,15 +109,16 @@ Sanskrit letters, use only the rows with `edit_space` = `iast`.**
   ([#421](https://github.com/sanskrit-lexicon/csl-observatory/issues/421)). In 338 the
   change was cut off together with a remark at the end of the cell, as in 1.0 and 1.1.
   In 77 IAST writes both spellings alike: `titO > titau`. Use `old_raw` and `new_raw`
-  for these rows.
+  for these rows. Release 1.3 corrects this.
 - 367 headwords have no evidence for either spelling and are as in 1.0.
 
 ## Check it, or go back
 
-From the root of the repository, with Git LFS:
+The repository now holds release 1.3. `SHA256SUMS` in this folder describes the files
+as they were at commit `b9d76dbb`. From the root of the repository, with Git LFS:
 
 ```bash
-sha256sum -c data/publication/e32-correction-events-release-1.2-2026-12-27/SHA256SUMS
+python scripts/form_cell_text.py --restore-v1-2 v1.2.csv       # the exact bytes of 1.2
 python scripts/word_pair_spelling.py --check                   # 1.1 rebuilds from 1.2
 python scripts/word_pair_spelling.py --restore-v1-1 v1.1.csv   # its exact bytes
 python scripts/headword_spelling.py --restore-v1-0 v1.0.csv    # release 1.0
@@ -129,8 +133,7 @@ file keeps the pseudonyms of release 1.0.
 
 ## Citation and licence
 
-- **Release 1.2** has no DOI yet; it gets one with the annual release of April 2027.
-  Until then cite this folder and the SHA-256 of the CSV.
+- **Release 1.2** has no DOI and will not get one. Cite release 1.3 instead.
 - **Release 1.0** stays citable:
   [10.5281/zenodo.22853818](https://doi.org/10.5281/zenodo.22853818).
 - Data: CC BY 4.0 ([`DATA_LICENSE.md`](../../../DATA_LICENSE.md)). Code: GPL-3.0.

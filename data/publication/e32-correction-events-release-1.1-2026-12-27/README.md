@@ -2,7 +2,7 @@
 
 _Created: 27-12-2026 · Last updated: 27-12-2026_
 
-> **The current data is [release 1.2](../e32-correction-events-release-1.2-2026-12-27/README.md)**,
+> **The current data is [release 1.3](../e32-correction-events-release-1.3-2026-12-27/README.md)**,
 > of the same day. It also corrects the old and new words.
 
 52,498 corrections to 43 Cologne Sanskrit dictionaries, 2014–2026. This release
@@ -69,7 +69,7 @@ not draw conclusions about letter confusions from them. Release 1.2 corrects the
 
 ## Check it, or go back to 1.0
 
-The repository now holds release 1.2. `SHA256SUMS` in this folder describes the files
+The repository now holds release 1.3. `SHA256SUMS` in this folder describes the files
 as they were at commit `24e5795c`. From the root of the repository, with Git LFS:
 
 ```bash
@@ -87,7 +87,7 @@ file keeps the pseudonyms of release 1.0.
 
 ## Citation and licence
 
-- **Release 1.1** has no DOI and will not get one. Cite release 1.2 instead.
+- **Release 1.1** has no DOI and will not get one. Cite release 1.3 instead.
 - **Release 1.0** stays citable:
   [10.5281/zenodo.22853818](https://doi.org/10.5281/zenodo.22853818).
 - Data: CC BY 4.0 ([`DATA_LICENSE.md`](../../../DATA_LICENSE.md)). Code: GPL-3.0.

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-27T11:30:05.974531+00:00",
+  "generatedAt": "2026-12-27T15:12:56.230459+00:00",
   "sourcePath": "correction_events_typed.csv",
   "recordCount": 52498,
   "assumptions": [
@@ -15,49 +15,49 @@
     "ocr": [
       [
         "substitution",
-        16437
+        16292
       ],
       [
         "insertion",
-        13393
-      ],
-      [
-        "deletion",
-        10555
+        13460
       ],
       [
         "segmentation",
-        10289
+        11238
+      ],
+      [
+        "deletion",
+        10097
       ],
       [
         "unknown",
-        1298
+        884
       ],
       [
         "transposition",
-        526
+        527
       ]
     ],
     "textcrit": [
       [
         "addition",
-        19129
+        19199
       ],
       [
         "substitution",
-        16974
+        17005
       ],
       [
         "omission",
-        13759
+        14056
       ],
       [
         "unknown",
-        1298
+        884
       ],
       [
         "metathesis",
-        549
+        564
       ],
       [
         "haplography",
@@ -65,69 +65,69 @@
       ],
       [
         "dittography",
-        268
+        269
       ]
     ],
     "errantTop": [
       [
         "M:PUNCTUATION",
-        6612
+        6596
       ],
       [
         "M:CONSONANT",
-        6254
-      ],
-      [
-        "R:CASE",
-        5632
+        6266
       ],
       [
         "U:PUNCTUATION",
-        5614
+        5674
+      ],
+      [
+        "R:CASE",
+        5639
       ],
       [
         "R:CONSONANT",
-        5213
+        5235
       ],
       [
         "U:CONSONANT",
-        4417
+        4382
       ],
       [
         "M:DIACRITIC",
-        2545
+        2616
       ],
       [
         "R:VOWEL",
-        2033
+        2041
       ],
       [
         "R:PUNCTUATION",
-        1900
-      ],
-      [
-        "M:VOWEL",
-        1481
+        1865
       ],
       [
         "U:WHITESPACE",
-        1385
+        1658
+      ],
+      [
+        "M:VOWEL",
+        1478
       ],
       [
         "M:DIGIT",
-        1305
-      ],
-      [
-        "none",
-        1298
+        1307
       ],
       [
         "U:VOWEL",
-        1164
+        1180
       ],
       [
         "R:DIGIT",
-        995
+        1026
+      ],
+      [
+        "U:DIACRITIC",
+        982
       ]
     ],
     "confusionTopForm": [
@@ -135,7 +135,7 @@
         "from": "b",
         "to": "v",
         "unit": "consonant",
-        "count": 339
+        "count": 340
       },
       {
         "from": "k",
@@ -147,19 +147,19 @@
         "from": "a",
         "to": "i",
         "unit": "vowel",
-        "count": 226
+        "count": 228
       },
       {
         "from": "n",
         "to": "̣",
         "unit": "diacritic",
-        "count": 165
+        "count": 167
       },
       {
         "from": "̣",
         "to": "a",
         "unit": "diacritic",
-        "count": 124
+        "count": 125
       },
       {
         "from": "v",
@@ -171,7 +171,7 @@
         "from": "a",
         "to": "u",
         "unit": "vowel",
-        "count": 110
+        "count": 115
       },
       {
         "from": "n",
@@ -183,7 +183,7 @@
         "from": "g",
         "to": "d",
         "unit": "consonant",
-        "count": 99
+        "count": 101
       },
       {
         "from": "a",
@@ -207,31 +207,37 @@
         "from": "̄",
         "to": "o",
         "unit": "diacritic",
-        "count": 89
+        "count": 88
       },
       {
         "from": "o",
         "to": "̄",
         "unit": "diacritic",
-        "count": 85
+        "count": 86
       },
       {
         "from": "h",
         "to": "m",
         "unit": "consonant",
-        "count": 81
+        "count": 82
       },
       {
         "from": "d",
         "to": "g",
         "unit": "consonant",
-        "count": 78
+        "count": 79
       },
       {
         "from": "v",
         "to": "h",
         "unit": "consonant",
         "count": 65
+      },
+      {
+        "from": "a",
+        "to": "̣",
+        "unit": "diacritic",
+        "count": 63
       },
       {
         "from": "t",
@@ -243,13 +249,7 @@
         "from": "r",
         "to": "n",
         "unit": "consonant",
-        "count": 51
-      },
-      {
-        "from": "a",
-        "to": "̣",
-        "unit": "diacritic",
-        "count": 51
+        "count": 54
       }
     ]
   }

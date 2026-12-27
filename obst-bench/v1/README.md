@@ -16,7 +16,7 @@ baselines whose numbers it reproduces exactly.
 **No E32 byte is re-cut.** The benchmark is a *view* over
 `observatory/site/src/data/correction_events_release.csv` pinned at
 `a27fec9e…faaf` (the E32 release digest, release 1.0). The working CSV is now
-release 1.2, so the scripts first rebuild release 1.0 from it, byte for byte, with
+release 1.3, so the scripts first rebuild release 1.0 from it, byte for byte, with
 [`scripts/headword_spelling.py`](../../scripts/headword_spelling.py). v1 stays fixed.
 
 ## Tasks
