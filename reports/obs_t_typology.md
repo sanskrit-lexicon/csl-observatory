@@ -1,4 +1,4 @@
-_Created: 11-06-2026 · Last updated: 05-09-2026_
+_Created: 11-06-2026 · Last updated: 27-12-2026_
 
 # Error typology of digital Sanskrit dictionaries (OBS-T)
 
@@ -15,7 +15,7 @@ Complements [`obs_q_correction_sustainability.md`](https://github.com/sanskrit-l
 | Correction events | **52,498** (2014-03-18–2026-05-30) |
 | Dictionaries | 43 |
 | Correctors | 208 |
-| Evidence: derived / inferred | 33,755 / 18,743 (**64.3% derived**) |
+| Evidence: derived / inferred | 33,881 / 18,617 (**64.5% derived**) |
 | Form-era correction latency (median / p90 / max) | 12 / 73 / 447 days |
 
 ## 1. Axis A — location (microstructure component)
@@ -24,12 +24,12 @@ Where in the entry each correction lands. Git layer is attributed positionally f
 
 | Location | Events (derived) | Share |
 |---|---:|---:|
-| sense | 17,778 | 52.7% |
-| markup | 5,902 | 17.5% |
-| headword | 5,823 | 17.3% |
-| citation | 3,335 | 9.9% |
-| meta | 624 | 1.8% |
-| grammar | 293 | 0.9% |
+| sense | 17,806 | 52.6% |
+| markup | 5,902 | 17.4% |
+| headword | 5,841 | 17.2% |
+| citation | 3,408 | 10.1% |
+| meta | 627 | 1.9% |
+| grammar | 297 | 0.9% |
 
 The largest derived location is **sense (definition)**. Markup, headword, and citation form the next tier, so location claims should be read from the derived table rather than collapsed into a meaning-bearing vs markup contrast.
 
@@ -107,11 +107,11 @@ The `b → v` confusion leads — a classic Sanskrit orthographic merger — alo
 | Dhaval Patel | 8,248 | sense | 2014-10–2026-05 |
 | dhaval_ejf | 6,206 | unattributed | 2015-12–2016-01 |
 | ss | 451 | headword | 2015-03–2015-03 |
-| Mārcis Gasūns | 445 | unattributed | 2014-09–2026-05 |
+| Mārcis Gasūns | 445 | headword | 2014-09–2026-05 |
 | dhavel_ejf | 338 | unattributed | 2016-01–2016-01 |
 | unknown | 225 | unattributed | 2014-03–2019-07 |
 | sampada/ejf | 161 | unattributed | 2015-01–2015-01 |
-| ejf_etal | 159 | headword | 2016-02–2016-02 |
+| ejf_etal | 159 | unattributed | 2016-02–2016-02 |
 | Form corrector b517a7c785 | 99 | unattributed | 2014-09–2018-04 |
 | Form corrector 2ade35a3a8 | 91 | unattributed | 2015-01–2019-07 |
 | Caujolle | 79 | sense | 2015-03–2019-07 |

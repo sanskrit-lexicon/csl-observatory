@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-06-12T10:07:21.213331+00:00",
+  "generatedAt": "2026-12-27T07:30:40.837264+00:00",
   "events": 52498,
   "dateRange": [
     "2014-03-18",
     "2026-05-30"
   ],
   "evidence": {
-    "inferred": 18743,
-    "derived": 33755
+    "inferred": 18617,
+    "derived": 33881
   },
-  "derivedPct": 64.3,
+  "derivedPct": 64.5,
   "components": [
     [
       "unattributed",
-      18743
+      18617
     ],
     [
       "sense",
-      17778
+      17806
     ],
     [
       "markup",
@@ -25,25 +25,25 @@
     ],
     [
       "headword",
-      5823
+      5841
     ],
     [
       "citation",
-      3335
+      3408
     ],
     [
       "meta",
-      624
+      627
     ],
     [
       "grammar",
-      293
+      297
     ]
   ],
   "locationDerived": [
     [
       "sense",
-      17778
+      17806
     ],
     [
       "markup",
@@ -51,19 +51,19 @@
     ],
     [
       "headword",
-      5823
+      5841
     ],
     [
       "citation",
-      3335
+      3408
     ],
     [
       "meta",
-      624
+      627
     ],
     [
       "grammar",
-      293
+      297
     ]
   ],
   "editType": [
@@ -108,27 +108,27 @@
     "form": [
       [
         "unattributed",
-        18743
+        18617
       ],
       [
         "headword",
-        4929
+        4947
       ],
       [
         "sense",
-        591
+        619
       ],
       [
         "citation",
-        104
+        177
       ],
       [
         "grammar",
-        43
+        47
       ],
       [
         "meta",
-        31
+        34
       ]
     ],
     "git": [

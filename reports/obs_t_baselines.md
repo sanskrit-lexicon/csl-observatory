@@ -1,4 +1,4 @@
-_Created: 11-06-2026 · Last updated: 05-09-2026_
+_Created: 11-06-2026 · Last updated: 27-12-2026_
 
 # Baselines for the CDSL correction corpus (OBS-T)
 
@@ -34,12 +34,12 @@ Predict the microstructure `error_component` from edit-op features (dominant ope
 
 | metric | value |
 |---|---:|
-| train / test | 15,788 / 9,729 |
+| train / test | 15,914 / 9,729 |
 | classes | 6 |
-| **accuracy** | **0.638** |
-| macro-F1 | 0.453 |
+| **accuracy** | **0.639** |
+| macro-F1 | 0.454 |
 | majority baseline (sense) | 0.402 |
-| ablation: no `error_type_empirical` accuracy | 0.531 |
+| ablation: no `error_type_empirical` accuracy | 0.53 |
 | ablation: no `error_type_empirical` macro-F1 | 0.365 |
 
 *Reference baselines only — the paper compares these against neural sequence models. Object of analysis in scope per `docs/BOUNDARY_RULES.md`.*

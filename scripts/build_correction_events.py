@@ -48,6 +48,9 @@ OUT_META = os.path.join(DATA, 'correction_events.meta.json')
 SCHEMA_DIR = os.path.join(ROOT, 'data', 'schema')
 OUT_SCHEMA = os.path.join(SCHEMA_DIR, 'correction-event.schema.json')
 
+sys.path.insert(0, HERE)
+from headword_spelling import headword_lookup  # noqa: E402
+
 SCHEMA_VERSION = '1.0.0'
 csv.field_size_limit(10_000_000)
 
@@ -419,16 +422,16 @@ def parse_time(s):
     return None
 
 
-def main():
-    if not os.path.exists(CFR):
-        sys.exit(f'cfr.tsv not found at {CFR}')
-    os.makedirs(DATA, exist_ok=True)
-    os.makedirs(SCHEMA_DIR, exist_ok=True)
-    resolve, realname = load_resolver()
+def read_form_rows(cfr):
+    """Events of the form export in table order, plus warnings and line counts.
 
+    `headword_raw` is the cell as typed. It is SLP1, not Harvard-Kyoto, so the
+    `headword_iast` given here is the reading of release v1.0; main() replaces it
+    with the decision frozen by headword_spelling.py (issue #121)."""
+    resolve, realname = load_resolver()
     rows, warnings = [], []
     n_in = n_bad = 0
-    with open(CFR, encoding='utf-8', newline='') as f:
+    with open(cfr, encoding='utf-8', newline='') as f:
         reader = csv.reader(f, delimiter='\t')
         next(reader, None)  # skip header row
         for ln, parts in enumerate(reader, start=2):
@@ -461,6 +464,7 @@ def main():
                 'commit_sha': '',
                 'dict': dict_code,
                 'lcode': lc,
+                'headword_raw': hw.strip(),
                 'headword_iast': normalize_to_iast(hw.strip()),
                 'old_iast': old_iast,
                 'new_iast': new_iast,
@@ -481,6 +485,19 @@ def main():
             })
 
     rows.sort(key=lambda r: (r['date'], r['event_id']))
+    return rows, warnings, n_in, n_bad
+
+
+def main():
+    if not os.path.exists(CFR):
+        sys.exit(f'cfr.tsv not found at {CFR}')
+    os.makedirs(DATA, exist_ok=True)
+    os.makedirs(SCHEMA_DIR, exist_ok=True)
+    rows, warnings, n_in, n_bad = read_form_rows(CFR)
+    decided = headword_lookup()
+    for r in rows:
+        key = r['event_id'], r.pop('headword_raw')
+        r['headword_iast'] = decided.get(key, r['headword_iast'])
 
     fields = ['event_id', 'date', 'source_layer', 'dict', 'lcode', 'headword_iast',
               'old_iast', 'new_iast', 'old_raw', 'new_raw', 'inline_comment',
@@ -509,6 +526,8 @@ def main():
         'assumptions': [
             'cfr.tsv is the L1 correction-form export; 8 tab-separated columns.',
             'Devanagari runs transliterated to IAST by a self-contained map (NFC).',
+            'Headwords are read as SLP1 where correction_events_headword_decisions.csv '
+            'records evidence for it (scripts/headword_spelling.py).',
             'NEW-cell inline commentary split heuristically (inferred) when a Latin '
             'tail follows " - ", "(", or a double space.',
             'Edit ops computed over NFD via optimal-string-alignment incl. transposition.',

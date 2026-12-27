@@ -9,7 +9,8 @@ adjudication can answer that question with a stated denominator.
 
 Design is frozen BEFORE labeling:
 
-  * source: the SHA-256-pinned E32 release CSV, no live API, no re-cut;
+  * source: the SHA-256-pinned E32 release 1.0, no live API, no re-cut; the
+    working CSV is at 1.1, so 1.0 is rebuilt from it (`headword_spelling.py`);
   * seed: 20261118, one stdlib ``random.Random`` in sorted-key order;
   * strata: the OBS-T location axis (``error_component``), proportional to
     corpus share with a floor of 20 per stratum, so rare locations are not
@@ -37,8 +38,9 @@ sys.stderr.reconfigure(encoding='utf-8')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-SOURCE = os.path.join(ROOT, 'observatory', 'site', 'src', 'data',
-                      'correction_events_release.csv')
+sys.path.insert(0, HERE)
+from headword_spelling import V1_0_SHA256, v1_0_table  # noqa: E402
+
 VDIR = os.path.join(ROOT, 'validation')
 SHEET = os.path.join(VDIR, 'external_validity_sample.csv')
 MANIFEST = os.path.join(VDIR, 'external_validity_manifest.json')
@@ -53,17 +55,9 @@ ANNOTATION_COLS = ['human_error', 'human_component', 'human_notes']
 COLS = INPUT_COLS + ANNOTATION_COLS
 
 
-def sha256(path):
-    h = hashlib.sha256()
-    with open(path, 'rb') as f:
-        for chunk in iter(lambda: f.read(1 << 20), b''):
-            h.update(chunk)
-    return h.hexdigest()
-
-
 def rows():
     csv.field_size_limit(10_000_000)
-    with open(SOURCE, encoding='utf-8', newline='') as f:
+    with v1_0_table() as path, open(path, encoding='utf-8', newline='') as f:
         return list(csv.DictReader(f))
 
 
@@ -139,7 +133,7 @@ def make(force=False):
         'created': '18-11-2026',
         'status': 'INSTRUMENT_ONLY — awaiting human adjudication',
         'source_file': 'observatory/site/src/data/correction_events_release.csv',
-        'source_sha256': sha256(SOURCE),
+        'source_sha256': V1_0_SHA256,
         'sample_file': 'validation/external_validity_sample.csv',
         'seed': SEED,
         'n': len(picked),
@@ -174,9 +168,10 @@ def check():
         return 1
     with open(MANIFEST, encoding='utf-8') as f:
         m = json.load(f)
-    if sha256(SOURCE) != m['source_sha256']:
-        print('FAIL E32 source digest drifted — instrument is void for this cut', file=sys.stderr)
+    if m['source_sha256'] != V1_0_SHA256:
+        print('FAIL the manifest names another source release', file=sys.stderr)
         return 1
+    rows()      # refuses if release 1.0 no longer rebuilds byte for byte
     if input_digest(SHEET) != m['sample_input_sha256']:
         print('FAIL sample inputs changed — annotation columns may be edited, inputs may not', file=sys.stderr)
         return 1

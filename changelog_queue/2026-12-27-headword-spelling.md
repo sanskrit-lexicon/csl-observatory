@@ -1,0 +1,2 @@
+- **fix(data): 14,750 misread headwords in the correction data are corrected (release 1.1)**
+  The headwords of the 2014–2019 web form were read in the wrong spelling. This hid entries corrected in both periods, so the estimate of errors still to be found was too high: for `pw` it falls from about 67,900 to 37,000, for `mw` from about 61,000 to 48,000. Release 1.0 stays citable and rebuilds byte for byte. See [release 1.1](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/data/publication/e32-correction-events-release-1.1-2026-12-27/README.md).

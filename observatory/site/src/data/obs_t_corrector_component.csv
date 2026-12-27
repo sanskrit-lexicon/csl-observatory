@@ -1,44 +1,44 @@
 corrector,name,component,count
-funderburkjim,Jim Funderburk,sense,13386
-funderburkjim,Jim Funderburk,unattributed,9716
+funderburkjim,Jim Funderburk,sense,13400
+funderburkjim,Jim Funderburk,unattributed,9613
 funderburkjim,Jim Funderburk,markup,4594
-funderburkjim,Jim Funderburk,headword,3561
-funderburkjim,Jim Funderburk,citation,3141
-funderburkjim,Jim Funderburk,meta,475
-funderburkjim,Jim Funderburk,grammar,184
+funderburkjim,Jim Funderburk,headword,3575
+funderburkjim,Jim Funderburk,citation,3212
+funderburkjim,Jim Funderburk,meta,477
+funderburkjim,Jim Funderburk,grammar,186
 drdhaval2785,Dhaval Patel,sense,3898
-drdhaval2785,Dhaval Patel,headword,1406
+drdhaval2785,Dhaval Patel,headword,1400
 drdhaval2785,Dhaval Patel,markup,1301
-drdhaval2785,Dhaval Patel,unattributed,1277
+drdhaval2785,Dhaval Patel,unattributed,1283
 drdhaval2785,Dhaval Patel,citation,171
 drdhaval2785,Dhaval Patel,meta,128
 drdhaval2785,Dhaval Patel,grammar,67
-dhaval_ejf,dhaval_ejf,unattributed,6190
+dhaval_ejf,dhaval_ejf,unattributed,6188
 dhaval_ejf,dhaval_ejf,headword,12
-dhaval_ejf,dhaval_ejf,citation,3
+dhaval_ejf,dhaval_ejf,citation,5
 dhaval_ejf,dhaval_ejf,sense,1
-ss,ss,headword,256
-ss,ss,unattributed,195
-gasyoun,Mārcis Gasūns,unattributed,174
-gasyoun,Mārcis Gasūns,headword,159
-gasyoun,Mārcis Gasūns,sense,99
+ss,ss,headword,253
+ss,ss,unattributed,198
+gasyoun,Mārcis Gasūns,headword,165
+gasyoun,Mārcis Gasūns,unattributed,160
+gasyoun,Mārcis Gasūns,sense,106
 gasyoun,Mārcis Gasūns,citation,5
+gasyoun,Mārcis Gasūns,grammar,4
 gasyoun,Mārcis Gasūns,markup,4
-gasyoun,Mārcis Gasūns,grammar,3
 gasyoun,Mārcis Gasūns,meta,1
-dhavel_ejf,dhavel_ejf,unattributed,330
+dhavel_ejf,dhavel_ejf,unattributed,329
 dhavel_ejf,dhavel_ejf,headword,4
 dhavel_ejf,dhavel_ejf,citation,3
-dhavel_ejf,dhavel_ejf,sense,1
-unknown,unknown,unattributed,123
-unknown,unknown,sense,62
-unknown,unknown,headword,40
-sampada/ejf,sampada/ejf,unattributed,83
-sampada/ejf,sampada/ejf,headword,76
+dhavel_ejf,dhavel_ejf,sense,2
+unknown,unknown,unattributed,121
+unknown,unknown,sense,63
+unknown,unknown,headword,41
+sampada/ejf,sampada/ejf,unattributed,84
+sampada/ejf,sampada/ejf,headword,75
 sampada/ejf,sampada/ejf,sense,2
-ejf_etal,ejf_etal,headword,74
-ejf_etal,ejf_etal,unattributed,73
-ejf_etal,ejf_etal,sense,12
+ejf_etal,ejf_etal,unattributed,78
+ejf_etal,ejf_etal,headword,70
+ejf_etal,ejf_etal,sense,11
 form_corrector_b517a7c785,Form corrector b517a7c785,unattributed,39
 form_corrector_b517a7c785,Form corrector b517a7c785,sense,37
 form_corrector_b517a7c785,Form corrector b517a7c785,headword,12

@@ -164,6 +164,28 @@ def load_campaign_excl():
     return excl
 
 
+def load_lowm():
+    """The figures `lowm_estimators.py` last measured, for the floor section."""
+    with open(os.path.join(DATA, 'error_recapture_lowm.csv'), encoding='utf-8') as f:
+        loo = [r for r in csv.DictReader(f) if r['scoring'] == 'loo']
+    with open(os.path.join(DATA, 'error_recapture_calibrated.csv'), encoding='utf-8') as f:
+        factors = {int(r['m_overlap']): float(r['correction_factor'])
+                   for r in csv.DictReader(f)}
+
+    def span(*ids):
+        ratios = [float(r['ratio']) for r in loo
+                  if r['candidate'].split()[0] in ids and r['ratio']]
+        return f'x{min(ratios):.2f} and x{max(ratios):.2f}'
+
+    chapman = {r['target']: int(r['chapman']) for r in loo}
+    prevalence = [n / RECORD_COUNTS[d] for d, n in chapman.items()]
+    return {'targets': sorted(chapman), 'pooled': span('C3a', 'C4'),
+            'C1': span('C1'), 'C2': span('C2'),
+            'prevalence_factor': max(prevalence) / min(prevalence),
+            'shift': ', '.join(f'x{factors[m]:.2f} at m = {m}'
+                               for m in (1, 2, 5) if m in factors)}
+
+
 def load_calibrated():
     """Below-floor dictionaries with a corrected band, split by whether it capped.
 
@@ -290,6 +312,14 @@ def main():
     exact_by = {r['dict']: r for r in exact_est}
     comp_by = {r['dict']: r for r in comp_est}
 
+    best = max(est_rows, key=lambda r: r['m_overlap'])
+    best_ci = best['ci_high'] / best['n_hat'] - 1
+    form_rows = [r for r in rows if r['source_layer'] == 'form']
+    slp1_cells = sum(not HL._IMPOSSIBLE_IN_IAST.isdisjoint(r['headword_iast'])
+                     for r in form_rows)
+    headword_fixes = sum(r['error_component'] == 'headword' for r in form_rows)
+    unattributed = sum(r['error_component'] == 'unattributed' for r in form_rows)
+
     L = []
     A = L.append
     # Dated header, emitted rather than hand-added: a docs pass added one to the
@@ -335,8 +365,9 @@ def main():
       'factor is not identifiable from a two-list table. '
       '[`recapture_sensitivity.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/recapture_sensitivity.md) '
       'sizes both mechanisms against preregistered controls and draws the resulting '
-      'envelope around every number below. Its headline: a ~13% departure from '
-      'independence exhausts the whole 95% CI of the largest dictionary, and the '
+      'envelope around every number below. Its headline: a '
+      f'{best_ci:.0%} departure from independence exhausts the whole 95% CI of '
+      f'{best["dict"]}, the best-sampled dictionary, and the '
       'sequential mechanism of (1) alone reaches far more than that. Quote the '
       'figures here with that envelope, not with the CI alone. Two caveats travel '
       'with it: the envelope covers dependence *between the two eras* only — closure '
@@ -347,8 +378,12 @@ def main():
     A('')
     A('The eras do not spell headwords alike. Form-era cells are hand-typed web-form '
       'submissions carrying ASCII fallbacks (`nyancana` for `nyañcana`), homonym '
-      'digits, pitch accents, and — in 3,905 cells — raw SLP1 residue (`prakfti`, '
-      '`āQaka`); git-era cells come from the machine-clean `<k1>` field. Joining them '
+      f'digits, pitch accents, and — in {slp1_cells:,} cells — raw SLP1 residue '
+      '(`prakfti`, `āQaka`); git-era cells come from the machine-clean `<k1>` field. '
+      'Release 1.0 had over 4,000 such cells and more than 10,000 further headwords '
+      'read in the wrong spelling; release 1.1 reads the column as SLP1 '
+      '([#121](https://github.com/sanskrit-lexicon/csl-observatory/issues/121)), '
+      'which is why the recapture counts are higher than before. Joining them '
       'by exact string misses true recaptures, and every missed recapture pushes '
       'N upward. But a key that merges *distinct lemmas* pushes N down instead, and '
       'Sanskrit headword lists are dense with minimal pairs (`kara`/`kāra`, '
@@ -397,7 +432,7 @@ def main():
       'folds anusvāra and homorganic nasals while **keeping vowel length and '
       'retroflexion**, which is what separates it from `norm`. The alias layer adds '
       'the corrected value of form-era events whose correction was attributed to the '
-      'headword itself (all 4,929 carry `evidence_level = derived`): there the '
+      f'headword itself (all {headword_fixes:,} carry `evidence_level = derived`): there the '
       'corrected string *is* the record\'s headword.')
     A('')
     A('Effect on the published figures — the same estimator, exact vs linked join:')
@@ -441,11 +476,12 @@ def main():
       'dictionary — read a capped row as "this dictionary should be treated as '
       'unproofread", not as a precise count.')
     A('')
-    A('Under the exact-string join **bur** was such a row; the linkage moves it off '
-      f"the cap ({exact_by['bur']['m_overlap']} recaptures -> {by['bur']['m_overlap']}, "
-      f"N ~{by['bur']['n_hat']:,} against {by['bur']['record_count']:,} records), which "
-      'is the clearest single demonstration that the old ceiling was a measurement '
-      'artefact of the join rather than a fact about the dictionary.')
+    A('**bur** was such a row while the eras were joined by exact string on the '
+      'release 1.0 headwords. With the headwords read correctly the exact join gives '
+      f"{exact_by['bur']['m_overlap']} recaptures and the linkage "
+      f"{by['bur']['m_overlap']} (N ~{by['bur']['n_hat']:,} against "
+      f"{by['bur']['record_count']:,} records): the old ceiling came from the spelling "
+      'and the join, not from the dictionary.')
     A('')
     A('Dictionaries below the overlap threshold (lower bound = observed sites only):')
     A('')
@@ -455,10 +491,12 @@ def main():
         if not r['estimable']:
             A(f"| {r['dict']} | {r['n1_form']:,} | {r['n2_git']:,} | {r['m_overlap']} | {r['s_observed']:,} |")
     A('')
+    free, capped_low = load_calibrated()
+    low = load_lowm()
     A(f'### What the m >= {MIN_M} floor is, and what it is not')
     A('')
     A('That threshold has been tested against this corpus rather than assumed, by '
-      'thinning the three dictionaries with an uncapped estimate until their '
+      f'thinning the {len(low["targets"])} dictionaries with an uncapped estimate until their '
       'recaptures fall below it and asking what the estimator then does: '
       '[`error_recapture_lowm.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/error_recapture_lowm.md) '
       '(`scripts/lowm_estimators.py`). Three results bear on how the table above '
@@ -466,26 +504,25 @@ def main():
     A('')
     A('1. **No estimator that borrows strength across dictionaries reproduces the '
       'known answers.** Pooled-prevalence and correction-density extrapolation — '
-      'the two candidates that are defined where m = 0 — land between x0.35 and '
-      'x3.4 of Chapman on pw, mw and bur, because error-site prevalence across '
-      'those three spans a factor of 4.1 and exchangeability across dictionaries '
-      'is therefore false. Chao2 over the two eras and Chao2 over correctors fail '
-      'their own scorings (x1.02-x2.33 and x0.96-x2.17). **For the dictionaries '
+      f'the two candidates that are defined where m = 0 — land between {low["pooled"]} '
+      f'of Chapman on {", ".join(low["targets"])}, because error-site prevalence across '
+      f'them spans a factor of {low["prevalence_factor"]:.1f} and exchangeability '
+      'across dictionaries is therefore false. Chao2 over the two eras and Chao2 over '
+      f'correctors fail their own scorings (between {low["C1"]}, and between '
+      f'{low["C2"]}). **For the dictionaries '
       'with m = 0 the observed count in the table above is not a placeholder '
       'awaiting a better formula — it is the answer, as a lower bound.**')
     A('2. **The floor is a precision convention, not an identifiability '
       'boundary.** Below it Chapman is median-shifted by a factor that depends on '
-      'the sample size and barely on the dictionary (x0.54 at m = 1, x0.69 at '
-      'm = 2, x0.88 at m = 5; the three agree to within 9% at every rung). '
+      f'the sample size and barely on the dictionary ({low["shift"]}). '
       'Dividing that measured shift out yields corrected estimates with 5-95% '
       'bands for the dictionaries that have at least one recapture.')
-    free, capped_low = load_calibrated()
     if free or capped_low:
         A('3. **That correction reaches %d of them** — %s — in '
           '[`error_recapture_calibrated.csv`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/observatory/site/src/data/error_recapture_calibrated.csv). '
           '%d more (%s) have their corrected estimate capped at their own record '
-          'count, which carries the same reading as cae above: treat the dictionary '
-          'as unproofread, not as carrying a number.'
+          'count, which carries the same reading as a capped row above: treat the '
+          'dictionary as unproofread, not as carrying a number.'
           % (len(free), ', '.join('`%s`' % d for d in free), len(capped_low),
              ', '.join('`%s`' % d for d in capped_low)))
     else:
@@ -499,7 +536,7 @@ def main():
       'the site key collapses recaptures (e.g. '
       f"mw m {by['mw']['m_overlap']} -> {comp_by['mw']['m_overlap']}, "
       f"pw m {by['pw']['m_overlap']} -> {comp_by['pw']['m_overlap']}) — but this "
-      'reflects missing data, not substance: 77% of form-era events are '
+      f'reflects missing data, not substance: {unattributed / len(form_rows):.0%} of form-era events are '
       'component-unattributed (`evidence_level = inferred`), so component keys '
       'mismatch mechanically. The headword-level key is the honest unit.')
     A('')

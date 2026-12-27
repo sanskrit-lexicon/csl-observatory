@@ -32,6 +32,9 @@ OUT_CSV = os.path.join(DATA, 'correction_events_release.csv')
 OUT_META = os.path.join(DATA, 'correction_events_release.meta.json')
 csv.field_size_limit(10_000_000)
 
+# The version of the data. `event_id` values are the same in 1.0.0 and 1.1.0.
+DATASET_VERSION = '1.1.0'
+
 TEST_FROM = 2025
 DEV_FROM = 2023
 
@@ -66,6 +69,7 @@ def main():
 
     meta = {
         'schemaVersion': '1.0.0',
+        'datasetVersion': DATASET_VERSION,
         'generatedAt': datetime.now(timezone.utc).isoformat(),
         'sourcePath': 'correction_events_final.csv',
         'recordCount': len(rows),
@@ -75,11 +79,16 @@ def main():
             'Train/test are time-disjoint so evaluation does not leak future edits.',
             'Released identities use public canonical aliases or stable pseudonyms; '
             'raw form-submit email addresses are not released.',
+            'Form-era headwords are read as SLP1 where '
+            'correction_events_headword_decisions.csv records evidence for it. Version '
+            '1.0.0 read them as Harvard-Kyoto; scripts/headword_spelling.py rebuilds it.',
         ],
         'warnings': [
             'The form era (2014-2019) falls entirely in train; test is git-era only. '
             'Layer-specific baselines (form-only detection/correction) therefore use '
-            'their own within-form temporal split (see obs_t_baselines.py).'],
+            'their own within-form temporal split (see obs_t_baselines.py).',
+            'old_iast, new_iast and edit_ops of the form era still read SLP1 cells as '
+            'Harvard-Kyoto. Do not draw conclusions about letter confusions from them.'],
         'stats': {'split': counts.most_common(),
                   'splitByLayer': sorted(by_layer.items())},
     }

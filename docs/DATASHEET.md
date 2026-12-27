@@ -1,4 +1,4 @@
-_Created: 11-06-2026 · Last updated: 11-10-2026_
+_Created: 11-06-2026 · Last updated: 27-12-2026_
 
 # Datasheet - CDSL Correction-Event Corpus (OBS-T)
 
@@ -8,6 +8,8 @@ Emphasis on Training Set Development and Evaluation* (2018), as the statement
 form the JOHD / LREC resource-publication family expects. Describes the released
 resource `observatory/site/src/data/correction_events_release.csv` and its
 derivation. Snapshot: 2026-06-12. Regenerate with the OBS-T pipeline below.
+**Release 1.1 (27-12-2026)** corrects the spelling of 14,750 form-era headwords
+([#121](https://github.com/sanskrit-lexicon/csl-observatory/issues/121)); see "Preprocessing" for what is still wrong.
 **Upgrade note (H6390, 11-10-2026):** the datasheet was extended from skeleton to
 the full two-form statement — every B&F data-statement section is now present,
 with honest N/A where a section does not apply to a corpus of written dictionary
@@ -59,9 +61,12 @@ corrections; no released fact changed.
   to public dictionaries, not communications; no downstream use is expected to
   identify individuals, and per-person performance analysis is an explicitly
   discouraged use (see Uses).
-- **Version and citation.** Citable snapshot: 2026-06-12 release, archived as
-  Zenodo concept DOI [10.5281/zenodo.21346705](https://doi.org/10.5281/zenodo.21346705)
-  (minted 16-08-2026). New releases bump the version and require a regenerated
+- **Version and citation.** Release 1.0 (2026-06-12) stays citable as Zenodo
+  [10.5281/zenodo.22853818](https://doi.org/10.5281/zenodo.22853818). Release 1.1
+  (27-12-2026) is this file; until the annual release gives it a DOI, cite it by its
+  SHA-256 in [`e32-correction-events-release-1.1-2026-12-27`](../data/publication/e32-correction-events-release-1.1-2026-12-27/README.md).
+  The concept DOI 10.5281/zenodo.21346705, quoted earlier, holds only a 133-byte
+  pointer instead of the CSV. New releases bump the version and require a regenerated
   release CSV with count-delta inspection before publication (see Maintenance).
 
 ## Motivation
@@ -76,7 +81,7 @@ corrections; no released fact changed.
 ## Composition
 
 - **Instances.** 52,498 correction events; one row is one old->new correction
-  event. The release is 64.3% derived by evidence label.
+  event. The release is 64.5% derived by evidence label.
 - **Layers.** 24,441 form rows come from `../CORRECTIONS/cfr.tsv`; 28,057 git rows
   are mined only from dictionary entry files matching
   `../csl-orig/v02/<dict>/<dict>.txt`.
@@ -114,9 +119,17 @@ corrections; no released fact changed.
 
 ## Preprocessing, Cleaning, and Labeling
 
-- Form-layer Sanskrit strings are normalized to IAST/NFC from Devanagari or
-  Harvard-Kyoto-like romanization. Raw source cells remain in `old_raw` and
-  `new_raw`.
+- Form-layer Sanskrit strings are normalized to IAST/NFC from Devanagari or ASCII
+  romanization. Raw source cells remain in `old_raw` and `new_raw`.
+- **Headwords.** The form's headword column is typed in SLP1. Release 1.0 read it as
+  Harvard-Kyoto. Release 1.1 reads each cell as SLP1 where the evidence supports it:
+  14,750 of 24,441 corrected, 367 left undecided. The decision and its reason for every
+  cell are in `correction_events_headword_decisions.csv`.
+- **Known fault, not corrected yet.** `old_iast` and `new_iast` of the form layer are
+  still read as Harvard-Kyoto. Of 7,730 single-word pairs that read as SLP1, 5,799 are
+  misread, and `edit_ops` differ in 2,287 of them. Do not draw conclusions about letter
+  confusions in the form layer from these columns; use `old_raw` and `new_raw`.
+- **`event_id`** does not depend on the headword, so ids are the same in 1.0 and 1.1.
 - Git-layer rows keep raw SLP1 source lines in `old_raw`/`new_raw`. Edit operations
   are computed in IAST only when the changed span is inside Sanskrit-bearing
   content; raw source or markup changes are marked with `edit_space`.
@@ -159,9 +172,9 @@ corrections; no released fact changed.
 
 ## Distribution
 
-- **Where.** In `csl-observatory` (working tree), with the citable snapshot
-  archived at Zenodo concept DOI
-  [10.5281/zenodo.21346705](https://doi.org/10.5281/zenodo.21346705).
+- **Where.** In `csl-observatory` (working tree), with release 1.0
+  archived at Zenodo:
+  [10.5281/zenodo.22853818](https://doi.org/10.5281/zenodo.22853818).
 - **Data license.** OBS-T released data is CC-BY-4.0; see `DATA_LICENSE.md`.
 - **Code license.** Repository code remains GPL-3.0; see `LICENSE` and
   `CITATION.cff`.

@@ -1355,6 +1355,25 @@ def write_md(est, estimable, env_rows, thr, swaps, nonid, od, ctrl, zero_m,
              if half else '')
           + "**The published CI is a statement about sampling noise only; it carries no "
             "information about the assumption that dominates the error.**")
+    small = [r for r in b_rows if not r['passes']]
+    if small:
+        names = ', '.join(sorted({r['dict'] for r in small}))
+        few = max(r['gamma_analytic'] * r_n1 * r_n2 / r['n_true']
+                  for r in small
+                  for t in estimable if t['dict'] == r['dict']
+                  for r_n1, r_n2 in [(t['n1_form'], t['n2_git'])])
+        A('')
+        A(f"The {len(small)} FAIL rows of control B are all **{names}**, and they "
+          f"measure the sample size, not the identity: with at most {few:.0f} expected "
+          "recaptures, Chapman's own +1 terms and the skew of 1/m move the reference "
+          f"value by up to {100*max(abs(r['envelope_recovery']) for r in small):.1f}% and "
+          f"the simulated median by up to "
+          f"{100*max(abs(r['rel_bias'] - r['bias_predicted']) for r in small):.1f} points "
+          "more than predicted, past the 5% limit. γ = 1 + CV² itself holds in these "
+          "rows to machine precision and the simulated γ is within "
+          f"{100*max(abs(r['gamma_emp'] / r['gamma_analytic'] - 1) for r in small):.1f}% "
+          "of it. The preregistered limit is not widened: the estimate for "
+          f"{names} should be read as unreliable, which its cap already says.")
     live_c = [r for r in c_rows if r['n_reps']]
     if live_c:
         gmin = min(r['gamma_analytic'] for r in live_c)
@@ -1373,6 +1392,8 @@ def write_md(est, estimable, env_rows, thr, swaps, nonid, od, ctrl, zero_m,
         A('')
         worst_e = max(e_rows, key=lambda r: abs(r['product_error']))
         neg = [r for r in e_rows if r['gamma_analytic'] < 1.0]
+        same_cell = min((r for r in e_rows if r['cv'] == 0.85 and r['kbar'] == 1.5),
+                        key=lambda r: r['gamma_analytic'])
         A("**E — mechanism composition, and a correction to an earlier draft of this "
           "report.** An earlier version argued that heterogeneity *cancels* sequential "
           "removal at a detectability CV of about 0.85, by multiplying the two "
@@ -1392,9 +1413,9 @@ def write_md(est, estimable, env_rows, thr, swaps, nonid, od, ctrl, zero_m,
         A("The product overstates the composite γ in every cell, by as much as "
           f"{abs(worst_e['product_error']):.3f}, and it can get the **sign of the net "
           "bias wrong**: at k̄ = 1.5, CV = 0.85 the product says 1.004 — cancellation, "
-          "a hair of positive dependence — while the true joint value is "
-          f"{[r for r in e_rows if abs(r['cv']-0.85) < 1e-9 and abs(r['kbar']-1.5) < 1e-9][0]['gamma_analytic']:.4f}"
-          ", still clearly negative dependence. "
+          "a hair of positive dependence — while the true joint value is below 1 for "
+          f"every dictionary, down to {same_cell['gamma_analytic']:.4f} for "
+          f"{same_cell['dict']}: still negative dependence. "
           + (f"{len(neg)} of the {len(e_rows)} composed cells stay below 1. "
              if neg else "")
           + "The correction runs **in favour of** this report's headline rather than "
@@ -1547,11 +1568,12 @@ def write_md(est, estimable, env_rows, thr, swaps, nonid, od, ctrl, zero_m,
     A('γ is not estimable (§2). Something adjacent to it **is** observable: how unevenly '
       'sites attract corrections, from the per-site event counts.')
     A('')
+    negative = sum(1 for o in od if o['var'] is not None and o['var'] < o['mean'])
     A('Two estimator traps had to be walked past to get a number here, and both are '
       'worth recording because either one alone reverses the answer.')
     A('')
     A('**Trap 1 — zero truncation.** The textbook moment estimator CV² = (Var − Mean)/Mean² '
-      'returns *negative* values for seven of the eight cells below. That is not '
+      f'returns *negative* values for {negative} of the {len(od)} cells below. That is not '
       'underdispersion in the corpus; it is the estimator applied to a population '
       'conditioned on having at least one event. A site with no correction is invisible '
       'in both eras, and the truncation removes variance by itself. The like-for-like '
@@ -1604,7 +1626,8 @@ def write_md(est, estimable, env_rows, thr, swaps, nonid, od, ctrl, zero_m,
       'general, and an earlier draft of this report overreached by claiming the '
       'latter.** External review supplied the counterexample: a bounded two-point '
       'mixture of Poisson rates (0.01 and 5.616, with weight 4.81e-4 on the high rate) '
-      'reproduces the pw-form truncated mean 1.2181 and variance 1.2002 exactly. So a '
+      'reproduces the pw-form truncated mean 1.2181 and variance 1.2002 of release 1.0 '
+      'exactly. So a '
       'mixed-Poisson description exists; it simply cannot be a Gamma one. Worse for '
       'any attempt to read γ off these counts: **homogeneous capture with clustered '
       'event batches reproduces the same moments with γ = 1**. Event-count '
@@ -1613,6 +1636,8 @@ def write_md(est, estimable, env_rows, thr, swaps, nonid, od, ctrl, zero_m,
       'sampling distribution is attached to it here, so it is a descriptive '
       'impossibility for that family, not a rejection at a stated level.')
     A('')
+    composed = min(c['gamma_analytic'] for c in ctrl if c['control'].startswith('E')
+                   and c['cv'] == 0.85 and c['kbar'] == 1.5)
     A('Two readings remain, and the data here cannot separate them:')
     A('')
     A('1. **Heavy-tailed heterogeneity** — a small minority of records attracting very '
@@ -1624,7 +1649,7 @@ def write_md(est, estimable, env_rows, thr, swaps, nonid, od, ctrl, zero_m,
       'nonlinear kernel compresses an unbounded intensity tail into probabilities that '
       'cannot exceed 1. Nor is the *direction* assured: shared heterogeneity does push γ '
       'up when it acts alone, but sequential removal pushes the other way and can '
-      'dominate — control E computes exactly that case and lands at γ ≈ 0.974, below '
+      f'dominate — control E computes exactly that case and lands at γ ≈ {composed:.3f}, below '
       'independence. So this reading leaves γ unsigned as well as unsized.')
     A('2. **Clustered events** — corrections at a site are not conditionally independent: '
       'one commit fixes several errors in one entry, one corrector works an entry '
@@ -1686,12 +1711,14 @@ def write_md(est, estimable, env_rows, thr, swaps, nonid, od, ctrl, zero_m,
     if in_grid:
         worst_swap = min(in_grid, key=lambda s: abs(math.log(s['common_gamma'])))
         gs_c = [r['gamma_analytic'] for r in c_rows if r['n_reps']]
+        capped_dicts = {r['dict'] for r in estimable if r['capped']}
+        narrow = min((w for w in widths if w[0] not in capped_dicts), key=lambda w: w[1])
         reach = [s for s in in_grid
                  if gs_c and min(gs_c) <= s['common_gamma'] <= max(max(gs_c), 1.0)]
         claim = ('**The published ordering of dictionaries by remaining error sites is '
                  'NOT robust to the dependence assumption, and the mechanism that breaks '
                  'it is one the existing report already names.** The '
-                 f"{worst_swap['pair']} ordering — the headline pair — reverses at a "
+                 f"{worst_swap['pair']} ordering — the adjacent pair closest to swapping — reverses at a "
                  f"corpus-common γ of {worst_swap['common_gamma']:.3f}"
                  + (f", and control C puts the sequential-removal mechanism at γ = "
                     f"{min(gs_c):.3f} when sites average 1.5 errors: the flip point is "
@@ -1700,7 +1727,8 @@ def write_md(est, estimable, env_rows, thr, swaps, nonid, od, ctrl, zero_m,
                     "hypothetical grid." if reach else
                     ", which is inside the preregistered range.")
                  + ' The point estimates and their 95% intervals are separately not '
-                   'robust: a dependence departure of ~13% exhausts them (§4).')
+                   f'robust: a dependence departure of {100*narrow[1]:.0f}% already '
+                   f'exhausts that of {narrow[0]} (§4).')
         conf = ('high for the arithmetic — every threshold in §4 and §5 is an exact '
                 'inversion, not a simulation, and the controls reproduce their analytic '
                 f'predictions to within 5% at {sum(r["passes"] for r in ctrl)} of '
@@ -1709,7 +1737,7 @@ def write_md(est, estimable, env_rows, thr, swaps, nonid, od, ctrl, zero_m,
                 'histories cannot pin down; and explicitly NOT extended to closure or '
                 'linkage error, which §2 puts outside γ altogether')
     else:
-        claim = ('**The ordering of the four estimable dictionaries by remaining error '
+        claim = (f'**The ordering of the {len(estimable)} estimable dictionaries by remaining error '
                  'sites is robust to any corpus-common dependence factor in [0.50, 2.00], '
                  'and to dictionary-differential factors up to the ratios in §5; the point '
                  'estimates and their 95% intervals are not robust to a dependence '
@@ -1726,6 +1754,8 @@ def write_md(est, estimable, env_rows, thr, swaps, nonid, od, ctrl, zero_m,
       'grid’s *extent* rather than the claim itself — a refutation condition has to bear '
       'on the ordering, which is what the claim is about.')
     A('')
+    tightest = min((s for s in swaps if s['differential_ratio']),
+                   key=lambda s: abs(math.log(s['differential_ratio'])))
     A('1. **An independent γ estimate that excludes the crossing.** The within-era '
       'corrector design of '
       '[`corrector_recapture.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/corrector_recapture.md) '
@@ -1736,8 +1766,11 @@ def write_md(est, estimable, env_rows, thr, swaps, nonid, od, ctrl, zero_m,
       'that is the condition this replaces.) **This condition presumes a γ COMMON to '
       'the dictionaries being ordered**, which is the whole-corpus reading the '
       'headline uses. It does not survive per-dictionary γ: review 2 supplied the '
-      'counterexample γ_pw = 1.0, γ_mw = 1.1 — both far above the crossing, yet the '
-      'remainders become 56,923 and 60,210 and the ordering reverses anyway. §5 is '
+      'counterexample γ_pw = 1.0, γ_mw = 1.1 on release 1.0 — both far above the '
+      'crossing, yet the remainders became 56,923 and 60,210 and the ordering '
+      'reversed anyway. On the present counts '
+      f'{tightest["pair"]} reverses once the second is '
+      f'{tightest["differential_ratio"]:.3f} times as dependent as the first. §5 is '
       'where that differential case is bounded; a single γ estimate, however tight, '
       'cannot close it.')
     A('2. **The sequential-removal mechanism is shown not to operate** — era-1 '

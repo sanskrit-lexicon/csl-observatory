@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-06-12T10:03:46.607767+00:00",
+  "generatedAt": "2026-12-27T09:51:56.102637+00:00",
   "silver_truth": "form events with a successful csl-orig headword join (derived)",
-  "testable_overlap": 5634,
+  "testable_overlap": 5758,
   "heuristic_agreement": 0.001,
   "per_cluster": {
     "typo": {
       "agree": 0,
-      "n": 4712,
+      "n": 4804,
       "rate": 0.0
     },
     "ocr-print": {
       "agree": 0,
-      "n": 639,
+      "n": 654,
       "rate": 0.0
     },
     "markup": {
       "agree": 0,
-      "n": 193,
+      "n": 204,
       "rate": 0.0
     },
     "iast-diacritic": {
       "agree": 0,
-      "n": 45,
+      "n": 49,
       "rate": 0.0
     },
     "variant": {
@@ -30,9 +30,9 @@
       "rate": 0.062
     },
     "reference": {
-      "agree": 3,
-      "n": 8,
-      "rate": 0.375
+      "agree": 5,
+      "n": 10,
+      "rate": 0.5
     },
     "capitalization": {
       "agree": 0,
@@ -40,11 +40,11 @@
       "rate": 0.0
     }
   },
-  "inferred_total": 18743,
+  "inferred_total": 18617,
   "inferred_cluster_mix": [
     [
       "typo",
-      13805
+      13713
     ],
     [
       "capitalization",
@@ -52,15 +52,15 @@
     ],
     [
       "ocr-print",
-      1155
+      1140
     ],
     [
       "iast-diacritic",
-      839
+      835
     ],
     [
       "markup",
-      572
+      561
     ],
     [
       "as-number",
@@ -68,11 +68,11 @@
     ],
     [
       "reference",
-      245
+      243
     ],
     [
       "other",
-      109
+      107
     ],
     [
       "variant",
@@ -87,37 +87,37 @@
     {
       "heuristic": "orthography",
       "silver": "headword",
-      "n": 4709
+      "n": 4711
     },
     {
       "heuristic": "orthography",
       "silver": "sense",
-      "n": 486
-    },
-    {
-      "heuristic": "markup",
-      "silver": "headword",
-      "n": 120
+      "n": 514
     },
     {
       "heuristic": "orthography",
       "silver": "citation",
-      "n": 98
+      "n": 168
+    },
+    {
+      "heuristic": "markup",
+      "silver": "headword",
+      "n": 132
     },
     {
       "heuristic": "markup",
       "silver": "sense",
-      "n": 66
+      "n": 64
     },
     {
       "heuristic": "encoding",
       "silver": "headword",
-      "n": 41
+      "n": 46
     },
     {
       "heuristic": "orthography",
       "silver": "grammar",
-      "n": 37
+      "n": 41
     },
     {
       "heuristic": "sense",
@@ -127,11 +127,11 @@
     {
       "heuristic": "orthography",
       "silver": "meta",
-      "n": 26
+      "n": 29
     },
     {
-      "heuristic": "encoding",
-      "silver": "sense",
+      "heuristic": "markup",
+      "silver": "grammar",
       "n": 4
     }
   ]

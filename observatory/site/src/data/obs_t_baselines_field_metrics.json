@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-11T14:15:10.384097+00:00",
+  "generatedAt": "2026-12-27T07:33:10.473842+00:00",
   "provenance": {
     "executor_tier": "OxAlpha (opencode, z-ai-coding-plan/glm-5.3-flash)",
     "handoff": "H6388",
@@ -39,9 +39,9 @@
     "pairwise_accuracy_recomputed": 0.515
   },
   "location_classification_agreement": {
-    "krippendorff_alpha_nominal": 0.464,
+    "krippendorff_alpha_nominal": 0.465,
     "krippendorff_alpha_pairable_values": 9729,
-    "cohen_kappa": 0.473,
+    "cohen_kappa": 0.474,
     "agreement_denominator": "all test rows, gold label vs model prediction (n=9,729)"
   },
   "anchors": {
@@ -55,8 +55,8 @@
     "recomputed_current_release": {
       "detection_pairwise": 0.515,
       "correction_acc1": 0.058,
-      "loccls_accuracy": 0.638,
-      "loccls_macro_f1": 0.453,
+      "loccls_accuracy": 0.639,
+      "loccls_macro_f1": 0.454,
       "loccls_majority": 0.402
     },
     "drift_note": "the H1494 event-ID re-keying (27-07-2026) perturbed the (date, event_id) tie-order of the chronological split; the form-layer anchors moved by one unit in the third decimal and reproduce with the UNCHANGED pre-H6388 script — a pre-existing staleness this regeneration surfaced, not a metric change. The E32-pinned canonical obs_t_baselines.json is untouched by this unit; re-cut the release to adopt the recomputed anchors."

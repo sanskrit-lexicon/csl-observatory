@@ -1,6 +1,6 @@
 # obst-bench v1 — a frozen, enterable benchmark over the E32 correction-event release
 
-_Created: 24-10-2026 · Last updated: 24-10-2026_
+_Created: 24-10-2026 · Last updated: 27-12-2026_
 
 **Benchmark of record:** this directory (`obst-bench/v1/`). **Corpus of record:**
 [`data/publication/e32-correction-events-release-2026-10-10/`](../../data/publication/e32-correction-events-release-2026-10-10/README.md)
@@ -15,8 +15,9 @@ baselines whose numbers it reproduces exactly.
 
 **No E32 byte is re-cut.** The benchmark is a *view* over
 `observatory/site/src/data/correction_events_release.csv` pinned at
-`a27fec9e…faaf` (the E32 release digest). If the working CSV moves, the digest
-check fails and a new benchmark version is cut — v1 stays fixed.
+`a27fec9e…faaf` (the E32 release digest, release 1.0). The working CSV is now
+release 1.1, so the scripts first rebuild release 1.0 from it, byte for byte, with
+[`scripts/headword_spelling.py`](../../scripts/headword_spelling.py). v1 stays fixed.
 
 ## Tasks
 
@@ -141,7 +142,7 @@ python scripts/obst_bench.py build      # rewrites obst-bench/v1/** from the pin
 python scripts/obst_bench.py check      # rebuild in a scratch dir, compare digests, re-score baselines
 ```
 
-`build` refuses to run if the working CSV no longer matches the E32 digest.
+`build` refuses to run if the rebuilt release 1.0 does not match the E32 digest.
 Rebuild output is byte-identical (LF newlines, fixed row order, hashes only in
 `SPLITS.json` — no timestamps beyond the freeze date).
 

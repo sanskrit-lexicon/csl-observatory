@@ -1,4 +1,4 @@
-_Created: 27-07-2026 · Last updated: 05-09-2026_
+_Created: 27-07-2026 · Last updated: 27-12-2026_
 
 # Within-era corrector-pair recapture: cross-checking the two-era estimate
 
@@ -18,20 +18,20 @@ Occasions are resolved PEOPLE, not raw strings: aliases folded to the canonical 
 
 | Dict | Era | Correctors | Sites | Best pair | n1 | n2 | m | N (pair Chapman) | 95% CI | Q1 | Q2 | N (Chao2) | 95% CI | N (two-era) |
 |---|---|---:|---:|---|---:|---:|---:|---:|---|---:|---:|---:|---|---:|
-| **mw** | git | 4 | 5,575 | funderburkjim + drdhaval2785 | 5,147 | 472 | 85 | ~28,313 | 22,976-33,650 | 5,484 | 89 | ~132,292 | 107,897-162,503 | ~60,997 |
-| **pw** | form | 7 | 4,731 | funderburkjim + drdhaval2785 | 4,417 | 253 | 113 | ~9,843 | 8,524-11,161 | 4,577 | 149 | ~64,987 | 55,538-76,193 | ~67,866 |
+| **mw** | git | 4 | 5,575 | funderburkjim + drdhaval2785 | 5,147 | 472 | 85 | ~28,313 | 22,976-33,650 | 5,484 | 89 | ~132,292 | 107,897-162,503 | ~48,026 |
+| **pw** | form | 7 | 4,730 | funderburkjim + drdhaval2785 | 4,423 | 254 | 114 | ~9,809 | 8,503-11,114 | 4,568 | 158 | ~61,330 | 52,660-71,569 | ~36,951 |
 | **pwg** | git | 2 | 1,918 | funderburkjim + drdhaval2785 | 1,676 | 278 | 36 | ~12,644 | 8,941-16,348 | 1,882 | 36 | ~26,515 | 19,484-36,360 | — |
-| **mw** | form | 12 | 1,083 | — | — | — | — | — | — | 1,069 | 14 | ~38,495 | 23,153-64,501 | ~60,997 |
-| **bur** | git | 2 | 883 | funderburkjim + drdhaval2785 | 830 | 63 | 10 | ~4,834 | 2,361-7,307 | 873 | 10 | ~19,776 (capped) | 11,150-19,776 | ~17,247 |
+| **mw** | form | 12 | 1,080 | — | — | — | — | — | — | 1,063 | 17 | ~31,545 | 19,874-50,463 | ~48,026 |
+| **bur** | git | 2 | 883 | funderburkjim + drdhaval2785 | 830 | 63 | 10 | ~4,834 | 2,361-7,307 | 873 | 10 | ~19,776 (capped) | 11,150-19,776 | ~11,974 |
 
 N (two-era) is the published Chapman estimate for the whole dictionary across both eras — the quantity being cross-checked. The corrector estimates are per dictionary-ERA, so they estimate the error-site population *visible to that era's correctors*, which is a subset: expect them to be smaller, and read the comparison as a consistency check on order of magnitude, not as two estimates of one number. Estimates are capped at the dictionary's physical record count (`dict_record_counts.csv`), as in the two-era analysis.
 
 ## What the comparison says
 
-- **mw / git era** — Chao2 over 4 correctors: ~132,292 error sites (217% of the two-era ~60,997); the funderburkjim/drdhaval2785 pair puts it at ~28,313. Q1/Q2 = 5,484/89: most sites were touched by a single corrector, the signature of strong catchability heterogeneity.
-- **pw / form era** — Chao2 over 7 correctors: ~64,987 error sites (96% of the two-era ~67,866); the funderburkjim/drdhaval2785 pair puts it at ~9,843. Q1/Q2 = 4,577/149: most sites were touched by a single corrector, the signature of strong catchability heterogeneity.
-- **mw / form era** — Chao2 over 12 correctors: ~38,495 error sites (63% of the two-era ~60,997); no corrector pair clears the recapture threshold. Q1/Q2 = 1,069/14: most sites were touched by a single corrector, the signature of strong catchability heterogeneity.
-- **bur / git era** — Chao2 over 2 correctors: ~19,776 error sites (115% of the two-era ~17,247); the funderburkjim/drdhaval2785 pair puts it at ~4,834. Q1/Q2 = 873/10: most sites were touched by a single corrector, the signature of strong catchability heterogeneity.
+- **mw / git era** — Chao2 over 4 correctors: ~132,292 error sites (275% of the two-era ~48,026); the funderburkjim/drdhaval2785 pair puts it at ~28,313. Q1/Q2 = 5,484/89: most sites were touched by a single corrector, the signature of strong catchability heterogeneity.
+- **pw / form era** — Chao2 over 7 correctors: ~61,330 error sites (166% of the two-era ~36,951); the funderburkjim/drdhaval2785 pair puts it at ~9,809. Q1/Q2 = 4,568/158: most sites were touched by a single corrector, the signature of strong catchability heterogeneity.
+- **mw / form era** — Chao2 over 12 correctors: ~31,545 error sites (66% of the two-era ~48,026); no corrector pair clears the recapture threshold. Q1/Q2 = 1,063/17: most sites were touched by a single corrector, the signature of strong catchability heterogeneity.
+- **bur / git era** — Chao2 over 2 correctors: ~19,776 error sites (165% of the two-era ~11,974); the funderburkjim/drdhaval2785 pair puts it at ~4,834. Q1/Q2 = 873/10: most sites were touched by a single corrector, the signature of strong catchability heterogeneity.
 
 
 **Dictionaries this design can estimate and the two-era design cannot.** A dictionary is unestimable in `error_recapture.md` when its two eras barely overlap — which says nothing about whether its correctors overlap. **pwg** (git era, 2 correctors, Chao2 ~26,515 against 123,366 records). These are first population estimates for those dictionaries, from correction history alone.
@@ -43,9 +43,9 @@ A cell naming two people (`dhaval_ejf`) is dropped above: one correction by two 
 | Dict | Era | N (Chao2, joint dropped) | N (Chao2, joint credited to both) | Correctors |
 |---|---|---:|---:|---:|
 | mw | git | ~132,292 | ~132,292 | 4 -> 4 |
-| pw | form | ~64,987 | ~10,908 | 7 -> 7 |
+| pw | form | ~61,330 | ~10,914 | 7 -> 7 |
 | pwg | git | ~26,515 | ~26,515 | 2 -> 2 |
-| mw | form | ~38,495 | ~12,106 | 12 -> 14 |
+| mw | form | ~31,545 | ~11,340 | 12 -> 14 |
 | bur | git | ~19,776 | ~19,776 | 2 -> 2 |
 
 ## Limits of this design
