@@ -44,25 +44,40 @@ Largest trackers: COLOGNE 180, csl-corrections 91, MWinflect 48, PWK 38, MWS 37,
 
 ## Progress
 
-**27-12-2026:** 103 issues have an answer backed by a check, and 21 of the maintainer's own issues are closed. 770 issues are open; there were 792 at the start.
+**27-12-2026, end of the first pass:** 290 issues have an answer backed by a check, and 35 of them are closed. 753 issues are open; there were 792 at the start. Waves 1 to 4 are done. Wave 5 has covered COLOGNE, the daily corrections and most dictionary repositories. What is left there is mostly discussion that the data cannot settle.
 
-Queued for the next monthly batch, each reading checked against the scan:
+Queued for the next monthly batch:
 
 - four VCP headwords that lost their final `u` ([#533](https://github.com/sanskrit-lexicon/csl-corrections/pull/533));
-- 32 headwords in seven dictionaries where the print has another spelling ([#534](https://github.com/sanskrit-lexicon/csl-corrections/pull/534), approved by the maintainer).
+- 32 headwords in seven dictionaries where the print has another spelling ([#534](https://github.com/sanskrit-lexicon/csl-corrections/pull/534));
+- one MW line where the English word *stump* is tagged as Sanskrit ([#535](https://github.com/sanskrit-lexicon/csl-corrections/pull/535));
+- 118 corrections in 13 dictionaries, from the reader reports and 81 IEG search keys ([#536](https://github.com/sanskrit-lexicon/csl-corrections/pull/536)).
 
 Waiting for a person:
 
-- csl-corrections [#535](https://github.com/sanskrit-lexicon/csl-corrections/pull/535): one MW line where the English word *stump* is tagged as Sanskrit.
-- rvlinks [#17](https://github.com/sanskrit-lexicon/rvlinks/pull/17): names the edition and the translators on all 1028 hymn pages. A merge publishes it.
+- csl-corrections [#537](https://github.com/sanskrit-lexicon/csl-corrections/pull/537): 45 AP alternate keys that kept only the printed ending, and one MW key (`sanaprokta` for `samprokta`). Checks are green. Not compared with the scan.
 - csl-corrections [#527](https://github.com/sanskrit-lexicon/csl-corrections/issues/527): 68 headwords are printed that way in the book, 8 are not readable with certainty.
 - csl-corrections [#528](https://github.com/sanskrit-lexicon/csl-corrections/issues/528): 112 MW entries in `-tA` have no meaning, while the `-tva` entry next to them has it.
-- cologne-stardict [#59](https://github.com/sanskrit-lexicon/cologne-stardict/pull/59): waits for its maintainer.
+- IEG: 71 search keys are cut off at letters like `d̤`, `l̤`, `r̤`. They need a decision on the encoding first.
 
-Still to do:
+### Findings for csl-orig
+
+Kept here because bot comments are not allowed in that repository. Read on `main` at [`6fc1ae9`](https://github.com/sanskrit-lexicon/csl-orig/tree/6fc1ae9665faeac7297a693c717f944a2e98217d). Nothing in this table is queued yet.
+
+| Dictionary | Finding |
+|---|---|
+| mw | The level looks wrong in L=187486 `varRanA`, L=241497 `sAdyaHkra` and L=244367.1 `sidDatA`. L=1559 repeats L=1555 word for word. |
+| bop | Line 1784 has the private-use character U+F88A. |
+| acph, acsj | Line 51 has a byte order mark (U+FEFF). |
+| mw72 | Line 287969 has a soft hyphen (U+00AD). |
+| pwg, fri | No-break spaces (U+00A0): pwg lines 553963, 582720 and 582835, and ten places in fri. |
+| abch, nybj, lrv | Zero-width characters (U+200C, U+200D), among them abch line 8456, nybj line 1205 and nine in lrv. |
+| vcp | Line 210504 has a low quotation mark where the reviewer reads a comma. |
+
+### Still to do
 
 - COLOGNE [#246](https://github.com/sanskrit-lexicon/COLOGNE/issues/246) and AP90 [#10](https://github.com/sanskrit-lexicon/AP90/issues/10) look finished in the code. They need a look at the live site, which did not answer on 27-12-2026. Leave a few seconds between requests: the server blocks bursts.
-- The rest of wave 4, then wave 5.
+- The bug sweep H9304–H9326 is a separate lane and was not touched.
 
 ## Measure
 
