@@ -80,8 +80,9 @@ its two pull requests ([#345](https://github.com/sanskrit-lexicon/csl-observator
 GitHub holds the checks of a pull request opened by a workflow until a person
 approves them, and nobody did. Since 27 December:
 
-- the refresh starts the three required checks itself and waits for the merge; if
-  the data does not reach `main`, the run is red
+- the refresh starts the three required checks itself, reports each result on the
+  commit and waits for the merge; if the data does not reach `main`, the run is red.
+  Starting the checks was not enough: GitHub does not count a check started that way
   ([`land_refresh_pr.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/land_refresh_pr.py));
 - [`data-freshness.yml`](https://github.com/sanskrit-lexicon/csl-observatory/actions/workflows/data-freshness.yml)
   is red every day that the data on `main` is more than 14 days old;
