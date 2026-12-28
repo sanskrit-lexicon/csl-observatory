@@ -6,7 +6,7 @@ This report tracks **dictionary entry counts** (counted as `<L>` markers in sour
 
 | Repo | License | Issues triaged |
 |---|---|:---:|
-| .github | *(none)* |  |
+| .github | MIT |  |
 | ACC | CC-BY-SA-4.0 | ✓ |
 | AMAR | GPL-2.0 | ✓ |
 | AP | CC-BY-SA-4.0 | ✓ |
@@ -37,7 +37,7 @@ This report tracks **dictionary entry counts** (counted as `<L>` markers in sour
 | MW72 | CC-BY-SA-4.0 | ✓ |
 | MWS | CC-BY-SA-4.0 | ✓ |
 | MWinflect | CC-BY-SA-4.0 | ✓ |
-| PD | *(none)* |  |
+| PD | CC-BY-SA-4.0 |  |
 | PUI | CC-BY-SA-4.0 | ✓ |
 | PWG | CC-BY-SA-4.0 | ✓ |
 | PWK | CC-BY-SA-4.0 | ✓ |
@@ -75,7 +75,7 @@ This report tracks **dictionary entry counts** (counted as `<L>` markers in sour
 | csl-santam | NOASSERTION |  |
 | csl-sqlite | NOASSERTION | ✓ |
 | csl-standards | CC-BY-SA-4.0 |  |
-| csl-usage | *(none)* |  |
+| csl-usage | CC-BY-SA-4.0 |  |
 | csl-websanlexicon | NOASSERTION |  |
 | csl-westergaard | GPL-3.0 | ✓ |
 | csl-whitroot | GPL-3.0 |  |
@@ -83,13 +83,13 @@ This report tracks **dictionary entry counts** (counted as `<L>` markers in sour
 | hwnorm2 | NOASSERTION | ✓ |
 | literarysource | CC-BY-SA-4.0 | ✓ |
 | mw-dev | CC-BY-SA-4.0 | ✓ |
-| pwg-ru-lod | *(none)* |  |
+| pwg-ru-lod | CC-BY-SA-4.0 |  |
 | rvlinks | GPL-3.0 | ✓ |
 | sanskrit-fonts | CC-BY-SA-4.0 |  |
 | sanskrit-lexicon.github.io | CC-BY-SA-4.0 |  |
 | sanskrit-util | MIT |  |
-| temp_corrections_ap90 | *(none)* |  |
-| temp_corrections_mw | *(none)* |  |
+| temp_corrections_ap90 | CC-BY-SA-4.0 |  |
+| temp_corrections_mw | CC-BY-SA-4.0 |  |
 
-**License coverage**: 78 of 84 repos declare a license; **6 are unlicensed** (FAIR R1.1 violation, addressed by runbook Phase 11).
+**License coverage**: 84 of 84 repos declare a license; **0 are unlicensed** (FAIR R1.1 violation, addressed by runbook Phase 11).
 

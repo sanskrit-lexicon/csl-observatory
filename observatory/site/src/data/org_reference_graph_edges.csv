@@ -20,6 +20,7 @@ commit:alternateheadwords@af3014a,commit,alternateheadwords,af3014a,issue:csl-or
 commit:cologne-stardict@449bc76,commit,cologne-stardict,449bc76,issue:csl-orig#1239,csl-orig,1239,url,2023-06-16T17:36:33+05:30
 commit:cologne-stardict@ed5a3ed,commit,cologne-stardict,ed5a3ed,issue:csl-orig#1240,csl-orig,1240,url,2023-06-16T18:36:25+05:30
 commit:csl-apidev@025b402,commit,csl-apidev,025b402,issue:COLOGNE#300,COLOGNE,300,repo_hash,2026-07-23T15:44:41Z
+commit:csl-apidev@0bf554d,commit,csl-apidev,0bf554d,issue:COLOGNE#156,COLOGNE,156,org_repo_hash,2026-12-27T15:17:24Z
 commit:csl-apidev@0eec8c8,commit,csl-apidev,0eec8c8,issue:PWG#195,PWG,195,url,2026-06-24T14:46:48Z
 commit:csl-apidev@4381b64,commit,csl-apidev,4381b64,issue:csl-orig#2881,csl-orig,2881,url,2026-07-29T13:17:37Z
 commit:csl-apidev@4e75631,commit,csl-apidev,4e75631,issue:COLOGNE#254,COLOGNE,254,repo_hash,2026-07-23T16:41:51Z
@@ -31,6 +32,7 @@ commit:csl-apidev@e4a685d,commit,csl-apidev,e4a685d,issue:COLOGNE#379,COLOGNE,37
 commit:csl-apidev@e60c6c9,commit,csl-apidev,e60c6c9,issue:COLOGNE#153,COLOGNE,153,repo_hash,2026-07-23T18:17:09Z
 commit:csl-apidev@e60c6c9,commit,csl-apidev,e60c6c9,issue:MWS#61,MWS,61,repo_hash,2026-07-23T18:17:09Z
 commit:csl-apidev@f2c6e62,commit,csl-apidev,f2c6e62,issue:COLOGNE#335,COLOGNE,335,url,2021-01-20T19:51:12Z
+commit:csl-apidev@f949874,commit,csl-apidev,f949874,issue:COLOGNE#404,COLOGNE,404,org_repo_hash,2026-12-27T15:07:51Z
 commit:csl-apidev@f9596b2,commit,csl-apidev,f9596b2,issue:PWK#102,PWK,102,url,2023-11-27T01:59:56Z
 commit:csl-apidev@fa80fbe,commit,csl-apidev,fa80fbe,issue:PWG#74,PWG,74,url,2024-09-17T01:11:37Z
 commit:csl-apidev@fe20b66,commit,csl-apidev,fe20b66,issue:MWS#86,MWS,86,repo_hash,2026-07-23T15:55:35Z
@@ -43,6 +45,7 @@ issue:csl-apidev#91,pr,csl-apidev,91,issue:csl-orig#2821,csl-orig,2821,repo_hash
 issue:csl-apidev#93,pr,csl-apidev,93,issue:COLOGNE#153,COLOGNE,153,repo_hash,2026-07-23T18:17:49Z
 issue:csl-apidev#93,pr,csl-apidev,93,issue:MWS#61,MWS,61,repo_hash,2026-07-23T18:17:49Z
 commit:csl-app@824ab27,commit,csl-app,824ab27,issue:COLOGNE#453,COLOGNE,453,url,2026-04-09T15:43:03Z
+commit:csl-corrections@0091e06,commit,csl-corrections,0091e06,issue:MWS#45,MWS,45,repo_hash,2026-12-27T16:17:38Z
 commit:csl-corrections@1a1a56e,commit,csl-corrections,1a1a56e,issue:csl-orig#272,csl-orig,272,url,2020-05-11T22:07:43Z
 commit:csl-corrections@1ed49f0,commit,csl-corrections,1ed49f0,issue:hwnorm1#21,hwnorm1,21,repo_hash,2026-06-03T07:52:31Z
 commit:csl-corrections@1f277b7,commit,csl-corrections,1f277b7,issue:csl-orig#2806,csl-orig,2806,url,2026-02-06T03:31:36Z
@@ -54,6 +57,7 @@ commit:csl-corrections@62e0412,commit,csl-corrections,62e0412,issue:SKD#14,SKD,1
 commit:csl-corrections@68ecdaa,commit,csl-corrections,68ecdaa,issue:csl-orig#2754,csl-orig,2754,url,2025-05-18T20:22:11Z
 commit:csl-corrections@75e2031,commit,csl-corrections,75e2031,issue:SKD#14,SKD,14,url,2022-03-14T06:19:12Z
 commit:csl-corrections@904019c,commit,csl-corrections,904019c,issue:csl-pywork#50,csl-pywork,50,repo_hash,2026-05-29T21:45:16Z
+commit:csl-corrections@a0c3d65,commit,csl-corrections,a0c3d65,issue:csl-orig#923,csl-orig,923,repo_hash,2026-12-28T03:44:26Z
 commit:csl-corrections@a49b1a6,commit,csl-corrections,a49b1a6,issue:csl-orig#97,csl-orig,97,url,2020-01-13T17:47:19Z
 commit:csl-corrections@a91a4ee,commit,csl-corrections,a91a4ee,issue:MWS#141,MWS,141,url,2022-10-02T22:02:58Z
 commit:csl-corrections@c930613,commit,csl-corrections,c930613,issue:csl-orig#207,csl-orig,207,url,2020-04-09T00:17:18Z
@@ -62,6 +66,8 @@ commit:csl-corrections@de89b16,commit,csl-corrections,de89b16,issue:csl-orig#224
 commit:csl-corrections@e4e6e54,commit,csl-corrections,e4e6e54,issue:csl-orig#90,csl-orig,90,url,2019-12-28T01:32:24Z
 commit:csl-corrections@eeee9b1,commit,csl-corrections,eeee9b1,issue:PWG#170,PWG,170,url,2025-11-19T02:11:03Z
 issue:csl-corrections#347,issue,csl-corrections,347,issue:CORRECTIONS#434,CORRECTIONS,434,repo_hash,2026-08-08T13:35:47Z
+issue:csl-corrections#535,pr,csl-corrections,535,issue:MWS#45,MWS,45,repo_hash,2026-12-27T11:03:44Z
+issue:csl-corrections#538,pr,csl-corrections,538,issue:csl-orig#923,csl-orig,923,repo_hash,2026-12-28T02:13:43Z
 commit:csl-devanagari@158bb3a,commit,csl-devanagari,158bb3a,issue:CORRECTIONS#92,CORRECTIONS,92,url,2021-09-06T11:33:08+05:30
 commit:csl-devanagari@1ac2574,commit,csl-devanagari,1ac2574,issue:BEN#5,BEN,5,url,2026-06-30T11:51:54+05:30
 commit:csl-devanagari@22c5d66,commit,csl-devanagari,22c5d66,issue:BEN#5,BEN,5,url,2026-06-30T11:52:45+05:30
@@ -73,6 +79,8 @@ commit:csl-devanagari@bb262ea,commit,csl-devanagari,bb262ea,issue:csl-ldev#3,csl
 commit:csl-devanagari@d1655ad,commit,csl-devanagari,d1655ad,issue:BEN#5,BEN,5,url,2026-06-30T11:44:41+05:30
 commit:csl-devanagari@e0543b9,commit,csl-devanagari,e0543b9,issue:BEN#5,BEN,5,url,2026-06-30T11:46:15+05:30
 commit:csl-devanagari@fc66ed4,commit,csl-devanagari,fc66ed4,issue:BEN#5,BEN,5,url,2026-06-30T12:23:26+05:30
+commit:csl-guides@0d7f05f,commit,csl-guides,0d7f05f,issue:COLOGNE#361,COLOGNE,361,org_repo_hash,2026-12-27T15:13:18Z
+commit:csl-guides@73c50dc,commit,csl-guides,73c50dc,issue:COLOGNE#380,COLOGNE,380,org_repo_hash,2026-12-27T15:31:34Z
 commit:csl-guides@e1e6aaa,commit,csl-guides,e1e6aaa,issue:csl-corrections#119,csl-corrections,119,repo_hash,2026-09-15T06:18:52Z
 issue:csl-inflect#35,issue,csl-inflect,35,issue:csl-apidev#171,csl-apidev,171,repo_hash,2026-10-01T10:19:16Z
 issue:csl-kale#11,issue,csl-kale,11,issue:csl-apidev#171,csl-apidev,171,repo_hash,2026-10-01T10:18:31Z
@@ -994,10 +1002,14 @@ issue:csl-westergaard#10,issue,csl-westergaard,10,issue:csl-apidev#171,csl-apide
 commit:csl-whitroot@8cc498b,commit,csl-whitroot,8cc498b,issue:PWK#68,PWK,68,url,2020-03-10T00:40:41Z
 issue:csl-whitroot#9,issue,csl-whitroot,9,issue:csl-apidev#171,csl-apidev,171,repo_hash,2026-10-01T10:18:57Z
 commit:hwnorm1@00164cc,commit,hwnorm1,00164cc,issue:PWK#106,PWK,106,url,2024-03-25T16:24:48-04:00
+commit:hwnorm1@1f10d91,commit,hwnorm1,1f10d91,issue:COLOGNE#83,COLOGNE,83,repo_hash,2026-12-27T10:24:49-05:00
 commit:hwnorm1@77b7249,commit,hwnorm1,77b7249,issue:MWS#161,MWS,161,url,2024-02-05T12:21:36-05:00
 commit:hwnorm1@806a1ac,commit,hwnorm1,806a1ac,issue:csl-apidev#42,csl-apidev,42,url,2026-02-02T14:34:39-05:00
 commit:hwnorm1@c2f834b,commit,hwnorm1,c2f834b,issue:FRI#29,FRI,29,repo_hash,2026-12-26T01:56:38-05:00
 commit:hwnorm1@e084e88,commit,hwnorm1,e084e88,issue:PWK#104,PWK,104,url,2024-02-09T13:25:20-05:00
 issue:hwnorm1#52,pr,hwnorm1,52,issue:FRI#29,FRI,29,repo_hash,2026-12-26T06:55:23Z
+issue:hwnorm1#56,pr,hwnorm1,56,issue:COLOGNE#83,COLOGNE,83,repo_hash,2026-12-27T15:22:41Z
+commit:rvlinks@9c5376a,commit,rvlinks,9c5376a,issue:GRA#36,GRA,36,repo_hash,2026-12-27T16:17:47Z
+issue:rvlinks#17,pr,rvlinks,17,issue:GRA#36,GRA,36,repo_hash,2026-12-27T10:59:51Z
 commit:sanskrit-lexicon.github.io@90aa476,commit,sanskrit-lexicon.github.io,90aa476,issue:CORRECTIONS#419,CORRECTIONS,419,url,2018-08-31T21:49:56Z
 commit:sanskrit-lexicon.github.io@e27e5ef,commit,sanskrit-lexicon.github.io,e27e5ef,issue:MWS#75,MWS,75,url,2020-07-17T21:58:02Z
