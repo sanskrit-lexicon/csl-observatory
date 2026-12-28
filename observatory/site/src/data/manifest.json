@@ -1,12 +1,12 @@
 {
   "snapshot_date": "2026-12",
-  "transformed_at": "2026-12-27T05:45:45.914366",
+  "transformed_at": "2026-12-28T10:53:50.111624",
   "files": {
-    "issues.csv": 8120,
-    "commits.csv": 14623,
+    "issues.csv": 8215,
+    "commits.csv": 14756,
     "repos.csv": 77,
     "contributors.csv": 287,
-    "timeseries_monthly.csv": 1765,
+    "timeseries_monthly.csv": 1772,
     "timeseries_annual.csv": 384,
     "issue_typology_annual.csv": 143
   },
@@ -23,8 +23,8 @@
       "id": "csl-obs/org-reference-graph@1.0.0",
       "nodes_file": "data/org_reference_graph_nodes.csv",
       "edges_file": "data/org_reference_graph_edges.csv",
-      "nodes": 1536,
-      "edges": 989,
+      "nodes": 1550,
+      "edges": 1002,
       "datasheet": "docs/DATASHEET_ORG_REFERENCE_GRAPH.md",
       "note": "Part 4.5 cross-repo issue/PR reference graph extracted from data/issues.json and data/commits.json by scripts/org_reference_graph.py."
     }

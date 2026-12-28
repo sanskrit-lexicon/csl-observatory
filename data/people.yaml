@@ -17,7 +17,7 @@ people:
     name: null
     orcid: null
     affiliation: null
-    repos_authored: ["ACC", "AMAR", "AP", "AP90", "ApteES", "ArabicInSanskrit", "BEN", "BHS", "BOP", "BOR", "BUR", "CAE", "CCS", "CORRECTIONS", "DCS", "FRI", "GRA", "INM", "KNA", "KOW", "KRM", "LRV", "MCI", "MD", "MW72", "MWS", "PUI", "PWG", "PWK", "SCH", "SHS", "SKD", "STC", "VCP", "VEI", "WIL"]
+    repos_authored: ["ACC", "AMAR", "AP", "AP90", "ApteES", "ArabicInSanskrit", "BEN", "BHS", "BOP", "BOR", "BUR", "CAE", "CCS", "CORRECTIONS", "DCS", "FRI", "GRA", "INM", "KNA", "KOW", "KRM", "LRV", "MCI", "MD", "MW72", "MWS", "PUI", "PWG", "PWK", "SCH", "SHS", "SKD", "STC", "VCP", "VEI", "WIL", "Wil-YAT", "csl-json"]
     repos_contributed: []
     enrichment_status: needs_name_and_orcid
   - login: actions-user
