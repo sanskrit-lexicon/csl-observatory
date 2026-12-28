@@ -1,4 +1,4 @@
-_Created: 27-06-2026 · Last updated: 05-09-2026_
+_Created: 27-06-2026 · Last updated: 28-12-2026_
 
 # Bug Triage Findings — 2026-06-27 Sweep
 
@@ -195,5 +195,11 @@ Re-run of the 9 network-failed issues from the original P4 sweep. Network connec
 | Issue | Status |
 |---|---|
 | [csl-orig #1788](https://github.com/sanskrit-lexicon/csl-orig/issues/1788) | MW sup→rev (L>592.1) — clarification comment posted; Andhrabharati to confirm before applying |
+
+## Dated sweeps
+
+| Date | Doc | Scope |
+|---|---|---|
+| 2026-12-28 | [bug-triage-findings-2026-12-28.md](bug-triage-findings-2026-12-28.md) | csl-orig triage lane (H9305): 9 open bug issues, Tier A/D classification + comment receipts |
 
 _Dr. Mārcis Gasūns_
