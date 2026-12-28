@@ -1,4 +1,5 @@
 repo,sha,date,author_login,author_name,author_email,subject
+ACC,0926628325ae,2026-12-28T04:38:38Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#39)
 ACC,ad608d82e46e,2026-12-22T13:41:22Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#38)
 ACC,b9cdc6b805ab,2026-12-01T13:52:49Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,docs(ai-state): add canonical .ai_state.md session journal (#37)
 ACC,8b0fc1b0c3ad,2026-11-04T21:15:02Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"docs(README): truth-pass 05-11-2026 — contributors 32/2 commits (was 8/1), Created corrected to git first-commit 28-05-2017, issue-count as-of date bumped; milestone/pie/issue tables re-verified uncha"
@@ -39,6 +40,8 @@ ACC,6a349af264c5,2026-05-15T09:24:51Z,gasyoun,Mārcis Gasūns,gasyoun@users.nore
 ACC,324e7e0627bd,2026-05-15T09:24:49Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,docs: update README.md with issue taxonomy
 ACC,6524cbfb74b1,2026-05-15T07:38:40Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,Add CLAUDE.md with codebase guidance for Claude Code
 ACC,0287cf231518,2017-05-28T18:26:15Z,drdhaval2785,Dr. Dhaval Patel,drdhaval2785@gmail.com,Initial commit
+AMAR,f8f3b26b874a,2026-12-28T04:38:38Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#27)
+AMAR,ad93434cde18,2026-12-27T23:04:53Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,docs(license): align license metadata with GPL-2.0 LICENSE (#8) (#26)
 AMAR,c64dc425503b,2026-12-22T13:41:27Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#25)
 AMAR,5d3cfed62b37,2026-12-14T09:38:42Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,state: 14-12-2026 sweep entry in .ai_state.md (#24)
 AMAR,eee87de7a01f,2026-10-26T22:50:58Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"ai-wip: add SECURITY.md (security policy, org contact) (#23)"
@@ -437,6 +440,10 @@ ArabicInSanskrit,cea540cb49e9,2026-05-15T07:38:41Z,gasyoun,Mārcis Gasūns,gasyo
 ArabicInSanskrit,c5fa9d890639,2015-01-18T20:52:01Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Update README.md
 ArabicInSanskrit,c70b152f25c1,2015-01-18T20:44:50Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Update README.md
 ArabicInSanskrit,307099937e86,2015-01-18T20:43:43Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Initial commit
+BEN,e393ee2a5af4,2026-12-28T04:44:49Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,Merge pull request #47 from sanskrit-lexicon/cologne-batch-deploy/changelog-dupe-guard
+BEN,f68822b3e08d,2026-12-28T04:33:24Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+BEN,4a3e0b82727f,2026-12-28T04:33:22Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+BEN,17103e43b305,2026-12-28T04:33:18Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
 BEN,47426185b725,2026-12-22T13:41:32Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#45)
 BEN,9077346879ba,2026-12-01T13:53:01Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,docs(ai-state): add canonical .ai_state.md session journal (#44)
 BEN,e7bacf650d08,2026-10-26T23:39:35Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"ai-wip: add SECURITY.md (security policy, org contact) (#43)"
@@ -686,6 +693,7 @@ BHS,7693d4f8e52d,2021-08-19T20:14:43Z,funderburkjim,funderburkjim,funderburkjim@
 BHS,a3962b63bbe6,2016-01-02T04:16:54Z,drdhaval2785,drdhaval2785,drdhaval2785@gmail.com,Correction issue 216
 BHS,aaf232301c6e,2016-01-02T03:47:54Z,drdhaval2785,drdhaval2785,drdhaval2785@gmail.com,Initial unaltered commit
 BHS,21df15923ae0,2016-01-02T03:42:33Z,drdhaval2785,Dr. Dhaval Patel,drdhaval2785@gmail.com,Initial commit
+BOP,0d27d9635040,2026-12-28T04:38:39Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#33)
 BOP,a80a32187be8,2026-12-22T13:41:37Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#32)
 BOP,705f88453ab5,2026-12-14T09:39:19Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,state: 14-12-2026 sweep entry in .ai_state.md (#31)
 BOP,5e15f16606eb,2026-11-07T05:15:55Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"Guard cd against failure at 3 sites (SC2164, H7788) (#30)"
@@ -809,6 +817,10 @@ BOR,d877742df320,2021-09-14T11:19:51Z,drdhaval2785,Dhaval Patel,drdhaval2785@gma
 BOR,45224e31f8c8,2021-09-14T04:54:03Z,drdhaval2785,Dhaval Patel,drdhaval2785@gmail.com,removed space
 BOR,7d25470b9310,2021-09-14T04:52:48Z,drdhaval2785,Dhaval Patel,drdhaval2785@gmail.com,initial try
 BOR,75af7dab0858,2021-09-14T04:47:08Z,drdhaval2785,Dhaval Patel,drdhaval2785@gmail.com,first commit
+BUR,8b2d77c37e90,2026-12-28T04:38:40Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,Merge pull request #26 from sanskrit-lexicon/cologne-batch-deploy/changelog-dupe-guard
+BUR,8d0de6b39726,2026-12-28T04:33:54Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+BUR,0bf6df2238d3,2026-12-28T04:33:48Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+BUR,12a31ae8bc4d,2026-12-28T04:33:46Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
 BUR,70f845a9d85a,2026-12-22T13:41:42Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#25)
 BUR,08b34de486b5,2026-12-14T09:39:31Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,state: 14-12-2026 sweep entry in .ai_state.md (#24)
 BUR,1daf11bc8bb3,2026-11-30T13:13:33Z,gasyoun,Mārcis Gasūns,gasyoun@ya.ru,chore(release): cut v1.0.1
@@ -873,6 +885,10 @@ BUR,75bfafe8a566,2022-05-10T02:10:08Z,funderburkjim,funderburkjim,funderburkjim@
 BUR,df0e76aa7ce8,2020-04-18T00:48:48Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,revise readme.md
 BUR,4919ee117534,2020-04-09T18:37:43Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,verbs01 initial commit
 BUR,38f0d7872a8f,2020-04-09T17:26:55Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Initial commit
+CAE,0d59f708bcb0,2026-12-28T04:38:40Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,Merge pull request #24 from sanskrit-lexicon/cologne-batch-deploy/changelog-dupe-guard
+CAE,722c8ab90fa6,2026-12-28T04:33:58Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+CAE,fcacaad58009,2026-12-28T04:33:56Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+CAE,233bbad659fe,2026-12-28T04:33:54Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
 CAE,e4cad135898b,2026-12-22T13:41:47Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#23)
 CAE,4ccd86057e4d,2026-12-14T09:40:01Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,state: 14-12-2026 sweep entry in .ai_state.md (#22)
 CAE,d5bcd4d72247,2026-10-26T20:32:32Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"ai-wip: add SECURITY.md (security policy, org contact) (#21)"
@@ -939,6 +955,10 @@ CAE,273ba8fe1e93,2020-07-07T01:40:31Z,funderburkjim,funderburkjim,funderburkjim@
 CAE,e7d0e8c15205,2020-04-18T00:50:59Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,revise readme.md
 CAE,9f4e5fa79584,2020-04-12T03:00:08Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,CAE verbs01 initial commit
 CAE,5a7dc89ebe4c,2020-04-12T02:54:51Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Initial commit
+CCS,f58ba04f612d,2026-12-28T04:38:41Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,Merge pull request #19 from sanskrit-lexicon/cologne-batch-deploy/changelog-dupe-guard
+CCS,6175a7350128,2026-12-28T04:33:58Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+CCS,d1ea94f496e4,2026-12-28T04:33:56Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+CCS,2645a3024959,2026-12-28T04:33:54Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
 CCS,f1ceddcaadbd,2026-12-22T13:41:51Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#18)
 CCS,414d90382fa1,2026-12-14T09:40:33Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,state: 14-12-2026 sweep entry in .ai_state.md (#17)
 CCS,2176f6d12d4b,2026-10-26T20:33:10Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"ai-wip: add SECURITY.md (security policy, org contact) (#16)"
@@ -983,6 +1003,10 @@ CCS,d3ab8313ad13,2026-05-15T07:38:45Z,gasyoun,Mārcis Gasūns,gasyoun@users.nore
 CCS,07eb4dad8829,2020-04-18T00:44:52Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Update README.md
 CCS,9d2f4fb5556d,2020-04-15T02:25:26Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,verbs01 inital commit
 CCS,44b9187e01cf,2020-04-15T01:40:12Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Initial commit
+COLOGNE,6852292e99bd,2026-12-28T04:38:42Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,Merge pull request #544 from sanskrit-lexicon/cologne-batch-deploy/changelog-dupe-guard
+COLOGNE,b0afe2a5c0b9,2026-12-28T04:34:10Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+COLOGNE,579619aff9e5,2026-12-28T04:34:07Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+COLOGNE,4000491b3369,2026-12-28T04:34:01Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
 COLOGNE,540997e0d35e,2026-12-22T13:41:56Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#542)
 COLOGNE,121b1b307e3e,2026-12-16T18:14:47Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,docs: reconcile roadmap status with public evidence (#541)
 COLOGNE,5d5102cb695f,2026-12-16T06:50:18Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,docs: updateByLine multi-file decision packet #520 + #497 triage + #455 disposition (H9006 W1a) (#540)
@@ -1309,6 +1333,12 @@ COLOGNE,73a7502fe900,2014-12-11T23:28:17Z,funderburkjim,funderburkjim,funderburk
 COLOGNE,b28f2dd555b4,2014-12-11T23:21:14Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,intro to aws S3 command line interface
 COLOGNE,0c194addcaea,2014-10-01T10:43:45Z,gasyoun,Marcis Gasuns,gasyoun@ya.ru,Bibliography for 37 books added
 COLOGNE,d263eac05a9f,2014-01-14T14:14:31Z,gasyoun,Marcis Gasuns,gasyoun@ya.ru,Initial commit
+CORRECTIONS,cfa715d45397,2026-12-28T04:38:43Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#477)
+CORRECTIONS,5a262f9f87ec,2026-12-28T00:55:03Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ci: block on ruff and new Semgrep findings; cut 1.0.0 archive baseline (#476)
+CORRECTIONS,a869ee8efb64,2026-12-28T00:07:08Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,docs: add THIRD_PARTY_LICENSES.md with a consistency test (#474)
+CORRECTIONS,0950e6a27a75,2026-12-27T16:23:04Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,fix: redact cfr.tsv on download (#473)
+CORRECTIONS,faa870093afc,2026-12-27T16:06:39Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,"docs(state): mark wave 5 landed, scope the email claim (#472)"
+CORRECTIONS,2dbb5b3f578f,2026-12-27T16:03:25Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,"feat: wave 5 - redact residual HEAD emails, regenerate correction forms, record issue backlog closure (#471)"
 CORRECTIONS,247335522096,2026-12-27T04:05:15Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,"fix: wave 4 - bughunt MEDIUM/LOW fixes, broken doc links guard, and refreshed 2027-2031 roadmap (#469)"
 CORRECTIONS,b6fd9a23bcac,2026-12-27T00:10:16Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,fix(cfr_adj): normalize dict-code case before per-dict outputs (bughunt HIGH-1) (#468)
 CORRECTIONS,3a03d9c45d7f,2026-12-27T00:08:18Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,"docs(bughunt): nightly findings 27.12.2026 — 1 HIGH (lowercase dict codes silently dropped, 197 records), 3 MEDIUM, 3 LOW, live evidence at e858131 (#467)"
@@ -2111,6 +2141,7 @@ FRI,596f26b84c3b,2025-02-02T03:24:29Z,funderburkjim,funderburkjim,funderburkjim@
 FRI,c0d6bf299037,2024-01-26T20:49:53Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,"Initial version of fri.txt, named as fri_00.txt. #1"
 FRI,b82479ccb71e,2024-01-26T20:40:17Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,Add .gitignore
 FRI,56219ea8adbb,2024-01-26T12:33:11Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,Initial commit
+GRA,3bd2ba159486,2026-12-28T04:38:44Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#78)
 GRA,20bf3912b54b,2026-12-22T13:42:46Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#77)
 GRA,f224178eb69b,2026-12-14T09:41:32Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,state: 14-12-2026 sweep entry in .ai_state.md (#76)
 GRA,acea6f8846eb,2026-12-08T04:10:14Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,Merge pull request #75 from sanskrit-lexicon/h8842/updatebyline-guard
@@ -2312,6 +2343,7 @@ INM,1bcf101577ae,2021-12-15T02:49:36Z,funderburkjim,funderburkjim,funderburkjim@
 INM,783d282d803c,2021-12-11T03:13:49Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,greek folder contains details of insertion of Greek text into
 INM,187bd4c66e72,2021-12-04T03:20:40Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,Add Andhrabharati's version of the concordance. #1
 INM,7ac4e606c9af,2021-12-03T23:44:57Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Initial commit
+KNA,af351a688d3a,2026-12-27T19:39:34Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,feat: Knauer vocabulary in the Cologne record format (#1) (#20)
 KNA,ce9d76870846,2026-11-08T14:58:56Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,readme+cff: KNA concept DOI badge + cff doi/identifiers; year corrected 1893->1908 Leipzig per repo timeline (H7887) (#19)
 KNA,4a5e56a1b90e,2026-10-26T23:15:42Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"ai-wip: add SECURITY.md (security policy, org contact) (#18)"
 KNA,0fb1e785291d,2026-10-26T05:35:33Z,dependabot[bot],dependabot[bot],49699333+dependabot[bot]@users.noreply.github.com,build(deps): bump actions/setup-python from 5 to 7 (#17)
@@ -2362,6 +2394,7 @@ KOW,4f1f06c6adf2,2026-05-29T05:13:23Z,gasyoun,Mārcis Gasūns,gasyoun@users.nore
 KOW,9ac6017ede40,2026-05-16T04:09:42Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"docs(cff): enrich with publication-year + author from inventory (1854, Каэтан Коссович (1815-1883))"
 KOW,3f223a8d4fe1,2026-05-15T07:20:06Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,Add CLAUDE.md with codebase guidance for Claude Code
 KOW,bf0d64a8e670,2026-02-21T14:29:22Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,Initial commit
+KRM,4a75ff00d4b2,2026-12-28T04:38:45Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#23)
 KRM,e2e4cd174fc8,2026-12-22T13:42:56Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#22)
 KRM,8fa2071d0033,2026-12-14T09:43:52Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,state: 14-12-2026 sweep entry in .ai_state.md (#21)
 KRM,ec73b4b053b2,2026-10-26T05:36:50Z,dependabot[bot],dependabot[bot],49699333+dependabot[bot]@users.noreply.github.com,chore(deps): bump actions/checkout from 5.1.0 to 7.0.1 (#19)
@@ -2411,6 +2444,7 @@ KRM,0d47b59df01d,2020-04-18T00:53:53Z,funderburkjim,funderburkjim,funderburkjim@
 KRM,d6b8f367bc1c,2020-03-31T19:01:41Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,note on unfinished work re Westergaard Dhatupatha
 KRM,c9d844038768,2020-03-31T18:55:19Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,Initial commit
 KRM,24ca2b5cf65c,2020-03-31T18:37:43Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Initial commit
+LRV,fae4961f74da,2026-12-28T04:38:45Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#54)
 LRV,f1a1d5ffbd16,2026-12-22T13:43:01Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#53)
 LRV,485ae50bc469,2026-12-14T09:44:30Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,state: 14-12-2026 sweep entry in .ai_state.md (#52)
 LRV,def294bcc086,2026-10-26T23:16:06Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"ai-wip: add SECURITY.md (security policy, org contact) (#51)"
@@ -2580,6 +2614,7 @@ LRV,1d284e8b032c,2022-09-20T12:04:33Z,drdhaval2785,drdhaval2785,drdhaval2785@gma
 LRV,f54fa998c691,2022-09-20T11:24:04Z,drdhaval2785,drdhaval2785,drdhaval2785@gmail.com,copied to lrv_0.txt for further processing
 LRV,6f4be44ef21a,2022-09-20T11:04:05Z,drdhaval2785,drdhaval2785,drdhaval2785@gmail.com,Added files received from @Andhrabharati
 LRV,7ae43a71821f,2022-09-20T10:53:08Z,drdhaval2785,Dr. Dhaval Patel,drdhaval2785@gmail.com,Initial commit
+MCI,0b94b73ab66b,2026-12-28T04:38:48Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#19)
 MCI,462d7e5f755d,2026-12-22T13:43:05Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#18)
 MCI,f781273b0612,2026-12-01T13:53:56Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,docs(ai-state): add canonical .ai_state.md session journal (#17)
 MCI,62b26b4d3782,2026-10-26T23:16:14Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"ai-wip: add SECURITY.md (security policy, org contact) (#16)"
@@ -2775,6 +2810,10 @@ MW72,5cf4de93d91c,2016-11-19T03:15:45Z,funderburkjim,funderburkjim,funderburkjim
 MW72,6152839e897d,2016-11-18T20:02:16Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,revise for corrections to mw72
 MW72,407551355822,2016-11-16T00:18:12Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,20161107 initial commit
 MW72,1f9d6101296f,2014-08-24T21:07:18Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Initial commit
+MWS,35b7fd069b38,2026-12-28T04:38:48Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,Merge pull request #336 from sanskrit-lexicon/cologne-batch-deploy/changelog-dupe-guard
+MWS,9c5e3658bfd9,2026-12-28T04:34:54Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+MWS,008a9b8ac234,2026-12-28T04:34:51Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+MWS,0ffc1e5d14d9,2026-12-28T04:34:48Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
 MWS,0fd3466f1d1c,2026-12-22T13:43:15Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#335)
 MWS,ac508efd344a,2026-12-14T09:45:26Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,state: 14-12-2026 sweep entry in .ai_state.md (#334)
 MWS,f36160f1d3b2,2026-11-29T19:47:25Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"docs(CLAUDE.md): SLA refresh (H8663) — R1 table all-holds, add H061/#332 state; AGENTS.md twin 152-FZ parity (MG 11-11-2026 ruling) (#333)"
@@ -3376,6 +3415,10 @@ MWS,5192ab9002b9,2014-10-04T21:45:21Z,gasyoun,Marcis Gasuns,gasyoun@ya.ru,Unique
 MWS,3ae269a730d5,2014-09-23T01:37:51Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,"Transcoder example, re issue #5"
 MWS,fcb6185f7723,2014-01-22T21:41:25Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,missing1.html
 MWS,8798269ddbf9,2014-01-16T19:34:16Z,gasyoun,Marcis Gasuns,gasyoun@ya.ru,Initial commit
+MWinflect,858426e1c1e2,2026-12-28T04:38:48Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,Merge pull request #69 from sanskrit-lexicon/cologne-batch-deploy/changelog-dupe-guard
+MWinflect,8f9734f83a5d,2026-12-28T04:34:53Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+MWinflect,7b7b813d8932,2026-12-28T04:34:51Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+MWinflect,e8132ef53b6f,2026-12-28T04:34:49Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
 MWinflect,aa10e9ac5334,2026-12-22T13:43:10Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#68)
 MWinflect,bfc40650195e,2026-12-14T09:45:06Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,state: 14-12-2026 sweep entry in .ai_state.md (#67)
 MWinflect,77ca13113403,2026-11-07T05:14:14Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"Guard cd against failure at 9 sites (SC2164, H7788) (#66)"
@@ -3601,6 +3644,7 @@ PUI,3899675e4762,2026-04-05T04:28:18Z,drdhaval2785,Dr. Dhaval Patel,drdhaval2785
 PUI,28ae8d0bc1a9,2026-04-05T03:54:10Z,drdhaval2785,Dr. Dhaval Patel,drdhaval2785@gmail.com,started issue #1
 PUI,b6bcff376a5d,2026-04-05T03:29:33Z,drdhaval2785,Dr. Dhaval Patel,drdhaval2785@gmail.com,init
 PUI,18f13c5a4a72,2026-04-05T03:28:50Z,drdhaval2785,Dr. Dhaval Patel,drdhaval2785@gmail.com,first commit
+PWG,3fb076262378,2026-12-28T04:38:49Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#341)
 PWG,2339400bc8c2,2026-12-23T15:46:08Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,feat(validators): V8 page-marker continuity gate — normal-stream monotonic + frozen known-gap baseline (H9331) (#338)
 PWG,ad6e59952e99,2026-12-23T15:45:39Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,chore(web): track security_headers.php + pwgheader.xml beside their consumer (#339)
 PWG,d4abaa7559a5,2026-12-23T15:41:53Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,chore(web): vendor og_meta.php beside its consuming pages (twin family 8f6722e68e) (#337)
@@ -4188,6 +4232,10 @@ PWG,087a677e9362,2014-11-06T21:09:00Z,funderburkjim,funderburkjim,funderburkjim@
 PWG,5221d87ec45e,2014-10-05T10:49:24Z,gasyoun,Marcis Gasuns,gasyoun@ya.ru,Stat added
 PWG,200cd2073f4f,2014-10-04T21:29:49Z,gasyoun,Marcis Gasuns,gasyoun@ya.ru,Update to Jim's PWG Accents
 PWG,a6b29a2159b7,2014-09-25T09:57:25Z,gasyoun,Marcis Gasuns,gasyoun@ya.ru,3/52 Russian etymologies fixed
+PWK,370f4972723f,2026-12-28T04:38:51Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,Merge pull request #186 from sanskrit-lexicon/cologne-batch-deploy/changelog-dupe-guard
+PWK,e0b79dd2c005,2026-12-28T04:35:07Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+PWK,49f0b4de7696,2026-12-28T04:35:04Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+PWK,4eac45dff3a6,2026-12-28T04:35:02Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
 PWK,3d0139d10def,2026-12-22T13:43:25Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#184)
 PWK,8f4640f191a2,2026-12-22T04:45:49Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"docs(displayprep): ZGQ deploy-or-retire dated proposal (decision prep, MG D3) (#183)"
 PWK,1ad5c1d0b873,2026-12-22T04:06:07Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,fix(ci): pin semgrep container by digest (GTD ZRQ) (#182)
@@ -4547,6 +4595,7 @@ PWK,c945e3fa4bd1,2015-11-16T21:33:36Z,funderburkjim,funderburkjim,funderburkjim@
 PWK,f220be5dc89f,2015-11-16T21:22:10Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,Moved from https://github.com/sanskrit-lexicon/CORRECTIONS/
 PWK,aa8c1730fe61,2015-11-16T21:16:37Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,Moved to https://github.com/sanskrit-lexicon/CORRECTIONS/
 PWK,573cc6ee6787,2014-11-08T02:51:31Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,construction of pw_orig_utf8_slp1.txt
+SCH,9d50191730ef,2026-12-28T04:38:51Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#34)
 SCH,22d89812c9dc,2026-12-22T13:43:44Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#33)
 SCH,05547bc8e339,2026-12-01T13:52:25Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,docs(ai-state): add canonical .ai_state.md session journal (#32)
 SCH,cbd0bc0a7dcc,2026-11-07T05:15:37Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"Guard cd against failure at 2 sites (SC2164, H7788) (#31)"
@@ -4672,6 +4721,7 @@ SHS,db5eaca3dc75,2026-05-16T04:09:36Z,gasyoun,Mārcis Gasūns,gasyoun@users.nore
 SHS,197503cc1479,2026-05-15T07:20:17Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,Add CLAUDE.md with codebase guidance for Claude Code
 SHS,accd301e25b0,2025-12-22T02:01:13Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,"init .gitignore, README.md"
 SHS,ade8c77eabcb,2025-12-22T01:57:08Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Initial commit
+SKD,66723618acfa,2026-12-28T04:38:52Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#35)
 SKD,275ec85901ea,2026-12-22T13:43:49Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#34)
 SKD,cd4219f1873c,2026-12-01T13:52:31Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,docs(ai-state): add canonical .ai_state.md session journal (#33)
 SKD,6fb7ee7fae82,2026-10-27T00:06:02Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"ai-wip: add SECURITY.md (security policy, org contact) (#32)"
@@ -4761,6 +4811,7 @@ SKD,988f09de31ea,2014-07-19T20:19:45Z,funderburkjim,funderburkjim,funderburkjim@
 SKD,0778863106e8,2014-07-19T19:46:06Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,Sort errors in SKD headwords
 SKD,e6a0cb0c60db,2014-07-19T19:02:02Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Update README.md
 SKD,94844f2ce6d9,2014-07-19T18:58:18Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Initial commit
+STC,fec27645ce09,2026-12-28T04:38:53Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#19)
 STC,6c0b3fa3f81f,2026-12-22T13:43:53Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#18)
 STC,944cebb2afee,2026-12-01T13:52:38Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,docs(ai-state): add canonical .ai_state.md session journal (#17)
 STC,db8b741503e4,2026-10-27T00:06:08Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"ai-wip: add SECURITY.md (security policy, org contact) (#16)"
@@ -4967,6 +5018,10 @@ VCP,45136a2f84fc,2014-01-22T04:27:49Z,gasyoun,Marcis Gasuns,gasyoun@ya.ru,"Tirup
 VCP,b6afa94a2682,2014-01-22T04:24:59Z,gasyoun,Marcis Gasuns,gasyoun@ya.ru,List of 46938 words in WX encoding
 VCP,93ee78cbfff4,2014-01-22T04:20:49Z,gasyoun,Marcis Gasuns,gasyoun@ya.ru,Tirupati edition in WX encoding
 VCP,7370a541c676,2014-01-22T04:12:21Z,gasyoun,Marcis Gasuns,gasyoun@ya.ru,Initial commit
+VEI,dfa990eb6693,2026-12-28T04:38:53Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,Merge pull request #20 from sanskrit-lexicon/cologne-batch-deploy/changelog-dupe-guard
+VEI,eff7c04e140f,2026-12-28T04:35:28Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+VEI,1530d73254bf,2026-12-28T04:35:25Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+VEI,6a58668b1fe7,2026-12-28T04:35:23Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
 VEI,f16af9fe219d,2026-12-22T13:43:58Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#19)
 VEI,31b69ffa981b,2026-12-01T13:52:44Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,docs(ai-state): add canonical .ai_state.md session journal (#18)
 VEI,94bb9e6f0469,2026-10-27T00:27:25Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"ai-wip: add SECURITY.md (security policy, org contact) (#17)"
@@ -5123,6 +5178,7 @@ WIL,8b7d60986956,2014-12-29T20:19:27Z,funderburkjim,funderburkjim,funderburkjim@
 WIL,48d39d36108b,2014-12-28T22:19:52Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Update README.md
 WIL,41f0fee0aafa,2014-12-28T22:12:52Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,working documents uploaded
 WIL,508662243c7a,2014-12-28T21:05:00Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Initial commit
+Wil-YAT,4f8ce12639a1,2026-12-27T07:17:04Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,docs: add a citation file (#17)
 Wil-YAT,8d86841410ce,2026-10-26T22:25:44Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"ai-wip: add SECURITY.md (security policy, org contact) (#16)"
 Wil-YAT,f5597786add7,2026-10-26T05:35:32Z,dependabot[bot],dependabot[bot],49699333+dependabot[bot]@users.noreply.github.com,chore(deps): bump actions/setup-python from 6.3.0 to 7.1.0 (#15)
 Wil-YAT,98ff65120517,2026-10-26T05:28:16Z,dependabot[bot],dependabot[bot],49699333+dependabot[bot]@users.noreply.github.com,chore(deps): bump actions/checkout from 5.1.0 to 7.0.1 (#14)
@@ -5320,6 +5376,7 @@ cologne-hugo,bc9c9f8041ce,2026-06-14T04:48:44Z,gasyoun,Mārcis Gasūns,gasyoun@u
 cologne-hugo,33e04b625b7e,2026-05-29T05:11:39Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,docs(runbook): refresh tooling-repo README with live counts (2026-05-29)
 cologne-hugo,27567866a9e7,2026-05-15T07:39:01Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,Add CLAUDE.md with codebase guidance for Claude Code
 cologne-hugo,17af959d4467,2021-01-20T04:59:40Z,drdhaval2785,Dr. Dhaval Patel,drdhaval2785@gmail.com,Initial commit
+cologne-stardict,6d9b4c844f0b,2026-12-27T07:31:07Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,"feat: prefill dictionary, record and headword in correction links (#47) (#59)"
 cologne-stardict,54b2b7d69734,2026-12-13T09:17:48Z,drdhaval2785,drdhaval2785,drdhaval2785@gmail.com,Regeneration after csl-orig commit 0a172202f6698a58eecf214d9e3c83b251146760
 cologne-stardict,93e9a1112232,2026-12-04T08:51:05Z,drdhaval2785,Dr. Dhaval Patel,drdhaval2785@gmail.com,Merge pull request #58 from sanskrit-lexicon/docs/license-scope-data-headers
 cologne-stardict,1f8f1454121a,2026-12-04T08:33:18Z,drdhaval2785,Dr. Dhaval Patel,drdhaval2785@gmail.com,docs(license): state that dictionary data follows the csl-orig header files
@@ -6219,6 +6276,16 @@ cologne-stardict,5d3eac3f589c,2017-04-04T16:05:41Z,drdhaval2785,drdhaval2785,drd
 cologne-stardict,82cf5cf8ca13,2017-04-04T15:39:46Z,drdhaval2785,drdhaval2785,drdhaval2785@gmail.com,GST added
 cologne-stardict,d7f4222e9a19,2017-04-04T10:51:20Z,drdhaval2785,drdhaval2785,drdhaval2785@gmail.com,CCS GRA added
 cologne-stardict,9e7133046729,2017-04-04T06:45:28Z,drdhaval2785,drdhaval2785,drdhaval2785@gmail.com,added CAE
+csl-apidev,a0d0f709f620,2026-12-28T04:38:55Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,Merge pull request #254 from sanskrit-lexicon/cologne-batch-deploy/changelog-dupe-guard
+csl-apidev,24a863b97a62,2026-12-28T04:35:32Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+csl-apidev,109ea21169ec,2026-12-28T04:35:29Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+csl-apidev,51efee2161f2,2026-12-28T04:35:26Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+csl-apidev,d2619e3608a3,2026-12-27T16:17:34Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,chore: re-vendor sanskrit-util v0.13.0 (H9382) (#251)
+csl-apidev,0bf554d01085,2026-12-27T15:17:24Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,fix(simple-search): read letters with a built-in accent (refs sanskrit-lexicon/COLOGNE#156) (#253)
+csl-apidev,f949874e2422,2026-12-27T15:07:51Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,fix(simple-search): read all Russian letters and nasals before consonants (refs sanskrit-lexicon/COLOGNE#404) (#252)
+csl-apidev,c0fdff47d667,2026-12-27T10:24:58Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,feat(frontend): ALL tab with every dictionary's results on one page (#250)
+csl-apidev,660ed0ad5ff8,2026-12-27T10:05:10Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,fix: sync PWG and GRA header homonym cleanup (H9393) (#248)
+csl-apidev,083013c194a0,2026-12-27T09:52:54Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,feat(simple-search): find words with vowels in hiatus (refs #38) (#249)
 csl-apidev,1044f46ad1b8,2026-12-26T09:39:06Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,chore: re-vendor sanskrit-util v0.13.0 (#246)
 csl-apidev,351b249f346e,2026-12-26T05:15:01Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,docs: add dictionary site regeneration to the deploy request (#245)
 csl-apidev,4eb975b2d809,2026-12-24T16:56:49Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,fix: WIL entries no longer show blank (#160) (#244)
@@ -7280,6 +7347,18 @@ csl-app,3f5f02ce0114,2026-03-18T19:13:28Z,drdhaval2785,Dr. Dhaval Patel,drdhaval
 csl-app,41a87dfe9b1a,2026-03-18T17:59:44Z,drdhaval2785,Dr. Dhaval Patel,drdhaval2785@gmail.com,v0.1.0
 csl-app,601df1e6d0c8,2026-03-18T17:25:31Z,drdhaval2785,Dr. Dhaval Patel,drdhaval2785@gmail.com,app working
 csl-app,3827040885b1,2026-03-18T16:14:06Z,drdhaval2785,Dr. Dhaval Patel,drdhaval2785@gmail.com,initial commit
+csl-corrections,aa9e7add170d,2026-12-28T04:38:56Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#541)
+csl-corrections,a0c3d6502120,2026-12-28T03:44:26Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,queue: mw id. cross-reference fix for csl-orig#923 + H9304 lane ledger (8 of 9 issues rejected/already-done with reason) (#538)
+csl-corrections,7dbdc11a39be,2026-12-28T03:40:24Z,github-actions[bot],github-actions[bot],41898282+github-actions[bot]@users.noreply.github.com,"chore: rebuild derived correction loci, figures, and C1-C7 reports"
+csl-corrections,0f82c3bcd3d5,2026-12-28T03:38:30Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,derived: add entry counts for 9 new queue dicts — fixes rebuild KeyError('acc') (#540)
+csl-corrections,28ee1ba83c5f,2026-12-28T03:12:16Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,census: bump EXPECTED snapshot to 27-12 queue landings (72 files / 63893 rows) (#539)
+csl-corrections,ee1638c8abff,2026-12-27T20:31:50Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,"queue: 45 AP alternate keys that kept only the printed ending, 1 MW headword (#537)"
+csl-corrections,8e4681f3a6fd,2026-12-27T19:47:13Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,"queue: 34 corrections reported in Daily Corrections, checked against the scans (#536)"
+csl-corrections,0091e0607b91,2026-12-27T16:17:38Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,"queue: MW stumB, English word tagged as Sanskrit (MWS#45) (#535)"
+csl-corrections,aa596b52b383,2026-12-27T10:47:00Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,queue: 32 headwords where the print has another spelling (#527) (#534)
+csl-corrections,714f3ec31a21,2026-12-27T10:38:11Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,"queue: restore final u in four VCP headwords, checked against the scan (#533)"
+csl-corrections,ef9f2c74378f,2026-12-27T09:59:21Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,queue: seven MW text and tag corrections checked against the scan (#532)
+csl-corrections,ac190fc27302,2026-12-27T08:25:02Z,github-actions[bot],github-actions[bot],41898282+github-actions[bot]@users.noreply.github.com,"chore: rebuild derived correction loci, figures, and C1-C7 reports"
 csl-corrections,a85e4f56b22d,2026-12-27T05:06:02Z,github-actions[bot],github-actions[bot],41898282+github-actions[bot]@users.noreply.github.com,"chore: rebuild derived correction loci, figures, and C1-C7 reports"
 csl-corrections,4746a861ca19,2026-12-27T05:05:20Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,queue: rebuild the PWG/GRA display patch on top of csl-websanlexicon #203 (#530)
 csl-corrections,334863f866f9,2026-12-27T05:04:27Z,github-actions[bot],github-actions[bot],github-actions[bot]@users.noreply.github.com,[CRON] daily corrections for 2026-12-26
@@ -8567,6 +8646,7 @@ csl-corrections,03c38c194339,2019-12-16T23:50:54Z,,James Funderburk,jfunderb@dia
 csl-corrections,e23efa275d19,2019-12-16T22:28:35Z,,James Funderburk,jfunderb@dialog6.rrz.uni-koeln.de,initialization from Cologne /php
 csl-corrections,6fa5aa987701,2019-12-16T21:49:45Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,Initialize material from sanskrit-lexicon/CORRECTIONS repository
 csl-corrections,e854ffd2f3cc,2019-12-16T20:34:56Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Initial commit
+csl-devanagari,ba486bc20316,2026-12-28T04:38:56Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#87)
 csl-devanagari,8380af41c04c,2026-12-22T13:42:11Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#86)
 csl-devanagari,8e81f906724a,2026-12-14T09:55:20Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,state: 14-12-2026 sweep entry in .ai_state.md (#85)
 csl-devanagari,19dc2edc81aa,2026-12-07T21:16:53Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"ai-wip: add SECURITY.md (security policy, org contact) (#79)"
@@ -8821,6 +8901,7 @@ csl-doc,8ff154efb810,2018-10-24T21:17:56Z,funderburkjim,funderburkjim,funderburk
 csl-doc,bd14b74b4772,2018-10-24T20:14:08Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,build with just bhs
 csl-doc,765253c73da1,2018-10-24T20:08:17Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,bhs dictionary front matter
 csl-doc,ddedf4c08457,2018-10-23T02:06:19Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,Initial commit
+csl-homepage,d5de2d8ca6ba,2026-12-27T07:26:22Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,fix: name the site in the page title (#39)
 csl-homepage,d781020f97fb,2026-12-04T08:52:44Z,drdhaval2785,Dr. Dhaval Patel,drdhaval2785@gmail.com,Merge pull request #38 from sanskrit-lexicon/docs/license-scope-data-headers
 csl-homepage,3003caaaefba,2026-12-04T08:33:18Z,drdhaval2785,Dr. Dhaval Patel,drdhaval2785@gmail.com,docs(license): state that dictionary data follows the csl-orig header files
 csl-homepage,4fd94a9de8bd,2026-11-13T17:35:39Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,H8215: hybrid Latest news — editorial block + dictionary-update rows (#37)
@@ -8933,6 +9014,8 @@ csl-homepage,39824ee261fc,2019-01-17T21:00:54Z,,James Funderburk,jfunderb@dialog
 csl-homepage,1e2e3cdfff5e,2018-08-30T22:22:34Z,,James Funderburk,jfunderb@dialog6.rrz.uni-koeln.de,Changes. See https://github.com/sanskrit-lexicon/Cologne/issues/232
 csl-homepage,58b48fdb7833,2018-08-08T20:13:43Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Create readme.md
 csl-homepage,4fe451a1680a,2018-08-08T20:06:14Z,,James Funderburk,jfunderb@dialog6.rrz.uni-koeln.de,initial commit from Cologne /scans/awork/homepage
+csl-inflect,ed4d2085f8a2,2026-12-28T04:38:57Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#45)
+csl-inflect,ffee91e898f8,2026-12-27T16:17:43Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,fix(security): filter server answers before they go into the page (#44)
 csl-inflect,baa1cac327c2,2026-12-22T13:42:15Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#43)
 csl-inflect,4f414aa79faa,2026-12-14T09:56:05Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,state: 14-12-2026 sweep entry in .ai_state.md (#42)
 csl-inflect,514b14ba00b7,2026-11-11T19:09:22Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add weekly OSSF Scorecard workflow (badge publish) (#41)
@@ -9030,6 +9113,7 @@ csl-inflect,874fa8b88f06,2019-11-27T19:15:06Z,,James Funderburk,jfunderb@dialog6
 csl-inflect,1a46abf2c5e2,2019-11-27T02:28:35Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,remove python transcode directory. It is not used.
 csl-inflect,3945e534a655,2019-11-27T02:23:40Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Create LICENSE
 csl-inflect,d49fe31a06bb,2019-11-27T02:19:14Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,"Initial commit, based upon zipped download of MWinflect repository"
+csl-json,ca81d9c7af12,2026-12-27T07:17:04Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,docs: add a citation file (#21)
 csl-json,a2ecde22adb8,2026-10-26T23:40:41Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"ai-wip: add SECURITY.md (security policy, org contact) (#20)"
 csl-json,15b98c0450cc,2026-10-26T05:36:21Z,dependabot[bot],dependabot[bot],49699333+dependabot[bot]@users.noreply.github.com,Bump actions/setup-python from 6.3.0 to 7.1.0 (#18)
 csl-json,74566d3dc214,2026-10-26T05:28:21Z,dependabot[bot],dependabot[bot],49699333+dependabot[bot]@users.noreply.github.com,Bump actions/checkout from 5.1.0 to 7.0.1 (#19)
@@ -9144,6 +9228,7 @@ csl-json,68bcaa26e92b,2021-08-16T04:56:19Z,drdhaval2785,drdhaval2785,drdhaval278
 csl-json,f9ee45a8f8a0,2021-08-16T04:38:38Z,drdhaval2785,drdhaval2785,drdhaval2785@gmail.com,yat json
 csl-json,1a666aac8ecd,2021-08-16T04:36:00Z,drdhaval2785,drdhaval2785,drdhaval2785@gmail.com,first generation of yat in ashtadhyayi.com format
 csl-json,7f8e85f197b5,2021-08-16T03:40:49Z,drdhaval2785,drdhaval2785,drdhaval2785@gmail.com,initial commit
+csl-kale,86b43ee2f8ca,2026-12-27T16:15:42Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,fix(security): filter server answers before they go into the page (#16)
 csl-kale,667a362a1d1a,2026-12-01T13:53:17Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,docs(ai-state): add canonical .ai_state.md session journal (#15)
 csl-kale,46790f901007,2026-11-11T19:09:26Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add weekly OSSF Scorecard workflow (badge publish) (#14)
 csl-kale,ea27b43c7ea8,2026-11-09T09:18:11Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,H7901: og:/twitter: meta on the disp landing (vendored og_meta.php twin copy) (#13)
@@ -9434,6 +9519,25 @@ csl-newsletter,bced52b7f19f,2021-09-14T04:37:04Z,drdhaval2785,Dhaval Patel,drdha
 csl-newsletter,53c6fa85e014,2021-09-13T14:34:31Z,drdhaval2785,Dhaval Patel,drdhaval2785@gmail.com,csl-orig commits taken into consideration
 csl-newsletter,b04b08d7e699,2021-09-13T13:28:15Z,drdhaval2785,Dhaval Patel,drdhaval2785@gmail.com,addition
 csl-newsletter,5ab58ee2cd64,2021-09-13T12:33:30Z,drdhaval2785,Dhaval Patel,drdhaval2785@gmail.com,september started
+csl-observatory,04e9db7da7ec,2026-12-28T04:46:17Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,Merge pull request #428 from sanskrit-lexicon/cologne-batch-deploy/changelog-dupe-guard
+csl-observatory,dffa21c1016d,2026-12-28T04:44:36Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,chore(lint): re-pin .ruff-baseline 30 -> 28 (canonical changelog-guard H9385 ruff cleanup removed 2 S603 findings)
+csl-observatory,751cac2e936d,2026-12-28T04:36:02Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+csl-observatory,5709eb1c8cbc,2026-12-28T04:35:59Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+csl-observatory,ea75c0d49eee,2026-12-28T04:35:57Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+csl-observatory,6938f11a45f6,2026-12-28T02:57:43Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,docs: 2026-12-28 csl-orig triage lane ledger — 9 bug issues classified Tier A/D (H9305) (#427)
+csl-observatory,8f577ebfc89e,2026-12-27T20:45:45Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,test(refactor): add the AST-equivalence practice corpus and judge for syntax-only refactors (H8866) (#426)
+csl-observatory,4bfec9d2377c,2026-12-27T20:27:09Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,docs: record the first pass over the open issues (#425)
+csl-observatory,0b2fe119e240,2026-12-27T17:31:10Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,Accept regenerated PWG and GRA reference output (H9397) (#424)
+csl-observatory,09a20247a667,2026-12-27T16:08:11Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,docs(paper): bring the error-typology paper to data release 1.3 (task 27.8) (#423)
+csl-observatory,2dbcfc44d4c3,2026-12-27T15:35:27Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,"fix(corrections): restore the text cut off old and new words, release 1.3 (#422)"
+csl-observatory,b9d76dbb6cb8,2026-12-27T12:03:07Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,"fix(corrections): correct the old and new words of the form years, release 1.2 (#420)"
+csl-observatory,91d1b1cd4246,2026-12-27T11:06:50Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,"docs: issue drain progress, 103 answered (#419)"
+csl-observatory,ec549ae94de7,2026-12-27T10:29:11Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,"docs: progress of the open-issue plan, 27-12-2026 (#418)"
+csl-observatory,8dd54735b999,2026-12-27T10:28:10Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,docs(corrections): event_id is not a unique key; remeasure record-number validity on release 1.1 (#417)
+csl-observatory,24e5795c652f,2026-12-27T10:13:16Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,"fix(corrections): read form headwords as SLP1, release 1.1 of the dataset (#416)"
+csl-observatory,8da2eb3070af,2026-12-27T07:26:27Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,docs: plan for working through the open org issues (#414)
+csl-observatory,90d68c14336c,2026-12-27T06:08:29Z,github-actions[bot],github-actions[bot],41898282+github-actions[bot]@users.noreply.github.com,data: weekly snapshot 2026-12-27 (#346)
+csl-observatory,9e9d4e1fc514,2026-12-27T05:48:04Z,github-actions[bot],github-actions[bot],41898282+github-actions[bot]@users.noreply.github.com,data: weekly refresh (2026-12-27) (#345)
 csl-observatory,d4d393952043,2026-12-27T05:33:40Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,fix(refresh): report the refresh's own check results as commit statuses (27.1) (#413)
 csl-observatory,3bfd008a3f8a,2026-12-27T04:35:15Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,fix(refresh): move everything the checks compare along with the weekly data (27.1) (#412)
 csl-observatory,81dd3ada918b,2026-12-27T04:28:19Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,docs: correct the causes of blank PWG and GRA entries (#411)
@@ -12563,6 +12667,12 @@ csl-orig,ecc689a3a281,2019-07-20T05:43:47Z,drdhaval2785,drdhaval2785,drdhaval278
 csl-orig,661fb1081d4f,2019-07-20T05:21:21Z,drdhaval2785,drdhaval2785,drdhaval2785@gmail.com,copy to cologne web structure
 csl-orig,f325e2abde72,2019-07-20T05:15:30Z,drdhaval2785,drdhaval2785,drdhaval2785@gmail.com,added hwextra
 csl-orig,6f45dd5ce45d,2019-07-20T04:50:29Z,drdhaval2785,drdhaval2785,drdhaval2785@gmail.com,csl-orig initial commit
+csl-pywork,9babad641c52,2026-12-28T04:39:00Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,Merge pull request #127 from sanskrit-lexicon/cologne-batch-deploy/changelog-dupe-guard
+csl-pywork,92bbb6e14562,2026-12-28T04:36:09Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+csl-pywork,d8ca60ee4c54,2026-12-28T04:36:07Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+csl-pywork,01c2a3e33209,2026-12-28T04:36:04Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+csl-pywork,ad5c3f80a97a,2026-12-27T09:00:17Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,fix(gra): preserve braces in verse-reference corrections (H9393) (#126)
+csl-pywork,d92a56562ffc,2026-12-27T07:16:00Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ci: fail on tracked paths that differ only in letter case (#74) (#125)
 csl-pywork,e640b5614003,2026-12-22T13:42:25Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#124)
 csl-pywork,ec0f8e9bd139,2026-12-17T04:42:15Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"feat(pwab): 12 abbreviation tooltip rows + reconciler and drift gate (H9092, plan M2) (#123)"
 csl-pywork,c7b95469d17e,2026-12-15T10:39:43Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,docs: repoint H8842 links to handoffs/archive/ (GTD ZB7) (#122)
@@ -13206,6 +13316,11 @@ csl-sqlite,a6a257a9a836,2026-05-29T05:10:13Z,gasyoun,Mārcis Gasūns,gasyoun@use
 csl-sqlite,299157791231,2026-05-15T06:00:57Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,Add CLAUDE.md with codebase guidance for Claude Code
 csl-sqlite,fc82dcdff2e1,2026-04-11T06:00:27Z,drdhaval2785,Dr. Dhaval Patel,drdhaval2785@gmail.com,README update
 csl-sqlite,fca7cdc9f757,2026-04-08T11:48:40Z,drdhaval2785,Dr. Dhaval Patel,drdhaval2785@gmail.com,Initial commit
+csl-websanlexicon,43f36cf4f8c9,2026-12-28T04:39:01Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#210)
+csl-websanlexicon,73129d797594,2026-12-28T00:58:41Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,chore: repair git hooks and run the local gate on push (#209)
+csl-websanlexicon,fa75d0f2e4d5,2026-12-27T09:00:23Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,fix: bound header homonym matching for GRA and PWG (H9393) (#208)
+csl-websanlexicon,925e1ef7b02d,2026-12-27T06:27:49Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,fix: Advanced Search is readable on phones (#207)
+csl-websanlexicon,dc569499d7b2,2026-12-27T05:44:34Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,fix: Ctrl+Enter correction box sends corrections again (#206)
 csl-websanlexicon,3e5dab8db5b2,2026-12-27T05:35:56Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,fix: make the List display readable on phones (#205)
 csl-websanlexicon,a56ff4ce2dee,2026-12-27T04:41:27Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,fix: make the Basic display and front page readable on phones (#204)
 csl-websanlexicon,8aa86d5678e6,2026-12-27T04:33:08Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,Fix blank PWG kim and vart entries (H9388) (#203)
@@ -13888,6 +14003,8 @@ csl-websanlexicon,9dd72c0e9df0,2018-07-05T20:32:17Z,funderburkjim,funderburkjim,
 csl-websanlexicon,b66f40fb4704,2018-07-05T20:12:16Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,version 00 of installation python script
 csl-websanlexicon,01aa411e8151,2018-07-05T02:43:59Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,Initial template driven version v00
 csl-websanlexicon,70d100e4cf79,2018-07-02T22:07:39Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,Initial webinstall commit -- gra backup
+csl-westergaard,df179c882f0e,2026-12-27T16:15:28Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,fix(security): filter server answers before they go into the page (#10) (#16)
+csl-westergaard,3caab18c36a0,2026-12-27T07:34:24Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,"fix: title of section 31 is kryAdayaH, not vraTAdayaH (#1) (#15)"
 csl-westergaard,bea81a56c574,2026-12-01T13:53:28Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,docs(ai-state): add canonical .ai_state.md session journal (#14)
 csl-westergaard,452a6dba8eb9,2026-11-11T19:09:41Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add weekly OSSF Scorecard workflow (badge publish) (#13)
 csl-westergaard,9e1f60f7f25d,2026-11-09T09:18:20Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,H7901: og:/twitter: meta on the disp landing (vendored og_meta.php twin copy) (#12)
@@ -13913,6 +14030,7 @@ csl-westergaard,b76ddd4bde96,2026-05-15T07:20:29Z,gasyoun,Mārcis Gasūns,gasyou
 csl-westergaard,1bbb460f5387,2022-11-11T01:59:02Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,Minor corrections re php 8.1.
 csl-westergaard,10ce6fd814c3,2019-11-08T20:42:07Z,,James Funderburk,jfunderb@dialog6.rrz.uni-koeln.de,Initial commit
 csl-westergaard,725181b85f8c,2019-11-08T20:38:09Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Initial commit
+csl-whitroot,e42a5ea9b16b,2026-12-27T16:15:35Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,fix(security): filter server answers before they go into the page (#9) (#14)
 csl-whitroot,e93b80c8524d,2026-12-01T13:53:34Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,docs(ai-state): add canonical .ai_state.md session journal (#13)
 csl-whitroot,608d05ac16d3,2026-11-11T19:09:45Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add weekly OSSF Scorecard workflow (badge publish) (#12)
 csl-whitroot,ba09bd480848,2026-11-09T09:18:25Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,H7901: og:/twitter: meta on the disp landing (vendored og_meta.php twin copy) (#11)
@@ -13935,6 +14053,13 @@ csl-whitroot,8cc498b236a4,2020-03-10T00:40:41Z,funderburkjim,funderburkjim,funde
 csl-whitroot,1ad3839f7ae5,2019-11-08T22:16:37Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,Avoid PHP 'notice undefined index'
 csl-whitroot,50b959a5b934,2019-11-08T21:59:14Z,,James Funderburk,jfunderb@dialog6.rrz.uni-koeln.de,Initial commit
 csl-whitroot,0dcec9223ad0,2019-11-08T21:19:28Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Initial commit
+hwnorm1,8e8edaea5dd6,2026-12-28T10:42:10Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,docs: standing idle-upkeep menu (docs/IDLE_UPKEEP_MENU.md) (#59)
+hwnorm1,194d8e71f77c,2026-12-28T03:44:30Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,fix(issue #1): render word:DICT legacy proberrors links correctly (H9326) (#58)
+hwnorm1,db39b3399efc,2026-12-28T00:51:47Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,Merge pull request #57 from sanskrit-lexicon/cologne-batch-deploy/changelog-dupe-guard
+hwnorm1,ee03104f51da,2026-12-28T00:50:26Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+hwnorm1,48112c4d6d6e,2026-12-28T00:50:24Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+hwnorm1,470555403cd1,2026-12-28T00:50:22Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+hwnorm1,1f10d91d470e,2026-12-27T15:24:49Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,"feat: composite list of key2, sank1.txt (COLOGNE#83) (#56)"
 hwnorm1,dff8bf240d45,2026-12-26T14:17:51Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,Merge pull request #55 from sanskrit-lexicon/hwnorm1-techdebt-2612
 hwnorm1,9263c1a9c985,2026-12-26T14:14:42Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,"refactor(H9385): close last hwnorm1c ruff findings, pin ruff.toml + CI lint gate, run pytest in CI"
 hwnorm1,466d8d06197c,2026-12-26T11:00:56Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,docs(ZR2G): newick branch-length caveat now names the csl-atlas fix (#54)
@@ -14367,6 +14492,8 @@ mw-dev,9013f68f18c8,2023-02-09T04:48:13Z,Andhrabharati,Andhrabharati,knbrao@gmai
 mw-dev,f7d9c0881b29,2023-02-08T17:18:35Z,Andhrabharati,Andhrabharati,knbrao@gmail.com,Create mw_AB.txt
 mw-dev,547bc0de0da5,2023-01-19T13:15:57Z,drdhaval2785,drdhaval2785,drdhaval2785@gmail.com,initial commit on 19 Jan 2023
 mw-dev,46c56bb52cfa,2023-01-19T13:10:48Z,drdhaval2785,Dr. Dhaval Patel,drdhaval2785@gmail.com,Initial commit
+rvlinks,85d7bda91e1f,2026-12-28T04:39:01Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#18)
+rvlinks,9c5376ae57c0,2026-12-27T16:17:47Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,Credit the edition and the translators on every hymn page (GRA#36) (#17)
 rvlinks,f94c35969bc9,2026-12-22T13:43:29Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#16)
 rvlinks,073629f7cdc1,2026-12-13T00:15:00Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,BUGHUNT: nightly findings report 13.12.2026 [HIGH fixed: analyze_hymns anomaly crash PR #14; HIGH data: 5530 U+E003 -> GTD ZEB] (#15)
 rvlinks,124c9061f028,2026-12-13T00:08:02Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,FIX: fail loud on unexpected translation line in analyze_hymns (bughunt 13.12.2026) (#14)
@@ -14418,6 +14545,10 @@ sanskrit-fonts,f79bfe4c48d1,2026-05-29T05:11:29Z,gasyoun,Mārcis Gasūns,gasyoun
 sanskrit-fonts,4a86c5b9f39d,2026-05-15T07:39:04Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,Add CLAUDE.md with codebase guidance for Claude Code
 sanskrit-fonts,fee5ad4e5a29,2018-09-05T03:50:42Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,siddhanta font
 sanskrit-fonts,9432607282a6,2018-09-05T03:39:54Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Initial commit
+sanskrit-lexicon.github.io,496b81e82595,2026-12-28T04:39:02Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,Merge pull request #24 from sanskrit-lexicon/cologne-batch-deploy/changelog-dupe-guard
+sanskrit-lexicon.github.io,1550d43c7b34,2026-12-28T04:36:32Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+sanskrit-lexicon.github.io,e0df0c223bbf,2026-12-28T04:36:30Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
+sanskrit-lexicon.github.io,a8fa28293683,2026-12-28T04:36:28Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,ai-wip: add changelog duplicate-entry guard (CI)
 sanskrit-lexicon.github.io,c12cf7d4dff8,2026-12-22T13:43:34Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,add changelog duplicate-entry guard (CI) (#23)
 sanskrit-lexicon.github.io,90f69538f0cd,2026-12-22T00:08:08Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,Merge pull request #22 from sanskrit-lexicon/bughunt/2212-nightly
 sanskrit-lexicon.github.io,565e9b1c2820,2026-12-22T00:07:46Z,gasyoun,Mārcis Gasūns,gasyoun@ya.ru,bughunt 22-12-2026: fix 2 HIGH stale-generator clobber bugs in gen_dict_page + findings report
@@ -14556,6 +14687,7 @@ temp_corrections_ae,70d107ed18e5,2021-01-13T20:52:27Z,funderburkjim,funderburkji
 temp_corrections_ae,6d92ee76dd3e,2021-01-11T14:47:04Z,invalid-email-address,Your Name,you@example.com,Sampada's first commit
 temp_corrections_ae,90089b43dd4f,2021-01-10T19:10:07Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,Initial commit
 temp_corrections_ae,f798458cba94,2021-01-10T19:01:51Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Initial commit
+temp_corrections_ap90,21c03c6f1499,2026-12-27T10:17:59Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,docs: add the licence (#10)
 temp_corrections_ap90,7472f6ee61e8,2026-10-27T00:06:14Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"ai-wip: add SECURITY.md (security policy, org contact) (#9)"
 temp_corrections_ap90,2db3ad916dad,2026-09-20T06:47:57Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,H5173: declare data-only AI stance in README (#8)
 temp_corrections_ap90,61422da7c214,2026-09-05T07:09:20Z,gasyoun,Mārcis Gasūns,gasyoun@ya.ru,"docs(H4092 wave3): mechanical byline/header pass ({""add-both"": 1}) + relative-link upgrades (0)"
@@ -14596,6 +14728,7 @@ temp_corrections_ap90,97447aff2d36,2021-04-01T21:53:53Z,invalid-email-address,Yo
 temp_corrections_ap90,692a4d402a7d,2021-03-29T02:31:13Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,Prepare md English Error for Sampada
 temp_corrections_ap90,4214b962e059,2021-01-13T21:56:11Z,funderburkjim,funderburkjim,funderburkjim@gmail.com,Potential english word corrections for AP90 dictionary
 temp_corrections_ap90,9f48e1fdb018,2021-01-13T21:29:26Z,funderburkjim,funderburkjim,funderburkjim@users.noreply.github.com,Initial commit
+temp_corrections_mw,db0abaacf2ff,2026-12-27T10:18:05Z,gasyoun,Dr. Mārcis Gasūns,gasyoun@users.noreply.github.com,docs: add the licence (#10)
 temp_corrections_mw,2d71af6cd920,2026-10-27T00:27:13Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,"ai-wip: add SECURITY.md (security policy, org contact) (#9)"
 temp_corrections_mw,9864a0f0c820,2026-09-20T06:48:56Z,gasyoun,Mārcis Gasūns,gasyoun@users.noreply.github.com,H5173: declare data-only AI stance in README (#8)
 temp_corrections_mw,2cd6be01d176,2026-09-05T07:09:24Z,gasyoun,Mārcis Gasūns,gasyoun@ya.ru,"docs(H4092 wave3): mechanical byline/header pass ({""add-both"": 1}) + relative-link upgrades (0)"

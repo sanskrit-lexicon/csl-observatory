@@ -66,7 +66,7 @@ False-match share = false / (true + false), the definition that rejected edit-di
 
 ## 4. Fence canary
 
-- Contributor dataset `observatory/site/src/data/contributors.csv`: 287 rows, sha256 `f6a58aaaf48c4494d8515114cb941842f1af8f0df9f4dcb82c12e34eaf66eb35` — unchanged by this run.
+- Contributor dataset `observatory/site/src/data/contributors.csv`: 287 rows, sha256 `b4b7b3d82707bf15a91d0affd70706ad1a9510b73ee344a6d30226afb221a3c0` — unchanged by this run.
 - Consent column of `scripts/contributors_map.json` (`login<TAB>consent` lines, sha256): `b916d8c89732ba30e12f41fd20420f1a18e8387e8dfa13d7a0fb17385436142e` — unchanged by this run.
 - Linked-identity output written: **none**. The instrument’s only write target is this report.
 

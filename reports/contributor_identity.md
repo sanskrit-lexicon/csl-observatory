@@ -23,7 +23,7 @@ Fill `Real name`, `ORCID` and `Consent` where blank. `—` in ORCID means none o
 | GitHub login | Contributions | Repos | Role | Real name | Affiliation | ORCID | Consent |
 |---|---:|---:|---|---|---|---|---|
 | `funderburkjim` | 4,891 | 59 | maintainer | Jim Funderburk | Cologne Digital Sanskrit Dictionaries | — | — |
-| `gasyoun` | 4,425 | 77 | lead | Mārcis Gasūns | Cologne Digital Sanskrit Dictionaries | 0000-0003-4513-884X | yes |
+| `gasyoun` | 4,554 | 77 | lead | Mārcis Gasūns | Cologne Digital Sanskrit Dictionaries | 0000-0003-4513-884X | yes |
 | `drdhaval2785` | 3,925 | 42 | core | Dhaval Patel | Cologne Digital Sanskrit Dictionaries | — | — |
 | `AnnaRybakovaT` | 82 | 11 | occasional | Anna Rybakova | — | — | — |
 | `Andhrabharati` | 63 | 3 | core | Nagabhushana Rao | Andhrabharati | — | — |

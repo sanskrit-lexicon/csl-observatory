@@ -57,9 +57,9 @@ labels were read on 16-11-2026; the linked reports hold the current ones.
 | Finding | Report | Headline |
 |---|---|---|
 | Contributor concentration | [`bus_factor.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/bus_factor.md) | Core trio = 98.6%; 62/77 repos have bus factor 1; Gini 0.817 |
-| Repository health | [`repo_health.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/repo_health.md) | 6/77 repos with no license (RH3 temp/archive candidates); 1/77 default to `master`; 58/77 fully clean |
+| Repository health | [`repo_health.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/repo_health.md) | 4/77 repos with no license (RH3 temp/archive candidates); 1/77 default to `master`; 58/77 fully clean |
 | Issue-taxonomy adoption | [`taxonomy_adoption.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/taxonomy_adoption.md) | 85% typed, 63% fully conformant; 92% peak in 2025; 1,232 issues (21%) carry a stray label |
-| Velocity & health timeline | [`velocity_timeline.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/velocity_timeline.md) | 14,623 commits; peak 13 authors/yr (2026); backlog 1,743 (2025) → 776 (2026) |
+| Velocity & health timeline | [`velocity_timeline.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/velocity_timeline.md) | 14,756 commits; peak 13 authors/yr (2026); backlog 1,743 (2025) → 741 (2026) |
 | Contributor identity | [`contributor_identity.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/contributor_identity.md) | 1/16 authors have a registered ORCID |
 | **Error typology (OBS-T)** | [`obs_t_typology.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/obs_t_typology.md) | 52,498 corrections, two axes — location (sense 47.7% · headword 24.9% · markup 15.8%) × edit-type (median edit distance 2; 64% ≤2 chars); cross-dict V=0.439 |
 
