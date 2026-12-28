@@ -23,8 +23,8 @@
       "id": "csl-obs/org-reference-graph@1.0.0",
       "nodes_file": "data/org_reference_graph_nodes.csv",
       "edges_file": "data/org_reference_graph_edges.csv",
-      "nodes": 1550,
-      "edges": 1002,
+      "nodes": 1571,
+      "edges": 1014,
       "datasheet": "docs/DATASHEET_ORG_REFERENCE_GRAPH.md",
       "note": "Part 4.5 cross-repo issue/PR reference graph extracted from data/issues.json and data/commits.json by scripts/org_reference_graph.py."
     }

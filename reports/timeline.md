@@ -10,7 +10,7 @@ gantt
     dateFormat YYYY-MM-DD
     axisFormat %Y
     section Lead
-    Mārcis Gasūns :2014-01-14, 2026-12-27
+    Mārcis Gasūns :2014-01-14, 2026-12-28
     section Maintainer
     Jim Funderburk :2014-01-15, 2026-09-05
     section Core
@@ -20,8 +20,8 @@ gantt
     section Contributor
     drdhaval2785@gmail.com :2015-11-08, 2026-12-13
     funderburkjim@gmail.com :2014-01-22, 2026-07-14
-    gasyoun@users.noreply.github.com :2015-02-19, 2026-12-26
-    dependabot[bot] :2026-05-29, 2026-12-26
+    gasyoun@users.noreply.github.com :2015-02-19, 2026-12-28
+    dependabot[bot] :2026-05-29, 2026-12-28
     drdhaval2785gmail.com :2026-03-09, 2026-11-15
     gasyoun@ya.ru :2014-01-16, 2026-12-27
     49699333+dependabot[bot]@users.noreply.github.com :2026-06-02, 2026-12-07
@@ -68,5 +68,5 @@ gantt
 | 2023 | 580 |
 | 2024 | 620 |
 | 2025 | 873 |
-| 2026 | 9,030 |
+| 2026 | 9,190 |
 

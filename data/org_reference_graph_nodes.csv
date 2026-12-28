@@ -8,17 +8,17 @@ repo:BEN,repo,BEN,,,63,0
 repo:BHS,repo,BHS,,,5,0
 repo:BOP,repo,BOP,,,8,0
 repo:BUR,repo,BUR,,,10,0
-repo:COLOGNE,repo,COLOGNE,,,37,0
+repo:COLOGNE,repo,COLOGNE,,,43,0
 repo:CORRECTIONS,repo,CORRECTIONS,,,9,11
 repo:FRI,repo,FRI,,,5,0
-repo:GRA,repo,GRA,,,6,0
+repo:GRA,repo,GRA,,,8,0
 repo:GreekInSanskrit,repo,GreekInSanskrit,,,6,0
 repo:IEG,repo,IEG,,,5,0
 repo:INM,repo,INM,,,14,0
 repo:LRV,repo,LRV,,,3,0
 repo:MD,repo,MD,,,15,0
 repo:MW72,repo,MW72,,,1,0
-repo:MWS,repo,MWS,,,109,4
+repo:MWS,repo,MWS,,,111,4
 repo:PD,repo,PD,,,2,0
 repo:PUI,repo,PUI,,,2,0
 repo:PWG,repo,PWG,,,109,1
@@ -29,22 +29,23 @@ repo:VCP,repo,VCP,,,5,0
 repo:WIL,repo,WIL,,,3,0
 repo:alternateheadwords,repo,alternateheadwords,,,3,1
 repo:cologne-stardict,repo,cologne-stardict,,,0,2
-repo:csl-apidev,repo,csl-apidev,,,5,23
+repo:csl-apidev,repo,csl-apidev,,,5,25
 repo:csl-app,repo,csl-app,,,1,1
 repo:csl-atlas,repo,csl-atlas,,,1,0
-repo:csl-corrections,repo,csl-corrections,,,309,19
+repo:csl-corrections,repo,csl-corrections,,,309,23
 repo:csl-devanagari,repo,csl-devanagari,,,48,11
-repo:csl-guides,repo,csl-guides,,,0,1
+repo:csl-guides,repo,csl-guides,,,0,3
 repo:csl-inflect,repo,csl-inflect,,,0,1
 repo:csl-json,repo,csl-json,,,2,0
 repo:csl-kale,repo,csl-kale,,,0,1
 repo:csl-ldev,repo,csl-ldev,,,9,0
 repo:csl-observatory,repo,csl-observatory,,,0,1
-repo:csl-orig,repo,csl-orig,,,22,900
+repo:csl-orig,repo,csl-orig,,,24,900
 repo:csl-pywork,repo,csl-pywork,,,3,13
 repo:csl-westergaard,repo,csl-westergaard,,,0,1
 repo:csl-whitroot,repo,csl-whitroot,,,0,2
-repo:hwnorm1,repo,hwnorm1,,,2,6
+repo:hwnorm1,repo,hwnorm1,,,2,8
+repo:rvlinks,repo,rvlinks,,,0,2
 repo:sanskrit-lexicon.github.io,repo,sanskrit-lexicon.github.io,,,0,2
 commit:CORRECTIONS@3409026,commit,CORRECTIONS,3409026,"ap90 english word corrections, take 2. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/48",0,1
 commit:CORRECTIONS@4e87d3a,commit,CORRECTIONS,4e87d3a,vei_error.txt processed. Ref: https://github.com/sanskrit-lexicon/csl-corrections/issues/67,0,1
@@ -64,6 +65,7 @@ commit:alternateheadwords@af3014a,commit,alternateheadwords,af3014a,PWG regen af
 commit:cologne-stardict@449bc76,commit,cologne-stardict,449bc76,YAT regen after https://github.com/sanskrit-lexicon/csl-orig/issues/1239,0,1
 commit:cologne-stardict@ed5a3ed,commit,cologne-stardict,ed5a3ed,VCP regen after https://github.com/sanskrit-lexicon/csl-orig/issues/1240,0,1
 commit:csl-apidev@025b402,commit,csl-apidev,025b402,fix(servepdf): clarify PDF fallback link wording (COLOGNE#300),0,1
+commit:csl-apidev@0bf554d,commit,csl-apidev,0bf554d,fix(simple-search): read letters with a built-in accent (refs sanskrit-lexicon/COLOGNE#156) (#253),0,1
 commit:csl-apidev@0eec8c8,commit,csl-apidev,0eec8c8,abot ab correction. See https://github.com/sanskrit-lexicon/PWG/issues/195,0,1
 commit:csl-apidev@4381b64,commit,csl-apidev,4381b64,"field, size and order in multidict. See https://github.com/sanskrit-lexicon/csl-orig/issues/2881#issuecomment-5117564515",0,1
 commit:csl-apidev@4e75631,commit,csl-apidev,4e75631,fix(ap90): indent parenthetical compound continuations (COLOGNE#254),0,1
@@ -74,10 +76,12 @@ commit:csl-apidev@cbcd3d1,commit,csl-apidev,cbcd3d1,fix(stc): rejoin split s. + 
 commit:csl-apidev@e4a685d,commit,csl-apidev,e4a685d,fix(perf): font-display:swap on live webfont CSS (H1523 / COLOGNE#379),0,1
 commit:csl-apidev@e60c6c9,commit,csl-apidev,e60c6c9,"fix(servepdf): always-visible open-PDF link (COLOGNE#153, MWS#61)",0,2
 commit:csl-apidev@f2c6e62,commit,csl-apidev,f2c6e62,api0/hws0 Ref https://github.com/sanskrit-lexicon/COLOGNE/issues/335,0,1
+commit:csl-apidev@f949874,commit,csl-apidev,f949874,fix(simple-search): read all Russian letters and nasals before consonants (refs sanskrit-lexicon/COLOGNE#404) (#252),0,1
 commit:csl-apidev@f9596b2,commit,csl-apidev,f9596b2,PW: Ref: https://github.com/sanskrit-lexicon/PWK/issues/102,0,1
 commit:csl-apidev@fa80fbe,commit,csl-apidev,fa80fbe,PWG: Ref. https://github.com/sanskrit-lexicon/PWG/issues/74,0,1
 commit:csl-apidev@fe20b66,commit,csl-apidev,fe20b66,"fix(basicadjust): tooltip bare &c. as et cetera (MWS#86, H1523) (#87)",0,1
 commit:csl-app@824ab27,commit,csl-app,824ab27,changed font from siddhanta to siddhanta1. See https://github.com/sanskrit-lexicon/COLOGNE/issues/453#issuecomment-4215…,0,1
+commit:csl-corrections@0091e06,commit,csl-corrections,0091e06,"queue: MW stumB, English word tagged as Sanskrit (MWS#45) (#535)",0,1
 commit:csl-corrections@1a1a56e,commit,csl-corrections,1a1a56e,VCP print change: ref: https://github.com/sanskrit-lexicon/csl-orig/issues/272,0,1
 commit:csl-corrections@1ed49f0,commit,csl-corrections,1ed49f0,ai-wip: L0.9 Patel open conventions + hwnorm1#21 contribution,0,1
 commit:csl-corrections@1f277b7,commit,csl-corrections,1f277b7,printchange update for BUR vide https://github.com/sanskrit-lexicon/csl-orig/issues/2806,0,1
@@ -89,6 +93,7 @@ commit:csl-corrections@62e0412,commit,csl-corrections,62e0412,https://github.com
 commit:csl-corrections@68ecdaa,commit,csl-corrections,68ecdaa,Ref: https://github.com/sanskrit-lexicon/csl-orig/issues/2754,0,1
 commit:csl-corrections@75e2031,commit,csl-corrections,75e2031,https://github.com/sanskrit-lexicon/SKD/issues/14#issuecomment-1066089770,0,1
 commit:csl-corrections@904019c,commit,csl-corrections,904019c,ai-wip: record csl-pywork#50 BOM-hardening issue in handoff,0,1
+commit:csl-corrections@a0c3d65,commit,csl-corrections,a0c3d65,queue: mw id. cross-reference fix for csl-orig#923 + H9304 lane ledger (8 of 9 issues rejected/already-done with reason…,0,1
 commit:csl-corrections@a49b1a6,commit,csl-corrections,a49b1a6,"vcp:36708,BU ref: https://github.com/sanskrit-lexicon/csl-orig/issues/97",0,1
 commit:csl-corrections@a91a4ee,commit,csl-corrections,a91a4ee,MW print change. Ref: https://github.com/sanskrit-lexicon/MWS/issues/141,0,1
 commit:csl-corrections@c930613,commit,csl-corrections,c930613,BUR corrections. ref https://github.com/sanskrit-lexicon/csl-orig/issues/207,0,1
@@ -107,6 +112,8 @@ commit:csl-devanagari@bb262ea,commit,csl-devanagari,bb262ea,https://github.com/s
 commit:csl-devanagari@d1655ad,commit,csl-devanagari,d1655ad,CDSL version modified to suit AB version. See step1 https://github.com/sanskrit-lexicon/BEN/issues/5,0,1
 commit:csl-devanagari@e0543b9,commit,csl-devanagari,e0543b9,CDSL version modified to suit AB version. See step2 https://github.com/sanskrit-lexicon/BEN/issues/5,0,1
 commit:csl-devanagari@fc66ed4,commit,csl-devanagari,fc66ed4,Chages between ben_Main_L2 and BEN_main_L2a incorporated. See https://github.com/sanskrit-lexicon/BEN/issues/5,0,1
+commit:csl-guides@0d7f05f,commit,csl-guides,0d7f05f,"docs: add three papers and PyCDSL (refs sanskrit-lexicon/COLOGNE#361, #412) (#314)",0,1
+commit:csl-guides@73c50dc,commit,csl-guides,73c50dc,"docs: StarDict files on Windows, macOS and Linux (refs sanskrit-lexicon/COLOGNE#380) (#315)",0,1
 commit:csl-guides@e1e6aaa,commit,csl-guides,e1e6aaa,dictionaries: annexure-provenance page - MW99 supplement provenance measured (PW Nachtraege 7.8x vs Edgerton BHS 2.1x e…,0,1
 commit:csl-observatory@9efd04a,commit,csl-observatory,9efd04a,docs(roadmap): AR1 code-side refactor landed (csl-pywork#68),0,1
 commit:csl-orig@0057893,commit,csl-orig,0057893,MW: 4 <srs/> corrections. Ref: https://github.com/sanskrit-lexicon/MWS/issues/149,0,1
@@ -1017,10 +1024,12 @@ commit:csl-pywork@e7aecc4,commit,csl-pywork,e7aecc4,BUR ab update. See https://g
 commit:csl-pywork@eb77b78,commit,csl-pywork,eb77b78,PW: Ref: https://github.com/sanskrit-lexicon/PWK/issues/102,0,1
 commit:csl-whitroot@8cc498b,commit,csl-whitroot,8cc498b,list of roots with upasargas. ref: https://github.com/sanskrit-lexicon/PWK/issues/68,0,1
 commit:hwnorm1@00164cc,commit,hwnorm1,00164cc,Revise normalized headwords after many new 'alternate' headwords for pw. Ref: https://github.com/sanskrit-lexicon/PWK/i…,0,1
+commit:hwnorm1@1f10d91,commit,hwnorm1,1f10d91,"feat: composite list of key2, sank1.txt (COLOGNE#83) (#56)",0,1
 commit:hwnorm1@77b7249,commit,hwnorm1,77b7249,change mw headwor suzupsa to suzupsu. Ref: https://github.com/sanskrit-lexicon/MWS/issues/161,0,1
 commit:hwnorm1@806a1ac,commit,hwnorm1,806a1ac,Include FRI dictionary to hwnorm1c Ref: https://github.com/sanskrit-lexicon/csl-apidev/issues/42,0,1
 commit:hwnorm1@c2f834b,commit,hwnorm1,c2f834b,docs(agenda): sixth pass — ZR53 executed (FRI#29); queue re-ranked (#52),0,1
 commit:hwnorm1@e084e88,commit,hwnorm1,e084e88,Append pwkvn to pk. Ref: https://github.com/sanskrit-lexicon/PWK/issues/104,0,1
+commit:rvlinks@9c5376a,commit,rvlinks,9c5376a,Credit the edition and the translators on every hymn page (GRA#36) (#17),0,1
 commit:sanskrit-lexicon.github.io@90aa476,commit,sanskrit-lexicon.github.io,90aa476,PW IAST corrections. ref: https://github.com/sanskrit-lexicon/CORRECTIONS/issues/419,0,1
 commit:sanskrit-lexicon.github.io@e27e5ef,commit,sanskrit-lexicon.github.io,e27e5ef,verbs1_merge1_1vmw.html. Refer https://github.com/sanskrit-lexicon/MWS/issues/75,0,1
 issue:ACC#4,issue,ACC,4,Exploring significance of <HI> tag,1,0
@@ -1092,15 +1101,19 @@ issue:BUR#3,issue,BUR,3,Misc. corrections,5,0
 issue:BUR#4,issue,BUR,4,Proofread Greek text,2,0
 issue:BUR#5,issue,BUR,5,Misc. corrections,2,0
 issue:COLOGNE#153,issue,COLOGNE,153,pdf not rendered on firefox on android,2,0
+issue:COLOGNE#156,issue,COLOGNE,156,simple-sanskrit search,1,0
 issue:COLOGNE#179,issue,COLOGNE,179,multiword headword ends abruptly in some cases,2,0
 issue:COLOGNE#181,issue,COLOGNE,181,SHS - Wrong closure of headword at bracket,1,0
 issue:COLOGNE#254,issue,COLOGNE,254,AP90 - Indentation of subheadwords in compounds,2,0
 issue:COLOGNE#300,issue,COLOGNE,300,Click to load pdf (INM),2,0
 issue:COLOGNE#331,issue,COLOGNE,331,CAE abbreviation error,1,0
 issue:COLOGNE#335,issue,COLOGNE,335,Headword to entry API,1,0
+issue:COLOGNE#361,issue,COLOGNE,361,Published reports or papers for CDSL,1,0
 issue:COLOGNE#369,issue,COLOGNE,369,Change MASCULINE ORDINAL INDICATOR to DEGREE SIGN),1,0
 issue:COLOGNE#370,issue,COLOGNE,370,"File not found: RV. (i, 147, 4);",2,0
 issue:COLOGNE#379,issue,COLOGNE,379,Slow loading of webpages,2,0
+issue:COLOGNE#380,issue,COLOGNE,380,stardict dictionaries on PC,1,0
+issue:COLOGNE#404,issue,COLOGNE,404,Function to Type Ryssian Cyrillic Letters,1,0
 issue:COLOGNE#407,issue,COLOGNE,407,A very peculiar error associated with 'accent' marking preceding a vowel,8,0
 issue:COLOGNE#422,issue,COLOGNE,422,Replacing acc_hwextra with Lbody,1,0
 issue:COLOGNE#423,issue,COLOGNE,423,Replacing ap90_hwextra with Lbody,1,0
@@ -1114,6 +1127,7 @@ issue:COLOGNE#430,issue,COLOGNE,430,SHS metaline cleanup,1,0
 issue:COLOGNE#431,issue,COLOGNE,431,Replacing skd_hwextra with Lbody,1,0
 issue:COLOGNE#432,issue,COLOGNE,432,Replacing vcp_hwextra with Lbody,1,0
 issue:COLOGNE#453,issue,COLOGNE,453,Web App for CDSL,1,0
+issue:COLOGNE#83,issue,COLOGNE,83,request for composite files of key2,2,0
 issue:CORRECTIONS#362,issue,CORRECTIONS,362,Etymology coding in MW,3,0
 issue:CORRECTIONS#419,issue,CORRECTIONS,419,PW IAST corrections,1,0
 issue:CORRECTIONS#434,issue,CORRECTIONS,434,AP90 - Compounds stated twice,1,0
@@ -1125,6 +1139,7 @@ issue:GRA#15,issue,GRA,15,"pate 570,1—3",1,0
 issue:GRA#16,issue,GRA,16,enthālten -> enthälten,1,0
 issue:GRA#3,issue,GRA,3,AV. links to RV.,1,0
 issue:GRA#32,issue,GRA,32,"CDSL display of AB version, part 3",1,0
+issue:GRA#36,issue,GRA,36,Bibliographical References at sanskrit-lexicon.github.io/rvlinks,2,0
 issue:GRA#6,issue,GRA,6,Prǎpositionen -> Präpositionen,1,0
 issue:GRA#8,issue,GRA,8,Grassman Abbreviations Without Tooltips,1,0
 issue:GreekInSanskrit#32,issue,GreekInSanskrit,32,Acknowledgments,1,0
@@ -1190,6 +1205,7 @@ issue:MWS#182,issue,MWS,182,Standardizing ls markup in MW (BhP),1,0
 issue:MWS#188,issue,MWS,188,"VIKRAMORVAŚĪ link target, MW",1,0
 issue:MWS#190,issue,MWS,190,"missing mw Headwords: ""mīḍhu"" and ""mīḻhú""",1,0
 issue:MWS#193,issue,MWS,193,Pinus Devadāru,1,0
+issue:MWS#45,issue,MWS,45,cf. accord. to some,2,0
 issue:MWS#51,issue,MWS,51,2008 vs. 2018 <bot> markup cleanup,1,0
 issue:MWS#61,issue,MWS,61,printed book page does not display PDF page in Firefox,2,0
 issue:MWS#66,issue,MWS,66,No space after dot (inf.with),1,0
@@ -1469,6 +1485,8 @@ issue:csl-corrections#50,issue,csl-corrections,50,gst english corrections,2,0
 issue:csl-corrections#51,issue,csl-corrections,51,"IEG, English word corrections",1,0
 issue:csl-corrections#52,issue,csl-corrections,52,LAN English word corrections,1,0
 issue:csl-corrections#53,issue,csl-corrections,53,BOR English word corrections,1,0
+issue:csl-corrections#535,pr,csl-corrections,535,"queue: MW stumB, English word tagged as Sanskrit (MWS#45)",0,1
+issue:csl-corrections#538,pr,csl-corrections,538,queue: mw id. cross-reference fix for csl-orig#923 (H9304 lane),0,1
 issue:csl-corrections#56,issue,csl-corrections,56,INM English word corrections.,1,0
 issue:csl-corrections#57,issue,csl-corrections,57,MCI English word errors,1,0
 issue:csl-corrections#58,issue,csl-corrections,58,cátuḥcṛṅga -> cátuḥçṛṅga GRA,1,0
@@ -1540,6 +1558,7 @@ issue:csl-orig#612,issue,csl-orig,612,INM a print error?,1,0
 issue:csl-orig#632,issue,csl-orig,632,PWG prefix data issues,1,0
 issue:csl-orig#799,issue,csl-orig,799,bur:12994,1,0
 issue:csl-orig#90,issue,csl-orig,90,mw:106052,1,0
+issue:csl-orig#923,issue,csl-orig,923,mw:12831,2,0
 issue:csl-orig#97,issue,csl-orig,97,vcp:36708,1,0
 issue:csl-pywork#32,issue,csl-pywork,32,one.dtd: pe tag in pe dictionary,1,0
 issue:csl-pywork#50,issue,csl-pywork,50,hw.py: tolerate a leading UTF-8 BOM in source files (init_entries Error 2),1,0
@@ -1549,3 +1568,5 @@ issue:csl-whitroot#9,issue,csl-whitroot,9,XSS: disp/main.js renders raw XHR resp
 issue:hwnorm1#18,issue,hwnorm1,18,a blank headword in LAN in sanhw1.txt,1,0
 issue:hwnorm1#21,issue,hwnorm1,21,"Completing the paper's §TODO conventions — takārānta (validated vs your महत् split), sakārānta, rephānta: computed per-…",1,0
 issue:hwnorm1#52,pr,hwnorm1,52,docs(agenda): sixth pass — ZR53 executed (FRI#29); queue re-ranked,0,1
+issue:hwnorm1#56,pr,hwnorm1,56,"feat: composite list of key2, sank1.txt (COLOGNE#83)",0,1
+issue:rvlinks#17,pr,rvlinks,17,Credit the edition and the translators on every hymn page (GRA#36),0,1

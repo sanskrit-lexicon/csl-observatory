@@ -11,9 +11,9 @@
     "language": "Python",
     "license": "CC-BY-SA-4.0",
     "name": "PWG",
-    "open_issues_count": 32,
-    "pushed_at": "2026-12-24T00:11:11Z",
-    "size": 121080,
+    "open_issues_count": 31,
+    "pushed_at": "2026-12-28T12:40:55Z",
+    "size": 121115,
     "stargazers_count": 1,
     "topics": [
       "cdsl",
@@ -36,9 +36,9 @@
     "language": "HTML",
     "license": "CC-BY-SA-4.0",
     "name": "PWK",
-    "open_issues_count": 38,
-    "pushed_at": "2026-12-23T19:13:59Z",
-    "size": 87022,
+    "open_issues_count": 35,
+    "pushed_at": "2026-12-28T15:12:17Z",
+    "size": 87041,
     "stargazers_count": 3,
     "topics": [
       "cdsl",
@@ -61,9 +61,9 @@
     "language": "HTML",
     "license": "GPL-3.0",
     "name": "COLOGNE",
-    "open_issues_count": 180,
-    "pushed_at": "2026-12-26T07:11:19Z",
-    "size": 8532,
+    "open_issues_count": 171,
+    "pushed_at": "2026-12-28T04:38:45Z",
+    "size": 8551,
     "stargazers_count": 20,
     "topics": [
       "build-tooling",
@@ -88,8 +88,8 @@
     "license": "CC-BY-SA-4.0",
     "name": "SCH",
     "open_issues_count": 4,
-    "pushed_at": "2026-12-22T13:43:46Z",
-    "size": 5528,
+    "pushed_at": "2026-12-28T04:38:53Z",
+    "size": 5544,
     "stargazers_count": 0,
     "topics": [
       "cdsl",
@@ -112,9 +112,9 @@
     "language": "HTML",
     "license": "CC-BY-SA-4.0",
     "name": "MWS",
-    "open_issues_count": 37,
-    "pushed_at": "2026-12-22T13:43:18Z",
-    "size": 272314,
+    "open_issues_count": 34,
+    "pushed_at": "2026-12-28T04:38:50Z",
+    "size": 272335,
     "stargazers_count": 12,
     "topics": [
       "cdsl",
@@ -137,7 +137,7 @@
     "language": null,
     "license": "CC-BY-SA-4.0",
     "name": "DCS",
-    "open_issues_count": 4,
+    "open_issues_count": 5,
     "pushed_at": "2026-12-24T03:11:46Z",
     "size": 478,
     "stargazers_count": 0,
@@ -162,7 +162,7 @@
     "language": "HTML",
     "license": "CC-BY-SA-4.0",
     "name": "VCP",
-    "open_issues_count": 19,
+    "open_issues_count": 18,
     "pushed_at": "2026-10-27T00:27:22Z",
     "size": 183891,
     "stargazers_count": 3,
@@ -213,11 +213,17 @@
     "license": "CC-BY-SA-4.0",
     "name": "SKD",
     "open_issues_count": 11,
-    "pushed_at": "2026-12-22T13:43:52Z",
-    "size": 13534,
+    "pushed_at": "2026-12-28T04:38:54Z",
+    "size": 13549,
     "stargazers_count": 1,
-    "topics": [],
-    "updated_at": "2026-12-27T04:36:20Z"
+    "topics": [
+      "cdsl",
+      "dictionary",
+      "digital-humanities",
+      "lexicography",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:07Z"
   },
   {
     "archived": false,
@@ -257,8 +263,8 @@
     "license": "CC-BY-SA-4.0",
     "name": "MCI",
     "open_issues_count": 1,
-    "pushed_at": "2026-12-22T13:43:07Z",
-    "size": 5169,
+    "pushed_at": "2026-12-28T04:38:50Z",
+    "size": 5184,
     "stargazers_count": 0,
     "topics": [
       "cdsl",
@@ -282,8 +288,8 @@
     "license": "CC-BY-SA-4.0",
     "name": "GRA",
     "open_issues_count": 10,
-    "pushed_at": "2026-12-24T01:11:07Z",
-    "size": 27687,
+    "pushed_at": "2026-12-28T04:38:47Z",
+    "size": 27703,
     "stargazers_count": 3,
     "topics": [
       "cdsl",
@@ -307,8 +313,8 @@
     "license": "CC-BY-SA-4.0",
     "name": "CORRECTIONS",
     "open_issues_count": 0,
-    "pushed_at": "2026-12-27T04:05:17Z",
-    "size": 185638,
+    "pushed_at": "2026-12-28T04:38:46Z",
+    "size": 186412,
     "stargazers_count": 10,
     "topics": [
       "cdsl",
@@ -317,7 +323,7 @@
       "lexicography",
       "sanskrit"
     ],
-    "updated_at": "2026-12-27T04:19:55Z"
+    "updated_at": "2026-12-27T23:51:50Z"
   },
   {
     "archived": false,
@@ -331,12 +337,18 @@
     "language": "HTML",
     "license": "CC-BY-SA-4.0",
     "name": "WIL",
-    "open_issues_count": 13,
+    "open_issues_count": 12,
     "pushed_at": "2026-10-26T22:25:36Z",
     "size": 17385,
     "stargazers_count": 3,
-    "topics": [],
-    "updated_at": "2026-12-27T04:36:35Z"
+    "topics": [
+      "cdsl",
+      "dictionary",
+      "digital-humanities",
+      "lexicography",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:07Z"
   },
   {
     "archived": false,
@@ -354,8 +366,14 @@
     "pushed_at": "2026-10-26T23:39:24Z",
     "size": 44,
     "stargazers_count": 0,
-    "topics": [],
-    "updated_at": "2026-12-27T04:36:38Z"
+    "topics": [
+      "arabic",
+      "cdsl",
+      "digital-humanities",
+      "lexicography",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:04Z"
   },
   {
     "archived": false,
@@ -369,9 +387,9 @@
     "language": "Python",
     "license": "CC-BY-SA-4.0",
     "name": "Wil-YAT",
-    "open_issues_count": 0,
-    "pushed_at": "2026-10-26T22:25:46Z",
-    "size": 7656,
+    "open_issues_count": 1,
+    "pushed_at": "2026-12-27T07:17:06Z",
+    "size": 7594,
     "stargazers_count": 0,
     "topics": [
       "cdsl",
@@ -398,8 +416,14 @@
     "pushed_at": "2026-12-23T03:02:09Z",
     "size": 304,
     "stargazers_count": 0,
-    "topics": [],
-    "updated_at": "2026-12-27T04:36:46Z"
+    "topics": [
+      "cdsl",
+      "digital-humanities",
+      "greek",
+      "lexicography",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:05Z"
   },
   {
     "archived": false,
@@ -414,11 +438,17 @@
     "license": "NOASSERTION",
     "name": "csl-santam",
     "open_issues_count": 0,
-    "pushed_at": "2026-12-22T13:42:32Z",
-    "size": 18532,
+    "pushed_at": "2026-12-28T04:39:03Z",
+    "size": 18547,
     "stargazers_count": 9,
-    "topics": [],
-    "updated_at": "2026-12-27T04:36:50Z"
+    "topics": [
+      "cdsl",
+      "digital-humanities",
+      "lexicography",
+      "sanskrit",
+      "tamil"
+    ],
+    "updated_at": "2026-12-27T06:35:25Z"
   },
   {
     "archived": false,
@@ -426,18 +456,25 @@
     "default_branch": "main",
     "description": "Headword normalization for Cologne dictionaries",
     "fork": false,
-    "forks_count": 0,
+    "forks_count": 1,
     "full_name": "sanskrit-lexicon/hwnorm1",
     "has_issues": true,
     "language": "HTML",
     "license": "NOASSERTION",
     "name": "hwnorm1",
-    "open_issues_count": 12,
-    "pushed_at": "2026-12-26T15:47:38Z",
-    "size": 127487,
+    "open_issues_count": 13,
+    "pushed_at": "2026-12-28T10:42:12Z",
+    "size": 130939,
     "stargazers_count": 0,
-    "topics": [],
-    "updated_at": "2026-12-27T04:36:53Z"
+    "topics": [
+      "cdsl",
+      "digital-humanities",
+      "headwords",
+      "lexicography",
+      "normalization",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:27Z"
   },
   {
     "archived": false,
@@ -452,11 +489,17 @@
     "license": "CC-BY-SA-4.0",
     "name": "sanskrit-lexicon.github.io",
     "open_issues_count": 0,
-    "pushed_at": "2026-12-22T13:43:37Z",
-    "size": 6897,
+    "pushed_at": "2026-12-28T04:39:04Z",
+    "size": 6915,
     "stargazers_count": 2,
-    "topics": [],
-    "updated_at": "2026-12-27T04:36:56Z"
+    "topics": [
+      "cdsl",
+      "digital-humanities",
+      "github-pages",
+      "lexicography",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:33Z"
   },
   {
     "archived": false,
@@ -496,8 +539,8 @@
     "license": "CC-BY-SA-4.0",
     "name": "VEI",
     "open_issues_count": 1,
-    "pushed_at": "2026-12-22T13:44:01Z",
-    "size": 4287,
+    "pushed_at": "2026-12-28T04:38:55Z",
+    "size": 4304,
     "stargazers_count": 0,
     "topics": [
       "cdsl",
@@ -524,8 +567,14 @@
     "pushed_at": "2026-10-26T22:50:52Z",
     "size": 24244,
     "stargazers_count": 1,
-    "topics": [],
-    "updated_at": "2026-12-27T04:37:05Z"
+    "topics": [
+      "cdsl",
+      "digital-humanities",
+      "headwords",
+      "lexicography",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:07Z"
   },
   {
     "archived": false,
@@ -539,12 +588,19 @@
     "language": "Python",
     "license": "NOASSERTION",
     "name": "cologne-stardict",
-    "open_issues_count": 3,
-    "pushed_at": "2026-12-13T09:18:07Z",
-    "size": 2880715,
+    "open_issues_count": 2,
+    "pushed_at": "2026-12-27T07:31:09Z",
+    "size": 2880716,
     "stargazers_count": 10,
-    "topics": [],
-    "updated_at": "2026-12-27T04:37:08Z"
+    "topics": [
+      "cdsl",
+      "dictionary",
+      "digital-humanities",
+      "lexicography",
+      "sanskrit",
+      "stardict"
+    ],
+    "updated_at": "2026-12-27T06:35:08Z"
   },
   {
     "archived": false,
@@ -559,8 +615,8 @@
     "license": "CC-BY-SA-4.0",
     "name": "ACC",
     "open_issues_count": 9,
-    "pushed_at": "2026-12-22T13:41:25Z",
-    "size": 2230,
+    "pushed_at": "2026-12-28T04:38:40Z",
+    "size": 2245,
     "stargazers_count": 0,
     "topics": [
       "cdsl",
@@ -584,11 +640,17 @@
     "license": "GPL-3.0",
     "name": "rvlinks",
     "open_issues_count": 1,
-    "pushed_at": "2026-12-22T13:43:32Z",
-    "size": 14002,
+    "pushed_at": "2026-12-28T04:39:04Z",
+    "size": 20979,
     "stargazers_count": 0,
-    "topics": [],
-    "updated_at": "2026-12-27T04:37:13Z"
+    "topics": [
+      "cdsl",
+      "digital-humanities",
+      "rigveda",
+      "sanskrit",
+      "vedic"
+    ],
+    "updated_at": "2026-12-27T06:35:32Z"
   },
   {
     "archived": false,
@@ -606,8 +668,13 @@
     "pushed_at": "2026-10-27T00:05:33Z",
     "size": 601,
     "stargazers_count": 3,
-    "topics": [],
-    "updated_at": "2026-12-27T04:37:17Z"
+    "topics": [
+      "devanagari",
+      "fonts",
+      "sanskrit",
+      "webfonts"
+    ],
+    "updated_at": "2026-12-27T06:35:33Z"
   },
   {
     "archived": false,
@@ -622,11 +689,18 @@
     "license": "CC-BY-SA-4.0",
     "name": "MWinflect",
     "open_issues_count": 48,
-    "pushed_at": "2026-12-22T13:43:13Z",
-    "size": 27387,
+    "pushed_at": "2026-12-28T04:38:50Z",
+    "size": 27404,
     "stargazers_count": 1,
-    "topics": [],
-    "updated_at": "2026-12-27T04:37:20Z"
+    "topics": [
+      "cdsl",
+      "digital-humanities",
+      "lexicography",
+      "monier-williams",
+      "morphology",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:06Z"
   },
   {
     "archived": false,
@@ -644,8 +718,14 @@
     "pushed_at": "2026-10-26T23:40:24Z",
     "size": 186112,
     "stargazers_count": 1,
-    "topics": [],
-    "updated_at": "2026-12-27T04:37:22Z"
+    "topics": [
+      "cdsl",
+      "digital-humanities",
+      "documentation",
+      "lexicography",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:13Z"
   },
   {
     "archived": false,
@@ -659,9 +739,9 @@
     "language": "PHP",
     "license": "GPL-3.0",
     "name": "csl-apidev",
-    "open_issues_count": 20,
-    "pushed_at": "2026-12-27T04:03:56Z",
-    "size": 231981,
+    "open_issues_count": 19,
+    "pushed_at": "2026-12-28T04:38:57Z",
+    "size": 232071,
     "stargazers_count": 2,
     "topics": [
       "api",
@@ -685,8 +765,8 @@
     "license": "NOASSERTION",
     "name": "csl-homepage",
     "open_issues_count": 2,
-    "pushed_at": "2026-12-11T11:24:20Z",
-    "size": 1078,
+    "pushed_at": "2026-12-27T07:26:24Z",
+    "size": 1009,
     "stargazers_count": 0,
     "topics": [],
     "updated_at": "2026-12-27T04:37:30Z"
@@ -703,9 +783,9 @@
     "language": "JavaScript",
     "license": "NOASSERTION",
     "name": "csl-websanlexicon",
-    "open_issues_count": 15,
-    "pushed_at": "2026-12-27T05:44:36Z",
-    "size": 9867,
+    "open_issues_count": 14,
+    "pushed_at": "2026-12-28T14:05:26Z",
+    "size": 9860,
     "stargazers_count": 2,
     "topics": [
       "cdsl",
@@ -728,9 +808,9 @@
     "language": "Python",
     "license": "NOASSERTION",
     "name": "csl-pywork",
-    "open_issues_count": 7,
-    "pushed_at": "2026-12-23T23:27:25Z",
-    "size": 1774,
+    "open_issues_count": 4,
+    "pushed_at": "2026-12-28T04:39:03Z",
+    "size": 1814,
     "stargazers_count": 3,
     "topics": [
       "cdsl",
@@ -778,12 +858,18 @@
     "language": "JavaScript",
     "license": "GPL-3.0",
     "name": "csl-westergaard",
-    "open_issues_count": 2,
-    "pushed_at": "2026-12-25T05:56:44Z",
-    "size": 13786,
+    "open_issues_count": 1,
+    "pushed_at": "2026-12-27T16:15:31Z",
+    "size": 13794,
     "stargazers_count": 0,
-    "topics": [],
-    "updated_at": "2026-12-27T04:37:40Z"
+    "topics": [
+      "cdsl",
+      "digital-humanities",
+      "sanskrit",
+      "scans",
+      "verbal-roots"
+    ],
+    "updated_at": "2026-12-27T06:35:27Z"
   },
   {
     "archived": false,
@@ -797,12 +883,18 @@
     "language": "JavaScript",
     "license": "GPL-3.0",
     "name": "csl-whitroot",
-    "open_issues_count": 1,
-    "pushed_at": "2026-12-24T00:27:55Z",
-    "size": 54759,
+    "open_issues_count": 0,
+    "pushed_at": "2026-12-27T16:15:38Z",
+    "size": 54762,
     "stargazers_count": 1,
-    "topics": [],
-    "updated_at": "2026-12-27T04:37:42Z"
+    "topics": [
+      "cdsl",
+      "digital-humanities",
+      "sanskrit",
+      "scans",
+      "verbal-roots"
+    ],
+    "updated_at": "2026-12-27T06:35:27Z"
   },
   {
     "archived": false,
@@ -816,12 +908,18 @@
     "language": "JavaScript",
     "license": "GPL-3.0",
     "name": "csl-kale",
-    "open_issues_count": 2,
-    "pushed_at": "2026-12-25T07:08:23Z",
-    "size": 489341,
+    "open_issues_count": 1,
+    "pushed_at": "2026-12-27T16:15:45Z",
+    "size": 489345,
     "stargazers_count": 2,
-    "topics": [],
-    "updated_at": "2026-12-27T04:37:46Z"
+    "topics": [
+      "cdsl",
+      "digital-humanities",
+      "grammar",
+      "sanskrit",
+      "scans"
+    ],
+    "updated_at": "2026-12-27T06:35:20Z"
   },
   {
     "archived": false,
@@ -835,12 +933,18 @@
     "language": "Python",
     "license": "LGPL-3.0",
     "name": "csl-inflect",
-    "open_issues_count": 13,
-    "pushed_at": "2026-12-24T01:28:03Z",
-    "size": 5500,
+    "open_issues_count": 12,
+    "pushed_at": "2026-12-28T04:38:59Z",
+    "size": 5520,
     "stargazers_count": 3,
-    "topics": [],
-    "updated_at": "2026-12-27T04:37:49Z"
+    "topics": [
+      "cdsl",
+      "digital-humanities",
+      "lexicography",
+      "morphology",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:15Z"
   },
   {
     "archived": false,
@@ -854,9 +958,9 @@
     "language": "Python",
     "license": "GPL-3.0",
     "name": "csl-corrections",
-    "open_issues_count": 91,
-    "pushed_at": "2026-12-27T05:06:03Z",
-    "size": 27053,
+    "open_issues_count": 86,
+    "pushed_at": "2026-12-28T05:40:37Z",
+    "size": 27859,
     "stargazers_count": 0,
     "topics": [
       "cdsl",
@@ -883,8 +987,15 @@
     "pushed_at": "2026-12-10T04:33:15Z",
     "size": 7931,
     "stargazers_count": 0,
-    "topics": [],
-    "updated_at": "2026-12-27T04:38:03Z"
+    "topics": [
+      "cdsl",
+      "digital-humanities",
+      "headwords",
+      "lexicography",
+      "normalization",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:27Z"
   },
   {
     "archived": false,
@@ -924,8 +1035,8 @@
     "license": "CC-BY-SA-4.0",
     "name": "KRM",
     "open_issues_count": 3,
-    "pushed_at": "2026-12-22T13:42:58Z",
-    "size": 9402,
+    "pushed_at": "2026-12-28T04:38:47Z",
+    "size": 9417,
     "stargazers_count": 1,
     "topics": [
       "cdsl",
@@ -949,8 +1060,8 @@
     "license": "CC-BY-SA-4.0",
     "name": "BUR",
     "open_issues_count": 1,
-    "pushed_at": "2026-12-22T13:41:44Z",
-    "size": 10229,
+    "pushed_at": "2026-12-28T04:38:42Z",
+    "size": 10247,
     "stargazers_count": 0,
     "topics": [
       "cdsl",
@@ -974,8 +1085,8 @@
     "license": "CC-BY-SA-4.0",
     "name": "CAE",
     "open_issues_count": 3,
-    "pushed_at": "2026-12-22T13:41:49Z",
-    "size": 8644,
+    "pushed_at": "2026-12-28T04:38:42Z",
+    "size": 8662,
     "stargazers_count": 0,
     "topics": [
       "cdsl",
@@ -999,8 +1110,8 @@
     "license": "CC-BY-SA-4.0",
     "name": "CCS",
     "open_issues_count": 2,
-    "pushed_at": "2026-12-22T13:41:54Z",
-    "size": 4180,
+    "pushed_at": "2026-12-28T04:38:43Z",
+    "size": 4197,
     "stargazers_count": 0,
     "topics": [
       "cdsl",
@@ -1049,8 +1160,8 @@
     "license": "CC-BY-SA-4.0",
     "name": "STC",
     "open_issues_count": 2,
-    "pushed_at": "2026-12-22T13:43:56Z",
-    "size": 2786,
+    "pushed_at": "2026-12-28T04:38:55Z",
+    "size": 2801,
     "stargazers_count": 0,
     "topics": [
       "cdsl",
@@ -1074,11 +1185,17 @@
     "license": "CC-BY-SA-4.0",
     "name": "BEN",
     "open_issues_count": 5,
-    "pushed_at": "2026-12-22T13:41:34Z",
-    "size": 12324,
+    "pushed_at": "2026-12-28T04:44:51Z",
+    "size": 12342,
     "stargazers_count": 0,
-    "topics": [],
-    "updated_at": "2026-12-27T04:38:48Z"
+    "topics": [
+      "cdsl",
+      "dictionary",
+      "digital-humanities",
+      "lexicography",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:04Z"
   },
   {
     "archived": true,
@@ -1109,14 +1226,20 @@
     "full_name": "sanskrit-lexicon/temp_corrections_ap90",
     "has_issues": true,
     "language": "Python",
-    "license": null,
+    "license": "CC-BY-SA-4.0",
     "name": "temp_corrections_ap90",
     "open_issues_count": 1,
-    "pushed_at": "2026-10-27T00:06:17Z",
-    "size": 24859,
+    "pushed_at": "2026-12-27T10:18:01Z",
+    "size": 24869,
     "stargazers_count": 0,
-    "topics": [],
-    "updated_at": "2026-12-27T04:38:50Z"
+    "topics": [
+      "cdsl",
+      "corrections",
+      "digital-humanities",
+      "lexicography",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:33Z"
   },
   {
     "archived": true,
@@ -1172,8 +1295,14 @@
     "pushed_at": "2026-12-11T11:22:01Z",
     "size": 56549,
     "stargazers_count": 2,
-    "topics": [],
-    "updated_at": "2026-12-27T04:38:53Z"
+    "topics": [
+      "atharvaveda",
+      "cdsl",
+      "digital-humanities",
+      "sanskrit",
+      "vedic"
+    ],
+    "updated_at": "2026-12-27T06:35:07Z"
   },
   {
     "archived": false,
@@ -1185,14 +1314,21 @@
     "full_name": "sanskrit-lexicon/temp_corrections_mw",
     "has_issues": true,
     "language": null,
-    "license": null,
+    "license": "CC-BY-SA-4.0",
     "name": "temp_corrections_mw",
     "open_issues_count": 1,
-    "pushed_at": "2026-10-27T00:27:15Z",
-    "size": 21771,
+    "pushed_at": "2026-12-27T10:18:06Z",
+    "size": 21779,
     "stargazers_count": 0,
-    "topics": [],
-    "updated_at": "2026-12-27T04:38:56Z"
+    "topics": [
+      "cdsl",
+      "corrections",
+      "digital-humanities",
+      "lexicography",
+      "monier-williams",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:33Z"
   },
   {
     "archived": false,
@@ -1207,11 +1343,18 @@
     "license": "CC-BY-SA-4.0",
     "name": "csl-json",
     "open_issues_count": 0,
-    "pushed_at": "2026-10-26T23:40:44Z",
-    "size": 363269,
+    "pushed_at": "2026-12-27T07:17:05Z",
+    "size": 363270,
     "stargazers_count": 0,
-    "topics": [],
-    "updated_at": "2026-12-27T04:38:59Z"
+    "topics": [
+      "cdsl",
+      "dictionary",
+      "digital-humanities",
+      "json",
+      "lexicography",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:15Z"
   },
   {
     "archived": false,
@@ -1226,11 +1369,18 @@
     "license": "NOASSERTION",
     "name": "csl-devanagari",
     "open_issues_count": 13,
-    "pushed_at": "2026-12-24T10:28:02Z",
-    "size": 323958,
+    "pushed_at": "2026-12-28T04:38:58Z",
+    "size": 323974,
     "stargazers_count": 0,
-    "topics": [],
-    "updated_at": "2026-12-27T04:39:02Z"
+    "topics": [
+      "cdsl",
+      "devanagari",
+      "dictionary",
+      "digital-humanities",
+      "lexicography",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:13Z"
   },
   {
     "archived": false,
@@ -1273,8 +1423,14 @@
     "pushed_at": "2026-10-26T23:41:15Z",
     "size": 172,
     "stargazers_count": 2,
-    "topics": [],
-    "updated_at": "2026-12-27T04:39:07Z"
+    "topics": [
+      "cdsl",
+      "digital-humanities",
+      "lexicography",
+      "newsletter",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:21Z"
   },
   {
     "archived": false,
@@ -1292,8 +1448,14 @@
     "pushed_at": "2026-10-26T23:41:02Z",
     "size": 382250,
     "stargazers_count": 0,
-    "topics": [],
-    "updated_at": "2026-12-27T04:39:10Z"
+    "topics": [
+      "cdsl",
+      "dictionary",
+      "digital-humanities",
+      "lexicography",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:20Z"
   },
   {
     "archived": false,
@@ -1311,8 +1473,15 @@
     "pushed_at": "2026-10-26T23:40:55Z",
     "size": 365235,
     "stargazers_count": 1,
-    "topics": [],
-    "updated_at": "2026-12-27T04:39:12Z"
+    "topics": [
+      "cdsl",
+      "devanagari",
+      "dictionary",
+      "digital-humanities",
+      "lexicography",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:20Z"
   },
   {
     "archived": false,
@@ -1355,8 +1524,14 @@
     "pushed_at": "2026-12-11T11:28:38Z",
     "size": 247,
     "stargazers_count": 2,
-    "topics": [],
-    "updated_at": "2026-12-27T04:39:19Z"
+    "topics": [
+      "bibliography",
+      "cdsl",
+      "digital-humanities",
+      "lexicography",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:32Z"
   },
   {
     "archived": false,
@@ -1371,8 +1546,8 @@
     "license": "CC-BY-SA-4.0",
     "name": "BOP",
     "open_issues_count": 1,
-    "pushed_at": "2026-12-22T13:41:39Z",
-    "size": 10469,
+    "pushed_at": "2026-12-28T04:38:41Z",
+    "size": 10484,
     "stargazers_count": 0,
     "topics": [
       "cdsl",
@@ -1396,8 +1571,8 @@
     "license": "CC-BY-SA-4.0",
     "name": "LRV",
     "open_issues_count": 3,
-    "pushed_at": "2026-12-22T13:43:04Z",
-    "size": 63567,
+    "pushed_at": "2026-12-28T04:38:47Z",
+    "size": 63582,
     "stargazers_count": 0,
     "topics": [
       "cdsl",
@@ -1443,8 +1618,15 @@
     "pushed_at": "2026-12-25T10:55:10Z",
     "size": 182595,
     "stargazers_count": 1,
-    "topics": [],
-    "updated_at": "2026-12-27T04:39:36Z"
+    "topics": [
+      "cdsl",
+      "dictionary",
+      "digital-humanities",
+      "lexicography",
+      "monier-williams",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:32Z"
   },
   {
     "archived": true,
@@ -1503,8 +1685,8 @@
     "license": "GPL-2.0",
     "name": "AMAR",
     "open_issues_count": 2,
-    "pushed_at": "2026-12-23T19:13:49Z",
-    "size": 699,
+    "pushed_at": "2026-12-28T04:38:41Z",
+    "size": 723,
     "stargazers_count": 0,
     "topics": [
       "cdsl",
@@ -1556,8 +1738,14 @@
     "pushed_at": "2026-10-27T00:05:58Z",
     "size": 6274,
     "stargazers_count": 0,
-    "topics": [],
-    "updated_at": "2026-12-27T04:39:47Z"
+    "topics": [
+      "cdsl",
+      "dictionary",
+      "digital-humanities",
+      "lexicography",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:06Z"
   },
   {
     "archived": false,
@@ -1572,8 +1760,8 @@
     "license": "CC-BY-SA-4.0",
     "name": "KNA",
     "open_issues_count": 1,
-    "pushed_at": "2026-11-08T14:58:57Z",
-    "size": 67,
+    "pushed_at": "2026-12-27T19:39:36Z",
+    "size": 300,
     "stargazers_count": 0,
     "topics": [
       "cdsl",
@@ -1650,8 +1838,14 @@
     "pushed_at": "2026-12-11T11:24:48Z",
     "size": 53172,
     "stargazers_count": 0,
-    "topics": [],
-    "updated_at": "2026-12-27T04:40:05Z"
+    "topics": [
+      "bibliography",
+      "cdsl",
+      "digital-humanities",
+      "lexicography",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:20Z"
   },
   {
     "archived": false,
@@ -1691,11 +1885,18 @@
     "license": "NOASSERTION",
     "name": "csl-sqlite",
     "open_issues_count": 1,
-    "pushed_at": "2026-12-20T10:42:42Z",
+    "pushed_at": "2026-12-27T11:43:39Z",
     "size": 223180,
     "stargazers_count": 1,
-    "topics": [],
-    "updated_at": "2026-12-27T04:40:07Z"
+    "topics": [
+      "cdsl",
+      "dictionary",
+      "digital-humanities",
+      "lexicography",
+      "sanskrit",
+      "sqlite"
+    ],
+    "updated_at": "2026-12-27T06:35:25Z"
   },
   {
     "archived": false,
@@ -1709,12 +1910,19 @@
     "language": "HTML",
     "license": "NOASSERTION",
     "name": "csl-observatory",
-    "open_issues_count": 20,
-    "pushed_at": "2026-12-27T05:48:05Z",
-    "size": 42969,
+    "open_issues_count": 15,
+    "pushed_at": "2026-12-28T10:57:16Z",
+    "size": 45309,
     "stargazers_count": 0,
-    "topics": [],
-    "updated_at": "2026-12-27T04:40:12Z"
+    "topics": [
+      "analytics",
+      "cdsl",
+      "dashboard",
+      "digital-humanities",
+      "lexicography",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:21Z"
   },
   {
     "archived": false,
@@ -1728,9 +1936,9 @@
     "language": "Python",
     "license": "NOASSERTION",
     "name": "csl-atlas",
-    "open_issues_count": 7,
-    "pushed_at": "2026-12-27T01:16:33Z",
-    "size": 93114,
+    "open_issues_count": 5,
+    "pushed_at": "2026-12-28T04:38:57Z",
+    "size": 93153,
     "stargazers_count": 2,
     "topics": [
       "digital-humanities",
@@ -1753,9 +1961,9 @@
     "language": "JavaScript",
     "license": "CC-BY-SA-4.0",
     "name": "csl-standards",
-    "open_issues_count": 7,
-    "pushed_at": "2026-12-26T20:14:13Z",
-    "size": 10739,
+    "open_issues_count": 4,
+    "pushed_at": "2026-12-28T10:49:01Z",
+    "size": 10752,
     "stargazers_count": 0,
     "topics": [
       "fair-data",
@@ -1780,8 +1988,8 @@
     "license": "NOASSERTION",
     "name": "csl-guides",
     "open_issues_count": 3,
-    "pushed_at": "2026-12-26T20:23:36Z",
-    "size": 8522,
+    "pushed_at": "2026-12-28T05:18:58Z",
+    "size": 8736,
     "stargazers_count": 0,
     "topics": [
       "cdsl",
@@ -1832,8 +2040,8 @@
     "language": "Python",
     "license": "MIT",
     "name": "cologne-skills",
-    "open_issues_count": 2,
-    "pushed_at": "2026-10-26T20:33:44Z",
+    "open_issues_count": 0,
+    "pushed_at": "2026-12-27T07:06:49Z",
     "size": 106,
     "stargazers_count": 0,
     "topics": [
@@ -1857,12 +2065,19 @@
     "language": "Python",
     "license": "CC-BY-SA-4.0",
     "name": "IEG",
-    "open_issues_count": 3,
-    "pushed_at": "2026-12-23T03:02:13Z",
+    "open_issues_count": 1,
+    "pushed_at": "2026-12-27T07:06:46Z",
     "size": 57,
     "stargazers_count": 0,
-    "topics": [],
-    "updated_at": "2026-12-27T04:40:32Z"
+    "topics": [
+      "cdsl",
+      "dictionary",
+      "digital-humanities",
+      "epigraphy",
+      "lexicography",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:05Z"
   },
   {
     "archived": false,
@@ -1876,12 +2091,15 @@
     "language": "Python",
     "license": "MIT",
     "name": "csl-pyutil",
-    "open_issues_count": 3,
-    "pushed_at": "2026-12-22T13:42:23Z",
-    "size": 657,
+    "open_issues_count": 2,
+    "pushed_at": "2026-12-28T10:48:47Z",
+    "size": 670,
     "stargazers_count": 0,
-    "topics": [],
-    "updated_at": "2026-12-27T04:40:35Z"
+    "topics": [
+      "cdsl",
+      "python"
+    ],
+    "updated_at": "2026-12-27T06:35:25Z"
   },
   {
     "archived": false,
@@ -1893,14 +2111,21 @@
     "full_name": "sanskrit-lexicon/PD",
     "has_issues": true,
     "language": null,
-    "license": null,
+    "license": "CC-BY-SA-4.0",
     "name": "PD",
     "open_issues_count": 3,
-    "pushed_at": "2026-12-21T05:19:23Z",
-    "size": 12085,
+    "pushed_at": "2026-12-27T10:18:44Z",
+    "size": 12086,
     "stargazers_count": 0,
-    "topics": [],
-    "updated_at": "2026-12-27T04:40:38Z"
+    "topics": [
+      "cdsl",
+      "dictionary",
+      "digital-humanities",
+      "lexicography",
+      "ocr",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:06Z"
   },
   {
     "archived": false,
@@ -1912,14 +2137,21 @@
     "full_name": "sanskrit-lexicon/pwg-ru-lod",
     "has_issues": true,
     "language": "HTML",
-    "license": null,
+    "license": "CC-BY-SA-4.0",
     "name": "pwg-ru-lod",
     "open_issues_count": 0,
-    "pushed_at": "2026-10-27T00:05:21Z",
-    "size": 49466,
+    "pushed_at": "2026-12-27T10:18:12Z",
+    "size": 49474,
     "stargazers_count": 0,
-    "topics": [],
-    "updated_at": "2026-12-27T04:40:41Z"
+    "topics": [
+      "cdsl",
+      "digital-humanities",
+      "lexicography",
+      "linked-open-data",
+      "russian",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:32Z"
   },
   {
     "archived": false,
@@ -1931,14 +2163,18 @@
     "full_name": "sanskrit-lexicon/.github",
     "has_issues": true,
     "language": "Python",
-    "license": null,
+    "license": "MIT",
     "name": ".github",
-    "open_issues_count": 3,
-    "pushed_at": "2026-11-05T10:08:20Z",
-    "size": 22,
+    "open_issues_count": 0,
+    "pushed_at": "2026-12-27T10:17:47Z",
+    "size": 24,
     "stargazers_count": 0,
-    "topics": [],
-    "updated_at": "2026-12-27T04:40:43Z"
+    "topics": [
+      "cdsl",
+      "community-health",
+      "github-actions"
+    ],
+    "updated_at": "2026-12-27T06:35:04Z"
   },
   {
     "archived": false,
@@ -1950,13 +2186,19 @@
     "full_name": "sanskrit-lexicon/csl-usage",
     "has_issues": true,
     "language": null,
-    "license": null,
+    "license": "CC-BY-SA-4.0",
     "name": "csl-usage",
     "open_issues_count": 0,
-    "pushed_at": "2026-12-14T09:58:55Z",
-    "size": 34,
+    "pushed_at": "2026-12-27T10:17:55Z",
+    "size": 43,
     "stargazers_count": 0,
-    "topics": [],
-    "updated_at": "2026-12-27T04:40:46Z"
+    "topics": [
+      "analytics",
+      "cdsl",
+      "digital-humanities",
+      "lexicography",
+      "sanskrit"
+    ],
+    "updated_at": "2026-12-27T06:35:25Z"
   }
 ]

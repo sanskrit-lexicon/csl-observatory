@@ -20,10 +20,10 @@ and re-derived by `python scripts/update_headline_numbers.py --check`.
 
 | Snapshot | As of | Repos | Issues | PRs | Issues+PRs | Commits | Human contributors |
 |---|---|---|---|---|---|---|---|
-| `csl-obs/org-live@1.0.0` | 2026-12-27 | 89 | 9,378 | 3,579 | 12,957 | 15,932 | 69 |
+| `csl-obs/org-live@1.0.0` | 2026-12-28 | 89 | 9,487 | 3,684 | 13,171 | 16,092 | 71 |
 | `csl-obs/org@1.0.0` | 2026-12-28 | 77 | 5,775 | 2,440 | 8,215 | 14,756 | 16 |
 
-**Delta** (live − offline): 12 repositories, 3,603 issues, 1,139 PRs, 4,742 issues+PRs, 1,176 commits, 53 contributors. (The commit delta had turned negative on
+**Delta** (live − offline): 12 repositories, 3,712 issues, 1,244 PRs, 4,956 issues+PRs, 1,336 commits, 55 contributors. (The commit delta had turned negative on
 the 2026-11-08 refresh, when the offline snapshot overtook the stale 2026-09-28
 live capture; the 21-11 clone recovery of csl-orig's full commit history restored
 the live total and flipped the commit delta back to positive.)
