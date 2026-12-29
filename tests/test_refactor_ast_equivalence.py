@@ -93,15 +93,30 @@ def _pinned_ruff_version() -> str:
     raise AssertionError("requirements-dev.txt no longer pins ruff==")
 
 
+def _find_ruff() -> str | None:
+    """The ruff the corpus can be judged with, or None.
+
+    Looked for in order: an explicit ``RUFF_BIN``, ``PATH``, then the project
+    venv that ``pip install -r requirements-dev.txt`` fills. That venv has two
+    layouts — ``bin/ruff`` on POSIX, ``Scripts/ruff.exe`` on Windows — and a
+    judge that knows only the first skips itself on a Windows box where the
+    pin is installed (found on the 2026-12-29 Windows rerun).
+    """
+    candidates = (
+        os.environ.get("RUFF_BIN"),
+        shutil.which("ruff"),
+        str(REPO_ROOT / ".venv" / "bin" / "ruff"),
+        str(REPO_ROOT / ".venv" / "Scripts" / "ruff.exe"),
+    )
+    return next(
+        (candidate for candidate in candidates if candidate and Path(candidate).exists()), None
+    )
+
+
 @pytest.fixture(scope="session")
 def ruff_bin() -> str:
     """The ruff the corpus is judged with: the pinned one, or none."""
-    found = None
-    for candidate in (os.environ.get("RUFF_BIN"), shutil.which("ruff"),
-                      str(REPO_ROOT / ".venv" / "bin" / "ruff")):
-        if candidate and Path(candidate).exists():
-            found = candidate
-            break
+    found = _find_ruff()
     if found is None:
         pytest.skip("ruff is not installed: pip install -r requirements-dev.txt")
     version = subprocess.run(
@@ -141,6 +156,30 @@ def _has_commit(sha: str) -> bool:
         capture_output=True, timeout=60, check=False,
     )
     return proc.returncode == 0
+
+
+# --- the judge must find the pin before it can judge ------------------------
+
+
+def test_the_venv_fallback_covers_the_posix_and_the_windows_layout(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """With no override and nothing on ``PATH``, the pin is looked up in the
+    project venv in both of its layouts. Known only as ``bin/ruff`` until the
+    2026-12-29 Windows rerun, where such a box skipped the judge instead."""
+    monkeypatch.setattr(sys.modules[__name__], "REPO_ROOT", tmp_path)
+    monkeypatch.delenv("RUFF_BIN", raising=False)
+    monkeypatch.setenv("PATH", str(tmp_path))
+    posix = tmp_path / ".venv" / "bin" / "ruff"
+    windows = tmp_path / ".venv" / "Scripts" / "ruff.exe"
+    assert _find_ruff() is None
+    windows.parent.mkdir(parents=True)
+    windows.touch()
+    assert _find_ruff() == str(windows)
+    windows.unlink()
+    posix.parent.mkdir(parents=True)
+    posix.touch()
+    assert _find_ruff() == str(posix)
 
 
 # --- positive control: accepted pairs --------------------------------------
