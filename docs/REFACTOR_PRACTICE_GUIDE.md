@@ -1,6 +1,6 @@
 # Refactor practice guide — pinned tool, AST equivalence, and when tests must do more (H8866)
 
-_Created: 27-12-2026 · Last updated: 27-12-2026_
+_Created: 27-12-2026 · Last updated: 29-12-2026 (Windows rerun: the judge finds the pin in a Windows venv; §5 and §7 carry the second-box record)_
 
 _Dr. Mārcis Gasūns_
 
@@ -8,9 +8,11 @@ A bulk lint refactor is safe only when three things are pinned and checked
 separately: the **tool version**, the **syntax invariance** (the AST before
 equals the AST after) and the **behaviour** (the tests). This is a bounded
 practice set built from four real pull requests in this repository. It is not a
-lint sweep: the baseline is frozen at the deployed-copy floor of 30
-([`RUFF_BASELINE.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/RUFF_BASELINE.md))
-and nothing here moves it.
+lint sweep and nothing here moves the baseline: it was 30 when this was written
+(the deployed-copy floor,
+[`RUFF_BASELINE.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/RUFF_BASELINE.md))
+and 28 after the H9385 re-pin of 28-12-2026. The judge reads `.ruff-baseline`;
+no number quoted in this guide is an input to it.
 
 ## 1. Pinned sources — read the later PRs first
 
@@ -39,7 +41,7 @@ same verdicts. Two lessons sit in the table:
 | Asset | What it gives | What it does not |
 |---|---|---|
 | [`scripts/ruff_baseline_gate.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/scripts/ruff_baseline_gate.py) | PASS/FAIL of the live count against `.ruff-baseline`; fail-closed on a dead ruff | it does not check *which* ruff version ran |
-| `.ruff-baseline` + [`requirements-dev.txt`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/requirements-dev.txt) | the count (30) and the pin (`ruff==0.17.1`) that makes the count meaningful | — |
+| `.ruff-baseline` + [`requirements-dev.txt`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/requirements-dev.txt) | the count (read the file — 30 on 27-12-2026, 28 on 29-12-2026) and the pin (`ruff==0.17.1`) that makes the count meaningful | — |
 | [`docs/RUFF_BASELINE.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/docs/RUFF_BASELINE.md) | the dated history of every re-pin, with its reason | — |
 | [`tests/test_subprocess_contract.py`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/tests/test_subprocess_contract.py) | AST-walking ratchets that may only move down | no AST-equivalence judge |
 | the #359 transformer | nothing reusable: it was never committed and survives only as the PR description | — |
@@ -109,6 +111,21 @@ git show a4d2254:scripts/pull_data.py  | python -c "import ast,sys; print(ast.du
 | `python -m pytest tests/` before the change | 494 passed, 3 skipped | 0 |
 | `RUFF_BIN=<pinned> python -m pytest tests/` after the change | 514 passed, 3 skipped — the +20 are this module, the skips are unchanged | 0 |
 
+### Rerun on a second box — 2026-12-29, Windows (MSYS), CPython 3.12.10, worktree off `origin/main` @ `8971fd5f`
+
+Same commands on another box and a tree that had moved on (baseline 30 → 28).
+`<pinned>` is a venv with `ruff==0.17.1`; the ambient PATH ruff is 0.16.5 again.
+
+| Command | Result | Exit |
+|---|---|---|
+| `ruff --version` (pinned binary) | `ruff 0.17.1` | 0 |
+| `RUFF_BIN=<pinned> python scripts/ruff_baseline_gate.py` | `live=28 baseline=28` PASS — the pin follows the file, not a number in this guide | 0 |
+| `python scripts/ruff_baseline_gate.py` (ambient ruff) | `live=28 baseline=28` **PASS** — the 27-12 difference (31 against 30) is gone on this tree | 0 |
+| `RUFF_BIN=<pinned> python -m pytest tests/test_refactor_ast_equivalence.py -v` | 20 passed on `main`; **21 passed** with the fix below | 0 |
+| `python -m pytest tests/test_refactor_ast_equivalence.py` (ambient ruff) | 14 passed, **6 errors** — the version guard refuses | 1 |
+| project `.venv` holding the pin, no ruff on `PATH`, venv not activated — the judge on `main` | 14 passed, **6 skipped** ("ruff is not installed"): it looked only in `.venv/bin/` | 0 |
+| the same, after the judge learned `.venv/Scripts/ruff.exe` | **21 passed**; with that one candidate removed, the new layout test fails | 0 / 1 |
+
 ## 6. Why behaviour-changing fixes need stronger tests
 
 Checks 2 and 3 are enough for a syntax-only transform because the AST is the
@@ -135,9 +152,20 @@ cannot use it, you owe the tests that replace it — and you say so in the PR.
 
 ## 7. Traps
 
-- **Ambient ruff.** On the authoring box the PATH ruff is 0.16.5 and counts 31
-  where the pin counts 30. A `--refresh` made with it would raise the baseline
-  and call it a re-record.
+- **Ambient ruff.** On the authoring box (27-12) the PATH ruff 0.16.5 counted
+  31 where the pin counted 30. On 29-12, on a tree whose baseline had moved to
+  28, that same ambient binary counted 28 — exactly the pin — and the gate
+  passed. The *count difference* is tree-dependent and can vanish; the
+  *version guard* is not: the judge refused that binary both times (6 errors).
+  The gate alone therefore never proves which ruff ran. Only check 1 does.
+- **A venv has two layouts.** `pip install -r requirements-dev.txt` puts the pin
+  in `.venv/bin/ruff` on POSIX and in `.venv/Scripts/ruff.exe` on Windows. Until
+  29-12 the judge knew only the first and, on a Windows box with no ruff on
+  `PATH`, skipped its six ruff-dependent checks as "not installed" — exit 0. It
+  now looks in both and carries a test for it. `scripts/ruff_baseline_gate.py`
+  still knows only `.venv/bin/ruff`: on such a box it fails closed instead
+  (exit 1, an unhandled `FileNotFoundError` from `subprocess`), so point
+  `RUFF_BIN` at the pin.
 - **`.txt` is load-bearing.** Renaming a fixture to `.py` adds its deliberate
   violations to the repo-wide count and reddens the gate.
 - **Shallow clone.** The pinned-source check skips on a depth-1 checkout; the
