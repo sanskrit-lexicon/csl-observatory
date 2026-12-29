@@ -120,9 +120,10 @@ Same commands on another box and a tree that had moved on (baseline 30 → 28).
 |---|---|---|
 | `ruff --version` (pinned binary) | `ruff 0.17.1` | 0 |
 | `RUFF_BIN=<pinned> python scripts/ruff_baseline_gate.py` | `live=28 baseline=28` PASS — the pin follows the file, not a number in this guide | 0 |
-| `python scripts/ruff_baseline_gate.py` (ambient ruff) | `live=28 baseline=28` **PASS** — the 27-12 difference (31 against 30) is gone on this tree | 0 |
+| `env -u RUFF_BIN python scripts/ruff_baseline_gate.py` (ambient ruff) | `live=29 baseline=28` **FAIL** — one `I001` in `scripts/pwg_citation_count_provenance.py` that 0.16.5 flags and the pin does not | 1 |
+| `python scripts/ruff_baseline_gate.py` in a shell still holding `RUFF_BIN`, read as "ambient" | `live=28 baseline=28` PASS — **not an ambient run**: `RUFF_BIN` is resolved first. The first draft of this table recorded that as the ambient result; the cross-family rerun, with the variable unset, showed otherwise | 0 |
 | `RUFF_BIN=<pinned> python -m pytest tests/test_refactor_ast_equivalence.py -v` | 20 passed on `main`; **21 passed** with the fix below | 0 |
-| `python -m pytest tests/test_refactor_ast_equivalence.py` (ambient ruff) | 14 passed, **6 errors** — the version guard refuses | 1 |
+| `env -u RUFF_BIN python -m pytest tests/test_refactor_ast_equivalence.py` (ambient ruff) | 15 passed, **6 errors** — the version guard refuses | 1 |
 | project `.venv` holding the pin, no ruff on `PATH`, venv not activated — the judge on `main` | 14 passed, **6 skipped** ("ruff is not installed"): it looked only in `.venv/bin/` | 0 |
 | the same, after the judge learned `.venv/Scripts/ruff.exe` | **21 passed**; with that one candidate removed, the new layout test fails | 0 / 1 |
 
@@ -153,11 +154,19 @@ cannot use it, you owe the tests that replace it — and you say so in the PR.
 ## 7. Traps
 
 - **Ambient ruff.** On the authoring box (27-12) the PATH ruff 0.16.5 counted
-  31 where the pin counted 30. On 29-12, on a tree whose baseline had moved to
-  28, that same ambient binary counted 28 — exactly the pin — and the gate
-  passed. The *count difference* is tree-dependent and can vanish; the
-  *version guard* is not: the judge refused that binary both times (6 errors).
-  The gate alone therefore never proves which ruff ran. Only check 1 does.
+  31 where the pin counted 30; on 29-12 that same ambient binary counted 29
+  against 28. The gate failed both times — but only because each tree happened
+  to carry findings the two versions disagree about (on 29-12 a single `I001`).
+  The judge's version guard refuses the wrong version whether or not such a
+  finding exists. That is why check 1 is the version proof and the gate is
+  only the count.
+- **An inherited `RUFF_BIN` is not an ambient run.** Both the gate and the
+  judge resolve `RUFF_BIN` before `PATH`. An ambient control run in a shell
+  where that variable is still exported quietly re-runs the pin and reports a
+  PASS that is not one. The first draft of the 29-12 record in §5 did exactly
+  that; the cross-family rerun, with the variable explicitly unset, showed it.
+  Run the control as `env -u RUFF_BIN python scripts/ruff_baseline_gate.py`,
+  or in a fresh shell.
 - **A venv has two layouts.** `pip install -r requirements-dev.txt` puts the pin
   in `.venv/bin/ruff` on POSIX and in `.venv/Scripts/ruff.exe` on Windows. Until
   29-12 the judge knew only the first and, on a Windows box with no ruff on
