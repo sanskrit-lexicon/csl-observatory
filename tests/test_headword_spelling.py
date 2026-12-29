@@ -31,6 +31,9 @@ def row(headword, dct="mw", lcode="1", old="", new=""):
     ("raw", "v1_0", "own", "attested", "want"),
     [
         ("BAratI", "Bāratī", "BAratI", set(), ("bhāratī", "own_record")),
+        # Word-initial capital only (issue #121): the v1.0 defect read tok[1:], so
+        # a token whose sole capital is word-initial was never seen as SLP1/HK.
+        ("Adeya", "Adeya", None, {"ādeya"}, ("ādeya", "same_in_both")),
         ("viSva", "viṣva", None, {"viśva"}, ("viśva", "dictionary")),
         ("prakfti", "prakfti", None, set(), ("prakṛti", "letters")),
         ("viSvaM", "viṣvaṃ", "viSva", set(), ("viśvaṃ", "near_record")),

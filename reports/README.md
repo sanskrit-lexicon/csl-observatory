@@ -1,4 +1,4 @@
-_Created: 05-06-2026 · Last updated: 27-12-2026_
+_Created: 05-06-2026 · Last updated: 29-12-2026_
 
 # Observatory reports
 
@@ -43,6 +43,7 @@ page.
 | [`agent_lane.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/agent_lane.md) | `agent_lane.py` (snapshot: `build_pulls_snapshot.py`) | — | The regime change, measured (H7123): 1,481 org PRs — 36 in 2014–2025, 1,445 in 2026 — split human 129 / agent 1,144 / bot 208 by a marker rule with 0.0% measured misclassification on a hand-checked 30-PR sample; agent PRs merge at 93.9% (median 0.06 h) with a 0.7% follow-up-defect rate; 19/30 sampled PRs carry zero reviews — no peer-review step exists |
 | [`org_reference_graph.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/org_reference_graph.md) | `org_reference_graph.py` | [Network](https://sanskrit-lexicon.github.io/csl-observatory/network) | Cross-repo `org/repo#N` and URL reference graph (Part 4.5, `csl-obs/org-reference-graph@1.0.0`), first build 02-12-2026: 1,536 nodes, 989 directed edges across 47 connected repos and 13 bridge repos (`csl-orig` → `csl-corrections` 297, `PWG` 103, `MWS` 101); `<ls>` tags explicitly excluded |
 | [`obs_t_translit_sanskrit_util_audit_2026-12-26.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/obs_t_translit_sanskrit_util_audit_2026-12-26.md) | manual parity audit (H9383) | — | `obs_t_translit_check.py` holds no table of its own; its SLP1→IAST converter now delegates to `sanskrit_util.from_slp1` (0 diffs over 4,000 csl-orig `<k1>` tokens), while Devanagari (10/843 cfr tokens diverge on danda/avagraha/digits/nukta/candrabindu) and HK (no canonical scheme) stay local |
+| [`looks_hk_word_initial_recount_2026-12-28.md`](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/reports/looks_hk_word_initial_recount_2026-12-28.md) | `looks_hk_word_initial_recount.py` (`--check`) | — | Issue #121's 113 word-initial-capital headwords, rebuilt from release 1.0 and read against the release (H9318): 571 candidates, 113 events in 14 dictionaries; 108 ship the decode, 3 ship their SLP1 reading, 2 are kept. The issue's "raw form is not" clause never fired — lower-cased it leaves 55 strict |
 
 ## OBS-T — error typology (language-resource track, Phases 1–8)
 
